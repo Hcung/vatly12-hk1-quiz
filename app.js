@@ -149,6 +149,9 @@
       retryWrongBtn: document.getElementById('retry-wrong-btn'),
       resetBtn: document.getElementById('reset-btn'),
       clearCacheBtn: document.getElementById('clear-cache-btn'),
+      themeToggleBtn: document.getElementById('theme-toggle-btn'),
+      themeIcon: document.getElementById('theme-icon'),
+      themeLabel: document.getElementById('theme-label'),
       completionBanner: document.getElementById('completion-banner'),
       retryOneBtn: document.getElementById('retry-one-btn'),
       navToggleBtn: document.getElementById('nav-toggle-btn'),
@@ -823,6 +826,7 @@
       }
 
       renderGrid(filtered);
+      replayCardAnimation();
     }
 
     function openMobileNav() {
@@ -837,6 +841,44 @@
       dom.navPanel.classList.remove('open');
       dom.navBackdrop.classList.add('hidden');
       if (dom.navToggleBtn) dom.navToggleBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    // Trigger card enter animation cleanly
+    const quizCard = document.getElementById('quiz-card');
+    function replayCardAnimation() {
+      if (!quizCard) return;
+      quizCard.classList.remove('card-animate');
+      void quizCard.offsetWidth;
+      quizCard.classList.add('card-animate');
+    }
+
+    // Theme (Light / Dark) persistence
+    const THEME_KEY = 'vatly12_theme_v1';
+    function applyTheme(theme) {
+      const isDark = theme === 'dark';
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+      if (dom.themeIcon) dom.themeIcon.textContent = isDark ? '☀️' : '🌙';
+      if (dom.themeLabel) dom.themeLabel.textContent = isDark ? 'Sáng' : 'Tối';
+    }
+    const savedTheme = (() => {
+      try {
+        return window.localStorage.getItem(THEME_KEY);
+      } catch (_e) {
+        return null;
+      }
+    })();
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+
+    if (dom.themeToggleBtn) {
+      dom.themeToggleBtn.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        const next = cur === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try {
+          window.localStorage.setItem(THEME_KEY, next);
+        } catch (_e) {}
+      });
     }
 
     // Mode switching

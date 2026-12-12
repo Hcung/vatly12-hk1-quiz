@@ -42,7 +42,166 @@
 
   /* Typography */
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --transition: 0.18s ease;
+  --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Dark / Black Theme */
+[data-theme="dark"] {
+  --primary: #14b8a6;
+  --primary-hover: #2dd4bf;
+  --primary-soft: rgba(20, 184, 166, 0.14);
+  --primary-border: rgba(45, 212, 191, 0.35);
+  --navy: #0f172a;
+  --navy-dark: #070b14;
+
+  --bg: #090d16;
+  --surface: #111827;
+  --surface-alt: #1a2333;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border: #243044;
+  --border-strong: #334155;
+
+  --success: #4ade80;
+  --success-bg: rgba(34, 197, 94, 0.15);
+  --success-border: rgba(74, 222, 128, 0.4);
+  --danger: #f87171;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --danger-border: rgba(248, 113, 113, 0.4);
+  --warning: #fbbf24;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(251, 191, 36, 0.4);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.6);
+}
+
+/* Dark-mode overrides for hardcoded light tints */
+[data-theme="dark"] .toolbar-wrap,
+[data-theme="dark"] .quiz-card,
+[data-theme="dark"] .nav-panel,
+[data-theme="dark"] .select-control,
+[data-theme="dark"] .checkbox-pill,
+[data-theme="dark"] .mc-option,
+[data-theme="dark"] .tf-row,
+[data-theme="dark"] .sa-input,
+[data-theme="dark"] .step-card,
+[data-theme="dark"] .q-num-btn {
+  background-color: var(--surface);
+  color: var(--text);
+}
+
+[data-theme="dark"] .mc-option:hover:not(:disabled),
+[data-theme="dark"] .btn-secondary:hover:not(:disabled),
+[data-theme="dark"] .q-num-btn:hover {
+  background-color: var(--surface-alt);
+}
+
+[data-theme="dark"] .btn-secondary {
+  background-color: var(--surface-alt);
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+[data-theme="dark"] .mc-key,
+[data-theme="dark"] .tf-btn {
+  background-color: var(--surface-alt);
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+[data-theme="dark"] .sa-answer-reveal {
+  background-color: var(--success-bg);
+  border-color: var(--success-border);
+  color: var(--text);
+}
+
+/* Theme toggle button */
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.theme-toggle-btn:active {
+  transform: scale(0.97);
+}
+
+/* Lucian-inspired micro-animations */
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.quiz-card.card-animate {
+  animation: cardEnter 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.feedback-box:not(.hidden),
+.sa-answer-reveal,
+.steps-body:not(.hidden) {
+  animation: popIn 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mc-option,
+.btn,
+.tf-btn,
+.q-num-btn {
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), background-color var(--transition), border-color var(--transition), box-shadow var(--transition), color var(--transition);
+}
+
+.mc-option:hover:not(:disabled),
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.mc-option:active:not(:disabled),
+.btn:active:not(:disabled),
+.tf-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.progress-bar-fill {
+  transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Reset & Base */
