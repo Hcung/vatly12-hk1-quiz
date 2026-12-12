@@ -257,9 +257,9 @@ textarea {
 
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1380px;
   margin: 0 auto;
-  padding: 0 1rem;
+  padding: 0 1.5rem;
 }
 
 /* ==========================================================================
@@ -570,10 +570,10 @@ textarea {
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 1.25rem;
-  padding-top: 1.25rem;
-  padding-bottom: 2.5rem;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
   align-items: start;
 }
 
@@ -586,10 +586,10 @@ textarea {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
-  padding: 1.5rem;
+  padding: 1.75rem 2rem;
   display: flex;
   flex-direction: column;
-  gap: 1.15rem;
+  gap: 1.35rem;
 }
 
 .q-header {
@@ -647,7 +647,7 @@ textarea {
 }
 
 .q-stem {
-  font-size: 1.05rem;
+  font-size: 1.12rem;
   font-weight: 500;
   color: var(--text);
   line-height: 1.7;
@@ -680,10 +680,10 @@ textarea {
 .mc-option {
   display: flex;
   align-items: flex-start;
-  gap: 0.85rem;
+  gap: 1rem;
   width: 100%;
   text-align: left;
-  padding: 0.85rem 1rem;
+  padding: 0.95rem 1.15rem;
   border: 1.5px solid var(--border);
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -1175,21 +1175,24 @@ textarea {
 .q-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.45rem;
+  gap: 0.55rem;
   overflow-y: auto;
-  padding-right: 0.2rem;
+  padding-right: 0.25rem;
 }
 
 .q-num-btn {
-  height: 36px;
+  height: 40px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--surface-alt);
   color: var(--text);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transition: all var(--transition);
 }
 

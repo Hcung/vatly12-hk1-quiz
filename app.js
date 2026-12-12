@@ -401,8 +401,8 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'q-num-btn';
-        btn.textContent = String(q.num || idx + 1);
-        btn.title = `Câu ${q.num || idx + 1}`;
+        btn.textContent = String(idx + 1);
+        btn.title = q.num ? String(q.num) : `Câu ${idx + 1}`;
 
         if (idx === modeState.currentIndex) {
           btn.classList.add('current');
@@ -776,7 +776,7 @@
       const q = filtered[modeState.currentIndex];
 
       if (dom.qBadge) {
-        dom.qBadge.textContent = `Câu ${modeState.currentIndex + 1} / ${filtered.length} (ID #${q.num || q.id})`;
+        dom.qBadge.textContent = `Câu ${modeState.currentIndex + 1} / ${filtered.length}`;
       }
       if (dom.qPart) {
         dom.qPart.textContent = q.part || 'Vật lí 12';
