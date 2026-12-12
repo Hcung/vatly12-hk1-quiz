@@ -833,14 +833,21 @@
       if (!dom.navPanel || !dom.navBackdrop) return;
       dom.navPanel.classList.add('open');
       dom.navBackdrop.classList.remove('hidden');
+      document.body.classList.toggle('nav-open', true);
       if (dom.navToggleBtn) dom.navToggleBtn.setAttribute('aria-expanded', 'true');
+      if (dom.navCloseBtn) dom.navCloseBtn.focus();
     }
 
-    function closeMobileNav() {
+    function closeMobileNav(restoreFocus = false) {
       if (!dom.navPanel || !dom.navBackdrop) return;
+      const wasOpen = dom.navPanel.classList.contains('open');
       dom.navPanel.classList.remove('open');
       dom.navBackdrop.classList.add('hidden');
+      document.body.classList.toggle('nav-open', false);
       if (dom.navToggleBtn) dom.navToggleBtn.setAttribute('aria-expanded', 'false');
+      if (wasOpen && restoreFocus === true && dom.navToggleBtn) {
+        dom.navToggleBtn.focus();
+      }
     }
 
     // Trigger card enter animation cleanly
@@ -886,6 +893,7 @@
       tab.addEventListener('click', () => {
         const nextMode = tab.dataset.mode;
         if (!MODES.includes(nextMode) || nextMode === state.activeMode) return;
+        closeMobileNav();
         state.activeMode = nextMode;
         saveState(state);
         populatePartFilter(nextMode);
@@ -1122,8 +1130,13 @@
       });
     }
 
-    // Keyboard navigation (ArrowLeft / ArrowRight when not in input/textarea/select)
+    // Keyboard navigation (ArrowLeft / ArrowRight when not in input/textarea/select, Escape for mobile drawer)
     document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && dom.navPanel && dom.navPanel.classList.contains('open')) {
+        e.preventDefault();
+        closeMobileNav(true);
+        return;
+      }
       const active = document.activeElement;
       if (active) {
         const tag = active.tagName;
@@ -1149,10 +1162,21 @@
       dom.navToggleBtn.addEventListener('click', openMobileNav);
     }
     if (dom.navCloseBtn) {
-      dom.navCloseBtn.addEventListener('click', closeMobileNav);
+      dom.navCloseBtn.addEventListener('click', () => closeMobileNav(true));
     }
     if (dom.navBackdrop) {
-      dom.navBackdrop.addEventListener('click', closeMobileNav);
+      dom.navBackdrop.addEventListener('click', () => closeMobileNav());
+    }
+    if (window.matchMedia) {
+      const desktopMedia = window.matchMedia('(min-width: 901px)');
+      const handleDesktopChange = (e) => {
+        if (e.matches) closeMobileNav();
+      };
+      if (typeof desktopMedia.addEventListener === 'function') {
+        desktopMedia.addEventListener('change', handleDesktopChange);
+      } else if (typeof desktopMedia.addListener === 'function') {
+        desktopMedia.addListener(handleDesktopChange);
+      }
     }
 
     // Initial render
