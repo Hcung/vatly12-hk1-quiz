@@ -1033,7 +1033,10 @@ textarea {
 .step-math {
   font-size: 0.95rem;
   color: var(--text);
+  line-height: 1.7;
+  padding-block: 2px;
   overflow-x: auto;
+  overflow-y: hidden;
 }
 
 .step-note {
