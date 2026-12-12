@@ -87,6 +87,8 @@
       currentIndex: 0,
       partFilter: 'all',
       calcOnly: false,
+      shuffleOptions: false,
+      optionOrders: {}, // { [q.id]: { displaySlot: origKey } }
       order: null, // array of question IDs when shuffled, or null for default order
       answers: {}  // keyed by question.id
     };
@@ -121,6 +123,10 @@
               : 0,
             partFilter: typeof parsed[mode].partFilter === 'string' ? parsed[mode].partFilter : 'all',
             calcOnly: Boolean(parsed[mode].calcOnly),
+            shuffleOptions: Boolean(parsed[mode].shuffleOptions),
+            optionOrders: parsed[mode].optionOrders && typeof parsed[mode].optionOrders === 'object'
+              ? parsed[mode].optionOrders
+              : {},
             order: Array.isArray(parsed[mode].order) ? parsed[mode].order : null,
             answers: parsed[mode].answers && typeof parsed[mode].answers === 'object'
               ? parsed[mode].answers
@@ -162,6 +168,8 @@
       badgeSa: document.getElementById('badge-sa'),
       partFilter: document.getElementById('part-filter'),
       calcOnlyToggle: document.getElementById('calc-only-toggle'),
+      shuffleOptsWrap: document.getElementById('shuffle-opts-wrap'),
+      shuffleOptionsToggle: document.getElementById('shuffle-options-toggle'),
       scorePill: document.getElementById('score-pill'),
       progressBarFill: document.getElementById('progress-bar-fill'),
       shuffleBtn: document.getElementById('shuffle-btn'),
@@ -302,10 +310,41 @@
     }
 
     function syncToolbarControls() {
-      const modeState = state[state.activeMode];
+      const mode = state.activeMode;
+      const modeState = state[mode];
       if (dom.calcOnlyToggle) {
         dom.calcOnlyToggle.checked = Boolean(modeState.calcOnly);
       }
+      if (dom.shuffleOptsWrap) {
+        dom.shuffleOptsWrap.classList.toggle('hidden', mode === 'sa');
+      }
+      if (dom.shuffleOptionsToggle) {
+        dom.shuffleOptionsToggle.checked = Boolean(modeState.shuffleOptions);
+      }
+    }
+
+    function ensureOptionOrder(mode, q, items) {
+      const origKeys = items.map((it) => it.key);
+      const modeState = state[mode];
+      if (!modeState.optionOrders || typeof modeState.optionOrders !== 'object') {
+        modeState.optionOrders = {};
+      }
+      const existing = modeState.optionOrders[q.id];
+      const isValid =
+        existing &&
+        typeof existing === 'object' &&
+        origKeys.every((slot) => typeof existing[slot] === 'string' && origKeys.includes(existing[slot])) &&
+        new Set(origKeys.map((slot) => existing[slot])).size === origKeys.length;
+      if (isValid) return existing;
+
+      const shuffled = fisherYatesShuffle(origKeys);
+      const map = {};
+      origKeys.forEach((slot, idx) => {
+        map[slot] = shuffled[idx];
+      });
+      modeState.optionOrders[q.id] = map;
+      saveState(state);
+      return map;
     }
 
     function setStepsExpanded(expanded) {
@@ -469,42 +508,56 @@
     }
 
     function renderMcBody(q) {
-      const saved = state.mc.answers[q.id] || {};
+      const modeState = state.mc;
+      const saved = modeState.answers[q.id] || {};
       const wrap = document.createElement('div');
       wrap.className = 'mc-options';
 
-      const options = Array.isArray(q.options) ? q.options : [];
-      for (const opt of options) {
+      const rawOptions = Array.isArray(q.options) ? q.options : [];
+      let displayEntries;
+      if (modeState.shuffleOptions && rawOptions.length > 1) {
+        const orderMap = ensureOptionOrder('mc', q, rawOptions);
+        const byOrig = new Map(rawOptions.map((o) => [o.key, o]));
+        displayEntries = rawOptions.map((o) => {
+          const origKey = orderMap[o.key];
+          const origOpt = byOrig.get(origKey) || o;
+          return { displayKey: o.key, origKey: origOpt.key, text: origOpt.text || '' };
+        });
+      } else {
+        displayEntries = rawOptions.map((o) => ({ displayKey: o.key, origKey: o.key, text: o.text || '' }));
+      }
+
+      for (const entry of displayEntries) {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'mc-option';
-        btn.dataset.key = opt.key;
+        btn.dataset.key = entry.origKey;
 
         if (saved.checked) {
           btn.disabled = true;
-          if (opt.key === q.answer) {
+          if (entry.origKey === q.answer) {
             btn.classList.add('correct');
-          } else if (opt.key === saved.selected && !saved.isCorrect) {
+          } else if (entry.origKey === saved.selected && !saved.isCorrect) {
             btn.classList.add('wrong');
           }
-        } else if (saved.selected === opt.key) {
+        } else if (saved.selected === entry.origKey) {
           btn.classList.add('selected');
         }
 
         const keySpan = document.createElement('span');
         keySpan.className = 'mc-key';
-        keySpan.textContent = opt.key;
+        keySpan.textContent = entry.displayKey;
 
         const textSpan = document.createElement('span');
         textSpan.className = 'mc-text';
-        setRichText(textSpan, opt.text || '');
+        setRichText(textSpan, entry.text);
 
         btn.appendChild(keySpan);
         btn.appendChild(textSpan);
 
         btn.addEventListener('click', () => {
           if (saved.checked) return;
-          gradeMcQuestion(q, opt.key);
+          gradeMcQuestion(q, entry.origKey);
         });
 
         wrap.appendChild(btn);
@@ -513,9 +566,11 @@
       dom.qBody.appendChild(wrap);
 
       if (saved.checked) {
+        const correctDisplayKey =
+          displayEntries.find((e) => e.origKey === q.answer)?.displayKey || q.answer;
         const statusTitle = saved.isCorrect
           ? 'Chính xác!'
-          : `Chưa đúng. Đáp án đúng là ${q.answer}.`;
+          : `Chưa đúng. Đáp án đúng là ${correctDisplayKey}.`;
         showFeedback(saved.isCorrect ? 'correct' : 'wrong', statusTitle, q.explanation || '');
       }
     }
@@ -556,11 +611,24 @@
       const statements = Array.isArray(q.statements) ? q.statements : [];
       const explanations = Array.isArray(q.explanations) ? q.explanations : [];
 
+      let displayStatements;
+      if (modeState.shuffleOptions && statements.length > 1) {
+        const orderMap = ensureOptionOrder('tf', q, statements);
+        const byOrig = new Map(statements.map((s) => [s.key, s]));
+        displayStatements = statements.map((s) => {
+          const origKey = orderMap[s.key];
+          const origStmt = byOrig.get(origKey) || s;
+          return { displayKey: s.key, origKey: origStmt.key, text: origStmt.text, isTrue: origStmt.isTrue };
+        });
+      } else {
+        displayStatements = statements.map((s) => ({ displayKey: s.key, origKey: s.key, text: s.text, isTrue: s.isTrue }));
+      }
+
       const list = document.createElement('div');
       list.className = 'tf-list';
 
-      statements.forEach((st, idx) => {
-        const userChoice = selections[st.key];
+      displayStatements.forEach((st, idx) => {
+        const userChoice = selections[st.origKey];
         const isRowCorrect = saved.checked && userChoice === st.isTrue;
 
         const row = document.createElement('div');
@@ -574,7 +642,7 @@
 
         const labelSpan = document.createElement('span');
         labelSpan.className = 'tf-stmt-label';
-        labelSpan.textContent = `${st.key})`;
+        labelSpan.textContent = `${st.displayKey})`;
 
         const textWrap = document.createElement('div');
         textWrap.className = 'tf-stmt-text';
@@ -584,12 +652,13 @@
         textWrap.appendChild(textEl);
 
         if (saved.checked) {
-          const expText = explanations[idx];
+          const expText = !modeState.shuffleOptions ? explanations[idx] : '';
           const expEl = document.createElement('div');
           expEl.className = 'step-note';
+          const origHint = modeState.shuffleOptions && st.displayKey !== st.origKey ? ` [ý gốc ${st.origKey})]` : '';
           const verdict = isRowCorrect
-            ? '✓ Đúng'
-            : `✗ Sai (Đáp án: ${st.isTrue ? 'Đúng' : 'Sai'})`;
+            ? `✓ Đúng${origHint}`
+            : `✗ Sai (Đáp án: ${st.isTrue ? 'Đúng' : 'Sai'})${origHint}`;
           setRichText(expEl, expText ? `${verdict} — ${expText}` : verdict);
           textWrap.appendChild(expEl);
         }
@@ -623,7 +692,7 @@
           btn.addEventListener('click', () => {
             if (saved.checked) return;
             const current = modeState.answers[q.id] || { selections: {}, checked: false };
-            current.selections = { ...(current.selections || {}), [st.key]: choice.value };
+            current.selections = { ...(current.selections || {}), [st.origKey]: choice.value };
             modeState.answers[q.id] = current;
             saveState(state);
             renderCurrentView();
@@ -642,10 +711,11 @@
       if (saved.checked) {
         const totalStmts = statements.length || 4;
         const allRight = saved.correctCount === totalStmts;
+        const detail = modeState.shuffleOptions && explanations.length ? explanations.join('\n') : '';
         showFeedback(
           allRight ? 'correct' : 'wrong',
           `Kết quả: Đúng ${saved.correctCount}/${totalStmts} ý.`,
-          ''
+          detail
         );
       }
     }
@@ -942,12 +1012,31 @@
       });
     }
 
+    // Shuffle-options toggle (A/B/C/D & a/b/c/d)
+    if (dom.shuffleOptionsToggle) {
+      dom.shuffleOptionsToggle.addEventListener('change', (e) => {
+        const mode = state.activeMode;
+        if (mode === 'sa') return;
+        state[mode].shuffleOptions = Boolean(e.target.checked);
+        saveState(state);
+        renderCurrentView();
+      });
+    }
+
     // Shuffle
     if (dom.shuffleBtn) {
       dom.shuffleBtn.addEventListener('click', () => {
         const mode = state.activeMode;
         const raw = getRawList(mode);
         state[mode].order = fisherYatesShuffle(raw.map((q) => q.id));
+        if (state[mode].shuffleOptions && state[mode].optionOrders) {
+          for (const q of raw) {
+            const saved = state[mode].answers[q.id];
+            if (!saved || !saved.checked) {
+              delete state[mode].optionOrders[q.id];
+            }
+          }
+        }
         state[mode].currentIndex = 0;
         saveState(state);
         renderCurrentView();
