@@ -104,9 +104,17 @@
             <span class="btn-icon" aria-hidden="true">⇄</span>
             <span>Xáo trộn</span>
           </button>
-          <button type="button" id="reset-btn" class="btn btn-ghost btn-sm" title="Làm lại từ đầu">
+          <button type="button" id="retry-wrong-btn" class="btn btn-secondary btn-sm" title="Xóa đáp án các câu làm sai để làm lại">
+            <span class="btn-icon" aria-hidden="true">↻</span>
+            <span>Làm lại câu sai</span>
+          </button>
+          <button type="button" id="reset-btn" class="btn btn-ghost btn-sm" title="Làm lại toàn bộ phần hiện tại">
             <span class="btn-icon" aria-hidden="true">↺</span>
-            <span>Làm lại</span>
+            <span>Làm lại tất cả</span>
+          </button>
+          <button type="button" id="clear-cache-btn" class="btn btn-ghost btn-sm" title="Xóa toàn bộ cache đã làm ở cả 3 chế độ">
+            <span class="btn-icon" aria-hidden="true">🗑</span>
+            <span>Xóa cache</span>
           </button>
           <button
             type="button"
@@ -126,6 +134,9 @@
   <main class="container workspace">
     <!-- Left / Main Quiz Card -->
     <section id="quiz-card" class="quiz-card" aria-live="polite">
+      <!-- Completion Summary Banner -->
+      <div id="completion-banner" class="feedback-box info hidden" style="margin-bottom: 14px;"></div>
+
       <!-- Question Header -->
       <div class="q-header">
         <div class="q-meta-left">
@@ -179,9 +190,14 @@
           </button>
         </div>
 
-        <button type="button" id="check-btn" class="btn btn-primary">
-          Kiểm tra đáp án
-        </button>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" id="retry-one-btn" class="btn btn-ghost hidden">
+            ↺ Làm lại câu này
+          </button>
+          <button type="button" id="check-btn" class="btn btn-primary">
+            Kiểm tra đáp án
+          </button>
+        </div>
       </div>
     </section>
 

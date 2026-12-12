@@ -146,7 +146,11 @@
       scorePill: document.getElementById('score-pill'),
       progressBarFill: document.getElementById('progress-bar-fill'),
       shuffleBtn: document.getElementById('shuffle-btn'),
+      retryWrongBtn: document.getElementById('retry-wrong-btn'),
       resetBtn: document.getElementById('reset-btn'),
+      clearCacheBtn: document.getElementById('clear-cache-btn'),
+      completionBanner: document.getElementById('completion-banner'),
+      retryOneBtn: document.getElementById('retry-one-btn'),
       navToggleBtn: document.getElementById('nav-toggle-btn'),
       navCloseBtn: document.getElementById('nav-close-btn'),
       navPanel: document.getElementById('nav-panel'),
@@ -803,6 +807,14 @@
         }
       }
 
+      if (dom.retryOneBtn) {
+        const saved = modeState.answers[q.id];
+        const isDoneOrChecked = Boolean(saved && (saved.checked || saved.done));
+        dom.retryOneBtn.classList.toggle('hidden', !isDoneOrChecked);
+      }
+
+      updateCompletionBanner(mode, filtered);
+
       if (dom.prevBtn) {
         dom.prevBtn.disabled = modeState.currentIndex <= 0;
       }
@@ -869,6 +881,131 @@
         state[mode].order = fisherYatesShuffle(raw.map((q) => q.id));
         state[mode].currentIndex = 0;
         saveState(state);
+        renderCurrentView();
+      });
+    }
+
+    function retryWrongQuestions(mode) {
+      const filtered = getFilteredList(mode);
+      const modeState = state[mode];
+      const wrongIds = [];
+      for (const q of filtered) {
+        const saved = modeState.answers[q.id];
+        if (!saved) continue;
+        if (mode === 'mc' && saved.checked && !saved.isCorrect) wrongIds.push(q.id);
+        if (mode === 'tf' && saved.checked && !saved.isCorrect) wrongIds.push(q.id);
+      }
+      if (wrongIds.length === 0) {
+        showFeedback('info', 'Không có câu sai', 'Hiện không có câu nào làm sai trong danh sách đang lọc.');
+        return;
+      }
+      for (const id of wrongIds) {
+        delete modeState.answers[id];
+      }
+      const firstIdx = filtered.findIndex((q) => wrongIds.includes(q.id));
+      modeState.currentIndex = firstIdx >= 0 ? firstIdx : 0;
+      saveState(state);
+      renderCurrentView();
+    }
+
+    function updateCompletionBanner(mode, filtered) {
+      if (!dom.completionBanner) return;
+      if (!filtered.length) {
+        dom.completionBanner.classList.add('hidden');
+        return;
+      }
+      let doneCount = 0;
+      let correctCount = 0;
+      let wrongCount = 0;
+      for (const q of filtered) {
+        const saved = state[mode].answers[q.id];
+        if (mode === 'sa') {
+          if (saved && saved.done) doneCount++;
+        } else if (saved && saved.checked) {
+          doneCount++;
+          if (saved.isCorrect) correctCount++;
+          else wrongCount++;
+        }
+      }
+      if (doneCount < filtered.length) {
+        dom.completionBanner.classList.add('hidden');
+        return;
+      }
+      dom.completionBanner.classList.remove('hidden');
+      dom.completionBanner.innerHTML = '';
+
+      const title = document.createElement('div');
+      title.style.fontWeight = '700';
+      title.style.marginBottom = '8px';
+      title.textContent =
+        mode === 'sa'
+          ? `🎉 Đã hoàn thành toàn bộ ${filtered.length}/${filtered.length} câu Trả lời ngắn!`
+          : `🎉 Đã hoàn thành ${filtered.length}/${filtered.length} câu — Đúng: ${correctCount}, Chưa đúng: ${wrongCount}.`;
+      dom.completionBanner.appendChild(title);
+
+      const btnRow = document.createElement('div');
+      btnRow.style.display = 'flex';
+      btnRow.style.gap = '8px';
+      btnRow.style.flexWrap = 'wrap';
+
+      if (wrongCount > 0) {
+        const rwBtn = document.createElement('button');
+        rwBtn.type = 'button';
+        rwBtn.className = 'btn btn-primary btn-sm';
+        rwBtn.textContent = `↻ Làm lại ${wrongCount} câu sai`;
+        rwBtn.addEventListener('click', () => retryWrongQuestions(mode));
+        btnRow.appendChild(rwBtn);
+      }
+
+      const raBtn = document.createElement('button');
+      raBtn.type = 'button';
+      raBtn.className = 'btn btn-secondary btn-sm';
+      raBtn.textContent = '↺ Làm lại tất cả';
+      raBtn.addEventListener('click', () => {
+        for (const q of filtered) {
+          delete state[mode].answers[q.id];
+        }
+        state[mode].currentIndex = 0;
+        saveState(state);
+        renderCurrentView();
+      });
+      btnRow.appendChild(raBtn);
+      dom.completionBanner.appendChild(btnRow);
+    }
+
+    // Retry wrong questions
+    if (dom.retryWrongBtn) {
+      dom.retryWrongBtn.addEventListener('click', () => {
+        retryWrongQuestions(state.activeMode);
+      });
+    }
+
+    // Retry current single question
+    if (dom.retryOneBtn) {
+      dom.retryOneBtn.addEventListener('click', () => {
+        const mode = state.activeMode;
+        const filtered = getFilteredList(mode);
+        const q = filtered[state[mode].currentIndex];
+        if (!q) return;
+        delete state[mode].answers[q.id];
+        saveState(state);
+        renderCurrentView();
+      });
+    }
+
+    // Clear all localStorage cache across all 3 modes
+    if (dom.clearCacheBtn) {
+      dom.clearCacheBtn.addEventListener('click', () => {
+        if (!window.confirm('Xóa toàn bộ cache câu đã làm ở cả 3 chế độ (Trắc nghiệm, Đúng/Sai, Trả lời ngắn)?')) {
+          return;
+        }
+        window.localStorage.removeItem(STORAGE_KEY);
+        const fresh = createDefaultState();
+        fresh.activeMode = state.activeMode;
+        state.mc = fresh.mc;
+        state.tf = fresh.tf;
+        state.sa = fresh.sa;
+        populatePartFilter(state.activeMode);
         renderCurrentView();
       });
     }
