@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ôn tập HK1 – Vật lí 12</title>
+  <meta name="description" content="Ôn tập HK1 Vật lí 12: 271 câu hỏi Trắc nghiệm, Đúng/Sai và Trả lời ngắn chuẩn phân số & công thức KaTeX.">
+
+  <!-- Inter font (with clean system fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- KaTeX v0.16.11 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <!-- App Styles & Scripts -->
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/questions.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Top Academic Header -->
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">⚛</div>
+        <div class="brand-text">
+          <h1 class="app-title">Ôn tập HK1 – Vật lí 12</h1>
+          <p class="app-subtitle">271 câu chuẩn phân số &amp; công thức</p>
+        </div>
+      </div>
+
+      <!-- 3 Mode Tabs -->
+      <nav class="mode-tabs" role="tablist" aria-label="Chế độ làm bài">
+        <button
+          type="button"
+          id="tab-mc"
+          class="mode-tab active"
+          role="tab"
+          aria-selected="true"
+          data-mode="mc"
+        >
+          <span class="tab-label">Trắc nghiệm</span>
+          <span class="tab-badge" id="badge-mc">120</span>
+        </button>
+        <button
+          type="button"
+          id="tab-tf"
+          class="mode-tab"
+          role="tab"
+          aria-selected="false"
+          data-mode="tf"
+        >
+          <span class="tab-label">Đúng / Sai</span>
+          <span class="tab-badge" id="badge-tf">114</span>
+        </button>
+        <button
+          type="button"
+          id="tab-sa"
+          class="mode-tab"
+          role="tab"
+          aria-selected="false"
+          data-mode="sa"
+        >
+          <span class="tab-label">Trả lời ngắn</span>
+          <span class="tab-badge" id="badge-sa">37</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Toolbar / Filters -->
+  <section class="toolbar-wrap" aria-label="Bộ lọc và tiến độ">
+    <div class="container toolbar">
+      <div class="toolbar-filters">
+        <div class="filter-group">
+          <label for="part-filter" class="sr-only">Lọc theo phần</label>
+          <select id="part-filter" class="select-control" aria-label="Lọc theo chương hoặc phần">
+            <option value="all">Tất cả các phần</option>
+          </select>
+        </div>
+
+        <label class="checkbox-pill" for="calc-only-toggle">
+          <input type="checkbox" id="calc-only-toggle">
+          <span>Chỉ câu bài tập (có công thức)</span>
+        </label>
+      </div>
+
+      <div class="toolbar-actions">
+        <div class="progress-cluster">
+          <span id="score-pill" class="score-pill" title="Số câu đúng / Tổng số câu">
+            0 / 0 đúng
+          </span>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progress-bar-fill" class="progress-bar-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button type="button" id="shuffle-btn" class="btn btn-secondary btn-sm" title="Xáo trộn thứ tự câu hỏi">
+            <span class="btn-icon" aria-hidden="true">⇄</span>
+            <span>Xáo trộn</span>
+          </button>
+          <button type="button" id="reset-btn" class="btn btn-ghost btn-sm" title="Làm lại từ đầu">
+            <span class="btn-icon" aria-hidden="true">↺</span>
+            <span>Làm lại</span>
+          </button>
+          <button
+            type="button"
+            id="nav-toggle-btn"
+            class="btn btn-secondary btn-sm mobile-only"
+            aria-expanded="false"
+            aria-controls="nav-panel"
+          >
+            <span>Bảng câu hỏi</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Two-Column Workspace -->
+  <main class="container workspace">
+    <!-- Left / Main Quiz Card -->
+    <section id="quiz-card" class="quiz-card" aria-live="polite">
+      <!-- Question Header -->
+      <div class="q-header">
+        <div class="q-meta-left">
+          <span id="q-badge" class="q-badge">Câu 1 / 120</span>
+          <span id="q-part" class="q-part">Phần 1</span>
+        </div>
+        <span id="q-calc-tag" class="q-calc-tag hidden">Bài tập công thức</span>
+      </div>
+
+      <!-- Question Stem -->
+      <div id="q-stem" class="q-stem">
+        Đang tải câu hỏi...
+      </div>
+
+      <!-- Interactive Answer Area (MC / TF / SA) -->
+      <div id="q-body" class="q-body"></div>
+
+      <!-- Collapsible Formula Steps Panel -->
+      <div id="formula-steps-box" class="steps-panel hidden">
+        <div class="steps-header">
+          <button
+            type="button"
+            id="toggle-steps-btn"
+            class="steps-toggle-btn"
+            aria-expanded="false"
+            aria-controls="formula-steps-content"
+          >
+            <span class="steps-toggle-title">
+              <span class="steps-icon" aria-hidden="true">ƒx</span>
+              <span>Hướng dẫn công thức &amp; các bước giải</span>
+            </span>
+            <span class="steps-chevron" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div id="formula-steps-content" class="steps-body hidden">
+          <!-- Populated dynamically with Bước 1 / Bước 2 cards -->
+        </div>
+      </div>
+
+      <!-- Feedback Box -->
+      <div id="feedback-box" class="feedback-box hidden" role="status"></div>
+
+      <!-- Action & Navigation Bar -->
+      <div class="q-footer">
+        <div class="q-nav-btns">
+          <button type="button" id="prev-btn" class="btn btn-secondary">
+            ← Câu trước
+          </button>
+          <button type="button" id="next-btn" class="btn btn-secondary">
+            Câu sau →
+          </button>
+        </div>
+
+        <button type="button" id="check-btn" class="btn btn-primary">
+          Kiểm tra đáp án
+        </button>
+      </div>
+    </section>
+
+    <!-- Right Sidebar: Question Number Grid -->
+    <aside id="nav-panel" class="nav-panel" aria-label="Danh sách câu hỏi">
+      <div class="nav-panel-header">
+        <h2 class="nav-panel-title">Danh sách câu hỏi</h2>
+        <button
+          type="button"
+          id="nav-close-btn"
+          class="btn-icon-close mobile-only"
+          aria-label="Đóng bảng câu hỏi"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="nav-legend" aria-label="Chú thích trạng thái">
+        <span class="legend-item"><i class="dot dot-current"></i>Đang xem</span>
+        <span class="legend-item"><i class="dot dot-correct"></i>Đúng</span>
+        <span class="legend-item"><i class="dot dot-wrong"></i>Sai</span>
+        <span class="legend-item"><i class="dot dot-unanswered"></i>Chưa làm</span>
+      </div>
+
+      <div id="q-grid" class="q-grid" role="navigation" aria-label="Chọn nhanh câu hỏi">
+        <!-- Populated dynamically -->
+      </div>
+    </aside>
+  </main>
+
+  <!-- Mobile backdrop for nav drawer -->
+  <div id="nav-backdrop" class="nav-backdrop hidden" aria-hidden="true"></div>
+</body>
+</html>
