@@ -189,6 +189,7 @@
       qPart: document.getElementById('q-part'),
       qCalcTag: document.getElementById('q-calc-tag'),
       qStem: document.getElementById('q-stem'),
+      qDiagram: document.getElementById('q-diagram'),
       qBody: document.getElementById('q-body'),
       formulaStepsBox: document.getElementById('formula-steps-box'),
       toggleStepsBtn: document.getElementById('toggle-steps-btn'),
@@ -846,6 +847,10 @@
         if (dom.qPart) dom.qPart.textContent = 'Không có câu hỏi';
         if (dom.qCalcTag) dom.qCalcTag.classList.add('hidden');
         if (dom.qStem) dom.qStem.textContent = 'Không có câu hỏi nào phù hợp với bộ lọc hiện tại.';
+        if (dom.qDiagram) {
+          dom.qDiagram.innerHTML = '';
+          dom.qDiagram.classList.add('hidden');
+        }
         if (dom.qBody) dom.qBody.innerHTML = '';
         if (dom.formulaStepsBox) dom.formulaStepsBox.classList.add('hidden');
         if (dom.checkBtn) dom.checkBtn.classList.add('hidden');
@@ -875,6 +880,17 @@
       }
 
       setRichText(dom.qStem, q.stem || '');
+
+      if (dom.qDiagram) {
+        const diagramHtml = window.QUIZ_DIAGRAMS && window.QUIZ_DIAGRAMS[q.id];
+        if (diagramHtml) {
+          dom.qDiagram.innerHTML = diagramHtml;
+          dom.qDiagram.classList.remove('hidden');
+        } else {
+          dom.qDiagram.innerHTML = '';
+          dom.qDiagram.classList.add('hidden');
+        }
+      }
 
       if (dom.qBody) {
         dom.qBody.innerHTML = '';
