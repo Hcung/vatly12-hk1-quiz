@@ -78,11 +78,18 @@
 }
 
 /* Dark-mode overrides for hardcoded light tints */
+[data-theme="dark"] .checkbox-pill,
+[data-theme="dark"] .score-pill,
+[data-theme="dark"] .steps-box {
+  background-color: var(--surface-alt) !important;
+  color: var(--text) !important;
+  border-color: var(--border-strong) !important;
+}
+
 [data-theme="dark"] .toolbar-wrap,
 [data-theme="dark"] .quiz-card,
 [data-theme="dark"] .nav-panel,
 [data-theme="dark"] .select-control,
-[data-theme="dark"] .checkbox-pill,
 [data-theme="dark"] .mc-option,
 [data-theme="dark"] .tf-row,
 [data-theme="dark"] .sa-input,
