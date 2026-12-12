@@ -59,7 +59,26 @@
    */
   function setRichText(el, rawText) {
     if (!el) return;
-    el.textContent = normalizeMathUnicode(rawText || '');
+    const normalized = normalizeMathUnicode(rawText || '');
+    el.textContent = '';
+
+    const parts = normalized.split(/(\$\$[\s\S]*?\$\$)/g);
+    const frag = document.createDocumentFragment();
+
+    for (const part of parts) {
+      if (!part) continue;
+      if (part.startsWith('$$') && part.endsWith('$$')) {
+        frag.appendChild(document.createTextNode(part));
+      } else {
+        const lines = part.split(/\r?\n/);
+        lines.forEach((line, idx) => {
+          if (idx > 0) frag.appendChild(document.createElement('br'));
+          if (line) frag.appendChild(document.createTextNode(line));
+        });
+      }
+    }
+
+    el.appendChild(frag);
     renderMath(el);
   }
 
