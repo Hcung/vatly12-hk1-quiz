@@ -680,10 +680,57 @@
       inputRow.appendChild(doneBtn);
       wrap.appendChild(inputRow);
 
-      const hint = document.createElement('div');
-      hint.className = 'sa-hint';
-      hint.textContent = 'Chế độ tự luyện tập theo các bước công thức (không hiển thị đáp án).';
-      wrap.appendChild(hint);
+      const hintRow = document.createElement('div');
+      hintRow.className = 'sa-hint';
+      hintRow.style.display = 'flex';
+      hintRow.style.alignItems = 'center';
+      hintRow.style.justifyContent = 'space-between';
+      hintRow.style.flexWrap = 'wrap';
+      hintRow.style.gap = '8px';
+
+      const revealLabel = document.createElement('label');
+      revealLabel.className = 'toggle-label';
+      revealLabel.style.fontSize = '0.88rem';
+      const revealCb = document.createElement('input');
+      revealCb.type = 'checkbox';
+      revealCb.checked = modeState.revealOnDone !== false;
+      revealCb.addEventListener('change', (e) => {
+        modeState.revealOnDone = e.target.checked;
+        saveState(state);
+        renderCurrentView();
+      });
+      revealLabel.appendChild(revealCb);
+      const revealSpan = document.createElement('span');
+      revealSpan.textContent = 'Hiện đáp án ngay khi bấm "Đánh dấu đã làm"';
+      revealLabel.appendChild(revealSpan);
+
+      const hintText = document.createElement('span');
+      hintText.textContent =
+        modeState.revealOnDone !== false
+          ? 'Bấm "Đánh dấu đã làm" để xem đáp số đối chiếu.'
+          : 'Đang ẩn đáp án để tự luyện theo các bước công thức.';
+
+      hintRow.appendChild(revealLabel);
+      hintRow.appendChild(hintText);
+      wrap.appendChild(hintRow);
+
+      if (saved.done && modeState.revealOnDone !== false && (q.answer || q.solution)) {
+        const revBox = document.createElement('div');
+        revBox.className = 'sa-answer-reveal';
+        if (q.answer) {
+          const ansEl = document.createElement('div');
+          ansEl.style.fontWeight = '700';
+          ansEl.style.marginBottom = q.solution ? '6px' : '0';
+          setRichText(ansEl, `Đáp số: ${q.answer}`);
+          revBox.appendChild(ansEl);
+        }
+        if (q.solution) {
+          const solEl = document.createElement('div');
+          setRichText(solEl, `Lời giải: ${q.solution}`);
+          revBox.appendChild(solEl);
+        }
+        wrap.appendChild(revBox);
+      }
 
       dom.qBody.appendChild(wrap);
     }
