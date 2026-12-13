@@ -743,8 +743,9 @@ textarea {
 }
 
 .mc-option.wrong {
-  border-color: var(--danger);
-  background: var(--danger-bg);
+  border-color: var(--danger-border);
+  background: transparent;
+  opacity: 0.72;
 }
 
 .mc-key {
@@ -775,9 +776,32 @@ textarea {
 }
 
 .mc-option.wrong .mc-key {
-  background: var(--danger);
-  border-color: var(--danger);
+  background: transparent;
+  border-color: var(--danger-border);
+  color: var(--danger);
+  text-decoration: line-through;
+}
+
+.mc-option.wrong .mc-text {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .mc-option.correct .mc-key {
+  background: #16a34a;
+  border-color: #22c55e;
   color: #ffffff;
+}
+
+[data-theme="dark"] .mc-option.wrong {
+  border-color: var(--danger-border);
+  background: transparent;
+}
+
+[data-theme="dark"] .mc-option.wrong .mc-key {
+  background: transparent;
+  border-color: var(--danger-border);
+  color: var(--danger);
 }
 
 .mc-text {
@@ -883,10 +907,51 @@ textarea {
   color: #ffffff;
 }
 
-.tf-btn.wrong {
+.tf-btn.reveal-answer {
   background: var(--danger);
   border-color: var(--danger);
   color: #ffffff;
+}
+
+.tf-btn.user-wrong {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-muted);
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+[data-theme="dark"] .tf-stmt-label {
+  color: var(--text);
+}
+
+[data-theme="dark"] .tf-btn.correct {
+  background: #16a34a;
+  border-color: #22c55e;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .tf-btn.reveal-answer {
+  background: #dc2626;
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .tf-btn.user-wrong {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-muted);
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+.tf-row .step-note {
+  margin-top: 0.45rem;
+  padding-top: 0.4rem;
+  border-top: 1px dashed rgba(100, 116, 139, 0.28);
+  color: var(--text);
+  opacity: 0.9;
+  line-height: 1.5;
 }
 
 /* ==========================================================================
@@ -1110,9 +1175,21 @@ textarea {
   border-radius: var(--radius-md);
   font-size: 0.92rem;
   font-weight: 500;
+  line-height: 1.55;
   border: 1px solid transparent;
   min-width: 0;
   overflow-wrap: break-word;
+}
+
+.feedback-title {
+  font-weight: 700;
+}
+
+.feedback-detail {
+  margin-top: 0.35rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text);
 }
 
 .feedback-box.correct {

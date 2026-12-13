@@ -406,18 +406,40 @@
 
       if (titleText) {
         const strong = document.createElement('div');
-        strong.style.fontWeight = '700';
+        strong.className = 'feedback-title';
         strong.textContent = titleText;
         dom.feedbackBox.appendChild(strong);
       }
 
       if (detailText) {
         const detail = document.createElement('div');
-        detail.style.marginTop = titleText ? '0.3rem' : '0';
-        detail.style.fontWeight = '400';
+        detail.className = 'feedback-detail';
+        if (!titleText) detail.style.marginTop = '0';
         setRichText(detail, detailText);
         dom.feedbackBox.appendChild(detail);
       }
+    }
+
+    function remapTfExplanation(text, origToDisplay) {
+      if (!text || !origToDisplay) return text || '';
+      const mapLetters = (seq) => seq.replace(/[a-d]/g, (ch) => origToDisplay[ch] || ch);
+      return text
+        .replace(/(^|[\s•(⇒→:;])([a-d](?:\s*,\s*[a-d])*)(?=\))/g, (_, p1, p2) => p1 + mapLetters(p2))
+        .replace(/(\b(?:ý|câu|phát biểu|nhận định|mục|ở)\s+)([a-d](?:\s*(?:,|và|&)\s*[a-d])*)\b/gi, (_, p1, p2) => p1 + mapLetters(p2))
+        .replace(/(^|[\s•⇒→])([a-d])(?=,)/g, (_, p1, p2) => p1 + (origToDisplay[p2] || p2));
+    }
+
+    function buildPerRowTfExplanations(explanations) {
+      if (!Array.isArray(explanations) || explanations.length !== 4) return null;
+      const byKey = {};
+      for (const raw of explanations) {
+        const m = typeof raw === 'string' && raw.match(/^\s*(?:[•\-–]\s*)?([a-d])\)\s*(.+)$/s);
+        if (!m) return null;
+        const key = m[1];
+        if (byKey[key]) return null;
+        byKey[key] = m[2].trim();
+      }
+      return byKey.a && byKey.b && byKey.c && byKey.d ? byKey : null;
     }
 
     function updateProgressAndScore(filtered) {
@@ -613,8 +635,13 @@
       const explanations = Array.isArray(q.explanations) ? q.explanations : [];
 
       let displayStatements;
+      let origToDisplay = null;
       if (modeState.shuffleOptions && statements.length > 1) {
         const orderMap = ensureOptionOrder('tf', q, statements);
+        origToDisplay = {};
+        for (const [disp, orig] of Object.entries(orderMap)) {
+          origToDisplay[orig] = disp;
+        }
         const byOrig = new Map(statements.map((s) => [s.key, s]));
         displayStatements = statements.map((s) => {
           const origKey = orderMap[s.key];
@@ -625,10 +652,12 @@
         displayStatements = statements.map((s) => ({ displayKey: s.key, origKey: s.key, text: s.text, isTrue: s.isTrue }));
       }
 
+      const perRowExpMap = buildPerRowTfExplanations(explanations);
+
       const list = document.createElement('div');
       list.className = 'tf-list';
 
-      displayStatements.forEach((st, idx) => {
+      displayStatements.forEach((st) => {
         const userChoice = selections[st.origKey];
         const isRowCorrect = saved.checked && userChoice === st.isTrue;
 
@@ -653,13 +682,15 @@
         textWrap.appendChild(textEl);
 
         if (saved.checked) {
-          const expText = !modeState.shuffleOptions ? explanations[idx] : '';
+          const rawRowExp = perRowExpMap ? perRowExpMap[st.origKey] : '';
+          const expText = rawRowExp
+            ? (origToDisplay ? remapTfExplanation(rawRowExp, origToDisplay) : rawRowExp)
+            : '';
           const expEl = document.createElement('div');
           expEl.className = 'step-note';
-          const origHint = modeState.shuffleOptions && st.displayKey !== st.origKey ? ` [ý gốc ${st.origKey})]` : '';
           const verdict = isRowCorrect
-            ? `✓ Đúng${origHint}`
-            : `✗ Sai (Đáp án: ${st.isTrue ? 'Đúng' : 'Sai'})${origHint}`;
+            ? '✓ Đúng'
+            : `✗ Sai (Đáp án: ${st.isTrue ? 'Đúng' : 'Sai'})`;
           setRichText(expEl, expText ? `${verdict} — ${expText}` : verdict);
           textWrap.appendChild(expEl);
         }
@@ -681,10 +712,18 @@
           btn.disabled = Boolean(saved.checked);
 
           if (saved.checked) {
-            if (choice.value === st.isTrue) {
-              btn.classList.add('correct');
-            } else if (userChoice === choice.value && userChoice !== st.isTrue) {
-              btn.classList.add('wrong');
+            if (isRowCorrect) {
+              if (choice.value === st.isTrue) {
+                btn.classList.add('correct');
+              }
+            } else {
+              // Row is wrong: highlight ONLY the actual correct answer in red,
+              // and mute/cross out the wrong button the user clicked.
+              if (choice.value === st.isTrue) {
+                btn.classList.add('reveal-answer');
+              } else if (userChoice === choice.value) {
+                btn.classList.add('user-wrong');
+              }
             }
           } else if (userChoice === choice.value) {
             btn.classList.add('selected');
@@ -712,7 +751,18 @@
       if (saved.checked) {
         const totalStmts = statements.length || 4;
         const allRight = saved.correctCount === totalStmts;
-        const detail = modeState.shuffleOptions && explanations.length ? explanations.join('\n') : '';
+        let detail = '';
+        if (!perRowExpMap && explanations.length) {
+          const mapped = origToDisplay
+            ? explanations.map((e) => remapTfExplanation(e, origToDisplay))
+            : explanations.slice();
+          const orderRank = (s) => {
+            const m = typeof s === 'string' && s.match(/^\s*(?:[•\-–]\s*)?([a-d])\)/);
+            return m ? 'abcd'.indexOf(m[1]) : 99;
+          };
+          mapped.sort((a, b) => orderRank(a) - orderRank(b));
+          detail = mapped.join('\n');
+        }
         showFeedback(
           allRight ? 'correct' : 'wrong',
           `Kết quả: Đúng ${saved.correctCount}/${totalStmts} ý.`,
