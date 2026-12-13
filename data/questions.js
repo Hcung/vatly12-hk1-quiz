@@ -1949,35 +1949,6 @@ window.QUIZ_DATA = {
       "explanations": []
     },
     {
-      "id": "mc-66",
-      "num": "Câu 6 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Nội năng của một vật phụ thuộc vào",
-      "options": [
-        {
-          "key": "A",
-          "text": "khối lượng và thể tích của vật."
-        },
-        {
-          "key": "B",
-          "text": "khối lượng của vật."
-        },
-        {
-          "key": "C",
-          "text": "khối lượng và nhiệt độ của vật."
-        },
-        {
-          "key": "D",
-          "text": "nhiệt độ và thể tích của vật (đối với một vật xác định)."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Với một vật xác định, nội năng U là hàm số của nhiệt độ (quyết định động năng phân tử) và thể tích (quyết định thế năng tương tác phân tử).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
       "id": "mc-67",
       "num": "Câu 7 (Phần 2)",
       "part": "Phần 2",
@@ -2480,35 +2451,6 @@ window.QUIZ_DATA = {
       "explanations": []
     },
     {
-      "id": "mc-84",
-      "num": "Câu 24 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Điểm tan của băng trên thang đo Celsius có giá trị",
-      "options": [
-        {
-          "key": "A",
-          "text": "100 °C."
-        },
-        {
-          "key": "B",
-          "text": "0 °C."
-        },
-        {
-          "key": "C",
-          "text": "10 °C."
-        },
-        {
-          "key": "D",
-          "text": "273 °C."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Điểm tan của nước đá tinh khiết ở 1 atm là 0 °C.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
       "id": "mc-85",
       "num": "Câu 25 (Phần 2)",
       "part": "Phần 2",
@@ -2654,64 +2596,6 @@ window.QUIZ_DATA = {
       "explanations": []
     },
     {
-      "id": "mc-90",
-      "num": "Câu 30 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Nhiệt dung riêng của đồng lớn hơn chì. So sánh phần nhiệt lượng cần cung cấp dùng để tăng nhiệt độ của 1 kg đồng và 1 kg chì thêm 1 °C.",
-      "options": [
-        {
-          "key": "A",
-          "text": "Khối đồng cần nhiều nhiệt lượng hơn khối chì."
-        },
-        {
-          "key": "B",
-          "text": "Chưa thể khẳng định được."
-        },
-        {
-          "key": "C",
-          "text": "Khối chì cần nhiều nhiệt lượng hơn khối đồng."
-        },
-        {
-          "key": "D",
-          "text": "Hai khối đều cần nhiệt lượng bằng nhau."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Q = m·c·Δt; cùng m = 1 kg và Δt = 1 °C, vì $c_{đồng}$ > $c_{chì}$ nên đồng cần nhiều nhiệt lượng hơn.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-91",
-      "num": "Câu 31 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Một trong những thông số cần thiết để một chất được dùng làm mát của động cơ nhiệt là",
-      "options": [
-        {
-          "key": "A",
-          "text": "có khối lượng riêng lớn."
-        },
-        {
-          "key": "B",
-          "text": "có nhiệt dung riêng lớn."
-        },
-        {
-          "key": "C",
-          "text": "có nhiệt nóng chảy riêng lớn."
-        },
-        {
-          "key": "D",
-          "text": "có nhiệt độ nóng chảy lớn."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Nhiệt dung riêng lớn giúp chất làm mát hấp thụ được nhiều nhiệt lượng mà ít bị nóng lên.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
       "id": "mc-92",
       "num": "Câu 32 (Phần 2)",
       "part": "Phần 2",
@@ -2765,64 +2649,6 @@ window.QUIZ_DATA = {
       ],
       "answer": "B",
       "explanation": "Định nghĩa SGK: nhiệt lượng cần cung cấp cho 1 kg chất rắn đó chuyển hoàn toàn sang thể lỏng ở nhiệt độ nóng chảy.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-94",
-      "num": "Câu 34 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "J/(kg.K)."
-        },
-        {
-          "key": "B",
-          "text": "J/kg."
-        },
-        {
-          "key": "C",
-          "text": "J."
-        },
-        {
-          "key": "D",
-          "text": "J/K."
-        }
-      ],
-      "answer": "B",
-      "explanation": "$λ = \\frac{Q}{m}$ có đơn vị là J/kg.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-95",
-      "num": "Câu 35 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Nhiệt nóng chảy riêng của đồng ở áp suất tiêu chuẩn là $1,8·10^{5}$ J/kg. Phát biểu nào sau đây là đúng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Khối đồng sẽ tỏa ra nhiệt lượng là $1,8·10^{5}$ J khi nóng chảy hoàn toàn."
-        },
-        {
-          "key": "B",
-          "text": "Mỗi kilôgam đồng cần thu nhiệt lượng là $1,8·10^{5}$ J để hóa lỏng hoàn toàn ở nhiệt độ nóng chảy."
-        },
-        {
-          "key": "C",
-          "text": "Mỗi kilôgam đồng cần tỏa nhiệt lượng là $1,8·10^{5}$ J để hóa lỏng hoàn toàn ở nhiệt độ nóng chảy."
-        },
-        {
-          "key": "D",
-          "text": "Khối đồng sẽ thu vào nhiệt lượng là $1,8·10^{5}$ J khi nóng chảy hoàn toàn."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Mỗi 1 kg đồng ở nhiệt độ nóng chảy cần thu vào $1,8·10^{5}$ J để chuyển hoàn toàn sang thể lỏng.",
       "isCalc": false,
       "steps": [],
       "explanations": []
@@ -3107,44 +2933,6 @@ window.QUIZ_DATA = {
       "explanations": []
     },
     {
-      "id": "mc-105",
-      "num": "Câu 45 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Một nhiệt kế có phạm vi đo từ 263 K đến 1273 K, dùng để đo nhiệt độ của các lò nung. Phạm vi đo của nhiệt kế này trong thang nhiệt độ Celsius là",
-      "options": [
-        {
-          "key": "A",
-          "text": "−10 °C đến 1000 °C."
-        },
-        {
-          "key": "B",
-          "text": "0 °C đến 273 °C."
-        },
-        {
-          "key": "C",
-          "text": "−20 °C đến 1200 °C."
-        },
-        {
-          "key": "D",
-          "text": "−10 °C đến 1200 °C."
-        }
-      ],
-      "answer": "A",
-      "explanation": "$t_1$ = 263 − 273 = −10 °C; $t_2$ = 1273 − 273 = 1000 °C ⇒ −10 °C đến 1000 °C.",
-      "isCalc": true,
-      "steps": [
-        {
-          "label": "Bước 1 — Công thức nền / đổi đơn vị",
-          "text": "Xác định hai mốc nhiệt độ tuyệt đối giới hạn: $T_1 = 263\\text{ K}$ và $T_2 = 1273\\text{ K}$."
-        },
-        {
-          "label": "Bước 2 — Công thức tổng tính đáp án",
-          "text": "Quy đổi từ thang Kelvin sang thang Celsius theo công thức: $t(^\\circ\\text{C}) = T(\\text{K}) - 273$."
-        }
-      ],
-      "explanations": []
-    },
-    {
       "id": "mc-106",
       "num": "Câu 46 (Phần 2)",
       "part": "Phần 2",
@@ -3241,35 +3029,6 @@ window.QUIZ_DATA = {
       "explanations": []
     },
     {
-      "id": "mc-109",
-      "num": "Câu 49 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Khi nhắc về một chất ở thể khí, phát biểu nào sau đây là đúng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Có hình dạng và thể tích riêng."
-        },
-        {
-          "key": "B",
-          "text": "Các phân tử cấu tạo dao động quanh vị trí cân bằng cố định."
-        },
-        {
-          "key": "C",
-          "text": "Có khối lượng riêng nhỏ hơn rất nhiều so với thể lỏng và thể rắn."
-        },
-        {
-          "key": "D",
-          "text": "Khó bị nén."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Chất khí có mật độ phân tử nhỏ nên khối lượng riêng nhỏ hơn rất nhiều so với chất lỏng và chất rắn.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
       "id": "mc-110",
       "num": "Câu 50 (Phần 2)",
       "part": "Phần 2",
@@ -3294,64 +3053,6 @@ window.QUIZ_DATA = {
       ],
       "answer": "C",
       "explanation": "Bình kín nên số phân tử N và thể tích V không đổi; nhiệt độ tăng làm các phân tử chuyển động nhanh hơn, tần suất và lực va chạm lên thành bình tăng ⇒ áp suất tăng.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-111",
-      "num": "Câu 51 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Theo thang nhiệt độ Celsius, khoảng từ nhiệt độ đông đặc đến nhiệt độ sôi của nước tinh khiết ở áp suất 1 atm được chia thành",
-      "options": [
-        {
-          "key": "A",
-          "text": "100 phần bằng nhau, mỗi phần ứng với 1 °C."
-        },
-        {
-          "key": "B",
-          "text": "10 phần bằng nhau, mỗi phần ứng với 10 K."
-        },
-        {
-          "key": "C",
-          "text": "100 phần bằng nhau, mỗi phần ứng với 10 °F."
-        },
-        {
-          "key": "D",
-          "text": "10 phần bằng nhau, mỗi phần ứng với 10 °C."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Khoảng từ 0 °C đến 100 °C chia thành 100 phần bằng nhau, mỗi phần là 1 °C.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-112",
-      "num": "Câu 52 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Khi nói về khí lí tưởng, phát biểu nào sau đây đúng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Các phân tử luôn tương tác với nhau."
-        },
-        {
-          "key": "B",
-          "text": "Va chạm của các phân tử khí với nhau là va chạm mềm."
-        },
-        {
-          "key": "C",
-          "text": "Các phân tử được coi là chất điểm."
-        },
-        {
-          "key": "D",
-          "text": "Khối lượng các phân tử khí có thể bỏ qua."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Khí lí tưởng coi các phân tử như chất điểm và chỉ tương tác khi va chạm đàn hồi.",
       "isCalc": false,
       "steps": [],
       "explanations": []
@@ -3386,64 +3087,6 @@ window.QUIZ_DATA = {
       "explanations": []
     },
     {
-      "id": "mc-114",
-      "num": "Câu 54 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Biểu thức nào sau đây mô tả đúng về định luật Boyle?",
-      "options": [
-        {
-          "key": "A",
-          "text": "$p_1$·$V_1$ = $p_2$·$V_2$."
-        },
-        {
-          "key": "B",
-          "text": "$\\frac{p_{1}}{T_{1}} = \\frac{p_{2}}{T_{2}}$."
-        },
-        {
-          "key": "C",
-          "text": "$\\frac{V_{1}}{T_{1}} = \\frac{V_{2}}{T_{2}}$."
-        },
-        {
-          "key": "D",
-          "text": "$p_1$·$V_2$ = $p_2$·$V_1$."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Định luật Boyle: $p_1$·$V_1$ = $p_2$·$V_2$ (khi T = const).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-115",
-      "num": "Câu 55 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Phát biểu nào sau đây là đúng khi nói về định luật Boyle? Với một khối lượng khí xác định,",
-      "options": [
-        {
-          "key": "A",
-          "text": "khi giữ nhiệt độ của khí không đổi thì áp suất gây ra bởi khí tỉ lệ thuận với thể tích của nó."
-        },
-        {
-          "key": "B",
-          "text": "khi giữ nhiệt độ của khí không đổi thì áp suất gây ra bởi khí tỉ lệ nghịch với thể tích của nó."
-        },
-        {
-          "key": "C",
-          "text": "khi giữ ở áp suất không đổi thì thể tích của khí tỉ lệ thuận với nhiệt độ tuyệt đối của nó."
-        },
-        {
-          "key": "D",
-          "text": "khi giữ ở áp suất không đổi thì thể tích của khí tỉ lệ nghịch với nhiệt độ tuyệt đối của nó."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Định luật Boyle: đẳng nhiệt thì p tỉ lệ nghịch với V.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
       "id": "mc-116",
       "num": "Câu 56 (Phần 2)",
       "part": "Phần 2",
@@ -3470,73 +3113,6 @@ window.QUIZ_DATA = {
       "explanation": "Khi mở van, khí nén bên trong dãn nở chiếm thể tích lớn hơn nên thể tích khí tăng và áp suất khí giảm.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-117",
-      "num": "Câu 57 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Để đưa thuốc từ lọ vào xilanh của ống tiêm, ban đầu nhân viên y tế đẩy pít-tông sát đầu trên của xilanh, sau đó đưa đầu kim tiêm vào trong lọ thuốc. Khi kéo pít-tông từ từ sao cho nhiệt độ không đổi, thuốc sẽ vào trong xilanh. Thể tích khí trong xilanh",
-      "options": [
-        {
-          "key": "A",
-          "text": "tăng đồng thời áp suất khí tăng."
-        },
-        {
-          "key": "B",
-          "text": "giảm đồng thời áp suất khí giảm."
-        },
-        {
-          "key": "C",
-          "text": "và áp suất khí đồng thời không thay đổi."
-        },
-        {
-          "key": "D",
-          "text": "tăng đồng thời áp suất khí giảm."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Kéo pít-tông làm thể tích khí tăng ⇒ theo định luật Boyle, áp suất khí trong xilanh giảm thấp hơn áp suất trong lọ, đẩy thuốc vào xilanh.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "mc-118",
-      "num": "Câu 58 (Phần 2)",
-      "part": "Phần 2",
-      "stem": "Khi nhiệt độ tuyệt đối tăng thêm 6 K thì nhiệt độ Celsius",
-      "options": [
-        {
-          "key": "A",
-          "text": "tăng thêm hơn 6 °C."
-        },
-        {
-          "key": "B",
-          "text": "tăng thêm 279 °C."
-        },
-        {
-          "key": "C",
-          "text": "tăng thêm 6 °C."
-        },
-        {
-          "key": "D",
-          "text": "tăng thêm 267 °C."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Δt(°C) = ΔT(K) = 6 °C.",
-      "isCalc": true,
-      "steps": [
-        {
-          "label": "Bước 1 — Công thức nền / đổi đơn vị",
-          "text": "Độ chia $1\\text{ K}$ trên thang Kelvin có độ lớn bằng độ chia $1^\\circ\\text{C}$ trên thang Celsius ($\\Delta T = 6\\text{ K}$)."
-        },
-        {
-          "label": "Bước 2 — Công thức tổng tính đáp án",
-          "text": "Độ biến thiên nhiệt độ ở hai thang bằng nhau: $\\Delta t(^\\circ\\text{C}) = \\Delta T(\\text{K})$."
-        }
-      ],
       "explanations": []
     },
     {
@@ -6617,42 +6193,6 @@ window.QUIZ_DATA = {
       "steps": []
     },
     {
-      "id": "tf-80",
-      "num": "Câu 66 (Đ/S Chương 1)",
-      "part": "Chương 1 (51–100)",
-      "stem": "Bảng nhiệt độ không khí tại Hà Nội vào ngày mùa đông: 1h (13 °C), 4h (13 °C), 7h (13 °C), 10h (18 °C), 13h (18 °C), 16h (20 °C), 19h (17 °C), 22h (12 °C).",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Nhiệt độ lúc 4 giờ là 13 °C.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Nhiệt độ thấp nhất trong ngày là vào lúc 1 giờ.",
-          "isTrue": false
-        },
-        {
-          "key": "c",
-          "text": "Nhiệt độ cao nhất trong ngày là vào lúc 16 giờ.",
-          "isTrue": true
-        },
-        {
-          "key": "d",
-          "text": "Độ chênh lệch nhiệt độ trong ngày lớn nhất là 6 °C.",
-          "isTrue": false
-        }
-      ],
-      "explanations": [
-        "• a) Đúng.",
-        "• b) Sai (thấp nhất là 12 °C lúc 22 giờ).",
-        "• c) Đúng.",
-        "• d) Sai (chênh lệch lớn nhất là 20 − 12 = 8 °C)."
-      ],
-      "isCalc": false,
-      "steps": []
-    },
-    {
       "id": "tf-81",
       "num": "Câu 67 (Đ/S Chương 1)",
       "part": "Chương 1 (51–100)",
@@ -7869,51 +7409,6 @@ window.QUIZ_DATA = {
         {
           "label": "Bước 2 — Công thức tổng tính đáp án",
           "text": "Tính tổng nhiệt lượng thu vào trong đoạn $OA$ ($Q_{OA} = q \\cdot \\tau_{OA}$) để tìm khối lượng đá ban đầu $m_{\\text{đá}0} = \\frac{Q_{OA}}{\\lambda}$, suy ra lượng nước ban đầu và lượng đá còn lại ở thời điểm $\\tau$."
-        }
-      ]
-    },
-    {
-      "id": "tf-111",
-      "num": "Câu 97 (Đ/S Chương 1)",
-      "part": "Chương 1 (51–100)",
-      "stem": "Một lượng nước và một lượng rượu có thể tích bằng nhau được cung cấp các nhiệt lượng Q₁ và Q₂. Biết $D_{nước}$ = 1000 kg/m³, $D_{rượu}$ = 800 kg/m³, $c_{nước}$ = 4200 J/kg.K, $c_{rượu}$ = 2500 J/kg.K.",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Nhiệt lượng để làm tăng nhiệt độ của 1 kg nước lên 1 K là 2500 J.",
-          "isTrue": false
-        },
-        {
-          "key": "b",
-          "text": "Nhiệt lượng để làm tăng nhiệt độ của 1 kg nước lên 1 K là 4200 J.",
-          "isTrue": true
-        },
-        {
-          "key": "c",
-          "text": "Có thể dùng công thức Q = m·c·(T₂ − T₁) để tính nhiệt lượng cung cấp cho nước và rượu.",
-          "isTrue": true
-        },
-        {
-          "key": "d",
-          "text": "Để độ tăng nhiệt độ của nước và rượu bằng nhau thì Q₁ = 2,1·Q₂.",
-          "isTrue": true
-        }
-      ],
-      "explanations": [
-        "• a) Sai (của nước là 4200 J).",
-        "• b) Đúng.",
-        "• c) Đúng.",
-        "• d) Đúng: Vì V₁ = V₂ ⇒ $\\frac{m_{1}}{m_{2}} = \\frac{1000}{800} = 1,25$ ⇒ $\\frac{Q_{1}}{Q_{2}} = \\frac{m_{1}c_{1}}{m_{2}c_{2}} = 1,25×\\frac{4200}{2500} = 2,1$ ⇒ Q₁ = 2,1·Q₂."
-      ],
-      "isCalc": true,
-      "steps": [
-        {
-          "label": "Bước 1 — Công thức thành phần",
-          "text": "Liên hệ khối lượng qua thể tích và khối lượng riêng: $m = D \\cdot V$; khi $V_{1} = V_{2}$ thì $\\frac{m_{1}}{m_{2}} = \\frac{D_{\\text{nước}}}{D_{\\text{rượu}}}$."
-        },
-        {
-          "label": "Bước 2 — Công thức tổng tính đáp án",
-          "text": "Áp dụng $Q = m c \\Delta t$ với cùng độ tăng nhiệt độ $\\Delta t$ để lập tỉ số $\\frac{Q_{1}}{Q_{2}} = \\frac{D_{\\text{nước}} c_{\\text{nước}}}{D_{\\text{rượu}} c_{\\text{rượu}}}$."
         }
       ]
     },
