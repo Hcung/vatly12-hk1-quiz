@@ -19,10 +19,10 @@
   <link rel="icon" href="data:,">
 
   <!-- App Styles & Scripts -->
-  <link rel="stylesheet" href="styles.css?v=13">
-  <script src="data/questions.js?v=13"></script>
-  <script src="data/diagrams.js?v=13"></script>
-  <script src="app.js?v=13" defer></script>
+  <link rel="stylesheet" href="styles.css?v=15">
+  <script src="data/questions.js?v=15"></script>
+  <script src="data/diagrams.js?v=15"></script>
+  <script src="app.js?v=15" defer></script>
 </head>
 <body>
   <!-- Top Academic Header -->
@@ -71,6 +71,17 @@
           <span class="tab-label">Trả lời ngắn</span>
           <span class="tab-badge" id="badge-sa">37</span>
         </button>
+        <button
+          type="button"
+          id="tab-exam"
+          class="mode-tab"
+          role="tab"
+          aria-selected="false"
+          data-mode="exam"
+        >
+          <span class="tab-label">Đề thi thử</span>
+          <span class="tab-badge" id="badge-exam">28</span>
+        </button>
       </nav>
 
       <button
@@ -109,6 +120,12 @@
       </div>
 
       <div class="toolbar-actions">
+        <div class="exam-controls hidden" id="exam-controls">
+          <span id="exam-pool-info" class="exam-pool-info">Kho: 106 TN · 112 Đ/S · 37 TLN</span>
+          <button type="button" id="new-exam-btn" class="btn btn-primary btn-sm">Tạo đề mới</button>
+          <button type="button" id="submit-exam-btn" class="btn btn-secondary btn-sm">Chấm điểm</button>
+          <button type="button" id="clear-exam-cache-btn" class="btn btn-ghost btn-sm">Xoá cache đề</button>
+        </div>
         <div class="progress-cluster">
           <span id="score-pill" class="score-pill" title="Số câu đúng / Tổng số câu">
             0 / 0 đúng
@@ -119,6 +136,9 @@
         </div>
 
         <div class="btn-group">
+          <button type="button" id="quick-exam-btn" class="btn btn-primary btn-sm" title="Tạo đề thi thử 28 câu (10 điểm)">
+            <span>Tạo đề thi thử</span>
+          </button>
           <button type="button" id="shuffle-btn" class="btn btn-secondary btn-sm" title="Xáo trộn thứ tự câu hỏi">
             <span class="btn-icon" aria-hidden="true">⇄</span>
             <span>Xáo trộn</span>

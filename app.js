@@ -2,7 +2,7 @@
   'use strict';
 
   const STORAGE_KEY = 'vatly12_hk1_quiz_state_v1';
-  const MODES = ['mc', 'tf', 'sa'];
+  const MODES = ['mc', 'tf', 'sa', 'exam'];
 
   const UNICODE_SUB_MAP = {
     '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
@@ -94,12 +94,29 @@
     };
   }
 
+  function createDefaultExamState() {
+    return {
+      currentIndex: 0,
+      partFilter: 'all',
+      calcOnly: false,
+      shuffleOptions: false,
+      optionOrders: {},
+      order: null,
+      items: [], // 18 mc + 4 tf + 6 sa
+      answers: {},
+      submitted: false,
+      exhausted: false
+    };
+  }
+
   function createDefaultState() {
     return {
       activeMode: 'mc',
       mc: createDefaultModeState(),
       tf: createDefaultModeState(),
-      sa: createDefaultModeState()
+      sa: createDefaultModeState(),
+      exam: createDefaultExamState(),
+      examCache: { usedMc: [], usedTf: [], usedSa: [] }
     };
   }
 
@@ -115,7 +132,7 @@
       if (MODES.includes(parsed.activeMode)) {
         state.activeMode = parsed.activeMode;
       }
-      for (const mode of MODES) {
+      for (const mode of ['mc', 'tf', 'sa']) {
         if (parsed[mode] && typeof parsed[mode] === 'object') {
           state[mode] = {
             currentIndex: Number.isInteger(parsed[mode].currentIndex) && parsed[mode].currentIndex >= 0
@@ -133,6 +150,23 @@
               : {}
           };
         }
+      }
+      if (parsed.exam && typeof parsed.exam === 'object') {
+        state.exam = {
+          ...createDefaultExamState(),
+          currentIndex: Number.isInteger(parsed.exam.currentIndex) && parsed.exam.currentIndex >= 0 ? parsed.exam.currentIndex : 0,
+          items: Array.isArray(parsed.exam.items) ? parsed.exam.items : [],
+          answers: parsed.exam.answers && typeof parsed.exam.answers === 'object' ? parsed.exam.answers : {},
+          submitted: Boolean(parsed.exam.submitted),
+          exhausted: Boolean(parsed.exam.exhausted)
+        };
+      }
+      if (parsed.examCache && typeof parsed.examCache === 'object') {
+        state.examCache = {
+          usedMc: Array.isArray(parsed.examCache.usedMc) ? parsed.examCache.usedMc : [],
+          usedTf: Array.isArray(parsed.examCache.usedTf) ? parsed.examCache.usedTf : [],
+          usedSa: Array.isArray(parsed.examCache.usedSa) ? parsed.examCache.usedSa : []
+        };
       }
       return state;
     } catch (_err) {
@@ -166,6 +200,13 @@
       badgeMc: document.getElementById('badge-mc'),
       badgeTf: document.getElementById('badge-tf'),
       badgeSa: document.getElementById('badge-sa'),
+      badgeExam: document.getElementById('badge-exam'),
+      examControls: document.getElementById('exam-controls'),
+      examPoolInfo: document.getElementById('exam-pool-info'),
+      quickExamBtn: document.getElementById('quick-exam-btn'),
+      newExamBtn: document.getElementById('new-exam-btn'),
+      submitExamBtn: document.getElementById('submit-exam-btn'),
+      clearExamCacheBtn: document.getElementById('clear-exam-cache-btn'),
       partFilter: document.getElementById('part-filter'),
       calcOnlyToggle: document.getElementById('calc-only-toggle'),
       shuffleOptsWrap: document.getElementById('shuffle-opts-wrap'),
@@ -211,7 +252,177 @@
     const state = loadState();
 
     function getRawList(mode) {
+      if (mode === 'exam') {
+        return Array.isArray(state.exam?.items) ? state.exam.items : [];
+      }
       return Array.isArray(data[mode]) ? data[mode] : [];
+    }
+
+    function getExamPoolCounts() {
+      const usedMc = new Set(state.examCache?.usedMc || []);
+      const usedTf = new Set(state.examCache?.usedTf || []);
+      const usedSa = new Set(state.examCache?.usedSa || []);
+      const availMc = getRawList('mc').filter((q) => !usedMc.has(q.id));
+      const availTf = getRawList('tf').filter((q) => !usedTf.has(q.id));
+      const availSa = getRawList('sa').filter((q) => !usedSa.has(q.id));
+      return { availMc, availTf, availSa };
+    }
+
+    function generateRandomExam() {
+      const { availMc, availTf, availSa } = getExamPoolCounts();
+      if (availMc.length < 18 || availTf.length < 4 || availSa.length < 6) {
+        state.exam.exhausted = true;
+        state.exam.items = [];
+        state.exam.answers = {};
+        state.exam.submitted = false;
+        state.exam.currentIndex = 0;
+        saveState(state);
+        return false;
+      }
+      const pickedMc = fisherYatesShuffle(availMc).slice(0, 18).map((q) => ({
+        ...q,
+        _examType: 'mc',
+        _examSection: 'Phần I: Trắc nghiệm (0.25đ/câu)'
+      }));
+      const pickedTf = fisherYatesShuffle(availTf).slice(0, 4).map((q) => ({
+        ...q,
+        _examType: 'tf',
+        _examSection: 'Phần II: Đúng / Sai (1.0đ/câu)'
+      }));
+      const pickedSa = fisherYatesShuffle(availSa).slice(0, 6).map((q) => ({
+        ...q,
+        _examType: 'sa',
+        _examSection: 'Phần III: Trả lời ngắn (0.25đ/câu)'
+      }));
+
+      state.examCache.usedMc.push(...pickedMc.map((q) => q.id));
+      state.examCache.usedTf.push(...pickedTf.map((q) => q.id));
+      state.examCache.usedSa.push(...pickedSa.map((q) => q.id));
+
+      state.exam = {
+        ...createDefaultExamState(),
+        items: [...pickedMc, ...pickedTf, ...pickedSa],
+        exhausted: false
+      };
+      saveState(state);
+      return true;
+    }
+
+    function clearExamCacheAndRegenerate() {
+      state.examCache = { usedMc: [], usedTf: [], usedSa: [] };
+      generateRandomExam();
+      renderCurrentView();
+    }
+
+    function gradeSaValue(q, rawInput) {
+      const targetRaw = String(q.answer || '').trim();
+      const userRaw = String(rawInput || '').trim();
+      if (!userRaw || !targetRaw) return false;
+      const norm = (s) => s.toLowerCase().replace(/,/g, '.').replace(/\s+/g, '');
+      if (norm(userRaw) === norm(targetRaw)) return true;
+      const numMatch = (s) => {
+        const m = s.replace(/,/g, '.').match(/[-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?/);
+        return m ? Number(m[0]) : NaN;
+      };
+      const uNum = numMatch(userRaw);
+      const tNum = numMatch(targetRaw);
+      if (Number.isFinite(uNum) && Number.isFinite(tNum)) {
+        return Math.abs(uNum - tNum) <= Math.max(0.01, Math.abs(tNum) * 0.005);
+      }
+      return false;
+    }
+
+    function tfPointsForCount(c) {
+      if (c === 4) return 1.0;
+      if (c === 3) return 0.5;
+      if (c === 2) return 0.25;
+      if (c === 1) return 0.1;
+      return 0;
+    }
+
+    function computeExamScore() {
+      const items = getRawList('exam');
+      const answers = state.exam.answers || {};
+      let mcCorrect = 0;
+      let tfScore = 0;
+      let tfFull = 0;
+      let saCorrect = 0;
+      let answeredCount = 0;
+
+      for (const q of items) {
+        const ans = answers[q.id];
+        if (q._examType === 'mc') {
+          if (ans && ans.selected) answeredCount++;
+          if (ans && ans.checked && ans.isCorrect) mcCorrect++;
+        } else if (q._examType === 'tf') {
+          const sels = ans && ans.selections ? Object.keys(ans.selections).length : 0;
+          if (sels > 0) answeredCount++;
+          if (ans && ans.checked) {
+            tfScore += tfPointsForCount(ans.correctCount || 0);
+            if (ans.correctCount === 4) tfFull++;
+          }
+        } else if (q._examType === 'sa') {
+          if (ans && ((ans.note && ans.note.trim()) || ans.done)) answeredCount++;
+          if (ans && (ans.checked ? ans.isCorrect : (ans.done && gradeSaValue(q, ans.note)))) saCorrect++;
+        }
+      }
+
+      const mcScore = mcCorrect * 0.25;
+      const saScore = saCorrect * 0.25;
+      const total = Math.round((mcScore + tfScore + saScore) * 100) / 100;
+      return {
+        total,
+        mcCorrect,
+        mcScore: Math.round(mcScore * 100) / 100,
+        tfScore: Math.round(tfScore * 100) / 100,
+        tfFull,
+        saCorrect,
+        saScore: Math.round(saScore * 100) / 100,
+        answeredCount,
+        totalQuestions: items.length
+      };
+    }
+
+    function submitFullExam() {
+      if (state.exam.submitted) return;
+      const items = getRawList('exam');
+      if (!items.length) return;
+      const answers = state.exam.answers;
+      for (const q of items) {
+        const saved = answers[q.id] || {};
+        if (q._examType === 'mc') {
+          const sel = saved.selected || null;
+          answers[q.id] = {
+            selected: sel,
+            checked: true,
+            isCorrect: sel === q.answer
+          };
+        } else if (q._examType === 'tf') {
+          const sels = saved.selections || {};
+          const statements = Array.isArray(q.statements) ? q.statements : [];
+          let correctCount = 0;
+          for (const st of statements) {
+            if (sels[st.key] === st.isTrue) correctCount++;
+          }
+          answers[q.id] = {
+            selections: { ...sels },
+            checked: true,
+            correctCount,
+            isCorrect: correctCount === statements.length
+          };
+        } else if (q._examType === 'sa') {
+          const note = saved.note || '';
+          answers[q.id] = {
+            note,
+            done: true,
+            checked: true,
+            isCorrect: gradeSaValue(q, note)
+          };
+        }
+      }
+      state.exam.submitted = true;
+      saveState(state);
+      renderCurrentView();
     }
 
     function isCalcQuestion(mode, q) {
@@ -250,6 +461,9 @@
     }
 
     function getFilteredList(mode) {
+      if (mode === 'exam') {
+        return getRawList('exam');
+      }
       const modeState = state[mode];
       return getOrderedList(mode).filter((q) => {
         if (modeState.partFilter !== 'all' && q.part !== modeState.partFilter) {
@@ -266,6 +480,7 @@
       if (dom.badgeMc) dom.badgeMc.textContent = String(getRawList('mc').length);
       if (dom.badgeTf) dom.badgeTf.textContent = String(getRawList('tf').length);
       if (dom.badgeSa) dom.badgeSa.textContent = String(getRawList('sa').length);
+      if (dom.badgeExam) dom.badgeExam.textContent = '28';
     }
 
     function syncModeTabs() {
@@ -313,14 +528,30 @@
     function syncToolbarControls() {
       const mode = state.activeMode;
       const modeState = state[mode];
-      if (dom.calcOnlyToggle) {
+      const isExam = mode === 'exam';
+      if (dom.partFilter && dom.partFilter.parentElement) {
+        dom.partFilter.parentElement.classList.toggle('hidden', isExam);
+      }
+      if (dom.calcOnlyToggle && dom.calcOnlyToggle.parentElement) {
+        dom.calcOnlyToggle.parentElement.classList.toggle('hidden', isExam);
         dom.calcOnlyToggle.checked = Boolean(modeState.calcOnly);
       }
       if (dom.shuffleOptsWrap) {
-        dom.shuffleOptsWrap.classList.toggle('hidden', mode === 'sa');
+        dom.shuffleOptsWrap.classList.toggle('hidden', mode === 'sa' || isExam);
       }
       if (dom.shuffleOptionsToggle) {
         dom.shuffleOptionsToggle.checked = Boolean(modeState.shuffleOptions);
+      }
+      if (dom.quickExamBtn) dom.quickExamBtn.classList.toggle('hidden', isExam);
+      if (dom.shuffleBtn) dom.shuffleBtn.classList.toggle('hidden', isExam);
+      if (dom.retryWrongBtn) dom.retryWrongBtn.classList.toggle('hidden', isExam);
+      if (dom.resetBtn) dom.resetBtn.classList.toggle('hidden', isExam);
+      if (dom.clearCacheBtn) dom.clearCacheBtn.classList.toggle('hidden', isExam);
+      if (dom.examControls) dom.examControls.classList.toggle('hidden', !isExam);
+      if (dom.submitExamBtn) dom.submitExamBtn.disabled = Boolean(state.exam.submitted);
+      if (isExam && dom.examPoolInfo) {
+        const { availMc, availTf, availSa } = getExamPoolCounts();
+        dom.examPoolInfo.textContent = `Kho chưa dùng: ${availMc.length} TN · ${availTf.length} Đ/S · ${availSa.length} TLN`;
       }
     }
 
@@ -445,6 +676,20 @@
 
     function updateProgressAndScore(filtered) {
       const mode = state.activeMode;
+      if (mode === 'exam') {
+        const sc = computeExamScore();
+        if (dom.scorePill) {
+          dom.scorePill.textContent = state.exam.submitted
+            ? `${sc.total.toFixed(2)} / 10.00 đ`
+            : `${sc.answeredCount} / ${sc.totalQuestions} câu (${sc.total.toFixed(2)} đ)`;
+        }
+        if (dom.progressBarFill) {
+          const pct = sc.totalQuestions > 0 ? Math.round((sc.answeredCount / sc.totalQuestions) * 100) : 0;
+          dom.progressBarFill.style.width = `${pct}%`;
+        }
+        return;
+      }
+
       const answers = state[mode].answers;
       const total = filtered.length;
       let count = 0;
@@ -479,7 +724,15 @@
       const answers = modeState.answers;
 
       dom.qGrid.innerHTML = '';
+      let lastSection = '';
       filtered.forEach((q, idx) => {
+        if (mode === 'exam' && q._examSection && q._examSection !== lastSection) {
+          lastSection = q._examSection;
+          const lbl = document.createElement('div');
+          lbl.className = 'q-grid-section-label';
+          lbl.textContent = q._examSection;
+          dom.qGrid.appendChild(lbl);
+        }
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'q-num-btn';
@@ -492,10 +745,11 @@
         }
 
         const ans = answers[q.id];
+        const qType = mode === 'exam' ? q._examType : mode;
         if (ans) {
-          if (mode === 'mc' && ans.checked) {
+          if (qType === 'mc' && ans.checked) {
             btn.classList.add(ans.isCorrect ? 'correct' : 'wrong');
-          } else if (mode === 'tf' && ans.checked) {
+          } else if (qType === 'tf' && ans.checked) {
             if (ans.correctCount === 4) {
               btn.classList.add('correct');
             } else if (ans.correctCount > 0) {
@@ -503,8 +757,12 @@
             } else {
               btn.classList.add('wrong');
             }
-          } else if (mode === 'sa' && ans.done) {
-            btn.classList.add('correct');
+          } else if (qType === 'sa') {
+            if (ans.checked) {
+              btn.classList.add(ans.isCorrect ? 'correct' : 'wrong');
+            } else if (ans.done) {
+              btn.classList.add('correct');
+            }
           }
         }
 
@@ -520,7 +778,8 @@
     }
 
     function gradeMcQuestion(q, selectedKey) {
-      const modeState = state.mc;
+      const targetMode = state.activeMode === 'exam' ? 'exam' : 'mc';
+      const modeState = state[targetMode];
       const isCorrect = selectedKey === q.answer;
       modeState.answers[q.id] = {
         selected: selectedKey,
@@ -532,7 +791,8 @@
     }
 
     function renderMcBody(q) {
-      const modeState = state.mc;
+      const targetMode = state.activeMode === 'exam' ? 'exam' : 'mc';
+      const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || {};
       const wrap = document.createElement('div');
       wrap.className = 'mc-options';
@@ -540,7 +800,7 @@
       const rawOptions = Array.isArray(q.options) ? q.options : [];
       let displayEntries;
       if (modeState.shuffleOptions && rawOptions.length > 1) {
-        const orderMap = ensureOptionOrder('mc', q, rawOptions);
+        const orderMap = ensureOptionOrder(targetMode, q, rawOptions);
         const byOrig = new Map(rawOptions.map((o) => [o.key, o]));
         displayEntries = rawOptions.map((o) => {
           const origKey = orderMap[o.key];
@@ -600,7 +860,8 @@
     }
 
     function gradeTfQuestion(q) {
-      const modeState = state.tf;
+      const targetMode = state.activeMode === 'exam' ? 'exam' : 'tf';
+      const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || { selections: {} };
       const selections = saved.selections || {};
       const statements = Array.isArray(q.statements) ? q.statements : [];
@@ -629,7 +890,8 @@
     }
 
     function renderTfBody(q) {
-      const modeState = state.tf;
+      const targetMode = state.activeMode === 'exam' ? 'exam' : 'tf';
+      const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || { selections: {}, checked: false };
       const selections = saved.selections || {};
       const statements = Array.isArray(q.statements) ? q.statements : [];
@@ -638,7 +900,7 @@
       let displayStatements;
       let origToDisplay = null;
       if (modeState.shuffleOptions && statements.length > 1) {
-        const orderMap = ensureOptionOrder('tf', q, statements);
+        const orderMap = ensureOptionOrder(targetMode, q, statements);
         origToDisplay = {};
         for (const [disp, orig] of Object.entries(orderMap)) {
           origToDisplay[orig] = disp;
@@ -773,7 +1035,8 @@
     }
 
     function renderSaBody(q) {
-      const modeState = state.sa;
+      const targetMode = state.activeMode === 'exam' ? 'exam' : 'sa';
+      const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || { note: '', done: false };
 
       const wrap = document.createElement('div');
@@ -806,7 +1069,11 @@
       input.value = typeof saved.note === 'string' ? saved.note : '';
       input.setAttribute('aria-label', 'Ghi chú kết quả tính được');
 
+      const isLocked = Boolean(saved.checked || (targetMode === 'exam' && state.exam.submitted));
+      input.disabled = isLocked;
+
       input.addEventListener('input', (e) => {
+        if (isLocked) return;
         const prev = modeState.answers[q.id] || { note: '', done: false };
         modeState.answers[q.id] = { ...prev, note: e.target.value };
         saveState(state);
@@ -816,8 +1083,10 @@
       doneBtn.type = 'button';
       doneBtn.className = saved.done ? 'btn btn-primary' : 'btn btn-secondary';
       doneBtn.textContent = saved.done ? 'Đã làm ✓' : 'Đánh dấu đã làm';
+      doneBtn.disabled = isLocked;
 
       doneBtn.addEventListener('click', () => {
+        if (isLocked) return;
         const prev = modeState.answers[q.id] || { note: input.value, done: false };
         modeState.answers[q.id] = { ...prev, note: input.value, done: !prev.done };
         saveState(state);
@@ -862,9 +1131,17 @@
       hintRow.appendChild(hintText);
       wrap.appendChild(hintRow);
 
-      if (saved.done && modeState.revealOnDone !== false && (q.answer || q.solution)) {
+      if ((saved.checked || (saved.done && modeState.revealOnDone !== false)) && (q.answer || q.solution)) {
         const revBox = document.createElement('div');
         revBox.className = 'sa-answer-reveal';
+        if (saved.checked) {
+          const gradeLine = document.createElement('div');
+          gradeLine.style.fontWeight = '700';
+          gradeLine.style.marginBottom = '4px';
+          gradeLine.style.color = saved.isCorrect ? 'var(--success)' : 'var(--danger)';
+          gradeLine.textContent = saved.isCorrect ? '✓ Đúng (+0.25đ)' : '✕ Chưa đúng (0đ)';
+          revBox.appendChild(gradeLine);
+        }
         if (q.answer) {
           const ansEl = document.createElement('div');
           ansEl.style.fontWeight = '700';
@@ -895,9 +1172,28 @@
 
       if (filtered.length === 0) {
         if (dom.qBadge) dom.qBadge.textContent = '0 / 0';
-        if (dom.qPart) dom.qPart.textContent = 'Không có câu hỏi';
+        if (dom.qPart) dom.qPart.textContent = mode === 'exam' ? 'Hết câu hỏi chưa dùng' : 'Không có câu hỏi';
         if (dom.qCalcTag) dom.qCalcTag.classList.add('hidden');
-        if (dom.qStem) dom.qStem.textContent = 'Không có câu hỏi nào phù hợp với bộ lọc hiện tại.';
+        if (dom.qStem) {
+          if (mode === 'exam' && state.exam.exhausted) {
+            const { availMc, availTf, availSa } = getExamPoolCounts();
+            dom.qStem.innerHTML = '';
+            const box = document.createElement('div');
+            box.className = 'exam-exhausted-box';
+            const msg = document.createElement('div');
+            msg.textContent = `Đã hết câu hỏi chưa dùng để tạo đề mới (còn ${availMc.length}/18 Trắc nghiệm, ${availTf.length}/4 Đúng/Sai, ${availSa.length}/6 Trả lời ngắn). Hãy xoá cache đề random để quay vòng lại toàn bộ bộ đề.`;
+            const clrBtn = document.createElement('button');
+            clrBtn.type = 'button';
+            clrBtn.className = 'btn btn-primary btn-sm';
+            clrBtn.textContent = 'Xoá cache đề random & Tạo đề mới';
+            clrBtn.addEventListener('click', clearExamCacheAndRegenerate);
+            box.appendChild(msg);
+            box.appendChild(clrBtn);
+            dom.qStem.appendChild(box);
+          } else {
+            dom.qStem.textContent = 'Không có câu hỏi nào phù hợp với bộ lọc hiện tại.';
+          }
+        }
         if (dom.qDiagram) {
           dom.qDiagram.innerHTML = '';
           dom.qDiagram.classList.add('hidden');
@@ -907,6 +1203,7 @@
         if (dom.checkBtn) dom.checkBtn.classList.add('hidden');
         if (dom.prevBtn) dom.prevBtn.disabled = true;
         if (dom.nextBtn) dom.nextBtn.disabled = true;
+        updateCompletionBanner(mode, filtered);
         renderGrid(filtered);
         return;
       }
@@ -919,15 +1216,16 @@
       }
 
       const q = filtered[modeState.currentIndex];
+      const qType = mode === 'exam' ? q._examType : mode;
 
       if (dom.qBadge) {
         dom.qBadge.textContent = `Câu ${modeState.currentIndex + 1} / ${filtered.length}`;
       }
       if (dom.qPart) {
-        dom.qPart.textContent = q.part || 'Vật lí 12';
+        dom.qPart.textContent = mode === 'exam' ? (q._examSection || q.part || 'Đề thi thử') : (q.part || 'Vật lí 12');
       }
       if (dom.qCalcTag) {
-        dom.qCalcTag.classList.toggle('hidden', !isCalcQuestion(mode, q));
+        dom.qCalcTag.classList.toggle('hidden', !isCalcQuestion(qType, q));
       }
 
       setRichText(dom.qStem, q.stem || '');
@@ -945,19 +1243,19 @@
 
       if (dom.qBody) {
         dom.qBody.innerHTML = '';
-        if (mode === 'mc') {
+        if (qType === 'mc') {
           renderMcBody(q);
-        } else if (mode === 'tf') {
+        } else if (qType === 'tf') {
           renderTfBody(q);
-        } else if (mode === 'sa') {
+        } else if (qType === 'sa') {
           renderSaBody(q);
         }
       }
 
-      renderFormulaSteps(mode, q);
+      renderFormulaSteps(qType, q);
 
       if (dom.checkBtn) {
-        if (mode === 'sa') {
+        if (qType === 'sa') {
           dom.checkBtn.classList.add('hidden');
         } else {
           dom.checkBtn.classList.remove('hidden');
@@ -969,7 +1267,8 @@
       if (dom.retryOneBtn) {
         const saved = modeState.answers[q.id];
         const isDoneOrChecked = Boolean(saved && (saved.checked || saved.done));
-        dom.retryOneBtn.classList.toggle('hidden', !isDoneOrChecked);
+        const hideInSubmittedExam = mode === 'exam' && state.exam.submitted;
+        dom.retryOneBtn.classList.toggle('hidden', !isDoneOrChecked || hideInSubmittedExam);
       }
 
       updateCompletionBanner(mode, filtered);
@@ -1051,9 +1350,40 @@
         if (!MODES.includes(nextMode) || nextMode === state.activeMode) return;
         closeMobileNav();
         state.activeMode = nextMode;
+        if (nextMode === 'exam' && state.exam.items.length === 0 && !state.exam.exhausted) {
+          generateRandomExam();
+        }
         saveState(state);
         populatePartFilter(nextMode);
         renderCurrentView();
+      });
+    }
+
+    if (dom.quickExamBtn) {
+      dom.quickExamBtn.addEventListener('click', () => {
+        closeMobileNav();
+        state.activeMode = 'exam';
+        if (state.exam.items.length === 0 && !state.exam.exhausted) {
+          generateRandomExam();
+        }
+        saveState(state);
+        populatePartFilter('exam');
+        renderCurrentView();
+      });
+    }
+    if (dom.newExamBtn) {
+      dom.newExamBtn.addEventListener('click', () => {
+        generateRandomExam();
+        renderCurrentView();
+      });
+    }
+    if (dom.submitExamBtn) {
+      dom.submitExamBtn.addEventListener('click', submitFullExam);
+    }
+    if (dom.clearExamCacheBtn) {
+      dom.clearExamCacheBtn.addEventListener('click', () => {
+        if (!window.confirm('Xoá cache các câu đã tạo đề random để quay vòng lại toàn bộ bộ câu hỏi?')) return;
+        clearExamCacheAndRegenerate();
       });
     }
 
@@ -1135,6 +1465,39 @@
 
     function updateCompletionBanner(mode, filtered) {
       if (!dom.completionBanner) return;
+      if (mode === 'exam') {
+        if (!state.exam.submitted || filtered.length === 0) {
+          dom.completionBanner.classList.add('hidden');
+          dom.completionBanner.innerHTML = '';
+          return;
+        }
+        const sc = computeExamScore();
+        dom.completionBanner.className = 'feedback-box info';
+        dom.completionBanner.innerHTML = `
+          <div style="font-weight:700;font-size:1.05rem;margin-bottom:4px;">Tổng điểm: ${sc.total.toFixed(2)} / 10.00 điểm</div>
+          <div class="exam-summary-grid">
+            <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/18 câu (${sc.mcScore.toFixed(2)} / 4.50 đ)</strong></div>
+            <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/4 trọn vẹn (${sc.tfScore.toFixed(2)} / 4.00 đ)</strong></div>
+            <div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/6 câu (${sc.saScore.toFixed(2)} / 1.50 đ)</strong></div>
+          </div>
+        `;
+        const btnRow = document.createElement('div');
+        btnRow.style.display = 'flex';
+        btnRow.style.gap = '8px';
+        btnRow.style.flexWrap = 'wrap';
+        const nextExamBtn = document.createElement('button');
+        nextExamBtn.type = 'button';
+        nextExamBtn.className = 'btn btn-primary btn-sm';
+        nextExamBtn.textContent = 'Tạo đề random mới (không trùng)';
+        nextExamBtn.addEventListener('click', () => {
+          generateRandomExam();
+          renderCurrentView();
+        });
+        btnRow.appendChild(nextExamBtn);
+        dom.completionBanner.appendChild(btnRow);
+        return;
+      }
+
       if (!filtered.length) {
         dom.completionBanner.classList.add('hidden');
         return;
@@ -1264,9 +1627,10 @@
         const filtered = getFilteredList(mode);
         const q = filtered[state[mode].currentIndex];
         if (!q) return;
+        const qType = mode === 'exam' ? q._examType : mode;
 
-        if (mode === 'mc') {
-          const saved = state.mc.answers[q.id];
+        if (qType === 'mc') {
+          const saved = state[mode].answers[q.id];
           if (!saved || !saved.selected) {
             showFeedback('info', 'Chưa chọn đáp án', 'Vui lòng chọn một phương án A, B, C hoặc D.');
             return;
@@ -1274,7 +1638,7 @@
           if (!saved.checked) {
             gradeMcQuestion(q, saved.selected);
           }
-        } else if (mode === 'tf') {
+        } else if (qType === 'tf') {
           gradeTfQuestion(q);
         }
       });
@@ -1355,6 +1719,9 @@
     }
 
     // Initial render
+    if (state.activeMode === 'exam' && state.exam.items.length === 0 && !state.exam.exhausted) {
+      generateRandomExam();
+    }
     updateTabBadges();
     populatePartFilter(state.activeMode);
     renderCurrentView();
