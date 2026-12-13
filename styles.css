@@ -2142,6 +2142,18 @@ body.nav-open {
   box-shadow: none !important;
 }
 
+.mc-option.selected .mc-key {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: var(--bg) !important;
+}
+
+[data-theme="dark"] .mc-option.selected .mc-key {
+  background: #f4f4f5 !important;
+  border-color: #f4f4f5 !important;
+  color: #09090b !important;
+}
+
 .mc-option.correct, .tf-row.correct {
   background: var(--success-bg) !important;
   border: 1.5px solid var(--success-border) !important;
@@ -2326,10 +2338,31 @@ body.nav-open {
 }
 
 .q-num-btn.answered {
-  background: var(--surface-alt) !important;
-  color: var(--text) !important;
-  border-color: var(--text-muted) !important;
+  background: #e4e4e7 !important;
+  color: #18181b !important;
+  border-color: #a1a1aa !important;
   font-weight: 600;
+}
+
+[data-theme="dark"] .q-num-btn.answered {
+  background: #27272a !important;
+  color: #f4f4f5 !important;
+  border-color: #71717a !important;
+}
+
+.q-num-btn.current,
+.q-num-btn.current.answered {
+  background: var(--primary) !important;
+  color: var(--bg) !important;
+  border-color: var(--primary) !important;
+  box-shadow: none !important;
+}
+
+[data-theme="dark"] .q-num-btn.current,
+[data-theme="dark"] .q-num-btn.current.answered {
+  background: #f4f4f5 !important;
+  color: #09090b !important;
+  border-color: #f4f4f5 !important;
 }
 
 .exam-review-wrap {
