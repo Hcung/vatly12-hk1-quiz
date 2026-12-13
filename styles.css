@@ -2324,3 +2324,62 @@ body.nav-open {
     font-size: 0.78rem;
   }
 }
+
+.q-num-btn.answered {
+  background: var(--surface-alt) !important;
+  color: var(--text) !important;
+  border-color: var(--text-muted) !important;
+  font-weight: 600;
+}
+
+.exam-review-wrap {
+  margin-top: 10px;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+
+.exam-review-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.exam-review-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.exam-review-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.78rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.exam-review-item.is-right {
+  border-left: 3px solid var(--success-border);
+  background: var(--success-bg);
+}
+
+.exam-review-item.is-wrong {
+  border-left: 3px solid var(--danger-border);
+  background: var(--danger-bg);
+}
+
+.exam-review-item.is-partial {
+  border-left: 3px solid var(--warning-border);
+  background: var(--warning-bg);
+}

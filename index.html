@@ -19,10 +19,10 @@
   <link rel="icon" href="data:,">
 
   <!-- App Styles & Scripts -->
-  <link rel="stylesheet" href="styles.css?v=15">
-  <script src="data/questions.js?v=15"></script>
-  <script src="data/diagrams.js?v=15"></script>
-  <script src="app.js?v=15" defer></script>
+  <link rel="stylesheet" href="styles.css?v=16">
+  <script src="data/questions.js?v=16"></script>
+  <script src="data/diagrams.js?v=16"></script>
+  <script src="app.js?v=16" defer></script>
 </head>
 <body>
   <!-- Top Academic Header -->
@@ -122,8 +122,12 @@
       <div class="toolbar-actions">
         <div class="exam-controls hidden" id="exam-controls">
           <span id="exam-pool-info" class="exam-pool-info">Kho: 106 TN · 112 Đ/S · 37 TLN</span>
+          <label class="checkbox-pill" for="exam-instant-toggle" title="Tắt để ẩn đáp án đến khi nộp bài">
+            <input type="checkbox" id="exam-instant-toggle">
+            <span>Hiện đáp án ngay</span>
+          </label>
           <button type="button" id="new-exam-btn" class="btn btn-primary btn-sm">Tạo đề mới</button>
-          <button type="button" id="submit-exam-btn" class="btn btn-secondary btn-sm">Chấm điểm</button>
+          <button type="button" id="submit-exam-btn" class="btn btn-secondary btn-sm">Nộp bài</button>
           <button type="button" id="clear-exam-cache-btn" class="btn btn-ghost btn-sm">Xoá cache đề</button>
         </div>
         <div class="progress-cluster">

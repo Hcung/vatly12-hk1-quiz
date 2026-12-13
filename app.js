@@ -100,6 +100,7 @@
       partFilter: 'all',
       calcOnly: false,
       shuffleOptions: false,
+      instantReveal: false,
       optionOrders: {},
       order: null,
       items: [], // 18 mc + 4 tf + 6 sa
@@ -155,6 +156,7 @@
         state.exam = {
           ...createDefaultExamState(),
           currentIndex: Number.isInteger(parsed.exam.currentIndex) && parsed.exam.currentIndex >= 0 ? parsed.exam.currentIndex : 0,
+          instantReveal: Boolean(parsed.exam.instantReveal),
           items: Array.isArray(parsed.exam.items) ? parsed.exam.items : [],
           answers: parsed.exam.answers && typeof parsed.exam.answers === 'object' ? parsed.exam.answers : {},
           submitted: Boolean(parsed.exam.submitted),
@@ -203,6 +205,7 @@
       badgeExam: document.getElementById('badge-exam'),
       examControls: document.getElementById('exam-controls'),
       examPoolInfo: document.getElementById('exam-pool-info'),
+      examInstantToggle: document.getElementById('exam-instant-toggle'),
       quickExamBtn: document.getElementById('quick-exam-btn'),
       newExamBtn: document.getElementById('new-exam-btn'),
       submitExamBtn: document.getElementById('submit-exam-btn'),
@@ -548,6 +551,10 @@
       if (dom.resetBtn) dom.resetBtn.classList.toggle('hidden', isExam);
       if (dom.clearCacheBtn) dom.clearCacheBtn.classList.toggle('hidden', isExam);
       if (dom.examControls) dom.examControls.classList.toggle('hidden', !isExam);
+      if (dom.examInstantToggle) {
+        dom.examInstantToggle.checked = Boolean(state.exam.instantReveal);
+        dom.examInstantToggle.disabled = Boolean(state.exam.submitted);
+      }
       if (dom.submitExamBtn) dom.submitExamBtn.disabled = Boolean(state.exam.submitted);
       if (isExam && dom.examPoolInfo) {
         const { availMc, availTf, availSa } = getExamPoolCounts();
@@ -678,10 +685,11 @@
       const mode = state.activeMode;
       if (mode === 'exam') {
         const sc = computeExamScore();
+        const showScoreNow = state.exam.submitted || state.exam.instantReveal;
         if (dom.scorePill) {
-          dom.scorePill.textContent = state.exam.submitted
+          dom.scorePill.textContent = showScoreNow
             ? `${sc.total.toFixed(2)} / 10.00 đ`
-            : `${sc.answeredCount} / ${sc.totalQuestions} câu (${sc.total.toFixed(2)} đ)`;
+            : `Đã làm ${sc.answeredCount} / ${sc.totalQuestions} câu`;
         }
         if (dom.progressBarFill) {
           const pct = sc.totalQuestions > 0 ? Math.round((sc.answeredCount / sc.totalQuestions) * 100) : 0;
@@ -746,8 +754,15 @@
 
         const ans = answers[q.id];
         const qType = mode === 'exam' ? q._examType : mode;
+        const hideGrades = mode === 'exam' && !state.exam.submitted && !state.exam.instantReveal;
         if (ans) {
-          if (qType === 'mc' && ans.checked) {
+          if (hideGrades) {
+            const hasAns =
+              (qType === 'mc' && Boolean(ans.selected)) ||
+              (qType === 'tf' && ans.selections && Object.keys(ans.selections).length > 0) ||
+              (qType === 'sa' && (Boolean(ans.done) || Boolean(ans.note && ans.note.trim())));
+            if (hasAns) btn.classList.add('answered');
+          } else if (qType === 'mc' && ans.checked) {
             btn.classList.add(ans.isCorrect ? 'correct' : 'wrong');
           } else if (qType === 'tf' && ans.checked) {
             if (ans.correctCount === 4) {
@@ -841,6 +856,12 @@
 
         btn.addEventListener('click', () => {
           if (saved.checked) return;
+          if (targetMode === 'exam' && !state.exam.instantReveal && !state.exam.submitted) {
+            modeState.answers[q.id] = { selected: entry.origKey, checked: false };
+            saveState(state);
+            renderCurrentView();
+            return;
+          }
           gradeMcQuestion(q, entry.origKey);
         });
 
@@ -1131,7 +1152,8 @@
       hintRow.appendChild(hintText);
       wrap.appendChild(hintRow);
 
-      if ((saved.checked || (saved.done && modeState.revealOnDone !== false)) && (q.answer || q.solution)) {
+      const hideSaReveal = targetMode === 'exam' && !state.exam.instantReveal && !state.exam.submitted;
+      if (!hideSaReveal && (saved.checked || (saved.done && modeState.revealOnDone !== false)) && (q.answer || q.solution)) {
         const revBox = document.createElement('div');
         revBox.className = 'sa-answer-reveal';
         if (saved.checked) {
@@ -1252,10 +1274,15 @@
         }
       }
 
-      renderFormulaSteps(qType, q);
+      const hideSteps = mode === 'exam' && !state.exam.instantReveal && !state.exam.submitted;
+      if (hideSteps) {
+        if (dom.formulaStepsBox) dom.formulaStepsBox.classList.add('hidden');
+      } else {
+        renderFormulaSteps(qType, q);
+      }
 
       if (dom.checkBtn) {
-        if (qType === 'sa') {
+        if (qType === 'sa' || (mode === 'exam' && !state.exam.instantReveal)) {
           dom.checkBtn.classList.add('hidden');
         } else {
           dom.checkBtn.classList.remove('hidden');
@@ -1371,6 +1398,14 @@
         renderCurrentView();
       });
     }
+    if (dom.examInstantToggle) {
+      dom.examInstantToggle.addEventListener('change', (e) => {
+        if (state.exam.submitted) return;
+        state.exam.instantReveal = Boolean(e.target.checked);
+        saveState(state);
+        renderCurrentView();
+      });
+    }
     if (dom.newExamBtn) {
       dom.newExamBtn.addEventListener('click', () => {
         generateRandomExam();
@@ -1378,7 +1413,16 @@
       });
     }
     if (dom.submitExamBtn) {
-      dom.submitExamBtn.addEventListener('click', submitFullExam);
+      dom.submitExamBtn.addEventListener('click', () => {
+        if (state.exam.submitted) return;
+        const sc = computeExamScore();
+        if (sc.answeredCount < sc.totalQuestions) {
+          if (!window.confirm(`Bạn đã làm ${sc.answeredCount}/${sc.totalQuestions} câu. Nộp bài và chấm điểm ngay?`)) {
+            return;
+          }
+        }
+        submitFullExam();
+      });
     }
     if (dom.clearExamCacheBtn) {
       dom.clearExamCacheBtn.addEventListener('click', () => {
@@ -1481,6 +1525,60 @@
             <div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/6 câu (${sc.saScore.toFixed(2)} / 1.50 đ)</strong></div>
           </div>
         `;
+        const reviewWrap = document.createElement('div');
+        reviewWrap.className = 'exam-review-wrap';
+        const reviewTitle = document.createElement('div');
+        reviewTitle.className = 'exam-review-title';
+        reviewTitle.textContent = 'Danh sách đáp án đúng / sai (bấm vào câu để xem chi tiết):';
+        reviewWrap.appendChild(reviewTitle);
+
+        const reviewList = document.createElement('div');
+        reviewList.className = 'exam-review-list';
+        filtered.forEach((q, idx) => {
+          const ans = state.exam.answers[q.id] || {};
+          const itemBtn = document.createElement('button');
+          itemBtn.type = 'button';
+          itemBtn.className = 'exam-review-item';
+          const leftSpan = document.createElement('span');
+          const rightSpan = document.createElement('strong');
+          if (q._examType === 'mc') {
+            if (ans.isCorrect) {
+              itemBtn.classList.add('is-right');
+              leftSpan.textContent = `Câu ${idx + 1} (TN)`;
+              rightSpan.textContent = `✓ ${q.answer}`;
+            } else {
+              itemBtn.classList.add('is-wrong');
+              leftSpan.textContent = `Câu ${idx + 1} (TN)`;
+              rightSpan.textContent = ans.selected ? `✕ ${ans.selected} (ĐA: ${q.answer})` : `— (ĐA: ${q.answer})`;
+            }
+          } else if (q._examType === 'tf') {
+            const cc = ans.correctCount || 0;
+            const pts = tfPointsForCount(cc);
+            itemBtn.classList.add(cc === 4 ? 'is-right' : cc > 0 ? 'is-partial' : 'is-wrong');
+            leftSpan.textContent = `Câu ${idx + 1} (Đ/S)`;
+            rightSpan.textContent = `${cc}/4 (+${pts.toFixed(2)}đ)`;
+          } else {
+            if (ans.isCorrect) {
+              itemBtn.classList.add('is-right');
+              leftSpan.textContent = `Câu ${idx + 1} (TLN)`;
+              rightSpan.textContent = `✓ ${q.answer}`;
+            } else {
+              itemBtn.classList.add('is-wrong');
+              leftSpan.textContent = `Câu ${idx + 1} (TLN)`;
+              rightSpan.textContent = `✕ (ĐA: ${q.answer})`;
+            }
+          }
+          itemBtn.appendChild(leftSpan);
+          itemBtn.appendChild(rightSpan);
+          itemBtn.addEventListener('click', () => {
+            state.exam.currentIndex = idx;
+            saveState(state);
+            renderCurrentView();
+          });
+          reviewList.appendChild(itemBtn);
+        });
+        reviewWrap.appendChild(reviewList);
+        dom.completionBanner.appendChild(reviewWrap);
         const btnRow = document.createElement('div');
         btnRow.style.display = 'flex';
         btnRow.style.gap = '8px';
