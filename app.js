@@ -425,7 +425,8 @@
       const mapLetters = (seq) => seq.replace(/[a-d]/g, (ch) => origToDisplay[ch] || ch);
       return text
         .replace(/(^|[\s•(⇒→:;])([a-d](?:\s*,\s*[a-d])*)(?=\))/g, (_, p1, p2) => p1 + mapLetters(p2))
-        .replace(/(\b(?:ý|câu|phát biểu|nhận định|mục|ở)\s+)([a-d](?:\s*(?:,|và|&)\s*[a-d])*)\b/gi, (_, p1, p2) => p1 + mapLetters(p2))
+        .replace(/(^|[\s(⇒→:;•])((?:ý|câu|phát biểu|nhận định|mệnh đề|mục|ở)\s+)([a-d](?:\s*(?:,|và|&)\s*[a-d])*)(?=$|[\s.,;:)])/gi, (_, p1, p2, p3) => p1 + p2 + mapLetters(p3))
+        .replace(/(^|[\s(⇒→:;•])([a-d](?:\s*(?:,|và|&)\s*[a-d])*)(?=\s+(?:đều|đúng|sai|Đúng|Sai|Đ)\b)/g, (_, p1, p2) => p1 + mapLetters(p2))
         .replace(/(^|[\s•⇒→])([a-d])(?=,)/g, (_, p1, p2) => p1 + (origToDisplay[p2] || p2));
     }
 
