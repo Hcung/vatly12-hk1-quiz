@@ -1987,7 +1987,7 @@ body.nav-open {
   --surface: #ffffff;
   --surface-alt: #f4f4f5;
   --text: #18181b;
-  --text-muted: #71717a;
+  --text-muted: #52525b;
   --border: #e4e4e7;
   --border-strong: #d4d4d8;
 
@@ -2466,6 +2466,11 @@ body.auth-locked {
   min-height: 28px;
 }
 
+[data-theme="dark"] .quiz-logout-btn {
+  background: #b91c1c;
+  color: #ffffff;
+}
+
 .quiz-logout-btn:hover {
   opacity: 0.9;
 }
@@ -2703,4 +2708,22 @@ body.auth-locked {
   background: var(--primary);
   border-color: var(--primary);
   color: #ffffff;
+}
+
+[data-theme="dark"] .subject-pill.active {
+  color: #09090b;
+}
+
+@media (max-width: 640px) {
+  .subject-pill-bar {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 6px;
+  }
+
+  .subject-pill {
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    min-height: 32px;
+  }
 }
