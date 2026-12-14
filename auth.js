@@ -11,6 +11,14 @@
   }
 
   let selectedLoginSubject = getActiveSubject();
+  let pendingEvents = [];
+
+  function queueEvent(action, detail) {
+    pendingEvents.push({ action, detail: String(detail || '').slice(0, 160) });
+    if (pendingEvents.length > 20) {
+      pendingEvents = pendingEvents.slice(-20);
+    }
+  }
   const QUIZ_STATE_KEY = 'vatly12_hk1_quiz_state_v1';
   const AUTH_SESSION_KEY = 'vatly12_auth_session_v1';
   const DEVICE_UID_KEY = 'vatly12_device_uid_v1';
@@ -436,6 +444,7 @@
     const session = loadSession();
     if (!session || !session.sessionId) return;
     const progress = readQuizProgress();
+    const eventsToSend = pendingEvents.splice(0, 20);
     try {
       const data = await apiPost('/api/quiz/heartbeat', {
         sessionId: session.sessionId,
@@ -443,6 +452,7 @@
         currentMode: progress?.currentMode || 'mc',
         currentQuestion: progress?.currentQuestion || 1,
         stats: progress?.stats || {},
+        events: eventsToSend,
         clientPublicIp,
         fbStatus: fbDetectResult.status,
         fbDetail: fbDetectResult.detail,
@@ -652,12 +662,30 @@
       });
     }
 
-    // Sync progress whenever user interacts with quiz
+    // Sync progress & record user actions whenever user interacts with quiz
     document.addEventListener('click', (e) => {
       const target = e.target;
-      if (target && target.closest && target.closest('#submit-exam-btn')) {
+      if (!target || !target.closest) return;
+      const qBadge = document.getElementById('q-badge')?.textContent?.trim() || '';
+      if (target.closest('#submit-exam-btn')) {
         scheduleProgressSync('submit_exam');
-      } else if (target && target.closest && target.closest('.mode-tab, #check-btn, #next-btn, #prev-btn, .q-grid-btn')) {
+      } else if (target.closest('#check-btn')) {
+        queueEvent('answer_check', `Kiểm tra đáp án (${qBadge})`);
+        scheduleProgressSync('');
+      } else if (target.closest('.mc-option')) {
+        const key = target.closest('.mc-option')?.querySelector('.mc-key')?.textContent?.trim() || '';
+        queueEvent('select_option', `Chọn đáp án ${key} (${qBadge})`);
+        scheduleProgressSync('');
+      } else if (target.closest('#retry-wrong-btn')) {
+        queueEvent('retry_wrong', 'Bấm làm lại câu sai');
+        scheduleProgressSync('');
+      } else if (target.closest('#reset-btn')) {
+        queueEvent('reset_all', 'Bấm làm lại tất cả');
+        scheduleProgressSync('');
+      } else if (target.closest('#new-exam-btn, #quick-exam-btn')) {
+        queueEvent('new_exam', 'Tạo đề thi thử mới');
+        scheduleProgressSync('');
+      } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-grid-btn, .q-num-btn')) {
         scheduleProgressSync('');
       }
     });
