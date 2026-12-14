@@ -608,18 +608,37 @@
       });
     }
 
-    // Subject switcher in toolbar
+    // Subject switcher in toolbar + 1-tap pill bar
+    const switchSubjectTo = (nextSub) => {
+      if (!nextSub) return;
+      if (typeof window.setActiveSubject === 'function') {
+        window.setActiveSubject(nextSub);
+      }
+      const url = new URL(window.location.href);
+      url.searchParams.set('subject', nextSub);
+      window.location.href = url.toString();
+    };
+
     const subjectSwitcher = $('subject-switcher');
     if (subjectSwitcher) {
       subjectSwitcher.value = getActiveSubject();
-      subjectSwitcher.addEventListener('change', () => {
-        const nextSub = subjectSwitcher.value;
-        if (typeof window.setActiveSubject === 'function') {
-          window.setActiveSubject(nextSub);
+      subjectSwitcher.addEventListener('change', () => switchSubjectTo(subjectSwitcher.value));
+    }
+
+    const subjectPillBar = $('subject-pill-bar');
+    if (subjectPillBar) {
+      const pills = Array.from(subjectPillBar.querySelectorAll('.subject-pill[data-subject]'));
+      const cur = getActiveSubject();
+      for (const p of pills) {
+        p.classList.toggle('active', p.getAttribute('data-subject') === cur);
+      }
+      subjectPillBar.addEventListener('click', (e) => {
+        const btn = e.target.closest('.subject-pill[data-subject]');
+        if (!btn) return;
+        const nextSub = btn.getAttribute('data-subject');
+        if (nextSub && nextSub !== getActiveSubject()) {
+          switchSubjectTo(nextSub);
         }
-        const url = new URL(window.location.href);
-        url.searchParams.set('subject', nextSub);
-        window.location.href = url.toString();
       });
     }
 
@@ -648,6 +667,7 @@
       try {
         const res = await apiPost('/api/quiz/heartbeat', {
           sessionId: existing.sessionId,
+          subject: getActiveSubject(),
           clientPublicIp,
           fbStatus: fbDetectResult.status,
           fbDetail: fbDetectResult.detail,
