@@ -1,0 +1,628 @@
+(() => {
+  'use strict';
+
+  const QUIZ_STATE_KEY = 'vatly12_hk1_quiz_state_v1';
+  const AUTH_SESSION_KEY = 'vatly12_auth_session_v1';
+  const DEVICE_UID_KEY = 'vatly12_device_uid_v1';
+  const HEARTBEAT_MS = 10000;
+
+  // Auto-detect backend URL: same origin for local dev/LAN, Render backend for GitHub Pages / public static hosts
+  const DEFAULT_PUBLIC_API_BASE = 'https://sh12-license-server.onrender.com';
+  const API_BASE = (() => {
+    if (typeof window.QUIZ_API_BASE === 'string' && window.QUIZ_API_BASE.trim()) {
+      return window.QUIZ_API_BASE.replace(/\/+$/, '');
+    }
+    const h = location.hostname || '';
+    if (
+      h === 'localhost' ||
+      h === '127.0.0.1' ||
+      /^192\.168\./.test(h) ||
+      /^10\./.test(h) ||
+      /^172\.(1[6-9]|2\d|3[0-1])\./.test(h)
+    ) {
+      return location.origin;
+    }
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      return DEFAULT_PUBLIC_API_BASE;
+    }
+    return 'http://localhost:8787';
+  })();
+
+  let heartbeatTimer = null;
+  let syncDebounceTimer = null;
+  let countdownTimer = null;
+  let clientPublicIp = '';
+  let fbDetectResult = { status: 'not_detected', detail: 'Trình duyệt thường (không mở từ FB)' };
+
+  function getOrCreateDeviceId() {
+    try {
+      let id = localStorage.getItem(DEVICE_UID_KEY);
+      if (id && id.length >= 8) return id;
+      const rand = Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+      id = 'dev_' + rand.slice(0, 14);
+      localStorage.setItem(DEVICE_UID_KEY, id);
+      return id;
+    } catch {
+      return 'dev_' + Math.random().toString(36).slice(2, 14);
+    }
+  }
+
+  function loadSession() {
+    try {
+      const raw = localStorage.getItem(AUTH_SESSION_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function saveSession(session) {
+    try {
+      if (session) {
+        localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify(session));
+      } else {
+        localStorage.removeItem(AUTH_SESSION_KEY);
+      }
+    } catch {}
+  }
+
+  function getWebGLGpu() {
+    try {
+      const canvas = document.createElement('canvas');
+      const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+      if (!gl) return '';
+      const ext = gl.getExtension('WEBGL_debug_renderer_info');
+      if (!ext) return String(gl.getParameter(gl.RENDERER) || '');
+      return String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || gl.getParameter(gl.RENDERER) || '');
+    } catch {
+      return '';
+    }
+  }
+
+  function guessAppleModel(ua, w, h, dpr) {
+    if (!/iPhone|iPad/i.test(ua)) return '';
+    const key = `${Math.min(w, h)}x${Math.max(w, h)}@${dpr}`;
+    const map = {
+      '375x667@2': 'iPhone SE / 6s / 7 / 8',
+      '414x736@3': 'iPhone 6s+/7+/8+',
+      '375x812@3': 'iPhone X / XS / 11 Pro / 12 mini / 13 mini',
+      '414x896@2': 'iPhone XR / 11',
+      '414x896@3': 'iPhone XS Max / 11 Pro Max',
+      '390x844@3': 'iPhone 12 / 13 / 14 / 16e',
+      '428x926@3': 'iPhone 12 Pro Max / 13 Pro Max / 14 Plus',
+      '393x852@3': 'iPhone 14 Pro / 15 / 15 Pro / 16',
+      '430x932@3': 'iPhone 14 Pro Max / 15 Plus / 15 Pro Max / 16 Plus',
+      '402x874@3': 'iPhone 16 Pro',
+      '440x956@3': 'iPhone 16 Pro Max',
+    };
+    return map[key] || (/iPad/i.test(ua) ? 'iPad' : 'iPhone');
+  }
+
+  async function detectDeviceInfo() {
+    const ua = navigator.userAgent || '';
+    let platform = 'PC';
+    if (/iPhone/i.test(ua)) platform = 'iPhone';
+    else if (/iPad/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) platform = 'iPad';
+    else if (/Android/i.test(ua)) platform = 'Android';
+
+    let os = 'Unknown OS';
+    if (/Windows NT 10\.0/i.test(ua)) os = 'Windows 10/11';
+    else if (/Windows NT/i.test(ua)) os = 'Windows';
+    else if (/iPhone OS ([\d_]+)/i.test(ua)) os = 'iOS ' + RegExp.$1.replace(/_/g, '.');
+    else if (/CPU OS ([\d_]+)/i.test(ua)) os = 'iPadOS ' + RegExp.$1.replace(/_/g, '.');
+    else if (/Android ([\d.]+)/i.test(ua)) os = 'Android ' + RegExp.$1;
+    else if (/Mac OS X ([\d_]+)/i.test(ua)) os = 'macOS ' + RegExp.$1.replace(/_/g, '.');
+    else if (/Linux/i.test(ua)) os = 'Linux';
+
+    let browser = 'Unknown';
+    if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A/i.test(ua)) browser = 'Facebook In-App';
+    else if (/MessengerForiOS|Orca-Android/i.test(ua)) browser = 'Messenger In-App';
+    else if (/Zalo/i.test(ua)) browser = 'Zalo In-App';
+    else if (/Instagram/i.test(ua)) browser = 'Instagram In-App';
+    else if (/BytedanceWebview|TikTok/i.test(ua)) browser = 'TikTok In-App';
+    else if (/EdgA|EdgiOS|Edg\//i.test(ua)) browser = 'Edge';
+    else if (/CriOS|Chrome\//i.test(ua)) browser = 'Chrome';
+    else if (/FxiOS|Firefox\//i.test(ua)) browser = 'Firefox';
+    else if (/Safari\//i.test(ua)) browser = 'Safari';
+
+    let deviceModel = guessAppleModel(ua, window.screen.width, window.screen.height, window.devicePixelRatio || 1);
+    if (!deviceModel) {
+      const androidModelMatch = ua.match(/Android [^;]+;\s*([^;)]+)/i);
+      if (androidModelMatch && androidModelMatch[1] && androidModelMatch[1].trim() !== 'K') {
+        deviceModel = androidModelMatch[1].trim();
+      } else if (/Windows/i.test(ua)) {
+        deviceModel = 'Windows PC';
+      } else if (/Macintosh/i.test(ua)) {
+        deviceModel = 'Mac';
+      }
+    }
+
+    // High-entropy Client Hints on Android Chrome (gets real model even when UA is frozen as "Android 10; K")
+    if (navigator.userAgentData && typeof navigator.userAgentData.getHighEntropyValues === 'function') {
+      try {
+        const he = await navigator.userAgentData.getHighEntropyValues(['model', 'platformVersion']);
+        if (he.model) deviceModel = he.model;
+        if (platform === 'Android' && he.platformVersion) os = `Android ${he.platformVersion}`;
+      } catch {}
+    }
+
+    const screenStr = `${window.screen.width}x${window.screen.height} (@${window.devicePixelRatio || 1}x)`;
+    const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    const gpu = getWebGLGpu();
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const network = conn ? `${conn.effectiveType || ''} ${conn.downlink ? conn.downlink + 'Mbps' : ''}`.trim() : '';
+
+    return {
+      deviceId: getOrCreateDeviceId(),
+      platform,
+      deviceModel,
+      os,
+      browser,
+      screen: screenStr,
+      cores: Number(navigator.hardwareConcurrency) || 0,
+      memory: Number(navigator.deviceMemory) || 0,
+      timezone,
+      gpu,
+      network,
+      ua,
+    };
+  }
+
+  async function detectFacebookApp() {
+    const ua = navigator.userAgent || '';
+    const ref = document.referrer || '';
+
+    if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A/i.test(ua)) {
+      fbDetectResult = {
+        status: 'in_app_browser',
+        detail: 'Đang mở trực tiếp trong App Facebook',
+      };
+      return fbDetectResult;
+    }
+    if (/MessengerForiOS|Orca-Android/i.test(ua)) {
+      fbDetectResult = {
+        status: 'in_app_browser',
+        detail: 'Đang mở trực tiếp trong App Messenger',
+      };
+      return fbDetectResult;
+    }
+    if (/(^|\.)(facebook\.com|fb\.com|messenger\.com)$/i.test((() => { try { return new URL(ref).hostname; } catch { return ''; } })())) {
+      fbDetectResult = {
+        status: 'from_fb_referrer',
+        detail: `Mở từ liên kết Facebook (${ref.slice(0, 60)})`,
+      };
+      return fbDetectResult;
+    }
+    if (typeof navigator.getInstalledRelatedApps === 'function') {
+      try {
+        const apps = await navigator.getInstalledRelatedApps();
+        if (Array.isArray(apps) && apps.length > 0) {
+          const fb = apps.find((a) => /facebook|katana|orca|messenger/i.test(String(a.id || a.url || '')));
+          if (fb) {
+            fbDetectResult = {
+              status: 'detected_related_app',
+              detail: `Phát hiện app: ${fb.id || fb.url}`,
+            };
+            return fbDetectResult;
+          }
+        }
+      } catch {}
+    }
+
+    fbDetectResult = {
+      status: 'not_detected',
+      detail: 'Trình duyệt thường (OS sandbox không cho liệt kê app)',
+    };
+    return fbDetectResult;
+  }
+
+  // Optional active URI probe when user explicitly clicks the FB probe button
+  function probeFacebookUriScheme() {
+    return new Promise((resolve) => {
+      let resolved = false;
+      const finish = (found, detail) => {
+        if (resolved) return;
+        resolved = true;
+        document.removeEventListener('visibilitychange', onVis);
+        window.removeEventListener('blur', onBlur);
+        if (found) {
+          fbDetectResult = { status: 'uri_scheme_opened', detail };
+        }
+        resolve(fbDetectResult);
+      };
+
+      const onVis = () => {
+        if (document.hidden) finish(true, 'Đã kích hoạt được app Facebook (fb://)');
+      };
+      const onBlur = () => {
+        finish(true, 'Thiết bị phản hồi giao thức fb:// (có app Facebook)');
+      };
+
+      document.addEventListener('visibilitychange', onVis);
+      window.addEventListener('blur', onBlur);
+
+      const iframe = document.createElement('iframe');
+      iframe.style.display = 'none';
+      iframe.src = 'fb://';
+      document.body.appendChild(iframe);
+      setTimeout(() => {
+        iframe.remove();
+        finish(false, fbDetectResult.detail);
+      }, 1200);
+    });
+  }
+
+  async function fetchPublicIp() {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 2500);
+    try {
+      const res = await fetch('https://api.ipify.org?format=json', { signal: controller.signal });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && typeof data.ip === 'string') {
+          clientPublicIp = data.ip;
+        }
+      }
+    } catch {} finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function readQuizProgress() {
+    try {
+      const raw = localStorage.getItem(QUIZ_STATE_KEY);
+      if (!raw) return null;
+      const st = JSON.parse(raw);
+      const activeMode = st.activeMode || 'mc';
+      const modeState = st[activeMode] || {};
+      const currentQuestion = (Number(modeState.currentIndex) || 0) + 1;
+
+      const mcAns = st.mc?.answers || {};
+      const tfAns = st.tf?.answers || {};
+      const saAns = st.sa?.answers || {};
+
+      let mcCorrect = 0;
+      let tfCorrect = 0;
+      let saCorrect = 0;
+
+      if (window.QUIZ_DATA) {
+        const mcList = window.QUIZ_DATA.mc || [];
+        for (const q of mcList) {
+          const a = mcAns[q.id];
+          if (a && a.checked && a.selected === q.answer) mcCorrect++;
+        }
+        const tfList = window.QUIZ_DATA.tf || [];
+        for (const q of tfList) {
+          const a = tfAns[q.id];
+          if (a && a.checked && a.allCorrect) tfCorrect++;
+        }
+        const saList = window.QUIZ_DATA.sa || [];
+        for (const q of saList) {
+          const a = saAns[q.id];
+          if (a && a.checked && a.correct) saCorrect++;
+        }
+      }
+
+      return {
+        currentMode: activeMode,
+        currentQuestion,
+        stats: {
+          mcCorrect,
+          mcAnswered: Object.keys(mcAns).length,
+          tfCorrect,
+          tfAnswered: Object.keys(tfAns).length,
+          saCorrect,
+          saAnswered: Object.keys(saAns).length,
+          examScore: typeof st.exam?.lastScore === 'number' ? st.exam.lastScore : null,
+          examSubmitted: Boolean(st.exam?.submitted),
+        },
+      };
+    } catch {
+      return null;
+    }
+  }
+
+  async function apiPost(path, payload) {
+    const res = await fetch(`${API_BASE}${path}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    return res.json();
+  }
+
+  async function apiGet(path) {
+    const res = await fetch(`${API_BASE}${path}`);
+    return res.json();
+  }
+
+  // DOM helpers
+  function $(id) {
+    return document.getElementById(id);
+  }
+
+  function showGateModal(mode, message, retryAfterSec = 0) {
+    const overlay = $('quiz-auth-overlay');
+    const form = $('quiz-auth-form');
+    const lockBox = $('quiz-lock-box');
+    const lockMsg = $('quiz-lock-message');
+    const errEl = $('quiz-auth-error');
+    if (!overlay) return;
+
+    overlay.classList.remove('hidden');
+    document.body.classList.add('auth-locked');
+
+    if (countdownTimer) {
+      clearInterval(countdownTimer);
+      countdownTimer = null;
+    }
+
+    if (mode === 'login') {
+      form.classList.remove('hidden');
+      lockBox.classList.add('hidden');
+      if (errEl) {
+        errEl.textContent = message || '';
+        errEl.classList.toggle('hidden', !message);
+      }
+    } else {
+      form.classList.add('hidden');
+      lockBox.classList.remove('hidden');
+      let remaining = Number(retryAfterSec) || 0;
+      const updateLockText = () => {
+        if (!lockMsg) return;
+        if (mode === 'timeout' && remaining > 0) {
+          lockMsg.textContent = `Bạn đang bị tạm khóa bởi quản trị viên. Vui lòng thử lại sau ${remaining} giây.`;
+        } else {
+          lockMsg.textContent = message || 'Phiên truy cập của bạn đã bị khóa.';
+        }
+      };
+      updateLockText();
+      if (mode === 'timeout' && remaining > 0) {
+        countdownTimer = setInterval(() => {
+          remaining--;
+          if (remaining <= 0) {
+            clearInterval(countdownTimer);
+            countdownTimer = null;
+            showGateModal('login', '');
+          } else {
+            updateLockText();
+          }
+        }, 1000);
+      }
+    }
+  }
+
+  function hideGateModal() {
+    const overlay = $('quiz-auth-overlay');
+    if (overlay) overlay.classList.add('hidden');
+    document.body.classList.remove('auth-locked');
+  }
+
+  function updateHeaderUserBadge(session) {
+    const badge = $('quiz-user-badge');
+    const nameEl = $('quiz-user-name');
+    if (!badge || !nameEl) return;
+    if (session && session.displayName) {
+      nameEl.textContent = session.displayName;
+      badge.classList.remove('hidden');
+    } else {
+      badge.classList.add('hidden');
+    }
+  }
+
+  function updateAnnouncement(text) {
+    const banner = $('quiz-announcement-banner');
+    const msg = $('quiz-announcement-text');
+    if (!banner || !msg) return;
+    if (text && text.trim()) {
+      msg.textContent = text.trim();
+      banner.classList.remove('hidden');
+    } else {
+      banner.classList.add('hidden');
+    }
+  }
+
+  async function sendHeartbeat(action = '') {
+    const session = loadSession();
+    if (!session || !session.sessionId) return;
+    const progress = readQuizProgress();
+    try {
+      const data = await apiPost('/api/quiz/heartbeat', {
+        sessionId: session.sessionId,
+        currentMode: progress?.currentMode || 'mc',
+        currentQuestion: progress?.currentQuestion || 1,
+        stats: progress?.stats || {},
+        clientPublicIp,
+        fbStatus: fbDetectResult.status,
+        fbDetail: fbDetectResult.detail,
+        action,
+      });
+
+      if (!data.ok) {
+        stopHeartbeat();
+        if (data.status === 'kicked') {
+          saveSession(null);
+          updateHeaderUserBadge(null);
+          showGateModal('login', data.error || 'Bạn đã bị quản trị viên đăng xuất.');
+        } else if (data.status === 'banned') {
+          showGateModal('banned', data.error);
+        } else if (data.status === 'timeout') {
+          showGateModal('timeout', data.error, data.retryAfterSec);
+        }
+        return;
+      }
+
+      if (typeof data.announcement === 'string') {
+        updateAnnouncement(data.announcement);
+      }
+    } catch {
+      // Ignore transient network hiccups
+    }
+  }
+
+  function startHeartbeat() {
+    stopHeartbeat();
+    heartbeatTimer = setInterval(() => sendHeartbeat(''), HEARTBEAT_MS);
+  }
+
+  function stopHeartbeat() {
+    if (heartbeatTimer) {
+      clearInterval(heartbeatTimer);
+      heartbeatTimer = null;
+    }
+  }
+
+  function scheduleProgressSync(action = '') {
+    if (syncDebounceTimer) clearTimeout(syncDebounceTimer);
+    syncDebounceTimer = setTimeout(() => {
+      sendHeartbeat(action);
+    }, 1000);
+  }
+
+  async function handleLoginSubmit(e) {
+    e.preventDefault();
+    const nameInput = $('quiz-display-name');
+    const submitBtn = $('quiz-login-submit');
+    const errEl = $('quiz-auth-error');
+
+    const displayName = nameInput ? nameInput.value.trim() : '';
+    if (!displayName) {
+      if (errEl) {
+        errEl.textContent = 'Vui lòng nhập họ tên hoặc biệt danh.';
+        errEl.classList.remove('hidden');
+      }
+      return;
+    }
+
+    if (submitBtn) submitBtn.disabled = true;
+    try {
+      const info = await detectDeviceInfo();
+      const existing = loadSession();
+      const data = await apiPost('/api/quiz/login', {
+        displayName,
+        accessKey: '',
+        sessionId: existing?.sessionId || '',
+        ...info,
+        clientPublicIp,
+        fbStatus: fbDetectResult.status,
+        fbDetail: fbDetectResult.detail,
+      });
+
+      if (!data.ok) {
+        if (data.status === 'banned') {
+          showGateModal('banned', data.error);
+        } else if (data.status === 'timeout') {
+          showGateModal('timeout', data.error, data.retryAfterSec);
+        } else {
+          if (errEl) {
+            errEl.textContent = data.error || 'Đăng nhập thất bại.';
+            errEl.classList.remove('hidden');
+          }
+        }
+        return;
+      }
+
+      const session = {
+        sessionId: data.sessionId,
+        displayName: data.displayName,
+        accessKey: data.accessKey,
+      };
+      saveSession(session);
+      updateHeaderUserBadge(session);
+      updateAnnouncement(data.announcement || '');
+      hideGateModal();
+      startHeartbeat();
+      sendHeartbeat('login_sync');
+    } catch {
+      if (errEl) {
+        errEl.textContent = 'Không kết nối được tới máy chủ quản lý.';
+        errEl.classList.remove('hidden');
+      }
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+  }
+
+  async function handleLogout() {
+    const session = loadSession();
+    stopHeartbeat();
+    if (session?.sessionId) {
+      try {
+        await apiPost('/api/quiz/logout', { sessionId: session.sessionId });
+      } catch {}
+    }
+    saveSession(null);
+    updateHeaderUserBadge(null);
+    showGateModal('login', '');
+  }
+
+  async function init() {
+    await Promise.all([detectFacebookApp(), fetchPublicIp()]);
+
+    try {
+      const cfg = await apiGet('/api/quiz/config');
+      if (cfg && cfg.ok) {
+        updateAnnouncement(cfg.announcement || '');
+      }
+    } catch {}
+
+    const form = $('quiz-auth-form');
+    if (form) form.addEventListener('submit', handleLoginSubmit);
+
+    const logoutBtn = $('quiz-logout-btn');
+    if (logoutBtn) logoutBtn.addEventListener('click', handleLogout);
+
+    const retryLoginBtn = $('quiz-retry-login-btn');
+    if (retryLoginBtn) {
+      retryLoginBtn.addEventListener('click', () => {
+        showGateModal('login', '');
+      });
+    }
+
+    // Sync progress whenever user interacts with quiz
+    document.addEventListener('click', (e) => {
+      const target = e.target;
+      if (target && target.closest && target.closest('#submit-exam-btn')) {
+        scheduleProgressSync('submit_exam');
+      } else if (target && target.closest && target.closest('.mode-tab, #check-btn, #next-btn, #prev-btn, .q-grid-btn')) {
+        scheduleProgressSync('');
+      }
+    });
+
+    const existing = loadSession();
+    if (existing && existing.sessionId) {
+      try {
+        const res = await apiPost('/api/quiz/heartbeat', {
+          sessionId: existing.sessionId,
+          clientPublicIp,
+          fbStatus: fbDetectResult.status,
+          fbDetail: fbDetectResult.detail,
+        });
+        if (res && res.ok) {
+          updateHeaderUserBadge(existing);
+          updateAnnouncement(res.announcement || '');
+          hideGateModal();
+          startHeartbeat();
+          return;
+        }
+        if (res && res.status === 'banned') {
+          showGateModal('banned', res.error);
+          return;
+        }
+        if (res && res.status === 'timeout') {
+          showGateModal('timeout', res.error, res.retryAfterSec);
+          return;
+        }
+      } catch {}
+      saveSession(null);
+    }
+
+    showGateModal('login', '');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();

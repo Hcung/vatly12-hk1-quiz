@@ -23,6 +23,7 @@
   <script src="data/questions.js?v=17"></script>
   <script src="data/diagrams.js?v=17"></script>
   <script src="app.js?v=17" defer></script>
+  <script src="auth.js?v=1" defer></script>
 </head>
 <body>
   <!-- Top Academic Header -->
@@ -84,18 +85,30 @@
         </button>
       </nav>
 
-      <button
-        type="button"
-        id="theme-toggle-btn"
-        class="theme-toggle-btn"
-        aria-label="Đổi giao diện Sáng / Tối"
-        title="Đổi giao diện Sáng / Tối"
-      >
-        <span id="theme-icon" aria-hidden="true">🌙</span>
-        <span id="theme-label">Tối</span>
-      </button>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <div id="quiz-user-badge" class="quiz-user-badge hidden">
+          <span id="quiz-user-name" class="quiz-user-name"></span>
+          <button type="button" id="quiz-logout-btn" class="quiz-logout-btn" title="Đăng xuất">Đăng xuất</button>
+        </div>
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="theme-toggle-btn"
+          aria-label="Đổi giao diện Sáng / Tối"
+          title="Đổi giao diện Sáng / Tối"
+        >
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+          <span id="theme-label">Tối</span>
+        </button>
+      </div>
     </div>
   </header>
+
+  <div id="quiz-announcement-banner" class="quiz-announcement-banner hidden">
+    <div class="container">
+      <strong>Thông báo:</strong> <span id="quiz-announcement-text"></span>
+    </div>
+  </div>
 
   <!-- Toolbar / Filters -->
   <section class="toolbar-wrap" aria-label="Bộ lọc và tiến độ">
@@ -276,5 +289,38 @@
 
   <!-- Mobile backdrop for nav drawer -->
   <div id="nav-backdrop" class="nav-backdrop hidden" aria-hidden="true"></div>
+
+  <!-- Login / Access Gate Modal -->
+  <div id="quiz-auth-overlay" class="quiz-auth-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="quiz-auth-title">
+    <div class="quiz-auth-card">
+      <div class="quiz-auth-header">
+        <span class="quiz-auth-icon" aria-hidden="true">🔐</span>
+        <div>
+          <h2 id="quiz-auth-title" class="quiz-auth-title">Đăng nhập Ôn tập Vật lí 12</h2>
+          <p class="quiz-auth-sub">Nhập tên của bạn để bắt đầu làm bài và đồng bộ tiến độ.</p>
+        </div>
+      </div>
+
+      <form id="quiz-auth-form" class="quiz-auth-form">
+        <div class="quiz-field">
+          <label for="quiz-display-name">Họ và tên / Biệt danh</label>
+          <input id="quiz-display-name" type="text" class="quiz-input" placeholder="Ví dụ: Nguyễn Văn A - 12A1" maxlength="60" required autocomplete="name" />
+        </div>
+
+        <p id="quiz-auth-error" class="quiz-auth-error hidden" role="alert"></p>
+
+        <button type="submit" id="quiz-login-submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:10px 16px;">
+          Vào làm bài
+        </button>
+      </form>
+
+      <div id="quiz-lock-box" class="quiz-lock-box hidden">
+        <p id="quiz-lock-message" class="quiz-lock-message"></p>
+        <button type="button" id="quiz-retry-login-btn" class="btn btn-secondary" style="width:100%;justify-content:center;">
+          Thử đăng nhập lại
+        </button>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
