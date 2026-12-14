@@ -879,6 +879,7 @@
   window.SUBJECT_DATA = {
     vatly: window.QUIZ_DATA || { mc: [], tf: [], sa: [] },
     ...EXTRA_SUBJECTS,
+    ...(window.LICHSU_DATA ? { lichsu: window.LICHSU_DATA } : {}),
   };
 
   function resolveInitialSubject() {

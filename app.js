@@ -256,6 +256,9 @@
     }
 
     const state = loadState();
+    if (state.activeMode === 'sa' && (!Array.isArray(data.sa) || data.sa.length === 0)) {
+      state.activeMode = 'mc';
+    }
 
     function getRawList(mode) {
       if (mode === 'exam') {
@@ -496,6 +499,10 @@
       if (dom.badgeMc) dom.badgeMc.textContent = String(mcLen);
       if (dom.badgeTf) dom.badgeTf.textContent = String(tfLen);
       if (dom.badgeSa) dom.badgeSa.textContent = String(saLen);
+      const tabSa = document.getElementById('tab-sa');
+      if (tabSa) {
+        tabSa.classList.toggle('hidden', saLen === 0);
+      }
       if (dom.badgeExam) dom.badgeExam.textContent = String(examLen);
       const subEl = document.querySelector('.app-subtitle');
       const meta = window.SUBJECT_META && window.SUBJECT_META[ACTIVE_SUBJECT];
