@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Ôn tập HK1 – Vật lí 12</title>
-  <meta name="description" content="Ôn tập HK1 Vật lí 12: 255 câu hỏi Trắc nghiệm, Đúng/Sai và Trả lời ngắn chuẩn phân số & công thức KaTeX.">
+  <title>Ôn tập HkI- Hcung</title>
+  <meta name="description" content="Ôn tập HkI- Hcung: Hệ thống ôn tập đa môn học (Vật lí, Tiếng Anh, Hóa học, Sinh học, Lịch sử, Địa lí) chuẩn công thức KaTeX.">
 
   <!-- Inter font (with clean system fallback) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,8 +22,9 @@
   <link rel="stylesheet" href="styles.css?v=17">
   <script src="data/questions.js?v=17"></script>
   <script src="data/diagrams.js?v=17"></script>
-  <script src="app.js?v=17" defer></script>
-  <script src="auth.js?v=1" defer></script>
+  <script src="data/subjects.js?v=1"></script>
+  <script src="app.js?v=18" defer></script>
+  <script src="auth.js?v=2" defer></script>
 </head>
 <body>
   <!-- Top Academic Header -->
@@ -32,8 +33,8 @@
       <div class="brand">
         <div class="brand-icon" aria-hidden="true">⚛</div>
         <div class="brand-text">
-          <h1 class="app-title">Ôn tập HK1 – Vật lí 12</h1>
-          <p class="app-subtitle">255 câu chuẩn phân số &amp; công thức</p>
+          <h1 class="app-title">Ôn tập HkI- Hcung</h1>
+          <p class="app-subtitle">Ôn tập đa môn học · Chuẩn công thức</p>
         </div>
       </div>
 
@@ -114,6 +115,18 @@
   <section class="toolbar-wrap" aria-label="Bộ lọc và tiến độ">
     <div class="container toolbar">
       <div class="toolbar-filters">
+        <div class="filter-group">
+          <label for="subject-switcher" class="sr-only">Chọn môn học</label>
+          <select id="subject-switcher" class="select-control" aria-label="Chọn môn học">
+            <option value="vatly">⚛ Vật lí</option>
+            <option value="tienganh">🇬🇧 Tiếng Anh</option>
+            <option value="hoahoc">⚗️ Hóa học</option>
+            <option value="sinhhoc">🧬 Sinh học</option>
+            <option value="lichsu">📜 Lịch sử</option>
+            <option value="dialy">🌍 Địa lí</option>
+          </select>
+        </div>
+
         <div class="filter-group">
           <label for="part-filter" class="sr-only">Lọc theo phần</label>
           <select id="part-filter" class="select-control" aria-label="Lọc theo chương hoặc phần">
@@ -294,17 +307,29 @@
   <div id="quiz-auth-overlay" class="quiz-auth-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="quiz-auth-title">
     <div class="quiz-auth-card">
       <div class="quiz-auth-header">
-        <span class="quiz-auth-icon" aria-hidden="true">🔐</span>
+        <span class="quiz-auth-icon" aria-hidden="true">📚</span>
         <div>
-          <h2 id="quiz-auth-title" class="quiz-auth-title">Đăng nhập Ôn tập Vật lí 12</h2>
-          <p class="quiz-auth-sub">Nhập tên của bạn để bắt đầu làm bài và đồng bộ tiến độ.</p>
+          <h2 id="quiz-auth-title" class="quiz-auth-title">Đăng nhập Ôn tập HkI- Hcung</h2>
+          <p class="quiz-auth-sub">Nhập tên hoặc biệt danh và chọn môn học để bắt đầu.</p>
         </div>
       </div>
 
       <form id="quiz-auth-form" class="quiz-auth-form">
         <div class="quiz-field">
           <label for="quiz-display-name">Họ và tên / Biệt danh</label>
-          <input id="quiz-display-name" type="text" class="quiz-input" placeholder="Ví dụ: Nguyễn Văn A - 12A1" maxlength="60" required autocomplete="name" />
+          <input id="quiz-display-name" type="text" class="quiz-input" placeholder="Ví dụ: Nguyễn Hùng Cường - 12A1" maxlength="60" required autocomplete="name" />
+        </div>
+
+        <div class="quiz-field">
+          <label>Chọn môn học</label>
+          <div id="quiz-subject-grid" class="quiz-subject-grid" role="radiogroup" aria-label="Chọn môn học">
+            <button type="button" class="quiz-subject-btn active" data-subject="vatly"><span>⚛</span><span>Vật lí</span></button>
+            <button type="button" class="quiz-subject-btn" data-subject="tienganh"><span>🇬🇧</span><span>Tiếng Anh</span></button>
+            <button type="button" class="quiz-subject-btn" data-subject="hoahoc"><span>⚗️</span><span>Hóa học</span></button>
+            <button type="button" class="quiz-subject-btn" data-subject="sinhhoc"><span>🧬</span><span>Sinh học</span></button>
+            <button type="button" class="quiz-subject-btn" data-subject="lichsu"><span>📜</span><span>Lịch sử</span></button>
+            <button type="button" class="quiz-subject-btn" data-subject="dialy"><span>🌍</span><span>Địa lí</span></button>
+          </div>
         </div>
 
         <p id="quiz-auth-error" class="quiz-auth-error hidden" role="alert"></p>

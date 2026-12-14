@@ -1,6 +1,16 @@
 (() => {
   'use strict';
 
+  function getActiveSubject() {
+    return (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'vatly';
+  }
+
+  function getQuizStateKey() {
+    const sub = getActiveSubject();
+    return sub === 'vatly' ? QUIZ_STATE_KEY : `hcung_hk1_quiz_state_${sub}`;
+  }
+
+  let selectedLoginSubject = getActiveSubject();
   const QUIZ_STATE_KEY = 'vatly12_hk1_quiz_state_v1';
   const AUTH_SESSION_KEY = 'vatly12_auth_session_v1';
   const DEVICE_UID_KEY = 'vatly12_device_uid_v1';
@@ -270,7 +280,7 @@
 
   function readQuizProgress() {
     try {
-      const raw = localStorage.getItem(QUIZ_STATE_KEY);
+      const raw = localStorage.getItem(getQuizStateKey());
       if (!raw) return null;
       const st = JSON.parse(raw);
       const activeMode = st.activeMode || 'mc';
@@ -429,6 +439,7 @@
     try {
       const data = await apiPost('/api/quiz/heartbeat', {
         sessionId: session.sessionId,
+        subject: getActiveSubject(),
         currentMode: progress?.currentMode || 'mc',
         currentQuestion: progress?.currentQuestion || 1,
         stats: progress?.stats || {},
@@ -501,6 +512,7 @@
       const data = await apiPost('/api/quiz/login', {
         displayName,
         accessKey: '',
+        subject: selectedLoginSubject,
         sessionId: existing?.sessionId || '',
         ...info,
         clientPublicIp,
@@ -528,6 +540,15 @@
         accessKey: data.accessKey,
       };
       saveSession(session);
+      if (typeof window.setActiveSubject === 'function') {
+        window.setActiveSubject(selectedLoginSubject);
+      }
+      if (selectedLoginSubject !== getActiveSubject()) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('subject', selectedLoginSubject);
+        window.location.href = url.toString();
+        return;
+      }
       updateHeaderUserBadge(session);
       updateAnnouncement(data.announcement || '');
       hideGateModal();
@@ -568,6 +589,39 @@
 
     const form = $('quiz-auth-form');
     if (form) form.addEventListener('submit', handleLoginSubmit);
+
+    // Subject selector inside login modal
+    const subjectGrid = $('quiz-subject-grid');
+    if (subjectGrid) {
+      const btns = Array.from(subjectGrid.querySelectorAll('.quiz-subject-btn[data-subject]'));
+      const syncBtns = () => {
+        for (const b of btns) {
+          b.classList.toggle('active', b.getAttribute('data-subject') === selectedLoginSubject);
+        }
+      };
+      syncBtns();
+      subjectGrid.addEventListener('click', (e) => {
+        const btn = e.target.closest('.quiz-subject-btn[data-subject]');
+        if (!btn) return;
+        selectedLoginSubject = btn.getAttribute('data-subject') || 'vatly';
+        syncBtns();
+      });
+    }
+
+    // Subject switcher in toolbar
+    const subjectSwitcher = $('subject-switcher');
+    if (subjectSwitcher) {
+      subjectSwitcher.value = getActiveSubject();
+      subjectSwitcher.addEventListener('change', () => {
+        const nextSub = subjectSwitcher.value;
+        if (typeof window.setActiveSubject === 'function') {
+          window.setActiveSubject(nextSub);
+        }
+        const url = new URL(window.location.href);
+        url.searchParams.set('subject', nextSub);
+        window.location.href = url.toString();
+      });
+    }
 
     const logoutBtn = $('quiz-logout-btn');
     if (logoutBtn) logoutBtn.addEventListener('click', handleLogout);

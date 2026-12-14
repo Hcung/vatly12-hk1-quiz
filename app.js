@@ -1,7 +1,10 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'vatly12_hk1_quiz_state_v1';
+  const ACTIVE_SUBJECT = (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'vatly';
+  const STORAGE_KEY = ACTIVE_SUBJECT === 'vatly'
+    ? 'vatly12_hk1_quiz_state_v1'
+    : `hcung_hk1_quiz_state_${ACTIVE_SUBJECT}`;
   const MODES = ['mc', 'tf', 'sa', 'exam'];
 
   const UNICODE_SUB_MAP = {
@@ -273,7 +276,13 @@
 
     function generateRandomExam() {
       const { availMc, availTf, availSa } = getExamPoolCounts();
-      if (availMc.length < 18 || availTf.length < 4 || availSa.length < 6) {
+      const totalMc = getRawList('mc').length;
+      const totalTf = getRawList('tf').length;
+      const totalSa = getRawList('sa').length;
+      const targetMc = Math.min(18, totalMc);
+      const targetTf = Math.min(4, totalTf);
+      const targetSa = Math.min(6, totalSa);
+      if (availMc.length < targetMc || availTf.length < targetTf || availSa.length < targetSa || (targetMc + targetTf + targetSa) === 0) {
         state.exam.exhausted = true;
         state.exam.items = [];
         state.exam.answers = {};
@@ -282,17 +291,17 @@
         saveState(state);
         return false;
       }
-      const pickedMc = fisherYatesShuffle(availMc).slice(0, 18).map((q) => ({
+      const pickedMc = fisherYatesShuffle(availMc).slice(0, targetMc).map((q) => ({
         ...q,
         _examType: 'mc',
         _examSection: 'Phần I: Trắc nghiệm (0.25đ/câu)'
       }));
-      const pickedTf = fisherYatesShuffle(availTf).slice(0, 4).map((q) => ({
+      const pickedTf = fisherYatesShuffle(availTf).slice(0, targetTf).map((q) => ({
         ...q,
         _examType: 'tf',
         _examSection: 'Phần II: Đúng / Sai (1.0đ/câu)'
       }));
-      const pickedSa = fisherYatesShuffle(availSa).slice(0, 6).map((q) => ({
+      const pickedSa = fisherYatesShuffle(availSa).slice(0, targetSa).map((q) => ({
         ...q,
         _examType: 'sa',
         _examSection: 'Phần III: Trả lời ngắn (0.25đ/câu)'
@@ -480,10 +489,23 @@
     }
 
     function updateTabBadges() {
-      if (dom.badgeMc) dom.badgeMc.textContent = String(getRawList('mc').length);
-      if (dom.badgeTf) dom.badgeTf.textContent = String(getRawList('tf').length);
-      if (dom.badgeSa) dom.badgeSa.textContent = String(getRawList('sa').length);
-      if (dom.badgeExam) dom.badgeExam.textContent = '28';
+      const mcLen = getRawList('mc').length;
+      const tfLen = getRawList('tf').length;
+      const saLen = getRawList('sa').length;
+      const examLen = Math.min(18, mcLen) + Math.min(4, tfLen) + Math.min(6, saLen);
+      if (dom.badgeMc) dom.badgeMc.textContent = String(mcLen);
+      if (dom.badgeTf) dom.badgeTf.textContent = String(tfLen);
+      if (dom.badgeSa) dom.badgeSa.textContent = String(saLen);
+      if (dom.badgeExam) dom.badgeExam.textContent = String(examLen);
+      const subEl = document.querySelector('.app-subtitle');
+      const meta = window.SUBJECT_META && window.SUBJECT_META[ACTIVE_SUBJECT];
+      if (subEl && meta) {
+        subEl.textContent = `${meta.name} · ${mcLen + tfLen + saLen} câu chuẩn công thức`;
+      }
+      const iconEl = document.querySelector('.brand-icon');
+      if (iconEl && meta) {
+        iconEl.textContent = meta.icon;
+      }
     }
 
     function syncModeTabs() {
