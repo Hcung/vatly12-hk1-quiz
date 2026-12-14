@@ -880,6 +880,7 @@
     vatly: window.QUIZ_DATA || { mc: [], tf: [], sa: [] },
     ...EXTRA_SUBJECTS,
     ...(window.LICHSU_DATA ? { lichsu: window.LICHSU_DATA } : {}),
+    ...(window.SINHHOC_DATA ? { sinhhoc: window.SINHHOC_DATA } : {}),
   };
 
   function resolveInitialSubject() {
