@@ -460,10 +460,60 @@ textarea {
 }
 
 .checkbox-pill input[type="checkbox"] {
-  width: 15px;
-  height: 15px;
-  accent-color: var(--primary);
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  border: 1.8px solid var(--border-strong, #64748b);
+  background: transparent;
+  display: inline-grid;
+  place-content: center;
+  position: relative;
+  flex-shrink: 0;
   cursor: pointer;
+  margin: 0;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.checkbox-pill input[type="checkbox"]::after {
+  content: "";
+  width: 5px;
+  height: 9px;
+  border-right: 2.2px solid #ffffff;
+  border-bottom: 2.2px solid #ffffff;
+  transform: rotate(45deg) scale(0);
+  transform-origin: center;
+  margin-top: -2px;
+  transition: transform 0.12s ease-in-out;
+}
+
+.checkbox-pill input[type="checkbox"]:checked {
+  background: #0f172a;
+  border-color: #0f172a;
+}
+
+.checkbox-pill input[type="checkbox"]:checked::after {
+  transform: rotate(45deg) scale(1);
+}
+
+[data-theme="dark"] .checkbox-pill input[type="checkbox"] {
+  border-color: #71717a;
+  background: #18181b;
+}
+
+[data-theme="dark"] .checkbox-pill input[type="checkbox"]:checked {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+[data-theme="dark"] .checkbox-pill input[type="checkbox"]:checked::after {
+  border-right-color: #09090b;
+  border-bottom-color: #09090b;
+}
+
+.checkbox-pill:has(input:checked) {
+  border-color: var(--primary) !important;
 }
 
 .toolbar-actions {
