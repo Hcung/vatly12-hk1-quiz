@@ -3008,41 +3008,6 @@ window.SINHHOC_DATA = {
     {
       "id": "bio-tf-9",
       "num": "Câu 9",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
-      "stem": "Khi nói về đặc điểm di truyền liên kết với giới tính ở người, mỗi nhận định sau đây là đúng/sai?",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Biết rằng máu khó đông do gene lặn nằm trên X quy định, xuất hiện chủ yếu ở nam, ít gặp ở nữ.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Di truyền gene trên NST X và di truyền gene trên NST Y đều tuân theo quy luật di truyền thẳng.",
-          "isTrue": false
-        },
-        {
-          "key": "c",
-          "text": "Biết rằng gene lặn a quy định bệnh mù màu nằm trên NST X. Có thể kết luận rằng: “Người con gái của một gia đình có thể nhận gene a từ bố và mẹ không bị bệnh mù màu”.",
-          "isTrue": true
-        },
-        {
-          "key": "d",
-          "text": "Người con trai của một gia đình chỉ mang 1 allele lặn gây bệnh sẽ biểu hiện thành kiểu hình.",
-          "isTrue": true
-        }
-      ],
-      "explanation": "• a) Đúng: Bệnh máu khó đông do gene lặn trên NST X quy định; nam chỉ cần 1 allele lặn ($X^aY$) đã biểu hiện bệnh, nữ cần 2 allele lặn ($X^aX^a$) nên ít gặp hơn.\n• b) Sai: Gene trên NST X di truyền chéo, còn gene trên vùng không tương đồng của NST Y mới di truyền thẳng.\n• c) Đúng: Người con gái nhận 1 NST X từ bố và 1 NST X từ mẹ; mẹ không bị bệnh có thể mang kiểu gene dị hợp ($X^AX^a$) truyền allele $a$ cho con gái.\n• d) Đúng: Ở giới nam ($XY$), chỉ cần mang 1 allele lặn trên NST X ($X^aY$) là biểu hiện thành kiểu hình bệnh.",
-      "explanations": [
-        "• a) Đúng: Bệnh máu khó đông do gene lặn trên NST X quy định; nam chỉ cần 1 allele lặn ($X^aY$) đã biểu hiện bệnh, nữ cần 2 allele lặn ($X^aX^a$) nên ít gặp hơn.",
-        "• b) Sai: Gene trên NST X di truyền chéo, còn gene trên vùng không tương đồng của NST Y mới di truyền thẳng.",
-        "• c) Đúng: Người con gái nhận 1 NST X từ bố và 1 NST X từ mẹ; mẹ không bị bệnh có thể mang kiểu gene dị hợp ($X^AX^a$) truyền allele $a$ cho con gái.",
-        "• d) Đúng: Ở giới nam ($XY$), chỉ cần mang 1 allele lặn trên NST X ($X^aY$) là biểu hiện thành kiểu hình bệnh."
-      ]
-    },
-    {
-      "id": "bio-tf-10",
-      "num": "Câu 10",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
       "stem": "Ở đậu Hà Lan, xét 3 cặp gene phân li độc lập quy định 3 tính trạng, trội hoàn toàn: A (thân cao) > a (thân thấp); B (hoa đỏ) > b (hoa trắng); D (quả tròn) > d (quả dài). Thực hiện phép lai P: AaBbdd × AaBBDd thu được đời con $F_{1}$. Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3087,124 +3052,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-11",
-      "num": "Câu 11",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở một loài thực vật, màu sắc hoa có hai trạng thái là hoa đỏ và hoa trắng do 2 cặp gene phân li độc lập quy định. Trong phép lai giữa hai cây hoa trắng thuần chủng (P), thu được $F_{1}$ toàn cây hoa đỏ. Cho cây $F_{1}$ tự thụ phấn, thu được $F_{2}$ có kiểu hình phân li theo tỉ lệ 9 cây hoa đỏ: 7 cây hoa trắng. Theo lí thuyết, mỗi nhận định dưới đây là đúng hay sai?",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Ở $F_{2}$, các cây hoa đỏ có 4 loại kiểu gene quy định.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Ở $F_{2}$, các cây hoa đỏ thuần chủng có 1 loại kiểu gene là AABB.",
-          "isTrue": true
-        },
-        {
-          "key": "c",
-          "text": "Ở $F_{2}$, các cây hoa trắng có 7 loại kiểu gene quy định.",
-          "isTrue": false
-        },
-        {
-          "key": "d",
-          "text": "Ở $F_{2}$, các cây hoa trắng thuần chủng có 2 loại kiểu gene.",
-          "isTrue": false
-        }
-      ],
-      "explanation": "• a) Đúng: $F_2$ phân li $9$ đỏ : $7$ trắng (tương tác bổ sung), hoa đỏ $A-B-$ có $2 \\times 2 = 4$ loại kiểu gene ($AABB, AABb, AaBB, AaBb$).\n• b) Đúng: Trong 4 kiểu gene hoa đỏ, chỉ có $AABB$ là đồng hợp về cả 2 cặp gene.\n• c) Sai: $F_2$ có $3 \\times 3 = 9$ kiểu gene, trừ 4 kiểu gene hoa đỏ thì hoa trắng có $5$ loại kiểu gene ($AAbb, Aabb, aaBB, aaBb, aabb$).\n• d) Sai: Hoa trắng thuần chủng có $3$ loại kiểu gene là $AAbb, aaBB$ và $aabb$.",
-      "explanations": [
-        "• a) Đúng: $F_2$ phân li $9$ đỏ : $7$ trắng (tương tác bổ sung), hoa đỏ $A-B-$ có $2 \\times 2 = 4$ loại kiểu gene ($AABB, AABb, AaBB, AaBb$).",
-        "• b) Đúng: Trong 4 kiểu gene hoa đỏ, chỉ có $AABB$ là đồng hợp về cả 2 cặp gene.",
-        "• c) Sai: $F_2$ có $3 \\times 3 = 9$ kiểu gene, trừ 4 kiểu gene hoa đỏ thì hoa trắng có $5$ loại kiểu gene ($AAbb, Aabb, aaBB, aaBb, aabb$).",
-        "• d) Sai: Hoa trắng thuần chủng có $3$ loại kiểu gene là $AAbb, aaBB$ và $aabb$."
-      ],
-      "isCalc": true,
-      "steps": [
-        {
-          "label": "Bước 1 — Xác định quy luật tương tác",
-          "text": "$F_2$ có tỉ lệ $9:7$ ($16$ tổ hợp) $\\Rightarrow F_1: AaBb \\times AaBb$. $A-B-$: hoa đỏ; $A-bb, aaB-, aabb$: hoa trắng."
-        },
-        {
-          "label": "Bước 2 — Đếm số kiểu gene",
-          "text": "Hoa đỏ: 4 KG ($1$ thuần chủng $AABB$). Hoa trắng: $9 - 4 = 5$ KG ($3$ thuần chủng $AAbb, aaBB, aabb$)."
-        }
-      ]
-    },
-    {
-      "id": "bio-tf-12",
-      "num": "Câu 12",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Khi nói về đặc điểm của các kiểu di truyền liên kết với giới tính, mỗi nhận định sau đây là đúng hay sai?",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Ở người, bệnh máu khó đông và bệnh mù màu đỏ - lục là những bệnh do đột biến gene lặn nằm trên vùng không tương đồng của NST giới tính X quy định.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Gene nằm trên vùng không tương đồng của NST Y luôn có allele tương ứng nằm trên NST X.",
-          "isTrue": false
-        },
-        {
-          "key": "c",
-          "text": "Các tính trạng do gene nằm trên vùng không tương đồng của NST X quy định thường di truyền chéo (bố truyền cho con gái, mẹ truyền cho con trai).",
-          "isTrue": true
-        },
-        {
-          "key": "d",
-          "text": "Bệnh máu khó đông thường xuất hiện ở nam giới nhiều hơn nữ giới vì nam giới chỉ cần mang 1 allele lặn trên NST X đã biểu hiện bệnh.",
-          "isTrue": true
-        }
-      ],
-      "explanation": "• a) Đúng: Ở người, gene lặn quy định bệnh máu khó đông và mù màu đỏ - lục đều nằm trên vùng không tương đồng của NST giới tính X.\n• b) Sai: Đã thuộc vùng không tương đồng của NST Y thì đoạn NST đó chỉ có ở Y và không có locus tương ứng trên NST X.\n• c) Đúng: Gene trên vùng không tương đồng của X tuân theo quy luật di truyền chéo (bố truyền X cho con gái, mẹ truyền X cho con trai).\n• d) Đúng: Nam giới ($XY$) chỉ có một NST X nên chỉ cần mang 1 allele lặn ($X^hY$) là biểu hiện bệnh, nên tỉ lệ mắc bệnh ở nam cao hơn nữ.",
-      "explanations": [
-        "• a) Đúng: Ở người, gene lặn quy định bệnh máu khó đông và mù màu đỏ - lục đều nằm trên vùng không tương đồng của NST giới tính X.",
-        "• b) Sai: Đã thuộc vùng không tương đồng của NST Y thì đoạn NST đó chỉ có ở Y và không có locus tương ứng trên NST X.",
-        "• c) Đúng: Gene trên vùng không tương đồng của X tuân theo quy luật di truyền chéo (bố truyền X cho con gái, mẹ truyền X cho con trai).",
-        "• d) Đúng: Nam giới ($XY$) chỉ có một NST X nên chỉ cần mang 1 allele lặn ($X^hY$) là biểu hiện bệnh, nên tỉ lệ mắc bệnh ở nam cao hơn nữ."
-      ]
-    },
-    {
-      "id": "bio-tf-13",
-      "num": "Câu 13",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Khi nói về nội dung và cơ sở tế bào học của quy luật phân li độc lập, mỗi nhận định dưới đây là đúng hay sai?",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Mỗi cặp tính trạng tương phản được quy định bởi hai allele của một gene nằm trên các cặp nhiễm sắc thể tương đồng khác nhau.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Trong quá trình giảm phân, các cặp nhiễm sắc thể tương đồng phân li độc lập với nhau, dẫn tới sự phân li độc lập của các cặp allele hình thành các loại giao tử khác nhau với xác suất bằng nhau.",
-          "isTrue": true
-        },
-        {
-          "key": "c",
-          "text": "Sự kết hợp ngẫu nhiên với xác suất như nhau giữa các loại giao tử trong quá trình thụ tinh của phép lai hai cặp tính trạng tạo nên tỉ lệ phân li kiểu hình 3: 1 ở thế hệ $F_{2}$.",
-          "isTrue": false
-        },
-        {
-          "key": "d",
-          "text": "Mỗi cặp allele phân li độc lập với cặp allele khác trong quá trình hình thành giao tử.",
-          "isTrue": true
-        }
-      ],
-      "explanation": "• a) Đúng: Để các cặp tính trạng phân li độc lập, mỗi cặp allele quy định một cặp tính trạng phải nằm trên các cặp NST tương đồng khác nhau.\n• b) Đúng: Trong giảm phân I, sự phân li độc lập và tổ hợp tự do của các cặp NST tương đồng tạo ra các loại giao tử với xác suất bằng nhau.\n• c) Sai: Phép lai 2 cặp tính trạng phân li độc lập ($AaBb \\times AaBb$) tạo tỉ lệ kiểu hình ở $F_2$ là $9:3:3:1$, không phải $3:1$.\n• d) Đúng: Mỗi cặp allele phân li độc lập với các cặp allele khác trên NST khác trong quá trình hình thành giao tử.",
-      "explanations": [
-        "• a) Đúng: Để các cặp tính trạng phân li độc lập, mỗi cặp allele quy định một cặp tính trạng phải nằm trên các cặp NST tương đồng khác nhau.",
-        "• b) Đúng: Trong giảm phân I, sự phân li độc lập và tổ hợp tự do của các cặp NST tương đồng tạo ra các loại giao tử với xác suất bằng nhau.",
-        "• c) Sai: Phép lai 2 cặp tính trạng phân li độc lập ($AaBb \\times AaBb$) tạo tỉ lệ kiểu hình ở $F_2$ là $9:3:3:1$, không phải $3:1$.",
-        "• d) Đúng: Mỗi cặp allele phân li độc lập với các cặp allele khác trên NST khác trong quá trình hình thành giao tử."
-      ]
-    },
-    {
-      "id": "bio-tf-14",
-      "num": "Câu 14",
+      "id": "bio-tf-10",
+      "num": "Câu 10",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Ở đậu Hà Lan, xét 3 cặp gene phân li độc lập quy định 3 tính trạng, trội hoàn toàn: A (hạt vàng) > a (hạt xanh); B (vỏ trơn) > b (vỏ nhăn); D (thân cao) > d (thân thấp). Thực hiện phép lai P: AaBbDd × aaBbdd thu được đời con $F_{1}$. Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3249,8 +3098,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-15",
-      "num": "Câu 15",
+      "id": "bio-tf-11",
+      "num": "Câu 11",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Khi nói về sự di truyền của các gene nằm trên NST X và NST Y ở người, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3284,8 +3133,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-16",
-      "num": "Câu 16",
+      "id": "bio-tf-12",
+      "num": "Câu 12",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Khi nói về ý nghĩa và cơ sở tế bào học của các quy luật di truyền Mendel, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3319,8 +3168,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-17",
-      "num": "Câu 17",
+      "id": "bio-tf-13",
+      "num": "Câu 13",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở đậu Hà Lan, xét 2 cặp gene phân li độc lập quy định 2 tính trạng, trội hoàn toàn: A (hạt vàng) > a (hạt xanh); B (vỏ trơn) > b (vỏ nhăn). Thực hiện phép lai P: AaBb × Aabb thu được đời con $F_{1}$. Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3365,8 +3214,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-18",
-      "num": "Câu 18",
+      "id": "bio-tf-14",
+      "num": "Câu 14",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở một loài thực vật, xét 2 cặp gene phân li độc lập: cặp allele A, a quy định chiều cao thân (A: thân cao trội hoàn toàn so với a: thân thấp); cặp allele B, b quy định màu sắc hoa (BB: hoa đỏ, Bb: hoa hồng, bb: hoa trắng). Thực hiện phép lai P: AaBb × AaBb thu được $F_{1}$. Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3411,43 +3260,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-19",
-      "num": "Câu 19",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Ở động vật có vú, xét một tính trạng do 1 gene có 2 allele nằm trên vùng không tương đồng của NST giới tính X quy định (không đột biến, trội hoàn toàn). Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Ở người, bệnh mù màu đỏ - lục là một ví dụ điển hình về tính trạng di truyền theo quy luật này.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Cá thể đực chỉ nhận allele của gene này từ mẹ, còn cá thể cái chỉ nhận allele của gene này từ bố.",
-          "isTrue": false
-        },
-        {
-          "key": "c",
-          "text": "Nếu bố có kiểu hình trội thì tất cả các cá thể cái ở đời con đều có kiểu hình trội.",
-          "isTrue": true
-        },
-        {
-          "key": "d",
-          "text": "Cá thể đực chỉ cần mang 1 allele lặn đã biểu hiện thành kiểu hình lặn nên tỉ lệ mắc bệnh lặn ở giới đực thường cao hơn giới cái.",
-          "isTrue": true
-        }
-      ],
-      "explanation": "• a) Đúng: Ở người, bệnh mù màu đỏ - lục do gene lặn nằm trên vùng không tương đồng của NST X quy định, là ví dụ kinh điển của di truyền liên kết giới tính.\n• b) Sai: Cá thể đực ($XY$) chỉ nhận X từ mẹ, còn cá thể cái ($XX$) nhận 1 NST X từ bố và 1 NST X từ mẹ.\n• c) Đúng: Bố có kiểu hình trội ($X^AY$) luôn truyền NST $X^A$ cho tất cả con gái, nên mọi cá thể cái ở đời con đều có kiểu hình trội.\n• d) Đúng: Cá thể đực ($XY$) chỉ cần mang 1 allele lặn ($X^aY$) là biểu hiện kiểu hình, còn cá thể cái cần 2 allele lặn ($X^aX^a$), nên tỉ lệ mắc bệnh ở giới đực cao hơn.",
-      "explanations": [
-        "• a) Đúng: Ở người, bệnh mù màu đỏ - lục do gene lặn nằm trên vùng không tương đồng của NST X quy định, là ví dụ kinh điển của di truyền liên kết giới tính.",
-        "• b) Sai: Cá thể đực ($XY$) chỉ nhận X từ mẹ, còn cá thể cái ($XX$) nhận 1 NST X từ bố và 1 NST X từ mẹ.",
-        "• c) Đúng: Bố có kiểu hình trội ($X^AY$) luôn truyền NST $X^A$ cho tất cả con gái, nên mọi cá thể cái ở đời con đều có kiểu hình trội.",
-        "• d) Đúng: Cá thể đực ($XY$) chỉ cần mang 1 allele lặn ($X^aY$) là biểu hiện kiểu hình, còn cá thể cái cần 2 allele lặn ($X^aX^a$), nên tỉ lệ mắc bệnh ở giới đực cao hơn."
-      ]
-    },
-    {
-      "id": "bio-tf-20",
-      "num": "Câu 20",
+      "id": "bio-tf-15",
+      "num": "Câu 15",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Khi nói về quy luật phân li và quy luật phân li độc lập của Mendel, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -3481,8 +3295,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-21",
-      "num": "Câu 21",
+      "id": "bio-tf-16",
+      "num": "Câu 16",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, hệ nhóm máu ABO do 1 gene có 3 allele $I^{A}$, $I^{B}$, $I^{O}$ quy định ($I^{A}$, $I^{B}$ đồng trội và trội hoàn toàn so với $I^{O}$). Xét một cặp vợ chồng: người chồng có nhóm máu A ($I^{A}I^{O}$) và người vợ có nhóm máu B ($I^{B}I^{O}$). Theo lí thuyết, mỗi nhận định sau đây về các con của cặp vợ chồng này là đúng hay sai?",
       "statements": [
@@ -3527,8 +3341,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-22",
-      "num": "Câu 22",
+      "id": "bio-tf-17",
+      "num": "Câu 17",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Khi nói về di truyền liên kết với giới tính ở người, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4380,31 +4194,6 @@ window.SINHHOC_DATA = {
     {
       "id": "bio-sa-39",
       "num": "Câu 39",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở một loài ốc, vỏ màu nâu do hai cặp gene phân li độc lập tương tác bổ sung quy định (kiểu gene A-B- cho vỏ nâu, các kiểu gene còn lại cho vỏ trắng). Cho ốc vỏ nâu dị hợp 2 cặp gene lai với nhau thu được $F_{1}$. Ở $F_{1}$ có bao nhiêu loại kiểu gene mà khi đem lai phân tích sẽ sinh ra ốc vỏ nâu?",
-      "given": "• Tương tác bổ sung (2 cặp gene phân li độc lập): $A\\text{-}B\\text{-}$ quy định vỏ nâu; các kiểu gene còn lại ($A\\text{-}bb, aaB\\text{-}, aabb$) quy định vỏ trắng.\n• Phép lai $P$: ốc vỏ nâu dị hợp 2 cặp gene ($AaBb \\times AaBb$) $\\rightarrow F_{1}$.\n• Yêu cầu: Đếm số loại kiểu gene ở $F_{1}$ mà khi đem lai phân tích sẽ sinh ra ốc vỏ nâu.",
-      "steps": [
-        {
-          "label": "Bước 1 — Xác định điều kiện để lai phân tích tạo vỏ nâu",
-          "text": "Lai phân tích là phép lai với cơ thể đồng hợp lặn $aabb$ (chỉ cho giao tử $ab$). Để đời con có kiểu hình vỏ nâu ($A\\text{-}B\\text{-}$), cá thể $F_{1}$ đem lai phải tạo được giao tử $AB$."
-        },
-        {
-          "label": "Bước 2 — Liệt kê các kiểu gene ở $F_{1}$ tạo được giao tử $AB$",
-          "text": "Phép lai $AaBb \\times AaBb$ tạo ra $9$ loại kiểu gene ở $F_{1}$. Để tạo được giao tử $AB$, kiểu gene phải có ít nhất một allele $A$ và một allele $B$ (thuộc nhóm $A\\text{-}B\\text{-}$), gồm: $AABB$, $AABb$, $AaBB$, $AaBb$."
-        },
-        {
-          "label": "Bước 3 — Kết luận số loại kiểu gene",
-          "text": "Các kiểu gene thuộc nhóm vỏ trắng ($AAbb, Aabb, aaBB, aaBb, aabb$) không tạo được giao tử $AB$ nên lai phân tích chỉ ra vỏ trắng. Vậy có $4$ loại kiểu gene thỏa mãn."
-        }
-      ],
-      "answer": "4",
-      "solution": "Lai phân tích cá thể $F_{1}$ với $aabb$ sinh ra ốc vỏ nâu ($A\\text{-}B\\text{-}$) khi và chỉ khi cá thể $F_{1}$ tạo được giao tử $AB$, tức có kiểu gene thuộc nhóm $A\\text{-}B\\text{-}$. Từ $P: AaBb \\times AaBb$, ở $F_{1}$ có $4$ kiểu gene thuộc nhóm này là $AABB, AABb, AaBB, AaBb$. Đáp số: 4.",
-      "explanations": [],
-      "explanation": "Lai phân tích với $aabb$ tạo ra vỏ nâu ($A\\text{-}B\\text{-}$) đòi hỏi cá thể $F_{1}$ phải cho giao tử $AB$. Trong $9$ kiểu gene ở $F_{1}$ từ $AaBb \\times AaBb$, chỉ có $4$ kiểu gene nhóm $A\\text{-}B\\text{-}$ ($AABB, AABb, AaBB, AaBb$) thỏa mãn."
-    },
-    {
-      "id": "bio-sa-40",
-      "num": "Câu 40",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Ở một loài thực vật, chiều cao cây do 2 cặp gene phân li độc lập (A, a; B, b) tương tác cộng gộp quy định, cứ mỗi allele trội làm cây cao thêm 10 cm. Cây thấp nhất (aabb) cao 100 cm. Cho hai cây có kiểu gene AaBb lai với nhau thu được $F_{1}$. Theo lí thuyết, ở $F_{1}$, cây có chiều cao 120 cm chiếm tỉ lệ bao nhiêu phần trăm? (Làm tròn đến 1 chữ số sau dấu phẩy).",
       "given": "• Tương tác cộng gộp (2 cặp gene phân li độc lập $A, a; B, b$): mỗi allele trội làm cây cao thêm $10\\text{ cm}$.\n• Cây thấp nhất ($aabb$, $0$ allele trội) cao $100\\text{ cm}$.\n• Phép lai $P$: $AaBb \\times AaBb \\rightarrow F_{1}$.\n• Yêu cầu: Tính tỉ lệ (%) cây cao $120\\text{ cm}$ ở $F_{1}$ (làm tròn 1 chữ số thập phân).",
@@ -4428,8 +4217,8 @@ window.SINHHOC_DATA = {
       "explanation": "Mỗi allele trội tăng $10\\text{ cm}$ nên cây cao $120\\text{ cm}$ có $2$ allele trội. Từ $AaBb \\times AaBb$, tỉ lệ tổ hợp có $2$ allele trội là $\\frac{C_{4}^{2}}{16} = \\frac{6}{16} = 37{,}5\\%$."
     },
     {
-      "id": "bio-sa-41",
-      "num": "Câu 41",
+      "id": "bio-sa-40",
+      "num": "Câu 40",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Thực hiện phép lai P: $X^{A}X^{a} \\times X^{A}Y$ thu được $F_{1}$. Theo lí thuyết, ở $F_{1}$, tỉ lệ ruồi đực mắt trắng chiếm bao nhiêu phần trăm?",
       "given": "• Ở ruồi giấm: $A$ (mắt đỏ) trội hoàn toàn so với $a$ (mắt trắng); gene nằm trên vùng không tương đồng của NST $X$.\n• Phép lai $P$: $X^{A}X^{a} \\times X^{A}Y \\rightarrow F_{1}$.\n• Yêu cầu: Tính tỉ lệ (%) ruồi đực mắt trắng ở $F_{1}$.",
@@ -4449,8 +4238,8 @@ window.SINHHOC_DATA = {
       "explanation": "Từ phép lai $X^{A}X^{a} \\times X^{A}Y$, ruồi đực mắt trắng có kiểu gene $X^{a}Y$ chiếm tỉ lệ $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4} = 25\\%$ ở $F_{1}$."
     },
     {
-      "id": "bio-sa-42",
-      "num": "Câu 42",
+      "id": "bio-sa-41",
+      "num": "Câu 41",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở một loài thực vật, màu hoa do 2 cặp gene phân li độc lập quy định theo kiểu tương tác bổ sung: kiểu gene (A-B-) cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho hai cây hoa đỏ dị hợp 2 cặp gene (AaBb) lai với nhau thu được $F_{1}$. Ở $F_{1}$, có bao nhiêu loại kiểu gene quy định hoa trắng?",
       "given": "• Tương tác bổ sung (2 cặp gene phân li độc lập): $A\\text{-}B\\text{-}$ cho hoa đỏ; các kiểu gene còn lại cho hoa trắng.\n• Phép lai $P$: $AaBb \\times AaBb \\rightarrow F_{1}$.\n• Yêu cầu: Đếm số loại kiểu gene quy định hoa trắng ở $F_{1}$.",
@@ -4470,8 +4259,8 @@ window.SINHHOC_DATA = {
       "explanation": "$AaBb \\times AaBb$ cho $9$ kiểu gene ở $F_{1}$, trừ đi $4$ kiểu gene hoa đỏ ($A\\text{-}B\\text{-}$) còn lại $5$ kiểu gene quy định hoa trắng."
     },
     {
-      "id": "bio-sa-43",
-      "num": "Câu 43",
+      "id": "bio-sa-42",
+      "num": "Câu 42",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở một loài hoa, allele D quy định hoa đỏ trội không hoàn toàn so với allele d quy định hoa trắng, kiểu gene Dd cho hoa hồng. Cho cây hoa hồng tự thụ phấn thu được $F_{1}$. Theo lí thuyết, tỉ lệ cây hoa hồng ở $F_{1}$ chiếm bao nhiêu phần trăm?",
       "given": "• Trội không hoàn toàn: $DD$ (hoa đỏ), $Dd$ (hoa hồng), $dd$ (hoa trắng).\n• Phép lai $P$: cây hoa hồng tự thụ phấn ($Dd \\times Dd$) $\\rightarrow F_{1}$.\n• Yêu cầu: Tính tỉ lệ (%) cây hoa hồng ở $F_{1}$.",
@@ -4491,8 +4280,8 @@ window.SINHHOC_DATA = {
       "explanation": "Phép lai $Dd \\times Dd$ cho $\\frac{2}{4}Dd$ (hoa hồng) ở $F_{1}$, tương ứng với tỉ lệ $50\\%$."
     },
     {
-      "id": "bio-sa-44",
-      "num": "Câu 44",
+      "id": "bio-sa-43",
+      "num": "Câu 43",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở người, bệnh máu khó đông do gene lặn h nằm trên vùng không tương đồng của NST X quy định. Một người phụ nữ có kiểu gene dị hợp ($X^{H}X^{h}$) kết hôn với người đàn ông bình thường ($X^{H}Y$). Theo lí thuyết, xác suất sinh người con đầu tiên bị bệnh máu khó đông là bao nhiêu? (Thể hiện bằng số thập phân, làm tròn đến 2 chữ số sau dấu phẩy).",
       "given": "• Bệnh máu khó đông do gene lặn $h$ trên vùng không tương đồng của NST $X$ quy định ($H$ trội hoàn toàn quy định bình thường).\n• Bố mẹ: mẹ $X^{H}X^{h} \\times$ bố $X^{H}Y$.\n• Yêu cầu: Tính xác suất sinh con đầu tiên bị bệnh (số thập phân, làm tròn 2 chữ số).",
@@ -4512,8 +4301,8 @@ window.SINHHOC_DATA = {
       "explanation": "Cặp vợ chồng $X^{H}X^{h} \\times X^{H}Y$ sinh con bị bệnh ($X^{h}Y$) với xác suất $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4} = 0{,}25$."
     },
     {
-      "id": "bio-sa-45",
-      "num": "Câu 45",
+      "id": "bio-sa-44",
+      "num": "Câu 44",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, allele B quy định da bình thường trội hoàn toàn so với allele b quy định bệnh bạch tạng (gene nằm trên NST thường). Một cặp vợ chồng đều có kiểu gene dị hợp (Bb). Theo lí thuyết, xác suất để cặp vợ chồng này sinh người con đầu tiên bình thường là bao nhiêu phần trăm?",
       "given": "• Trên NST thường: $B$ (da bình thường) trội hoàn toàn so với $b$ (bệnh bạch tạng).\n• Bố mẹ đều dị hợp: $Bb \\times Bb$.\n• Yêu cầu: Tính xác suất (%) sinh người con đầu tiên bình thường.",
@@ -4533,8 +4322,8 @@ window.SINHHOC_DATA = {
       "explanation": "Từ $Bb \\times Bb$, kiểu hình bình thường ($B\\text{-}$) chiếm $\\frac{3}{4} = 75\\%$."
     },
     {
-      "id": "bio-sa-46",
-      "num": "Câu 46",
+      "id": "bio-sa-45",
+      "num": "Câu 45",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Xét phép lai P: AaBbDd × aaBbdd (các gene phân li độc lập, không đột biến). Theo lí thuyết, ở đời con $F_{1}$, tỉ lệ cá thể có kiểu gene thuần chủng (đồng hợp về cả 3 cặp gene) chiếm bao nhiêu phần trăm? (Làm tròn đến 1 chữ số sau dấu phẩy).",
       "given": "• Phép lai $P$: $AaBbDd \\times aaBbdd$ (các gene phân li độc lập, không đột biến).\n• Yêu cầu: Tính tỉ lệ (%) cá thể thuần chủng (đồng hợp cả 3 cặp gene) ở $F_{1}$ (làm tròn 1 chữ số thập phân).",
@@ -4554,8 +4343,8 @@ window.SINHHOC_DATA = {
       "explanation": "Mỗi cặp gene trong phép lai $AaBbDd \\times aaBbdd$ đều cho tỉ lệ đồng hợp là $\\frac{1}{2}$, nên tỉ lệ đồng hợp cả 3 cặp là $(\\frac{1}{2})^{3} = 12{,}5\\%$."
     },
     {
-      "id": "bio-sa-47",
-      "num": "Câu 47",
+      "id": "bio-sa-46",
+      "num": "Câu 46",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở một loài thực vật, màu hoa do 2 cặp gene phân li độc lập tương tác bổ sung quy định: kiểu gene (A-B-) cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho cây hoa đỏ dị hợp 2 cặp gene (AaBb) lai với cây hoa trắng có kiểu gene Aabb. Theo lí thuyết, tỉ lệ cây hoa đỏ ở đời con chiếm bao nhiêu phần trăm? (Làm tròn đến 1 chữ số sau dấu phẩy).",
       "given": "• Tương tác bổ sung (2 cặp gene phân li độc lập): $A\\text{-}B\\text{-}$ cho hoa đỏ; các kiểu gene còn lại cho hoa trắng.\n• Phép lai $P$: $AaBb$ (hoa đỏ) $\\times Aabb$ (hoa trắng).\n• Yêu cầu: Tính tỉ lệ (%) cây hoa đỏ ở đời con (làm tròn 1 chữ số thập phân).",
@@ -4575,8 +4364,8 @@ window.SINHHOC_DATA = {
       "explanation": "Từ $AaBb \\times Aabb$, tỉ lệ $A\\text{-}$ là $\\frac{3}{4}$ và $B\\text{-}$ là $\\frac{1}{2}$, nên hoa đỏ ($A\\text{-}B\\text{-}$) chiếm $\\frac{3}{8} = 37{,}5\\%$."
     },
     {
-      "id": "bio-sa-48",
-      "num": "Câu 48",
+      "id": "bio-sa-47",
+      "num": "Câu 47",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở một loài thực vật, chiều cao cây do 3 cặp gene phân li độc lập (A, a; B, b; D, d) tương tác cộng gộp quy định, cứ có thêm 1 allele trội cây cao thêm 5 cm. Cây thấp nhất (aabbdd) cao 120 cm. Lai cây cao nhất với cây thấp nhất thu được $F_{1}$, cho $F_{1}$ tự thụ phấn thu được $F_{2}$. Ở $F_{2}$, có bao nhiêu loại kiểu gene quy định cây cao 130 cm?",
       "given": "• Tương tác cộng gộp (3 cặp gene phân li độc lập $A, a; B, b; D, d$): mỗi allele trội tăng $5\\text{ cm}$.\n• Cây thấp nhất ($aabbdd$) cao $120\\text{ cm}$.\n• Phép lai: $AABBDD \\times aabbdd \\rightarrow F_{1}$, cho $F_{1}$ tự thụ phấn $\\rightarrow F_{2}$.\n• Yêu cầu: Đếm số loại kiểu gene ở $F_{2}$ quy định cây cao $130\\text{ cm}$.",
@@ -4600,8 +4389,8 @@ window.SINHHOC_DATA = {
       "explanation": "Cây cao $130\\text{ cm}$ cần $2$ allele trội. Trong $F_{2}$ của $AaBbDd \\times AaBbDd$, có $6$ kiểu gene mang $2$ allele trội ($3$ kiểu đồng hợp 1 cặp trội và $3$ kiểu dị hợp 2 cặp)."
     },
     {
-      "id": "bio-sa-49",
-      "num": "Câu 49",
+      "id": "bio-sa-48",
+      "num": "Câu 48",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Biết không xảy ra đột biến. Theo lí thuyết, trong các phép lai sau đây, có bao nhiêu phép lai cho đời con có tỉ lệ kiểu hình giống nhau ở cả hai giới (giới đực và giới cái đều có cùng tỉ lệ mắt đỏ: mắt trắng)?\n(1) $X^{A}X^{A} \\times X^{a}Y$ (2) $X^{A}X^{a} \\times X^{a}Y$ (3) $X^{a}X^{a} \\times X^{A}Y$ (4) $X^{A}X^{a} \\times X^{A}Y$",
       "given": "• Ở ruồi giấm: $A$ (mắt đỏ) trội hoàn toàn so với $a$ (mắt trắng) trên vùng không tương đồng của NST $X$.\n• Xét 4 phép lai: (1) $X^{A}X^{A} \\times X^{a}Y$; (2) $X^{A}X^{a} \\times X^{a}Y$; (3) $X^{a}X^{a} \\times X^{A}Y$; (4) $X^{A}X^{a} \\times X^{A}Y$.\n• Yêu cầu: Đếm số phép lai cho đời con có tỉ lệ kiểu hình giống nhau ở cả hai giới.",
