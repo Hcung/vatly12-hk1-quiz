@@ -241,7 +241,7 @@ window.SINHHOC_DATA = {
       "steps": [
         {
           "label": "Bước 1 — Đếm số cặp dị hợp",
-          "text": "Kiểu gene $AaBBDDdd$ / $AaBb$? (có $n = 2$ cặp gene dị hợp là $Aa$ và $Dd$)."
+          "text": "Kiểu gene $AaBBDd$ có $n = 2$ cặp gene dị hợp là $Aa$ và $Dd$."
         },
         {
           "label": "Bước 2 — Công thức số loại giao tử",
@@ -274,16 +274,16 @@ window.SINHHOC_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đáp án đúng là B ($1/2 \\times 1/2 \\times 1/2 = 1/8 = 12,5\\%$).",
+      "explanation": "Đáp án đúng là B: tỉ lệ cá thể thuần chủng $= \\frac{1}{2}(aa) \\times \\frac{1}{2}(BB + bb) \\times \\frac{1}{2}(dd) = \\frac{1}{8} = 12,5\\%$.",
       "isCalc": true,
       "steps": [
         {
-          "label": "Bước 1 — Xác suất từng cặp",
-          "text": "$Aa \\times Aa \\rightarrow \\dfrac{1}{2}Aa$; $Bb \\times bb \\rightarrow \\dfrac{1}{2}Bb$; $Dd \\times Dd \\rightarrow \\dfrac{1}{2}Dd$."
+          "label": "Bước 1 — Tỉ lệ thuần chủng từng cặp",
+          "text": "$Aa \\times aa \\rightarrow \\dfrac{1}{2}aa$ (thuần chủng); $Bb \\times Bb \\rightarrow \\dfrac{1}{4}BB + \\dfrac{1}{4}bb = \\dfrac{1}{2}$ (thuần chủng); $Dd \\times dd \\rightarrow \\dfrac{1}{2}dd$ (thuần chủng)."
         },
         {
           "label": "Bước 2 — Nhân xác suất độc lập",
-          "text": "Tỉ lệ $AaBbDd = \\dfrac{1}{2} \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{8} = 12{,}5\\%$."
+          "text": "Tỉ lệ cá thể thuần chủng ở đời con $= \\dfrac{1}{2} \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{8} = 12{,}5\\%$."
         }
       ],
       "explanations": []
@@ -779,7 +779,7 @@ window.SINHHOC_DATA = {
       "steps": [
         {
           "label": "Bước 1 — Tách từng cặp dị hợp",
-          "text": "Mỗi cặp $Aa \\times Aa$, $Bb \\times Bb$ cho $3$ KG, $2$ KH; cặp trội không hoàn toàn $Dd \\times Dd$ cho $3$ KG, $3$ KH."
+          "text": "Mỗi cặp trội hoàn toàn $Bb \\times Bb$, $Dd \\times Dd$ cho $3$ KG, $2$ KH; cặp trội không hoàn toàn $Ee \\times Ee$ cho $3$ KG, $3$ KH."
         },
         {
           "label": "Bước 2 — Nhân số loại",
@@ -1165,7 +1165,7 @@ window.SINHHOC_DATA = {
       "steps": [
         {
           "label": "Bước 1 — Giao tử của bố mẹ",
-          "text": "Mẹ $X^MX^m$ cho $\\dfrac{1}{2}X^M : \\dfrac{1}{2}X^m$; bố $X^MY$ cho $\\dfrac{1}{2}X^M : \\dfrac{1}{2}Y$."
+          "text": "Mẹ $X^MX^m$ cho $\\dfrac{1}{2}X^M : \\dfrac{1}{2}X^m$; bố $X^mY$ cho $\\dfrac{1}{2}X^m : \\dfrac{1}{2}Y$."
         },
         {
           "label": "Bước 2 — Tỉ lệ con trai mù màu",
@@ -1299,7 +1299,7 @@ window.SINHHOC_DATA = {
       "steps": [
         {
           "label": "Bước 1 — Xét từng cặp độc lập",
-          "text": "$Aa \\times Aa$ cho $3$ KG, $2$ KH; $X^BX^b \\times X^bY$ cho $4$ KG, $3$ KH (tính cả giới tính)."
+          "text": "$Aa \\times Aa$ cho $3$ KG, $2$ KH; $X^BX^b \\times X^BY$ cho $4$ KG, $3$ KH (tính cả giới tính)."
         },
         {
           "label": "Bước 2 — Nhân số loại",
@@ -1460,14 +1460,14 @@ window.SINHHOC_DATA = {
         {
           "key": "d",
           "text": "Các cây hoa trắng thuần chủng có 2 loại kiểu gene.",
-          "isTrue": true
+          "isTrue": false
         }
       ],
       "explanations": [
         "• a) Đúng ($AABB, AABb, AaBB, AaBb$).",
         "• b) Đúng ($AABB$).",
         "• c) Sai: hoa trắng có 5 loại kiểu gene ($AAbb, Aabb, aaBB, aaBb, aabb$).",
-        "• d) Đúng ($AAbb, aaBB, aabb$ — theo đáp án đề gốc gạch chân a, b, d)."
+        "• d) Sai: hoa trắng thuần chủng có 3 loại kiểu gene ($AAbb, aaBB, aabb$)."
       ]
     },
     {
@@ -1484,7 +1484,7 @@ window.SINHHOC_DATA = {
         {
           "key": "b",
           "text": "Ở F2, có 7 loại kiểu gene quy định chiều cao 135 cm.",
-          "isTrue": false
+          "isTrue": true
         },
         {
           "key": "c",
@@ -1499,7 +1499,7 @@ window.SINHHOC_DATA = {
       ],
       "explanations": [
         "• a) Đúng (cây cao nhất 150 cm có 6 allele trội: $AABBDD$).",
-        "• b) Sai.",
+        "• b) Đúng (135 cm ứng với 3 allele trội, gồm 7 kiểu gene: $AABbdd, AAbbDd, AaBBdd, AabbDD, aaBBDd, aaBbDD, AaBbDd$).",
         "• c) Sai (145 cm có 5 allele trội).",
         "• d) Sai (130 cm có 2 allele trội và 140 cm có 4 allele trội có số kiểu gene bằng nhau)."
       ]
@@ -1856,17 +1856,17 @@ window.SINHHOC_DATA = {
       "steps": [
         {
           "label": "Bước 1 — Viết sơ đồ lai",
-          "text": "Giao tử P: cái cho $\\frac{1}{2}X^D, \\frac{1}{2}X^d$; đực cho $\\frac{1}{2}X^D, \\frac{1}{2}Y$.\nF1 thu được: $\\frac{1}{4}X^DX^D : \\frac{1}{4}X^DX^d : \\frac{1}{4}X^DY : \\frac{1}{4}X^aY$."
+          "text": "Giao tử P: cái cho $\\frac{1}{2}X^D, \\frac{1}{2}X^d$; đực cho $\\frac{1}{2}X^D, \\frac{1}{2}Y$.\nF1 thu được: $\\frac{1}{4}X^DX^D : \\frac{1}{4}X^DX^d : \\frac{1}{4}X^DY : \\frac{1}{4}X^dY$."
         },
         {
           "label": "Bước 2 — Đếm số loại kiểu hình",
-          "text": "Gồm 3 loại kiểu hình: cái trội ($X^DX-$), đực trội ($X^DY$) và đực lặn ($X^aY$)."
+          "text": "Gồm 3 loại kiểu hình: cái trội ($X^DX-$), đực trội ($X^DY$) và đực lặn ($X^dY$)."
         }
       ],
       "answer": "3",
-      "solution": "F1 có $\\frac{1}{2}$ cái trội ($X^DX^D, X^DX^d$), $\\frac{1}{4}$ đực trội ($X^DY$) và $\\frac{1}{4}$ đực lặn ($X^aY$) → tối đa 3 loại kiểu hình.",
+      "solution": "F1 có $\\frac{1}{2}$ cái trội ($X^DX^D, X^DX^d$), $\\frac{1}{4}$ đực trội ($X^DY$) và $\\frac{1}{4}$ đực lặn ($X^dY$) → tối đa 3 loại kiểu hình.",
       "explanations": [],
-      "explanation": "F1 có $\\frac{1}{2}$ cái trội ($X^DX^D, X^DX^d$), $\\frac{1}{4}$ đực trội ($X^DY$) và $\\frac{1}{4}$ đực lặn ($X^aY$) → tối đa 3 loại kiểu hình."
+      "explanation": "F1 có $\\frac{1}{2}$ cái trội ($X^DX^D, X^DX^d$), $\\frac{1}{4}$ đực trội ($X^DY$) và $\\frac{1}{4}$ đực lặn ($X^dY$) → tối đa 3 loại kiểu hình."
     },
     {
       "id": "bio-sa-11",

@@ -50,31 +50,48 @@
   let syncDebounceTimer = null;
   let countdownTimer = null;
   let clientPublicIp = '';
+  let cachedDeviceId = '';
+  let inMemorySession = null;
   let fbDetectResult = { status: 'not_detected', detail: 'Trình duyệt thường (không mở từ FB)' };
 
   function getOrCreateDeviceId() {
     try {
       let id = localStorage.getItem(DEVICE_UID_KEY);
-      if (id && id.length >= 8) return id;
+      if (id && id.length >= 8) {
+        cachedDeviceId = id;
+        return id;
+      }
+      if (cachedDeviceId && cachedDeviceId.length >= 8) return cachedDeviceId;
       const rand = Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
       id = 'dev_' + rand.slice(0, 14);
+      cachedDeviceId = id;
       localStorage.setItem(DEVICE_UID_KEY, id);
       return id;
     } catch {
-      return 'dev_' + Math.random().toString(36).slice(2, 14);
+      if (!cachedDeviceId || cachedDeviceId.length < 8) {
+        cachedDeviceId = 'dev_' + Math.random().toString(36).slice(2, 14);
+      }
+      return cachedDeviceId;
     }
   }
 
   function loadSession() {
     try {
       const raw = localStorage.getItem(AUTH_SESSION_KEY);
-      return raw ? JSON.parse(raw) : null;
+      if (!raw) {
+        inMemorySession = null;
+        return null;
+      }
+      const parsed = JSON.parse(raw);
+      inMemorySession = parsed;
+      return parsed;
     } catch {
-      return null;
+      return inMemorySession;
     }
   }
 
   function saveSession(session) {
+    inMemorySession = session || null;
     try {
       if (session) {
         localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify(session));
@@ -525,7 +542,7 @@
     const displayName = nameInput ? nameInput.value.trim() : '';
     if (!displayName) {
       if (errEl) {
-        errEl.textContent = 'Vui lòng nhập họ tên hoặc biệt danh.';
+        errEl.textContent = 'Vui lòng nhập biệt danh.';
         errEl.classList.remove('hidden');
       }
       return;
@@ -560,8 +577,18 @@
         return;
       }
 
+      const canonicalSessionId =
+        typeof data.sessionId === 'string' ? data.sessionId.trim() : '';
+      if (!canonicalSessionId) {
+        if (errEl) {
+          errEl.textContent = 'Máy chủ không trả về mã phiên hợp lệ.';
+          errEl.classList.remove('hidden');
+        }
+        return;
+      }
+
       const session = {
-        sessionId: data.sessionId,
+        sessionId: canonicalSessionId,
         displayName: data.displayName,
         accessKey: data.accessKey,
       };
