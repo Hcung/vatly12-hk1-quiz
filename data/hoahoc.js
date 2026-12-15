@@ -337,7 +337,7 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Saccharose là disaccharide tạo thành từ 1 đơn vị α-glucose và 1 đơn vị β-fructose liên kết với nhau qua nguyên tử oxygen giữa C1 của α-glucose và C2 của β-fructose; có vị ngọt hơn glucose (đường nho) nhưng kém ngọt hơn fructose (đường mật ong).",
+      "explanation": "Saccharose là disaccharide tạo thành từ 1 đơn vị α-glucose và 1 đơn vị β-fructose liên kết với nhau qua nguyên tử oxygen giữa C₁ của α-glucose và C₂ của β-fructose; có vị ngọt hơn glucose (đường nho) nhưng kém ngọt hơn fructose (đường mật ong).",
       "isCalc": false,
       "steps": [],
       "explanations": []
@@ -1811,8 +1811,8 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: Đúng. Glucose tham gia phản ứng lên men rượu dưới tác dụng của enzyme: C6H12O6 -> 2C2H5OH + 2CO2, được ứng dụng để sản xuất ethanol.",
-        "• b) Đúng: Đúng. Glucose có nhóm -CHO (trong dạng mạch hở) nên khử được phức bạc trong thuốc thử Tollens ([Ag(NH3)2]OH) tạo kết tủa bạc kim loại bám trên bề mặt thủy tinh.",
+        "• a) Đúng: Đúng. Glucose tham gia phản ứng lên men rượu dưới tác dụng của enzyme: C₆H₁₂O₆ -> 2C₂H₅OH + 2CO₂, được ứng dụng để sản xuất ethanol.",
+        "• b) Đúng: Đúng. Glucose có nhóm -CHO (trong dạng mạch hở) nên khử được phức bạc trong thuốc thử Tollens ([Ag(NH₃)₂]OH) tạo kết tủa bạc kim loại bám trên bề mặt thủy tinh.",
         "• c) Sai: Sai. Glucose có vị ngọt và tan tốt trong nước (do phân tử có nhiều nhóm -OH tạo liên kết hydrogen với nước), không phải không tan trong nước.",
         "• d) Đúng: Đúng. Glucose là monosaccharide được hấp thụ trực tiếp qua thành ruột vào máu để cung cấp năng lượng cho các mô và tế bào."
       ]
@@ -1855,7 +1855,7 @@ window.HOAHOC_DATA = {
       "id": "chem-tf-3",
       "num": "Câu 3",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Hỗn hợp A gồm glucose và tinh bột. Chia hỗn hợp thành 2 phần bằng nhau:\nPhần 1: Hoà tan hỗn hợp vào trong nước, lọc lấy dung dịch cho phản ứng với thuốc thử Tollens thu được 4,32 gam Ag.\nPhần 2: Đun nóng với dung dịch H2SO4 loãng. Hỗn hợp sau phản ứng được trung hòa bởi dung dịch NaOH, sau đó cho toàn bộ sản phẩm tác dụng với thuốc thử Tollens thu được 6,48 gam Ag.",
+      "stem": "Hỗn hợp A gồm glucose và tinh bột. Chia hỗn hợp thành 2 phần bằng nhau:\nPhần 1: Hoà tan hỗn hợp vào trong nước, lọc lấy dung dịch cho phản ứng với thuốc thử Tollens thu được 4,32 gam Ag.\nPhần 2: Đun nóng với dung dịch H₂SO₄ loãng. Hỗn hợp sau phản ứng được trung hòa bởi dung dịch NaOH, sau đó cho toàn bộ sản phẩm tác dụng với thuốc thử Tollens thu được 6,48 gam Ag.",
       "statements": [
         {
           "key": "a",
@@ -1864,7 +1864,7 @@ window.HOAHOC_DATA = {
         },
         {
           "key": "b",
-          "text": "Người ta lấy lượng tinh bột trong A thực hiện phản ứng lên men điều chế ra ethyl alcohol, dẫn toàn bộ lượng CO2 sinh ra đi qua dung dịch Ca(OH)2 dư thì thu được 2,00 gam kết tủa trắng. Biết hiệu suất phản ứng đạt 80%.",
+          "text": "Người ta lấy lượng tinh bột trong A thực hiện phản ứng lên men điều chế ra ethyl alcohol, dẫn toàn bộ lượng CO₂ sinh ra đi qua dung dịch Ca(OH)₂ dư thì thu được 2,00 gam kết tủa trắng. Biết hiệu suất phản ứng đạt 80%.",
           "isTrue": false
         },
         {
@@ -1879,8 +1879,8 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: Đúng. Thuốc thử Tollens ([Ag(NH3)2]OH) hoạt động trong môi trường kiềm; nếu còn H2SO4 dư sẽ phản ứng với NH3 làm mất tác dụng của thuốc thử, nên phải trung hòa acid dư bằng NaOH trước khi tráng bạc.",
-        "• b) Sai: Sai. Phần 1: n_Ag = 4,32/108 = 0,04 mol => n_glucose(P1) = 0,02 mol (3,60 g). Phần 2: n_Ag = 6,48/108 = 0,06 mol => tổng n_glucose(P2) = 0,03 mol => n_mắt_xích_tinh_bột(P2) = 0,03 - 0,02 = 0,01 mol. Trong A (2 phần), n_tinh_bột = 2 × 0,01 = 0,02 mol. Lên men với H = 80%: (C6H10O5)n -> n C6H12O6 -> 2n CO2 => n_CO2 = 2 × 0,02 × 0,80 = 0,032 mol => m_CaCO3 = 0,032 × 100 = 3,20 gam (không phải 2,00 gam).",
+        "• a) Đúng: Đúng. Thuốc thử Tollens ([Ag(NH₃)₂]OH) hoạt động trong môi trường kiềm; nếu còn H₂SO₄ dư sẽ phản ứng với NH₃ làm mất tác dụng của thuốc thử, nên phải trung hòa acid dư bằng NaOH trước khi tráng bạc.",
+        "• b) Sai: Sai. Phần 1: n_Ag = 4,32/108 = 0,04 mol => n_glucose(P1) = 0,02 mol (3,60 g). Phần 2: n_Ag = 6,48/108 = 0,06 mol => tổng n_glucose(P2) = 0,03 mol => n_mắt_xích_tinh_bột(P2) = 0,03 - 0,02 = 0,01 mol. Trong A (2 phần), n_tinh_bột = 2 × 0,01 = 0,02 mol. Lên men với H = 80%: (C₆H₁₀O₅)ₙ -> n C₆H₁₂O₆ -> 2n CO₂ => n_CO₂ = 2 × 0,02 × 0,80 = 0,032 mol => m_CaCO₃ = 0,032 × 100 = 3,20 gam (không phải 2,00 gam).",
         "• c) Sai: Sai. Trong mỗi phần: m_glucose = 0,02 × 180 = 3,60 gam; m_tinh_bột = 0,01 × 162 = 1,62 gam. Vậy trong hỗn hợp A (gồm 2 phần): m_A = 2 × (3,60 + 1,62) = 10,44 gam (không phải 10,40 gam).",
         "• d) Đúng: Đúng. Phần 1 chỉ có glucose phản ứng với thuốc thử Tollens: n_glucose(P1) = n_Ag / 2 = 0,04 / 2 = 0,02 mol => m_glucose(P1) = 0,02 × 180 = 3,60 gam."
       ]
@@ -1914,7 +1914,7 @@ window.HOAHOC_DATA = {
       ],
       "explanations": [
         "• a) Đúng: Đúng. Tinh bột có nhiều trong các loại lương thực (gạo, ngô, khoai, sắn...) và là nguồn cung cấp tinh bột/năng lượng chính cho con người và một số động vật.",
-        "• b) Sai: Sai. Tơ nylon-6,6 được điều chế bằng phản ứng trùng ngưng giữa hexamethylenediamine (H2N-(CH2)6-NH2) và adipic acid (HOOC-(CH2)4-COOH), không phải acetic acid.",
+        "• b) Sai: Sai. Tơ nylon-6,6 được điều chế bằng phản ứng trùng ngưng giữa hexamethylenediamine (H₂N-(CH₂)₆-NH₂) và adipic acid (HOOC-(CH₂)₄-COOH), không phải acetic acid.",
         "• c) Đúng: Đúng. Cả tơ visco và tơ cellulose acetate đều được sản xuất bằng cách chế biến hóa học từ polymer thiên nhiên là cellulose nên thuộc loại tơ bán tổng hợp (tơ nhân tạo).",
         "• d) Sai: Sai. Tinh bột bị thủy phân dưới tác dụng của enzyme (như amylase) hoặc acid (H+, t°), không bị thủy phân trong môi trường base."
       ]
@@ -1949,7 +1949,7 @@ window.HOAHOC_DATA = {
       "explanations": [
         "• a) Đúng: Đúng theo trật tự mạch Gly–Ala–Gly–Val–Ala (đầu N bên trái là Gly, đầu C bên phải là Ala). Tuy nhiên lưu ý đề ghi 'tetrapeptide' là sai danh pháp vì X có 5 gốc α-amino acid (là pentapeptide).",
         "• b) Đúng: Đúng với công thức cấu tạo đã cho: Gly–Ala–Gly–Val–Ala gồm 5 gốc α-amino acid nối với nhau bằng 5 - 1 = 4 liên kết peptide.",
-        "• c) Sai: Sai. X có 5 gốc amino acid (4 liên kết peptide) nên có phản ứng màu biuret tạo màu tím với Cu(OH)2/kiềm, còn Gly–Ala là dipeptide (1 liên kết peptide) không có phản ứng màu biuret. Do đó hoàn toàn phân biệt được bằng phản ứng màu biuret.",
+        "• c) Sai: Sai. X có 5 gốc amino acid (4 liên kết peptide) nên có phản ứng màu biuret tạo màu tím với Cu(OH)₂/kiềm, còn Gly–Ala là dipeptide (1 liên kết peptide) không có phản ứng màu biuret. Do đó hoàn toàn phân biệt được bằng phản ứng màu biuret.",
         "• d) Sai: Sai. Phân tử khối đúng của Gly–Ala–Gly–Val–Ala là: M = 75 + 89 + 75 + 117 + 89 - 4 × 18 = 445 - 72 = 373 (giá trị 355 là do trừ nhầm 5 × 18 thay vì 4 × 18)."
       ]
     },
@@ -1983,7 +1983,7 @@ window.HOAHOC_DATA = {
       "explanations": [
         "• a) Đúng: Đúng. Đây là định nghĩa chuẩn của disaccharide trong chương trình Hóa học 12 (GDPT 2018).",
         "• b) Sai: Sai. Glucose thuộc loại monosaccharide, còn saccharose thuộc loại disaccharide (thủy phân tạo 1 α-glucose và 1 β-fructose).",
-        "• c) Sai: Sai. Chất béo là triester của acid béo với glycerol (C3H5(OH)3), không phải ethylene glycol.",
+        "• c) Sai: Sai. Chất béo là triester của acid béo với glycerol (C₃H₅(OH)₃), không phải ethylene glycol.",
         "• d) Đúng: Đúng. Trong quả bồ hòn, bồ kết có chứa saponin (chất hoạt động bề mặt tự nhiên), nước chiết từ chúng được dùng làm chất giặt rửa tự nhiên."
       ]
     },
@@ -2018,18 +2018,18 @@ window.HOAHOC_DATA = {
         "• a) Sai: Sai. Định nghĩa trong câu mô tả phản ứng trùng ngưng; phản ứng trùng hợp là quá trình kết hợp nhiều monomer tạo thành polymer mà không giải phóng phân tử nhỏ khác.",
         "• b) Đúng: Đúng. Điều kiện để monomer tham gia phản ứng trùng hợp là phân tử phải có liên kết bội (thường là liên kết đôi C=C) hoặc vòng kém bền (như caprolactam, ethylene oxide).",
         "• c) Đúng: Đúng. Polyethylene từ ethylene, polypropylene từ propylene và polystyrene từ styrene đều được tổng hợp bằng phản ứng trùng hợp.",
-        "• d) Đúng: Đúng. Phản ứng trùng ngưng H2N-[CH2]5-COOH tạo polymer (-HN-[CH2]5-CO-)n (polycaproamide / tơ capron) và giải phóng H2O."
+        "• d) Đúng: Đúng. Phản ứng trùng ngưng H₂N-[CH₂]₅-COOH tạo polymer (-HN-[CH₂]₅-CO-)ₙ (polycaproamide / tơ capron) và giải phóng H₂O."
       ]
     },
     {
       "id": "chem-tf-8",
       "num": "Câu 8",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Isoamyl acetate là ester có mùi chuối chín, thu được khi cho acetic acid tác dụng với isoamyl alcohol có mặt H2SO4 đặc làm xúc tác.",
+      "stem": "Isoamyl acetate là ester có mùi chuối chín, thu được khi cho acetic acid tác dụng với isoamyl alcohol có mặt H₂SO₄ đặc làm xúc tác.",
       "statements": [
         {
           "key": "a",
-          "text": "Công thức cấu tạo thu gọn của ester isoamyl acetate là CH3COOCH2CH2CH(CH3)2",
+          "text": "Công thức cấu tạo thu gọn của ester isoamyl acetate là CH₃COOCH₂CH₂CH(CH₃)₂",
           "isTrue": true
         },
         {
@@ -2049,10 +2049,10 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: Đúng. Acetic acid (CH3COOH) phản ứng với isoamyl alcohol ((CH3)2CHCH2CH2OH) tạo ester CH3COOCH2CH2CH(CH3)2.",
+        "• a) Đúng: Đúng. Acetic acid (CH₃COOH) phản ứng với isoamyl alcohol ((CH₃)₂CHCH₂CH₂OH) tạo ester CH₃COOCH₂CH₂CH(CH₃)₂.",
         "• b) Đúng: Đúng. Phản ứng thủy phân ester trong môi trường kiềm (xà phòng hóa) tạo muối carboxylate và alcohol nên xảy ra theo một chiều.",
-        "• c) Sai: Sai. Trong cân bằng ester hóa (CH3COOH + ROH ⇌ CH3COOR + H2O), nước là sản phẩm; thêm nước làm cân bằng chuyển dịch theo chiều nghịch (thủy phân), khiến lượng ester giảm đi.",
-        "• d) Đúng: Đúng. Phản ứng ester hóa giữa carboxylic acid và alcohol (xúc tác H2SO4 đặc, t°) là phản ứng thuận nghịch."
+        "• c) Sai: Sai. Trong cân bằng ester hóa (CH₃COOH + ROH ⇌ CH₃COOR + H₂O), nước là sản phẩm; thêm nước làm cân bằng chuyển dịch theo chiều nghịch (thủy phân), khiến lượng ester giảm đi.",
+        "• d) Đúng: Đúng. Phản ứng ester hóa giữa carboxylic acid và alcohol (xúc tác H₂SO₄ đặc, t°) là phản ứng thuận nghịch."
       ]
     },
     {
@@ -2107,20 +2107,20 @@ window.HOAHOC_DATA = {
         },
         {
           "key": "c",
-          "text": "Công thức của benzyl acetate là CH3COOCH2C6H5 (C6H5-: phenyl).",
+          "text": "Công thức của benzyl acetate là CH₃COOCH₂C₆H₅ (C₆H₅-: phenyl).",
           "isTrue": true
         },
         {
           "key": "d",
-          "text": "Đun nóng benzyl acetate với dung dịch NaOH thu được CH3COONa và C6H5OH (C6H5-: phenyl).",
+          "text": "Đun nóng benzyl acetate với dung dịch NaOH thu được CH₃COONa và C₆H₅OH (C₆H₅-: phenyl).",
           "isTrue": false
         }
       ],
       "explanations": [
-        "• a) Sai: Sai. Benzyl acetate (CH3COOCH2C6H5) không có liên kết đôi C=C ngoài vòng thơm hoặc vòng kém bền nên không tham gia phản ứng trùng hợp.",
-        "• b) Sai: Sai. Phân tử benzyl acetate (C9H10O2) có chứa vòng benzene nên không phải ester no, mạch hở (đây là ester thơm).",
-        "• c) Đúng: Đúng. Gốc benzyl là -CH2C6H5, gốc acetate là CH3COO-, ghép lại là CH3COOCH2C6H5.",
-        "• d) Sai: Sai. Thủy phân benzyl acetate (CH3COOCH2C6H5) trong NaOH thu được CH3COONa và benzyl alcohol (C6H5CH2OH), không phải phenol (C6H5OH)."
+        "• a) Sai: Sai. Benzyl acetate (CH₃COOCH₂C₆H₅) không có liên kết đôi C=C ngoài vòng thơm hoặc vòng kém bền nên không tham gia phản ứng trùng hợp.",
+        "• b) Sai: Sai. Phân tử benzyl acetate (C₉H₁₀O₂) có chứa vòng benzene nên không phải ester no, mạch hở (đây là ester thơm).",
+        "• c) Đúng: Đúng. Gốc benzyl là -CH₂C₆H₅, gốc acetate là CH₃COO-, ghép lại là CH₃COOCH₂C₆H₅.",
+        "• d) Sai: Sai. Thủy phân benzyl acetate (CH₃COOCH₂C₆H₅) trong NaOH thu được CH₃COONa và benzyl alcohol (C₆H₅CH₂OH), không phải phenol (C₆H₅OH)."
       ]
     },
     {
@@ -2170,7 +2170,7 @@ window.HOAHOC_DATA = {
         },
         {
           "key": "b",
-          "text": "Fructose có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo thành dung dịch xanh lam.",
+          "text": "Fructose có khả năng hòa tan Cu(OH)₂ trong môi trường kiềm ở điều kiện thường tạo thành dung dịch xanh lam.",
           "isTrue": true
         },
         {
@@ -2186,8 +2186,8 @@ window.HOAHOC_DATA = {
       ],
       "explanations": [
         "• a) Đúng: Đúng. Tinh bột (gồm amylose và amylopectin) là polysaccharide cấu tạo từ nhiều đơn vị α-glucose liên kết với nhau.",
-        "• b) Đúng: Đúng. Fructose có nhiều nhóm -OH liền kề nên ở điều kiện thường hòa tan kết tủa Cu(OH)2 tạo dung dịch phức màu xanh lam.",
-        "• c) Đúng: Đúng. Polyethylene được trùng hợp từ ethylene (CH2=CH2) và poly(vinyl chloride) được trùng hợp từ vinyl chloride (CH2=CH-Cl).",
+        "• b) Đúng: Đúng. Fructose có nhiều nhóm -OH liền kề nên ở điều kiện thường hòa tan kết tủa Cu(OH)₂ tạo dung dịch phức màu xanh lam.",
+        "• c) Đúng: Đúng. Polyethylene được trùng hợp từ ethylene (CH₂=CH₂) và poly(vinyl chloride) được trùng hợp từ vinyl chloride (CH₂=CH-Cl).",
         "• d) Đúng: Đúng. Sợi bông (thành phần chính là cellulose) và tơ tằm (protein) đều có sẵn trong tự nhiên nên thuộc loại polymer thiên nhiên."
       ]
     },
@@ -2195,11 +2195,11 @@ window.HOAHOC_DATA = {
       "id": "chem-tf-13",
       "num": "Câu 13",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Cho phương trình phản ứng hoá học sau:\n(C17H35COO)3C3H5 + 3NaOH —(t°)→ 3C17H35COONa + C3H5(OH)3.",
+      "stem": "Cho phương trình phản ứng hoá học sau:\n(C₁₇H₃₅COO)₃C₃H₅ + 3NaOH —(t°)→ 3C₁₇H₃₅COONa + C₃H₅(OH)₃.",
       "statements": [
         {
           "key": "a",
-          "text": "Chất béo (C17H35COO)3C3H5 có tên gọi là tristearin.",
+          "text": "Chất béo (C₁₇H₃₅COO)₃C₃H₅ có tên gọi là tristearin.",
           "isTrue": true
         },
         {
@@ -2219,7 +2219,7 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: Đúng. (C17H35COO)3C3H5 là triester của glycerol và stearic acid (C17H35COOH), có tên là tristearin.",
+        "• a) Đúng: Đúng. (C₁₇H₃₅COO)₃C₃H₅ là triester của glycerol và stearic acid (C₁₇H₃₅COOH), có tên là tristearin.",
         "• b) Đúng: Đúng. Phù hợp với quy trình sản xuất xà phòng trong SGK Hóa học 12 (GDPT 2018), trong đó NaCl dùng để tách muối của acid béo khỏi hỗn hợp sau phản ứng.",
         "• c) Đúng: Đúng. Phản ứng xà phòng hóa chất béo bằng dung dịch kiềm (NaOH) là phản ứng thủy phân chất béo trong môi trường base.",
         "• d) Đúng: Đúng. Do phản ứng xà phòng hóa (thủy phân chất béo trong môi trường kiềm) là phản ứng một chiều nên về lý thuyết hiệu suất có thể đạt tối đa 100%."
@@ -2229,7 +2229,7 @@ window.HOAHOC_DATA = {
       "id": "chem-tf-14",
       "num": "Câu 14",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Tiến hành thí nghiệm theo các bước sau:\nBước 1: Cho vào ống nghiệm 5mL dung dịch CuSO4 và 5mL dung dịch NaOH.\nBước 2: Cho tiếp 3mL dung dịch glucose vào ống nghiệm, quan sát hiện tượng.",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:\nBước 1: Cho vào ống nghiệm 5mL dung dịch CuSO₄ và 5mL dung dịch NaOH.\nBước 2: Cho tiếp 3mL dung dịch glucose vào ống nghiệm, quan sát hiện tượng.",
       "statements": [
         {
           "key": "a",
@@ -2253,17 +2253,17 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Sai: Sai. Tinh bột và cellulose không có nhiều nhóm -OH tự do liền kề như phân tử nhỏ để hòa tan Cu(OH)2 và cũng không khử được Cu(OH)2 tạo kết tủa đỏ gạch Cu2O.",
-        "• b) Đúng: Đúng. Ở nhiệt độ thường (không đun nóng), glucose hòa tan kết tủa Cu(OH)2 tạo dung dịch màu xanh lam, chứng tỏ phân tử có nhiều nhóm -OH liền kề (tính chất polyalcohol).",
-        "• c) Đúng: Đúng về mặt hóa học (lưu ý NaOH được cho vào ở bước 1): thay NaOH bằng KOH vẫn tạo kết tủa Cu(OH)2 và bị glucose hòa tan tạo dung dịch màu xanh lam tương tự.",
-        "• d) Đúng: Đúng. Glucose phản ứng với kết tủa Cu(OH)2 tạo phức đồng-glucose tan có màu xanh lam."
+        "• a) Sai: Sai. Tinh bột và cellulose không có nhiều nhóm -OH tự do liền kề như phân tử nhỏ để hòa tan Cu(OH)₂ và cũng không khử được Cu(OH)₂ tạo kết tủa đỏ gạch Cu₂O.",
+        "• b) Đúng: Đúng. Ở nhiệt độ thường (không đun nóng), glucose hòa tan kết tủa Cu(OH)₂ tạo dung dịch màu xanh lam, chứng tỏ phân tử có nhiều nhóm -OH liền kề (tính chất polyalcohol).",
+        "• c) Đúng: Đúng về mặt hóa học (lưu ý NaOH được cho vào ở bước 1): thay NaOH bằng KOH vẫn tạo kết tủa Cu(OH)₂ và bị glucose hòa tan tạo dung dịch màu xanh lam tương tự.",
+        "• d) Đúng: Đúng. Glucose phản ứng với kết tủa Cu(OH)₂ tạo phức đồng-glucose tan có màu xanh lam."
       ]
     },
     {
       "id": "chem-tf-15",
       "num": "Câu 15",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Nylon–6,6 được tổng hợp theo phương trình sau:\nnHOOC-(CH2)4-COOH + nH2N-(CH2)6-NH2 —(t°)→ [-OC-(CH2)4-CO-NH-(CH2)6-NH-]n + 2nH2O",
+      "stem": "Nylon–6,6 được tổng hợp theo phương trình sau:\nnHOOC-(CH₂)₄-COOH + nH₂N-(CH₂)₆-NH₂ —(t°)→ [-OC-(CH₂)₄-CO-NH-(CH₂)₆-NH-]ₙ + 2nH₂O",
       "statements": [
         {
           "key": "a",
@@ -2289,15 +2289,15 @@ window.HOAHOC_DATA = {
       "explanations": [
         "• a) Đúng: Đúng về nội dung hóa học (tơ nylon-6,6 chứa nhiều nhóm amide -CO-NH- nên là polyamide). Tuy nhiên câu viết cụt thiếu vế chính ('Do ...').",
         "• b) Sai: Sai. Tơ nylon-6,6 là tơ tổng hợp (được điều chế từ các monomer tổng hợp hóa học, không xuất phát từ polymer thiên nhiên).",
-        "• c) Đúng: Đúng. HOOC-(CH2)4-COOH là adipic acid và H2N-(CH2)6-NH2 là hexamethylenediamine.",
-        "• d) Đúng: Đúng. Quá trình kết hợp hai monomer tạo mạch polymer đồng thời giải phóng phân tử nhỏ H2O là phản ứng trùng ngưng."
+        "• c) Đúng: Đúng. HOOC-(CH₂)₄-COOH là adipic acid và H₂N-(CH₂)₆-NH₂ là hexamethylenediamine.",
+        "• d) Đúng: Đúng. Quá trình kết hợp hai monomer tạo mạch polymer đồng thời giải phóng phân tử nhỏ H₂O là phản ứng trùng ngưng."
       ]
     },
     {
       "id": "chem-tf-16",
       "num": "Câu 16",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Thực hiện thí nghiệm như sau:\nBước 1: Cho vào ba ống nghiệm, mỗi ống nghiệm 3 - 4 giọt CuSO4 2%.\nBước 2: Cho tiếp vào ba ống nghiệm, mỗi ống nghiệm 2 - 3 ml dung dịch NaOH 10%, lắc đều.\nBước 3: Tiếp tục nhỏ vào ống thứ nhất 2 ml dung dịch glucose 1%, vào ống nghiệm thứ hai 2 ml dung dịch saccharose 1%, vào ống nghiệm thứ ba 2 ml dung dịch lòng trắng trứng.",
+      "stem": "Thực hiện thí nghiệm như sau:\nBước 1: Cho vào ba ống nghiệm, mỗi ống nghiệm 3 - 4 giọt CuSO₄ 2%.\nBước 2: Cho tiếp vào ba ống nghiệm, mỗi ống nghiệm 2 - 3 ml dung dịch NaOH 10%, lắc đều.\nBước 3: Tiếp tục nhỏ vào ống thứ nhất 2 ml dung dịch glucose 1%, vào ống nghiệm thứ hai 2 ml dung dịch saccharose 1%, vào ống nghiệm thứ ba 2 ml dung dịch lòng trắng trứng.",
       "statements": [
         {
           "key": "a",
@@ -2311,7 +2311,7 @@ window.HOAHOC_DATA = {
         },
         {
           "key": "c",
-          "text": "Kết thúc bước 2, trong cả ba ống nghiệm đều có kết tủa xanh của Cu(OH)2.",
+          "text": "Kết thúc bước 2, trong cả ba ống nghiệm đều có kết tủa xanh của Cu(OH)₂.",
           "isTrue": true
         },
         {
@@ -2321,9 +2321,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: Đúng. KOH cũng là base kiềm mạnh tạo kết tủa Cu(OH)2 và môi trường kiềm tương tự NaOH.",
-        "• b) Đúng: Đúng. Lòng trắng trứng chứa protein nên tham gia phản ứng màu biuret với Cu(OH)2 trong môi trường kiềm, tạo sản phẩm màu tím đặc trưng.",
-        "• c) Đúng: Đúng. CuSO4 + 2NaOH -> Cu(OH)2↓ (màu xanh) + Na2SO4 xảy ra ở cả ba ống nghiệm.",
+        "• a) Đúng: Đúng. KOH cũng là base kiềm mạnh tạo kết tủa Cu(OH)₂ và môi trường kiềm tương tự NaOH.",
+        "• b) Đúng: Đúng. Lòng trắng trứng chứa protein nên tham gia phản ứng màu biuret với Cu(OH)₂ trong môi trường kiềm, tạo sản phẩm màu tím đặc trưng.",
+        "• c) Đúng: Đúng. CuSO₄ + 2NaOH -> Cu(OH)2↓ (màu xanh) + Na₂SO₄ xảy ra ở cả ba ống nghiệm.",
         "• d) Sai: Sai. Ống 1 (glucose) và ống 2 (saccharose) cho dung dịch màu xanh lam, nhưng ống 3 (lòng trắng trứng) cho màu tím đặc trưng (phản ứng màu biuret)."
       ]
     },
@@ -2331,11 +2331,11 @@ window.HOAHOC_DATA = {
       "id": "chem-tf-17",
       "num": "Câu 17",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Tiến hành thí nghiệm theo các bước sau:\nBước 1: Cho vào ống nghiệm 5mL dung dịch CuSO4 và 5mL dung dịch NaOH.\nBước 2: Cho tiếp 3mL dung dịch glucose vào ống nghiệm, quan sát hiện tượng.",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:\nBước 1: Cho vào ống nghiệm 5mL dung dịch CuSO₄ và 5mL dung dịch NaOH.\nBước 2: Cho tiếp 3mL dung dịch glucose vào ống nghiệm, quan sát hiện tượng.",
       "statements": [
         {
           "key": "a",
-          "text": "Nếu thay dung dịch NaOH ở bước 2 bằng dung dịch Ba(OH)2 thì hiện tượng vẫn tương tự.",
+          "text": "Nếu thay dung dịch NaOH ở bước 2 bằng dung dịch Ba(OH)₂ thì hiện tượng vẫn tương tự.",
           "isTrue": false
         },
         {
@@ -2355,17 +2355,17 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Sai: Sai. Nếu dùng Ba(OH)2 tác dụng với CuSO4 sẽ tạo đồng thời hai kết tủa: Cu(OH)2 (xanh) và BaSO4 (trắng). Sau khi thêm glucose, chỉ có Cu(OH)2 bị hòa tan tạo dung dịch xanh lam, còn kết tủa trắng BaSO4 không tan nên hiện tượng không tương tự. (Ngoài ra đề cũng ghi nhầm NaOH ở bước 2 thay vì bước 1).",
-        "• b) Sai: Sai. Phản ứng ở nhiệt độ thường chứng minh tính chất của polyalcohol (nhiều nhóm -OH liền kề); muốn chứng minh tính chất aldehyde phải đun nóng để tạo kết tủa đỏ gạch Cu2O.",
-        "• c) Đúng: Đúng. Saccharose cũng có nhiều nhóm -OH liền kề nên ở điều kiện thường hòa tan Cu(OH)2 tạo dung dịch màu xanh lam tương tự glucose.",
-        "• d) Đúng: Đúng. CuSO4 + 2NaOH -> Cu(OH)2↓ (kết tủa màu xanh) + Na2SO4."
+        "• a) Sai: Sai. Nếu dùng Ba(OH)₂ tác dụng với CuSO₄ sẽ tạo đồng thời hai kết tủa: Cu(OH)₂ (xanh) và BaSO₄ (trắng). Sau khi thêm glucose, chỉ có Cu(OH)₂ bị hòa tan tạo dung dịch xanh lam, còn kết tủa trắng BaSO₄ không tan nên hiện tượng không tương tự. (Ngoài ra đề cũng ghi nhầm NaOH ở bước 2 thay vì bước 1).",
+        "• b) Sai: Sai. Phản ứng ở nhiệt độ thường chứng minh tính chất của polyalcohol (nhiều nhóm -OH liền kề); muốn chứng minh tính chất aldehyde phải đun nóng để tạo kết tủa đỏ gạch Cu₂O.",
+        "• c) Đúng: Đúng. Saccharose cũng có nhiều nhóm -OH liền kề nên ở điều kiện thường hòa tan Cu(OH)₂ tạo dung dịch màu xanh lam tương tự glucose.",
+        "• d) Đúng: Đúng. CuSO₄ + 2NaOH -> Cu(OH)2↓ (kết tủa màu xanh) + Na₂SO₄."
       ]
     },
     {
       "id": "chem-tf-18",
       "num": "Câu 18",
       "part": "Phần 2: Trắc nghiệm đúng / sai",
-      "stem": "Nylon–6,6 là loại tơ có tính dai, bền, ít thấm nước và được sử dụng để dệt vải, may mặc. Nylon–6,6 được tổng hợp từ adipic acid và hexamethylenediamine theo phương trình sau:\nnHOOC-(CH2)4-COOH + nH2N-(CH2)6-NH2 —(t°)→ [-OC-(CH2)4-CO-NH-(CH2)6-NH-]n + 2nH2O",
+      "stem": "Nylon–6,6 là loại tơ có tính dai, bền, ít thấm nước và được sử dụng để dệt vải, may mặc. Nylon–6,6 được tổng hợp từ adipic acid và hexamethylenediamine theo phương trình sau:\nnHOOC-(CH₂)₄-COOH + nH₂N-(CH₂)₆-NH₂ —(t°)→ [-OC-(CH₂)₄-CO-NH-(CH₂)₆-NH-]ₙ + 2nH₂O",
       "statements": [
         {
           "key": "a",
@@ -2389,7 +2389,7 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Sai: Sai. Đây là phản ứng trùng ngưng (tách ra phân tử nhỏ H2O), không phải phản ứng trùng hợp.",
+        "• a) Sai: Sai. Đây là phản ứng trùng ngưng (tách ra phân tử nhỏ H₂O), không phải phản ứng trùng hợp.",
         "• b) Sai: Sai. Các nhóm amide –CO–NH– dễ bị thủy phân trong dung dịch acid mạnh hoặc kiềm mạnh (nhất là khi đun nóng), nên tơ nylon-6,6 kém bền với acid, kiềm và nhiệt độ cao.",
         "• c) Đúng: Đúng. Tơ nylon-6,6 được điều chế bằng phương pháp tổng hợp hóa học từ adipic acid và hexamethylenediamine.",
         "• d) Sai: Sai. Polypeptide được tạo thành từ các α-amino acid; nylon-6,6 được tạo từ dicarboxylic acid và diamine nên là polyamide tổng hợp, không phải polypeptide."
@@ -2408,7 +2408,7 @@ window.HOAHOC_DATA = {
         },
         {
           "key": "b",
-          "text": "Carbohydrate thường có công thức chung là Cn(H2O)m.",
+          "text": "Carbohydrate thường có công thức chung là Cn(H₂O)m.",
           "isTrue": true
         },
         {
@@ -2424,7 +2424,7 @@ window.HOAHOC_DATA = {
       ],
       "explanations": [
         "• a) Sai: Sai. Carbohydrate thuộc loại hợp chất hữu cơ tạp chức (chứa nhiều nhóm -OH và nhóm chức carbonyl -CHO hoặc >C=O).",
-        "• b) Đúng: Đúng. Theo SGK Hóa học 12 (GDPT 2018), carbohydrate thường có công thức chung là Cn(H2O)m.",
+        "• b) Đúng: Đúng. Theo SGK Hóa học 12 (GDPT 2018), carbohydrate thường có công thức chung là Cn(H₂O)m.",
         "• c) Sai: Sai. Tripalmitin là chất béo (lipid), không phải carbohydrate.",
         "• d) Đúng: Đúng. Carbohydrate là những hợp chất hữu cơ tạp chức."
       ]
@@ -2437,7 +2437,7 @@ window.HOAHOC_DATA = {
       "statements": [
         {
           "key": "a",
-          "text": "Công thức của ethyl propionate là CH3COOC2H5.",
+          "text": "Công thức của ethyl propionate là CH₃COOC₂H₅.",
           "isTrue": false
         },
         {
@@ -2457,10 +2457,10 @@ window.HOAHOC_DATA = {
         }
       ],
       "explanations": [
-        "• a) Sai: Sai. CH3COOC2H5 là ethyl acetate; công thức của ethyl propionate là C2H5COOC2H5 (CH3CH2COOC2H5).",
+        "• a) Sai: Sai. CH₃COOC₂H₅ là ethyl acetate; công thức của ethyl propionate là C₂H₅COOC₂H₅ (CH₃CH₂COOC₂H₅).",
         "• b) Đúng: Đúng. Phản ứng thủy phân ester trong môi trường acid luôn là phản ứng thuận nghịch.",
-        "• c) Sai: Sai. Ở điều kiện thường, ethyl propionate (C5H10O2, nhiệt độ sôi khoảng 99 °C) là chất lỏng, không phải chất khí.",
-        "• d) Đúng: Đúng. Phản ứng ester hóa giữa propanoic acid (C2H5COOH) và ethyl alcohol (C2H5OH) tạo ethyl propionate (C2H5COOC2H5) và H2O."
+        "• c) Sai: Sai. Ở điều kiện thường, ethyl propionate (C₅H₁₀O₂, nhiệt độ sôi khoảng 99 °C) là chất lỏng, không phải chất khí.",
+        "• d) Đúng: Đúng. Phản ứng ester hóa giữa propanoic acid (C₂H₅COOH) và ethyl alcohol (C₂H₅OH) tạo ethyl propionate (C₂H₅COOC₂H₅) và H₂O."
       ]
     }
   ],
@@ -2482,9 +2482,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "373",
-      "solution": "M(Ala) = 89, M(Gly) = 75, M(Val) = 117. Pentapeptide gồm 5 gốc α-amino acid nối với nhau qua 4 liên kết peptide (tách 4 phân tử H2O): M(T) = 89 + 75 + 89 + 117 + 75 - 4 × 18 = 445 - 72 = 373 (g/mol).",
+      "solution": "M(Ala) = 89, M(Gly) = 75, M(Val) = 117. Pentapeptide gồm 5 gốc α-amino acid nối với nhau qua 4 liên kết peptide (tách 4 phân tử H₂O): M(T) = 89 + 75 + 89 + 117 + 75 - 4 × 18 = 445 - 72 = 373 (g/mol).",
       "isCalc": true,
-      "explanation": "M(Ala) = 89, M(Gly) = 75, M(Val) = 117. Pentapeptide gồm 5 gốc α-amino acid nối với nhau qua 4 liên kết peptide (tách 4 phân tử H2O): M(T) = 89 + 75 + 89 + 117 + 75 - 4 × 18 = 445 - 72 = 373 (g/mol)."
+      "explanation": "M(Ala) = 89, M(Gly) = 75, M(Val) = 117. Pentapeptide gồm 5 gốc α-amino acid nối với nhau qua 4 liên kết peptide (tách 4 phân tử H₂O): M(T) = 89 + 75 + 89 + 117 + 75 - 4 × 18 = 445 - 72 = 373 (g/mol)."
     },
     {
       "id": "chem-sa-2",
@@ -2503,9 +2503,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "4",
-      "solution": "Đọc công thức khung phân tử từ đầu N (trái) sang đầu C (phải): H2N-CH(CH3)-CO-NH-CH2-CO-NH-CH(CH2CH2COOH)-CO-NH-CH(CH(CH3)2)-CO-NH-CH((CH2)4NH2)-COOH, tương ứng với pentapeptide Ala-Gly-Glu-Val-Lys. Phân tử có 4 nhóm -CO-NH- nối giữa 5 gốc α-amino acid. Nhóm -COOH nhánh bên của Glu và nhóm -NH2 nhánh bên của Lys không tạo liên kết peptide.",
+      "solution": "Đọc công thức khung phân tử từ đầu N (trái) sang đầu C (phải): H₂N-CH(CH₃)-CO-NH-CH₂-CO-NH-CH(CH₂CH₂COOH)-CO-NH-CH(CH(CH₃)₂)-CO-NH-CH((CH₂)₄NH₂)-COOH, tương ứng với pentapeptide Ala-Gly-Glu-Val-Lys. Phân tử có 4 nhóm -CO-NH- nối giữa 5 gốc α-amino acid. Nhóm -COOH nhánh bên của Glu và nhóm -NH₂ nhánh bên của Lys không tạo liên kết peptide.",
       "isCalc": false,
-      "explanation": "Đọc công thức khung phân tử từ đầu N (trái) sang đầu C (phải): H2N-CH(CH3)-CO-NH-CH2-CO-NH-CH(CH2CH2COOH)-CO-NH-CH(CH(CH3)2)-CO-NH-CH((CH2)4NH2)-COOH, tương ứng với pentapeptide Ala-Gly-Glu-Val-Lys. Phân tử có 4 nhóm -CO-NH- nối giữa 5 gốc α-amino acid. Nhóm -COOH nhánh bên của Glu và nhóm -NH2 nhánh bên của Lys không tạo liên kết peptide."
+      "explanation": "Đọc công thức khung phân tử từ đầu N (trái) sang đầu C (phải): H₂N-CH(CH₃)-CO-NH-CH₂-CO-NH-CH(CH₂CH₂COOH)-CO-NH-CH(CH(CH₃)₂)-CO-NH-CH((CH₂)₄NH₂)-COOH, tương ứng với pentapeptide Ala-Gly-Glu-Val-Lys. Phân tử có 4 nhóm -CO-NH- nối giữa 5 gốc α-amino acid. Nhóm -COOH nhánh bên của Glu và nhóm -NH₂ nhánh bên của Lys không tạo liên kết peptide."
     },
     {
       "id": "chem-sa-3",
@@ -2528,15 +2528,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "3",
-      "solution": "Bảo toàn khối lượng: m(HCl) = 12,35 - 8,7 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 8,7 / 0,1 = 87 g/mol. Công thức tổng quát CnH2n+3N: 14n + 17 = 87 ⇒ n = 5 (C5H13N). Các đồng phân amine bậc III dạng R1-N(R2)-R3 có tổng 5C gồm: (1) CH3-N(CH3)-CH2CH2CH3; (2) CH3-N(CH3)-CH(CH3)2; (3) CH3-N(C2H5)-C2H5. Tổng cộng có 3 đồng phân bậc III.",
+      "solution": "Bảo toàn khối lượng: m(HCl) = 12,35 - 8,7 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 8,7 / 0,1 = 87 g/mol. Công thức tổng quát CnH2n+3N: 14n + 17 = 87 ⇒ n = 5 (C₅H₁₃N). Các đồng phân amine bậc III dạng R1-N(R2)-R₃ có tổng 5C gồm: (1) CH₃-N(CH₃)-CH₂CH₂CH₃; (2) CH₃-N(CH₃)-CH(CH₃)₂; (3) CH₃-N(C₂H₅)-C₂H₅. Tổng cộng có 3 đồng phân bậc III.",
       "isCalc": true,
-      "explanation": "Bảo toàn khối lượng: m(HCl) = 12,35 - 8,7 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 8,7 / 0,1 = 87 g/mol. Công thức tổng quát CnH2n+3N: 14n + 17 = 87 ⇒ n = 5 (C5H13N). Các đồng phân amine bậc III dạng R1-N(R2)-R3 có tổng 5C gồm: (1) CH3-N(CH3)-CH2CH2CH3; (2) CH3-N(CH3)-CH(CH3)2; (3) CH3-N(C2H5)-C2H5. Tổng cộng có 3 đồng phân bậc III."
+      "explanation": "Bảo toàn khối lượng: m(HCl) = 12,35 - 8,7 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 8,7 / 0,1 = 87 g/mol. Công thức tổng quát CnH2n+3N: 14n + 17 = 87 ⇒ n = 5 (C₅H₁₃N). Các đồng phân amine bậc III dạng R1-N(R2)-R₃ có tổng 5C gồm: (1) CH₃-N(CH₃)-CH₂CH₂CH₃; (2) CH₃-N(CH₃)-CH(CH₃)₂; (3) CH₃-N(C₂H₅)-C₂H₅. Tổng cộng có 3 đồng phân bậc III."
     },
     {
       "id": "chem-sa-4",
       "num": "Câu 4",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Nicotine là một chất gây nghiện, chất độc thần kinh có trong cây thuốc lá. Nicotine chiếm 0,6 đến 3% trọng lượng của cây thuốc lá khô. Công thức cấu tạo của nicotine cho như hình bên. Cho các phát biểu sau:\n(a) Nicotine có công thức phân tử là C10H14N2.\n(b) Nicotine có tính lưỡng tính.\n(c) Trong một phân tử nicotin có 3 liên kết π ở nối đôi.\n(d) Nicotine có phản ứng với dung dịch HCl.\n(d) Nicotine thuộc loại amine thơm có chứa vòng benzene.\nTrong các phát biểu trên, có bao nhiêu phát biểu đúng?",
+      "stem": "Nicotine là một chất gây nghiện, chất độc thần kinh có trong cây thuốc lá. Nicotine chiếm 0,6 đến 3% trọng lượng của cây thuốc lá khô. Công thức cấu tạo của nicotine cho như hình bên. Cho các phát biểu sau:\n(a) Nicotine có công thức phân tử là C₁₀H₁₄N₂.\n(b) Nicotine có tính lưỡng tính.\n(c) Trong một phân tử nicotin có 3 liên kết π ở nối đôi.\n(d) Nicotine có phản ứng với dung dịch HCl.\n(d) Nicotine thuộc loại amine thơm có chứa vòng benzene.\nTrong các phát biểu trên, có bao nhiêu phát biểu đúng?",
       "given": "• Công thức cấu tạo của nicotine như hình bên (vòng pyridine gắn vòng N-methylpyrrolidine).\n• Xét các phát biểu (a), (b), (c), (d), (đ).",
       "steps": [
         {
@@ -2553,9 +2553,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "3",
-      "solution": "Từ công thức cấu tạo: vòng pyridine (C5H4N-, 3 liên kết đôi) gắn với vòng N-methylpyrrolidine (-C4H7N-CH3 = -C5H10N, no). Tổng CTPT là C10H14N2.\n- (a) Đúng: C10H14N2.\n- (b) Sai: cả 2 nguyên tử N đều mang tính base, không có nhóm chức acid nên không lưỡng tính.\n- (c) Đúng: có 3 liên kết π ở 3 nối đôi trong vòng pyridine.\n- (d1) Đúng: các nhóm amine/N dị vòng phản ứng với HCl tạo muối.\n- (d2, in nhầm ký hiệu thay cho e) Sai: vòng 6 cạnh là vòng pyridine (dị vòng chứa N), không phải vòng benzene nên không phải amine thơm chứa vòng benzene.\nVậy có 3 phát biểu đúng: (a), (c), (d1).",
+      "solution": "Từ công thức cấu tạo: vòng pyridine (C₅H₄N-, 3 liên kết đôi) gắn với vòng N-methylpyrrolidine (-C₄H₇N-CH₃ = -C₅H₁₀N, no). Tổng CTPT là C₁₀H₁₄N₂.\n- (a) Đúng: C₁₀H₁₄N₂.\n- (b) Sai: cả 2 nguyên tử N đều mang tính base, không có nhóm chức acid nên không lưỡng tính.\n- (c) Đúng: có 3 liên kết π ở 3 nối đôi trong vòng pyridine.\n- (d1) Đúng: các nhóm amine/N dị vòng phản ứng với HCl tạo muối.\n- (d2, in nhầm ký hiệu thay cho e) Sai: vòng 6 cạnh là vòng pyridine (dị vòng chứa N), không phải vòng benzene nên không phải amine thơm chứa vòng benzene.\nVậy có 3 phát biểu đúng: (a), (c), (d1).",
       "isCalc": false,
-      "explanation": "Từ công thức cấu tạo: vòng pyridine (C5H4N-, 3 liên kết đôi) gắn với vòng N-methylpyrrolidine (-C4H7N-CH3 = -C5H10N, no). Tổng CTPT là C10H14N2.\n- (a) Đúng: C10H14N2.\n- (b) Sai: cả 2 nguyên tử N đều mang tính base, không có nhóm chức acid nên không lưỡng tính.\n- (c) Đúng: có 3 liên kết π ở 3 nối đôi trong vòng pyridine.\n- (d1) Đúng: các nhóm amine/N dị vòng phản ứng với HCl tạo muối.\n- (d2, in nhầm ký hiệu thay cho e) Sai: vòng 6 cạnh là vòng pyridine (dị vòng chứa N), không phải vòng benzene nên không phải amine thơm chứa vòng benzene.\nVậy có 3 phát biểu đúng: (a), (c), (d1)."
+      "explanation": "Từ công thức cấu tạo: vòng pyridine (C₅H₄N-, 3 liên kết đôi) gắn với vòng N-methylpyrrolidine (-C₄H₇N-CH₃ = -C₅H₁₀N, no). Tổng CTPT là C₁₀H₁₄N₂.\n- (a) Đúng: C₁₀H₁₄N₂.\n- (b) Sai: cả 2 nguyên tử N đều mang tính base, không có nhóm chức acid nên không lưỡng tính.\n- (c) Đúng: có 3 liên kết π ở 3 nối đôi trong vòng pyridine.\n- (d1) Đúng: các nhóm amine/N dị vòng phản ứng với HCl tạo muối.\n- (d2, in nhầm ký hiệu thay cho e) Sai: vòng 6 cạnh là vòng pyridine (dị vòng chứa N), không phải vòng benzene nên không phải amine thơm chứa vòng benzene.\nVậy có 3 phát biểu đúng: (a), (c), (d1)."
     },
     {
       "id": "chem-sa-5",
@@ -2574,9 +2574,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "15",
-      "solution": "n(KOH) = 0,2 × 1 = 0,2 mol. Phương trình: H2N-CH2-COOH + KOH → H2N-CH2-COOK + H2O. Do đó n(Gly) = n(KOH) = 0,2 mol ⇒ m = 0,2 × 75 = 15 (g).",
+      "solution": "n(KOH) = 0,2 × 1 = 0,2 mol. Phương trình: H₂N-CH₂-COOH + KOH → H₂N-CH₂-COOK + H₂O. Do đó n(Gly) = n(KOH) = 0,2 mol ⇒ m = 0,2 × 75 = 15 (g).",
       "isCalc": true,
-      "explanation": "n(KOH) = 0,2 × 1 = 0,2 mol. Phương trình: H2N-CH2-COOH + KOH → H2N-CH2-COOK + H2O. Do đó n(Gly) = n(KOH) = 0,2 mol ⇒ m = 0,2 × 75 = 15 (g)."
+      "explanation": "n(KOH) = 0,2 × 1 = 0,2 mol. Phương trình: H₂N-CH₂-COOH + KOH → H₂N-CH₂-COOK + H₂O. Do đó n(Gly) = n(KOH) = 0,2 mol ⇒ m = 0,2 × 75 = 15 (g)."
     },
     {
       "id": "chem-sa-6",
@@ -2595,15 +2595,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "180",
-      "solution": "X là tinh bột (bột vô định hình màu trắng, tạo thành trong cây xanh nhờ quang hợp). Thủy phân hoàn toàn tinh bột thu được monosaccharide Y là glucose (C6H12O6), có phân tử khối M = 6×12 + 12×1 + 6×16 = 180.",
+      "solution": "X là tinh bột (bột vô định hình màu trắng, tạo thành trong cây xanh nhờ quang hợp). Thủy phân hoàn toàn tinh bột thu được monosaccharide Y là glucose (C₆H₁₂O₆), có phân tử khối M = 6×12 + 12×1 + 6×16 = 180.",
       "isCalc": true,
-      "explanation": "X là tinh bột (bột vô định hình màu trắng, tạo thành trong cây xanh nhờ quang hợp). Thủy phân hoàn toàn tinh bột thu được monosaccharide Y là glucose (C6H12O6), có phân tử khối M = 6×12 + 12×1 + 6×16 = 180."
+      "explanation": "X là tinh bột (bột vô định hình màu trắng, tạo thành trong cây xanh nhờ quang hợp). Thủy phân hoàn toàn tinh bột thu được monosaccharide Y là glucose (C₆H₁₂O₆), có phân tử khối M = 6×12 + 12×1 + 6×16 = 180."
     },
     {
       "id": "chem-sa-7",
       "num": "Câu 7",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Cho m gam glucose tác dụng hết với lượng dư dung dịch AgNO3 trong NH3, thu được 27 gam Ag. Giá trị của m là bao nhiêu?",
+      "stem": "Cho m gam glucose tác dụng hết với lượng dư dung dịch AgNO₃ trong NH₃, thu được 27 gam Ag. Giá trị của m là bao nhiêu?",
       "given": "• $m$ gam glucose ($C_6H_{12}O_6$, $M = 180$) tác dụng hết với lượng dư $AgNO_3/NH_3$ thu được $27\\text{ g}$ $Ag$.\n• PT: $C_6H_{12}O_6\\ (180) \\xrightarrow{AgNO_3/NH_3} 2Ag\\ (108)$.\n• Nguyên tử khối: $H = 1,\\ C = 12,\\ O = 16,\\ Ag = 108$.",
       "steps": [
         {
@@ -2616,15 +2616,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "22.5",
-      "solution": "n(Ag) = 27 / 108 = 0,25 mol. 1 mol glucose (C6H12O6, M = 180) tráng bạc tạo 2 mol Ag ⇒ n(glucose) = 0,25 / 2 = 0,125 mol ⇒ m = 0,125 × 180 = 22,5 (g).",
+      "solution": "n(Ag) = 27 / 108 = 0,25 mol. 1 mol glucose (C₆H₁₂O₆, M = 180) tráng bạc tạo 2 mol Ag ⇒ n(glucose) = 0,25 / 2 = 0,125 mol ⇒ m = 0,125 × 180 = 22,5 (g).",
       "isCalc": true,
-      "explanation": "n(Ag) = 27 / 108 = 0,25 mol. 1 mol glucose (C6H12O6, M = 180) tráng bạc tạo 2 mol Ag ⇒ n(glucose) = 0,25 / 2 = 0,125 mol ⇒ m = 0,125 × 180 = 22,5 (g)."
+      "explanation": "n(Ag) = 27 / 108 = 0,25 mol. 1 mol glucose (C₆H₁₂O₆, M = 180) tráng bạc tạo 2 mol Ag ⇒ n(glucose) = 0,25 / 2 = 0,125 mol ⇒ m = 0,125 × 180 = 22,5 (g)."
     },
     {
       "id": "chem-sa-9",
       "num": "Câu 8",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Tiến hành các thí nghiệm sau:\n(1) Cho glucose tác dụng với dung dịch AgNO3 dư (trong dung dịch NH3, t°).\n(2) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)2.\n(3) Cho glucose tác dụng với dung dịch bromine.\n(4) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)2, đun nóng.\nSau khi các phản ứng kết thúc, sắp xếp thí nghiệm xảy ra phản ứng oxi hóa - khử thành một dãy số theo thứ tự giảm dần?",
+      "stem": "Tiến hành các thí nghiệm sau:\n(1) Cho glucose tác dụng với dung dịch AgNO₃ dư (trong dung dịch NH₃, t°).\n(2) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)₂.\n(3) Cho glucose tác dụng với dung dịch bromine.\n(4) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)₂, đun nóng.\nSau khi các phản ứng kết thúc, sắp xếp thí nghiệm xảy ra phản ứng oxi hóa - khử thành một dãy số theo thứ tự giảm dần?",
       "given": "• Các thí nghiệm: (1) glucose + $AgNO_3/NH_3, t^o$; (2) glucose + $Cu(OH)_2$; (3) glucose + $Br_2$; (4) glucose + $Cu(OH)_2, t^o$.\n• Yêu cầu: Sắp xếp các thí nghiệm xảy ra phản ứng oxi hóa – khử thành dãy số theo thứ tự giảm dần.",
       "steps": [
         {
@@ -2637,9 +2637,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "431",
-      "solution": "- (1) Có phản ứng oxi hóa - khử: Ag+ bị khử xuống Ag0, nhóm -CHO bị oxi hóa.\n- (2) Không phải oxi hóa - khử: glucose hòa tan Cu(OH)2 ở nhiệt độ thường tạo phức đồng-glucose màu xanh lam (phản ứng tạo phức chất của polyalcohol).\n- (3) Có phản ứng oxi hóa - khử: Br2 bị khử xuống Br-, glucose bị oxi hóa thành gluconic acid.\n- (4) Có phản ứng oxi hóa - khử: khi đun nóng, Cu2+ trong Cu(OH)2 bị khử xuống Cu+ (kết tủa đỏ gạch Cu2O).\nCác thí nghiệm xảy ra phản ứng oxi hóa - khử là (1), (3), (4). Sắp xếp theo thứ tự giảm dần: 431.",
+      "solution": "- (1) Có phản ứng oxi hóa - khử: Ag+ bị khử xuống Ag₀, nhóm -CHO bị oxi hóa.\n- (2) Không phải oxi hóa - khử: glucose hòa tan Cu(OH)₂ ở nhiệt độ thường tạo phức đồng-glucose màu xanh lam (phản ứng tạo phức chất của polyalcohol).\n- (3) Có phản ứng oxi hóa - khử: Br₂ bị khử xuống Br-, glucose bị oxi hóa thành gluconic acid.\n- (4) Có phản ứng oxi hóa - khử: khi đun nóng, Cu₂+ trong Cu(OH)₂ bị khử xuống Cu+ (kết tủa đỏ gạch Cu₂O).\nCác thí nghiệm xảy ra phản ứng oxi hóa - khử là (1), (3), (4). Sắp xếp theo thứ tự giảm dần: 431.",
       "isCalc": false,
-      "explanation": "- (1) Có phản ứng oxi hóa - khử: Ag+ bị khử xuống Ag0, nhóm -CHO bị oxi hóa.\n- (2) Không phải oxi hóa - khử: glucose hòa tan Cu(OH)2 ở nhiệt độ thường tạo phức đồng-glucose màu xanh lam (phản ứng tạo phức chất của polyalcohol).\n- (3) Có phản ứng oxi hóa - khử: Br2 bị khử xuống Br-, glucose bị oxi hóa thành gluconic acid.\n- (4) Có phản ứng oxi hóa - khử: khi đun nóng, Cu2+ trong Cu(OH)2 bị khử xuống Cu+ (kết tủa đỏ gạch Cu2O).\nCác thí nghiệm xảy ra phản ứng oxi hóa - khử là (1), (3), (4). Sắp xếp theo thứ tự giảm dần: 431."
+      "explanation": "- (1) Có phản ứng oxi hóa - khử: Ag+ bị khử xuống Ag₀, nhóm -CHO bị oxi hóa.\n- (2) Không phải oxi hóa - khử: glucose hòa tan Cu(OH)₂ ở nhiệt độ thường tạo phức đồng-glucose màu xanh lam (phản ứng tạo phức chất của polyalcohol).\n- (3) Có phản ứng oxi hóa - khử: Br₂ bị khử xuống Br-, glucose bị oxi hóa thành gluconic acid.\n- (4) Có phản ứng oxi hóa - khử: khi đun nóng, Cu₂+ trong Cu(OH)₂ bị khử xuống Cu+ (kết tủa đỏ gạch Cu₂O).\nCác thí nghiệm xảy ra phản ứng oxi hóa - khử là (1), (3), (4). Sắp xếp theo thứ tự giảm dần: 431."
     },
     {
       "id": "chem-sa-10",
@@ -2658,15 +2658,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "11.3",
-      "solution": "n(Gly) = 7,5 / 75 = 0,1 mol. Muối thu được là H2N-CH2-COOK (M = 75 - 1 + 39 = 113 g/mol). Khối lượng muối m = 0,1 × 113 = 11,3 (g).",
+      "solution": "n(Gly) = 7,5 / 75 = 0,1 mol. Muối thu được là H₂N-CH₂-COOK (M = 75 - 1 + 39 = 113 g/mol). Khối lượng muối m = 0,1 × 113 = 11,3 (g).",
       "isCalc": true,
-      "explanation": "n(Gly) = 7,5 / 75 = 0,1 mol. Muối thu được là H2N-CH2-COOK (M = 75 - 1 + 39 = 113 g/mol). Khối lượng muối m = 0,1 × 113 = 11,3 (g)."
+      "explanation": "n(Gly) = 7,5 / 75 = 0,1 mol. Muối thu được là H₂N-CH₂-COOK (M = 75 - 1 + 39 = 113 g/mol). Khối lượng muối m = 0,1 × 113 = 11,3 (g)."
     },
     {
       "id": "chem-sa-11",
       "num": "Câu 10",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Cho 18 gam glucose tác dụng hết với lượng dư dung dịch AgNO3 trong NH3, thu được m gam Ag. Giá trị của m là bao nhiêu?",
+      "stem": "Cho 18 gam glucose tác dụng hết với lượng dư dung dịch AgNO₃ trong NH₃, thu được m gam Ag. Giá trị của m là bao nhiêu?",
       "given": "• $m_{\\text{glucose}} = 18\\text{ g}$ ($M = 180$) tác dụng hết với lượng dư $AgNO_3/NH_3$ thu được $m$ gam $Ag$.\n• PT: $C_6H_{12}O_6\\ (180) \\xrightarrow{AgNO_3/NH_3} 2Ag\\ (108)$.\n• Nguyên tử khối: $H = 1,\\ C = 12,\\ O = 16,\\ Ag = 108$.",
       "steps": [
         {
@@ -2721,15 +2721,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "2200",
-      "solution": "Đổi 2 tấn = 2000 kg. Phản ứng: [C6H7O2(OH)3]n (M mắt xích = 162) + 3n HNO3 → [C6H7O2(ONO2)3]n (M mắt xích = 297) + 3n H2O. Với hiệu suất 60%, khối lượng cellulose trinitrate thu được là: m = 2000 × (297 / 162) × 0,60 = 2200 (kg).",
+      "solution": "Đổi 2 tấn = 2000 kg. Phản ứng: [C₆H₇O₂(OH)₃]ₙ (M mắt xích = 162) + 3n HNO₃ → [C₆H₇O₂(ONO₂)₃]ₙ (M mắt xích = 297) + 3n H₂O. Với hiệu suất 60%, khối lượng cellulose trinitrate thu được là: m = 2000 × (297 / 162) × 0,60 = 2200 (kg).",
       "isCalc": true,
-      "explanation": "Đổi 2 tấn = 2000 kg. Phản ứng: [C6H7O2(OH)3]n (M mắt xích = 162) + 3n HNO3 → [C6H7O2(ONO2)3]n (M mắt xích = 297) + 3n H2O. Với hiệu suất 60%, khối lượng cellulose trinitrate thu được là: m = 2000 × (297 / 162) × 0,60 = 2200 (kg)."
+      "explanation": "Đổi 2 tấn = 2000 kg. Phản ứng: [C₆H₇O₂(OH)₃]ₙ (M mắt xích = 162) + 3n HNO₃ → [C₆H₇O₂(ONO₂)₃]ₙ (M mắt xích = 297) + 3n H₂O. Với hiệu suất 60%, khối lượng cellulose trinitrate thu được là: m = 2000 × (297 / 162) × 0,60 = 2200 (kg)."
     },
     {
       "id": "chem-sa-14",
       "num": "Câu 13",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Thủy phân m gam saccharose với hiệu suất 75%, thu được hỗn hợp X. Cho toàn bộ X vào lượng dư dung dịch AgNO3 trong NH3, đun nóng, sau khi các phản ứng xảy ra hoàn toàn, thu được 3,24 gam Ag. Tính giá trị m.",
+      "stem": "Thủy phân m gam saccharose với hiệu suất 75%, thu được hỗn hợp X. Cho toàn bộ X vào lượng dư dung dịch AgNO₃ trong NH₃, đun nóng, sau khi các phản ứng xảy ra hoàn toàn, thu được 3,24 gam Ag. Tính giá trị m.",
       "given": "• Thủy phân $m$ gam saccharose ($C_{12}H_{22}O_{11}$, $M = 342$) với $H = 75\\%$ thu được hỗn hợp X.\n• Toàn bộ X phản ứng với $AgNO_3/NH_3$ dư thu được $21{,}6\\text{ g}$ $Ag$.\n• PT: $C_{12}H_{22}O_{11}\\ (342) + H_2O \\xrightarrow{H^+} C_6H_{12}O_6 + C_6H_{12}O_6 \\xrightarrow{AgNO_3/NH_3} 4Ag\\ (108)$.\n• Nguyên tử khối: $H = 1,\\ C = 12,\\ O = 16,\\ Ag = 108$.",
       "steps": [
         {
@@ -2742,15 +2742,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "3.42",
-      "solution": "n(Ag) = 3,24 / 108 = 0,03 mol. Saccharose không tráng bạc; thủy phân 1 mol saccharose tạo 1 mol glucose + 1 mol fructose, cả hai đều tráng bạc cho 2 mol Ag trong AgNO3/NH3 đun nóng ⇒ 1 mol saccharose phản ứng tạo tổng cộng 4 mol Ag. Suy ra n(saccharose phản ứng) = 0,03 / 4 = 0,0075 mol. Với hiệu suất 75%, n(saccharose ban đầu) = 0,0075 / 0,75 = 0,01 mol ⇒ m = 0,01 × 342 = 3,42 (g).",
+      "solution": "n(Ag) = 3,24 / 108 = 0,03 mol. Saccharose không tráng bạc; thủy phân 1 mol saccharose tạo 1 mol glucose + 1 mol fructose, cả hai đều tráng bạc cho 2 mol Ag trong AgNO₃/NH₃ đun nóng ⇒ 1 mol saccharose phản ứng tạo tổng cộng 4 mol Ag. Suy ra n(saccharose phản ứng) = 0,03 / 4 = 0,0075 mol. Với hiệu suất 75%, n(saccharose ban đầu) = 0,0075 / 0,75 = 0,01 mol ⇒ m = 0,01 × 342 = 3,42 (g).",
       "isCalc": true,
-      "explanation": "n(Ag) = 3,24 / 108 = 0,03 mol. Saccharose không tráng bạc; thủy phân 1 mol saccharose tạo 1 mol glucose + 1 mol fructose, cả hai đều tráng bạc cho 2 mol Ag trong AgNO3/NH3 đun nóng ⇒ 1 mol saccharose phản ứng tạo tổng cộng 4 mol Ag. Suy ra n(saccharose phản ứng) = 0,03 / 4 = 0,0075 mol. Với hiệu suất 75%, n(saccharose ban đầu) = 0,0075 / 0,75 = 0,01 mol ⇒ m = 0,01 × 342 = 3,42 (g)."
+      "explanation": "n(Ag) = 3,24 / 108 = 0,03 mol. Saccharose không tráng bạc; thủy phân 1 mol saccharose tạo 1 mol glucose + 1 mol fructose, cả hai đều tráng bạc cho 2 mol Ag trong AgNO₃/NH₃ đun nóng ⇒ 1 mol saccharose phản ứng tạo tổng cộng 4 mol Ag. Suy ra n(saccharose phản ứng) = 0,03 / 4 = 0,0075 mol. Với hiệu suất 75%, n(saccharose ban đầu) = 0,0075 / 0,75 = 0,01 mol ⇒ m = 0,01 × 342 = 3,42 (g)."
     },
     {
       "id": "chem-sa-15",
       "num": "Câu 14",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Cho các amine sau:\n(1) CH3NH2; (2) (C6H5)3N ; (3) C6H5NH2; (4) C2H5NH2; (5) (CH3)3N; (6) (C6H5)2NH; (7) (CH3)2NH;\nLiệt kê các alkylamine theo thứ tự tăng dần. (ví dụ: 1234, 456...)",
+      "stem": "Cho các amine sau:\n(1) CH₃NH₂; (2) (C₆H₅)₃N ; (3) C₆H₅NH₂; (4) C₂H₅NH₂; (5) (CH₃)₃N; (6) (C₆H₅)₂NH; (7) (CH₃)₂NH;\nLiệt kê các alkylamine theo thứ tự tăng dần. (ví dụ: 1234, 456...)",
       "given": "• (1) $CH_3NH_2$; (2) $(C_6H_5)_3N$; (3) $C_6H_5NH_2$; (4) $C_2H_5NH_2$; (5) $(CH_3)_3N$; (6) $(C_6H_5)_2NH$; (7) $(CH_3)_2NH$.",
       "steps": [
         {
@@ -2763,9 +2763,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "1457",
-      "solution": "Alkylamine có nguyên tử N chỉ liên kết với gốc alkyl (no, mạch hở):\n(1) CH3NH2 (alkylamine), (2) (C6H5)3N (arylamine), (3) C6H5NH2 (arylamine), (4) C2H5NH2 (alkylamine), (5) (CH3)3N (alkylamine), (6) (C6H5)2NH (arylamine), (7) (CH3)2NH (alkylamine).\nDãy số theo thứ tự tăng dần: 1457.",
+      "solution": "Alkylamine có nguyên tử N chỉ liên kết với gốc alkyl (no, mạch hở):\n(1) CH₃NH₂ (alkylamine), (2) (C₆H₅)₃N (arylamine), (3) C₆H₅NH₂ (arylamine), (4) C₂H₅NH₂ (alkylamine), (5) (CH₃)₃N (alkylamine), (6) (C₆H₅)₂NH (arylamine), (7) (CH₃)₂NH (alkylamine).\nDãy số theo thứ tự tăng dần: 1457.",
       "isCalc": false,
-      "explanation": "Alkylamine có nguyên tử N chỉ liên kết với gốc alkyl (no, mạch hở):\n(1) CH3NH2 (alkylamine), (2) (C6H5)3N (arylamine), (3) C6H5NH2 (arylamine), (4) C2H5NH2 (alkylamine), (5) (CH3)3N (alkylamine), (6) (C6H5)2NH (arylamine), (7) (CH3)2NH (alkylamine).\nDãy số theo thứ tự tăng dần: 1457."
+      "explanation": "Alkylamine có nguyên tử N chỉ liên kết với gốc alkyl (no, mạch hở):\n(1) CH₃NH₂ (alkylamine), (2) (C₆H₅)₃N (arylamine), (3) C₆H₅NH₂ (arylamine), (4) C₂H₅NH₂ (alkylamine), (5) (CH₃)₃N (alkylamine), (6) (C₆H₅)₂NH (arylamine), (7) (CH₃)₂NH (alkylamine).\nDãy số theo thứ tự tăng dần: 1457."
     },
     {
       "id": "chem-sa-16",
@@ -2784,9 +2784,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "22.3",
-      "solution": "n(Gly) = 15 / 75 = 0,2 mol. Muối là ClH3N-CH2-COOH (M = 75 + 36,5 = 111,5 g/mol). Khối lượng muối m = 0,2 × 111,5 = 22,3 (g).",
+      "solution": "n(Gly) = 15 / 75 = 0,2 mol. Muối là ClH₃N-CH₂-COOH (M = 75 + 36,5 = 111,5 g/mol). Khối lượng muối m = 0,2 × 111,5 = 22,3 (g).",
       "isCalc": true,
-      "explanation": "n(Gly) = 15 / 75 = 0,2 mol. Muối là ClH3N-CH2-COOH (M = 75 + 36,5 = 111,5 g/mol). Khối lượng muối m = 0,2 × 111,5 = 22,3 (g)."
+      "explanation": "n(Gly) = 15 / 75 = 0,2 mol. Muối là ClH₃N-CH₂-COOH (M = 75 + 36,5 = 111,5 g/mol). Khối lượng muối m = 0,2 × 111,5 = 22,3 (g)."
     },
     {
       "id": "chem-sa-17",
@@ -2826,9 +2826,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "24.95",
-      "solution": "n(Ala) = 8,9 / 89 = 0,1 mol ⇒ muối X là ClH3N-CH(CH3)-COOH (0,1 mol). n(NaOH) = 0,2 × 2 = 0,4 mol.\nPhản ứng: ClH3N-CH(CH3)-COOH + 2NaOH → H2N-CH(CH3)-COONa + NaCl + 2H2O.\nSau phản ứng thu được: 0,1 mol Ala-Na (M = 111 ⇒ 11,1 g), 0,1 mol NaCl (M = 58,5 ⇒ 5,85 g), và NaOH dư = 0,4 - 0,2 = 0,2 mol (M = 40 ⇒ 8,0 g).\nTổng khối lượng chất rắn khan: m = 11,1 + 5,85 + 8,0 = 24,95 (g).",
+      "solution": "n(Ala) = 8,9 / 89 = 0,1 mol ⇒ muối X là ClH₃N-CH(CH₃)-COOH (0,1 mol). n(NaOH) = 0,2 × 2 = 0,4 mol.\nPhản ứng: ClH₃N-CH(CH₃)-COOH + 2NaOH → H₂N-CH(CH₃)-COONa + NaCl + 2H₂O.\nSau phản ứng thu được: 0,1 mol Ala-Na (M = 111 ⇒ 11,1 g), 0,1 mol NaCl (M = 58,5 ⇒ 5,85 g), và NaOH dư = 0,4 - 0,2 = 0,2 mol (M = 40 ⇒ 8,0 g).\nTổng khối lượng chất rắn khan: m = 11,1 + 5,85 + 8,0 = 24,95 (g).",
       "isCalc": true,
-      "explanation": "n(Ala) = 8,9 / 89 = 0,1 mol ⇒ muối X là ClH3N-CH(CH3)-COOH (0,1 mol). n(NaOH) = 0,2 × 2 = 0,4 mol.\nPhản ứng: ClH3N-CH(CH3)-COOH + 2NaOH → H2N-CH(CH3)-COONa + NaCl + 2H2O.\nSau phản ứng thu được: 0,1 mol Ala-Na (M = 111 ⇒ 11,1 g), 0,1 mol NaCl (M = 58,5 ⇒ 5,85 g), và NaOH dư = 0,4 - 0,2 = 0,2 mol (M = 40 ⇒ 8,0 g).\nTổng khối lượng chất rắn khan: m = 11,1 + 5,85 + 8,0 = 24,95 (g)."
+      "explanation": "n(Ala) = 8,9 / 89 = 0,1 mol ⇒ muối X là ClH₃N-CH(CH₃)-COOH (0,1 mol). n(NaOH) = 0,2 × 2 = 0,4 mol.\nPhản ứng: ClH₃N-CH(CH₃)-COOH + 2NaOH → H₂N-CH(CH₃)-COONa + NaCl + 2H₂O.\nSau phản ứng thu được: 0,1 mol Ala-Na (M = 111 ⇒ 11,1 g), 0,1 mol NaCl (M = 58,5 ⇒ 5,85 g), và NaOH dư = 0,4 - 0,2 = 0,2 mol (M = 40 ⇒ 8,0 g).\nTổng khối lượng chất rắn khan: m = 11,1 + 5,85 + 8,0 = 24,95 (g)."
     },
     {
       "id": "chem-sa-19",
@@ -2847,15 +2847,15 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "45",
-      "solution": "Bảo toàn khối lượng: m(HCl) = 8,15 - 4,5 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 4,5 / 0,1 = 45 (g/mol; công thức C2H7N).",
+      "solution": "Bảo toàn khối lượng: m(HCl) = 8,15 - 4,5 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 4,5 / 0,1 = 45 (g/mol; công thức C₂H₇N).",
       "isCalc": true,
-      "explanation": "Bảo toàn khối lượng: m(HCl) = 8,15 - 4,5 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 4,5 / 0,1 = 45 (g/mol; công thức C2H7N)."
+      "explanation": "Bảo toàn khối lượng: m(HCl) = 8,15 - 4,5 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 4,5 / 0,1 = 45 (g/mol; công thức C₂H₇N)."
     },
     {
       "id": "chem-sa-20",
       "num": "Câu 19",
       "part": "Phần 3: Trả lời ngắn",
-      "stem": "Cho các amine sau:\n(1) C6H5NH2; (2) C2H5NH2; (3) (CH3)3N; (4) (C6H5)2NH; (5) (C6H5)3N; (6) CH3NH2 ; (7) (CH3)2NH;\nLiệt kê các arylamine theo thứ tự tăng dần. (ví dụ: 1234, 456...)",
+      "stem": "Cho các amine sau:\n(1) C₆H₅NH₂; (2) C₂H₅NH₂; (3) (CH₃)₃N; (4) (C₆H₅)₂NH; (5) (C₆H₅)₃N; (6) CH₃NH₂ ; (7) (CH₃)₂NH;\nLiệt kê các arylamine theo thứ tự tăng dần. (ví dụ: 1234, 456...)",
       "given": "• (1) $C_6H_5NH_2$; (2) $C_2H_5NH_2$; (3) $(CH_3)_3N$; (4) $(C_6H_5)_2NH$; (5) $(C_6H_5)_3N$; (6) $CH_3NH_2$; (7) $(CH_3)_2NH$.",
       "steps": [
         {
@@ -2868,9 +2868,9 @@ window.HOAHOC_DATA = {
         }
       ],
       "answer": "145",
-      "solution": "Arylamine có nguyên tử N liên kết trực tiếp với vòng benzene (gốc aryl):\n(1) C6H5NH2 (arylamine), (2) C2H5NH2 (alkylamine), (3) (CH3)3N (alkylamine), (4) (C6H5)2NH (arylamine), (5) (C6H5)3N (arylamine), (6) CH3NH2 (alkylamine), (7) (CH3)2NH (alkylamine).\nDãy số theo thứ tự tăng dần: 145.",
+      "solution": "Arylamine có nguyên tử N liên kết trực tiếp với vòng benzene (gốc aryl):\n(1) C₆H₅NH₂ (arylamine), (2) C₂H₅NH₂ (alkylamine), (3) (CH₃)₃N (alkylamine), (4) (C₆H₅)₂NH (arylamine), (5) (C₆H₅)₃N (arylamine), (6) CH₃NH₂ (alkylamine), (7) (CH₃)₂NH (alkylamine).\nDãy số theo thứ tự tăng dần: 145.",
       "isCalc": false,
-      "explanation": "Arylamine có nguyên tử N liên kết trực tiếp với vòng benzene (gốc aryl):\n(1) C6H5NH2 (arylamine), (2) C2H5NH2 (alkylamine), (3) (CH3)3N (alkylamine), (4) (C6H5)2NH (arylamine), (5) (C6H5)3N (arylamine), (6) CH3NH2 (alkylamine), (7) (CH3)2NH (alkylamine).\nDãy số theo thứ tự tăng dần: 145."
+      "explanation": "Arylamine có nguyên tử N liên kết trực tiếp với vòng benzene (gốc aryl):\n(1) C₆H₅NH₂ (arylamine), (2) C₂H₅NH₂ (alkylamine), (3) (CH₃)₃N (alkylamine), (4) (C₆H₅)₂NH (arylamine), (5) (C₆H₅)₃N (arylamine), (6) CH₃NH₂ (alkylamine), (7) (CH₃)₂NH (alkylamine).\nDãy số theo thứ tự tăng dần: 145."
     }
   ]
 };
