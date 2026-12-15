@@ -392,11 +392,13 @@
   }
 
   const INVALID_NAME_MESSAGE =
-    'Vui lòng nhập tên thật đầy đủ từ 4 ký tự trở lên (ví dụ: Cường, Khoa, Nguyễn Văn Khoa).';
+    'Vui lòng nhập tên thật hợp lệ từ 2 ký tự trở lên (ví dụ: Vy, Vân, Cường, Nguyễn Văn Khoa).';
 
   const DUMMY_NAME_TOKENS = new Set([
-    'abc', 'abcd', 'abcde', 'abcdef', 'bcd',
+    'ab', 'ac', 'ad', 'ae', 'ax', 'az', 'bc', 'cd', 'de', 'ef', 'xy', 'xz', 'zz',
+    'abc', 'abcd', 'abcde', 'abcdef', 'bcd', 'cde', 'def', 'xyz',
     'qwe', 'qwer', 'qwerty', 'asd', 'asdf', 'zxc', 'zxcv',
+    'lol', 'wtf', 'idk', 'bot', 'dev', 'vip', 'pro', 'dm', 'cl', 'vl',
     'test', 'tester', 'admin', 'user', 'guest', 'demo', 'fake',
     'null', 'none', 'name', 'ten', 'khach',
     'hehe', 'hihi', 'haha', 'aaaa', 'bbbb', 'xxxx',
@@ -417,7 +419,7 @@
 
   function validateDisplayName(rawName) {
     const name = String(rawName || '').trim().replace(/\s+/g, ' ');
-    if (name.length < 4) {
+    if (name.length < 2) {
       return { valid: false, name };
     }
     if (!/^[\p{L}\s]+$/u.test(name)) {
@@ -433,7 +435,10 @@
     const words = name.split(' ');
     for (const word of words) {
       if (!word) continue;
-      if (REPEATED_CHAR_RE.test(word)) {
+      if (
+        REPEATED_CHAR_RE.test(word) ||
+        (word.length === 2 && word[0].toLowerCase() === word[1].toLowerCase())
+      ) {
         return { valid: false, name };
       }
       if (!VIETNAMESE_VOWEL_RE.test(word)) {

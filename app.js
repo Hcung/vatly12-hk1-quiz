@@ -363,9 +363,10 @@
       const totalMc = getRawList('mc').length;
       const totalTf = getRawList('tf').length;
       const totalSa = getRawList('sa').length;
+      const mcTarget = ACTIVE_SUBJECT === 'tienganh' ? 40 : 18;
       const tfTarget = ACTIVE_SUBJECT === 'lichsu' ? 6 : 4;
       return {
-        targetMc: Math.min(18, totalMc),
+        targetMc: Math.min(mcTarget, totalMc),
         targetTf: Math.min(tfTarget, totalTf),
         targetSa: Math.min(6, totalSa)
       };
@@ -2127,7 +2128,7 @@
         </div>
         <div class="exam-summary-grid">
           <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/${sc.mcTotal} câu (${sc.mcScore.toFixed(2)} / ${sc.mcMax.toFixed(2)} đ)</strong></div>
-          <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/${sc.tfTotal} trọn vẹn (${sc.tfScore.toFixed(2)} / ${sc.tfMax.toFixed(2)} đ)</strong></div>
+          ${sc.tfTotal > 0 ? `<div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/${sc.tfTotal} trọn vẹn (${sc.tfScore.toFixed(2)} / ${sc.tfMax.toFixed(2)} đ)</strong></div>` : ''}
           ${sc.saTotal > 0 ? `<div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/${sc.saTotal} câu (${sc.saScore.toFixed(2)} / ${sc.saMax.toFixed(2)} đ)</strong></div>` : ''}
         </div>
       `;
@@ -2241,7 +2242,7 @@
           <div style="font-weight:700;font-size:1.05rem;margin-bottom:4px;">Tổng điểm: ${sc.total.toFixed(2)} / ${sc.maxTotal.toFixed(2)} điểm</div>
           <div class="exam-summary-grid">
             <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/${sc.mcTotal} câu (${sc.mcScore.toFixed(2)} / ${sc.mcMax.toFixed(2)} đ)</strong></div>
-            <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/${sc.tfTotal} trọn vẹn (${sc.tfScore.toFixed(2)} / ${sc.tfMax.toFixed(2)} đ)</strong></div>
+            ${sc.tfTotal > 0 ? `<div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/${sc.tfTotal} trọn vẹn (${sc.tfScore.toFixed(2)} / ${sc.tfMax.toFixed(2)} đ)</strong></div>` : ''}
             ${sc.saTotal > 0 ? `<div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/${sc.saTotal} câu (${sc.saScore.toFixed(2)} / ${sc.saMax.toFixed(2)} đ)</strong></div>` : ''}
           </div>
         `;
