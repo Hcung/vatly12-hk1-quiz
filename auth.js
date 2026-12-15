@@ -391,7 +391,7 @@
     return document.getElementById(id);
   }
 
-  function showGateModal(mode, message, retryAfterSec = 0) {
+  function showGateModal(mode, message, retryAfterSec = 0, note = '') {
     const overlay = $('quiz-auth-overlay');
     const form = $('quiz-auth-form');
     const lockBox = $('quiz-lock-box');
@@ -418,12 +418,17 @@
       form.classList.add('hidden');
       lockBox.classList.remove('hidden');
       let remaining = Number(retryAfterSec) || 0;
+      const customNote = String(note || '').trim();
       const updateLockText = () => {
         if (!lockMsg) return;
+        lockMsg.style.whiteSpace = 'pre-line';
         if (mode === 'timeout' && remaining > 0) {
-          lockMsg.textContent = `Bạn đang bị tạm khóa bởi quản trị viên. Vui lòng thử lại sau ${remaining} giây.`;
+          const base = `Bạn đang bị tạm khóa bởi quản trị viên. Vui lòng thử lại sau ${remaining} giây.`;
+          lockMsg.textContent = customNote ? `${base}\n📩 Thông báo: ${customNote}` : base;
         } else {
-          lockMsg.textContent = message || 'Phiên truy cập của bạn đã bị khóa.';
+          const base = message || 'Phiên truy cập của bạn đã bị khóa.';
+          lockMsg.textContent =
+            customNote && !base.includes(customNote) ? `${base}\n📩 Thông báo: ${customNote}` : base;
         }
       };
       updateLockText();
@@ -499,9 +504,9 @@
           updateHeaderUserBadge(null);
           showGateModal('login', data.error || 'Bạn đã bị quản trị viên đăng xuất.');
         } else if (data.status === 'banned') {
-          showGateModal('banned', data.error);
+          showGateModal('banned', data.error, 0, data.note || '');
         } else if (data.status === 'timeout') {
-          showGateModal('timeout', data.error, data.retryAfterSec);
+          showGateModal('timeout', data.error, data.retryAfterSec, data.note || '');
         }
         return;
       }
@@ -565,9 +570,9 @@
 
       if (!data.ok) {
         if (data.status === 'banned') {
-          showGateModal('banned', data.error);
+          showGateModal('banned', data.error, 0, data.note || '');
         } else if (data.status === 'timeout') {
-          showGateModal('timeout', data.error, data.retryAfterSec);
+          showGateModal('timeout', data.error, data.retryAfterSec, data.note || '');
         } else {
           if (errEl) {
             errEl.textContent = data.error || 'Đăng nhập thất bại.';
@@ -771,11 +776,11 @@
           return;
         }
         if (res && res.status === 'banned') {
-          showGateModal('banned', res.error);
+          showGateModal('banned', res.error, 0, res.note || '');
           return;
         }
         if (res && res.status === 'timeout') {
-          showGateModal('timeout', res.error, res.retryAfterSec);
+          showGateModal('timeout', res.error, res.retryAfterSec, res.note || '');
           return;
         }
       } catch {}
