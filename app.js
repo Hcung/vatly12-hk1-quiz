@@ -949,13 +949,101 @@
         dom.feedbackBox.appendChild(strong);
       }
 
-      if (detailText) {
+      if (detailText && typeof detailText === 'object') {
+        const dual = document.createElement('div');
+        dual.className = 'feedback-dual';
+        if (!titleText) dual.style.marginTop = '0';
+
+        const makePart = (cls, partTitle, partText) => {
+          const part = document.createElement('div');
+          part.className = `feedback-part ${cls}`;
+
+          const partTitleEl = document.createElement('div');
+          partTitleEl.className = 'feedback-part-title';
+          partTitleEl.textContent = partTitle || '';
+
+          const partBodyEl = document.createElement('div');
+          partBodyEl.className = 'feedback-part-body';
+          setRichText(partBodyEl, partText || '');
+
+          part.appendChild(partTitleEl);
+          part.appendChild(partBodyEl);
+          return part;
+        };
+
+        if (detailText.wrongTitle || detailText.wrongText) {
+          dual.appendChild(makePart('is-wrong', detailText.wrongTitle, detailText.wrongText));
+        }
+        if (detailText.correctTitle || detailText.correctText) {
+          dual.appendChild(makePart('is-correct', detailText.correctTitle, detailText.correctText));
+        }
+        if (dual.childNodes.length > 0) {
+          dom.feedbackBox.appendChild(dual);
+        }
+      } else if (detailText) {
         const detail = document.createElement('div');
         detail.className = 'feedback-detail';
         if (!titleText) detail.style.marginTop = '0';
         setRichText(detail, detailText);
         dom.feedbackBox.appendChild(detail);
       }
+    }
+
+    function extractOptionNoteFromExplanation(explanation, origKey) {
+      if (!explanation || !origKey) return '';
+      const escapedKey = origKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(
+        `(?:^|[;\\n•\\-–]|\\.\\s+)\\s*(?:(?:Phương án|Đáp án|Ý|Câu)\\s+)?(${escapedKey}\\s+(?:sai|không\\s+đúng|chưa\\s+đúng)\\b[^;\\n]*)`,
+        'i'
+      );
+      const m = String(explanation).match(re);
+      return m && m[1] ? m[1].trim() : '';
+    }
+
+    function buildWrongChoiceFeedback(
+      q,
+      selectedOrigKey,
+      selectedDisplayKey,
+      selectedText,
+      correctOrigKey,
+      correctDisplayKey,
+      correctExpText,
+      origToDisplay
+    ) {
+      let wrongText = '';
+      const rawOptExp = q && q.optionExplanations && typeof q.optionExplanations === 'object'
+        ? q.optionExplanations[selectedOrigKey]
+        : '';
+
+      if (typeof rawOptExp === 'string' && rawOptExp.trim()) {
+        wrongText = origToDisplay
+          ? remapMcExplanation(rawOptExp.trim(), origToDisplay)
+          : rawOptExp.trim();
+      } else {
+        const extracted = extractOptionNoteFromExplanation(q && q.explanation, selectedOrigKey);
+        if (extracted) {
+          wrongText = origToDisplay
+            ? remapMcExplanation(extracted, origToDisplay)
+            : extracted;
+        }
+      }
+
+      if (!wrongText) {
+        const cleanSelectedText = String(selectedText || '').trim();
+        wrongText = cleanSelectedText
+          ? `Bạn chọn ${selectedDisplayKey} (${cleanSelectedText}) — chưa đúng vì không khớp với dữ kiện/kết luận của bài toán (xem đối chiếu bên dưới).`
+          : `Bạn chọn ${selectedDisplayKey} — chưa đúng vì không khớp với dữ kiện/kết luận của bài toán (xem đối chiếu bên dưới).`;
+      }
+
+      const cleanCorrectExp = String(correctExpText || '').trim();
+      const correctText = cleanCorrectExp || `Đáp án đúng là ${correctDisplayKey}.`;
+
+      return {
+        wrongTitle: `Vì sao ${selectedDisplayKey} sai:`,
+        wrongText,
+        correctTitle: `Vì sao ${correctDisplayKey} đúng:`,
+        correctText
+      };
     }
 
     function remapMcExplanation(text, origToDisplay) {
@@ -1222,17 +1310,38 @@
 
       if (saved.checked) {
         const origToDisplay = {};
+        const origToText = {};
         displayEntries.forEach((e) => {
           origToDisplay[e.origKey] = e.displayKey;
+          origToText[e.origKey] = e.text;
         });
         const correctDisplayKey = origToDisplay[q.answer] || q.answer;
         const statusTitle = saved.isCorrect
           ? 'Chính xác!'
           : `Chưa đúng. Đáp án đúng là ${correctDisplayKey}.`;
-        const expText = modeState.shuffleOptions && rawOptions.length > 1
+        const isShuffled = modeState.shuffleOptions && rawOptions.length > 1;
+        const expText = isShuffled
           ? remapMcExplanation(q.explanation || '', origToDisplay)
           : (q.explanation || '');
-        showFeedback(saved.isCorrect ? 'correct' : 'wrong', statusTitle, expText);
+
+        if (!saved.isCorrect) {
+          const selectedOrigKey = saved.selected || '';
+          const selectedDisplayKey = origToDisplay[selectedOrigKey] || selectedOrigKey;
+          const selectedText = origToText[selectedOrigKey] || '';
+          const dualDetail = buildWrongChoiceFeedback(
+            q,
+            selectedOrigKey,
+            selectedDisplayKey,
+            selectedText,
+            q.answer,
+            correctDisplayKey,
+            expText,
+            isShuffled ? origToDisplay : null
+          );
+          showFeedback('wrong', statusTitle, dualDetail);
+        } else {
+          showFeedback('correct', statusTitle, expText);
+        }
       }
     }
 
