@@ -773,8 +773,8 @@ textarea {
   border-radius: var(--radius-md);
   background: var(--surface);
   color: var(--text);
-  font-size: 0.96rem;
-  line-height: 1.55;
+  font-size: 1.08rem;
+  line-height: 1.6;
   cursor: pointer;
   min-width: 0;
   overflow-wrap: break-word;
@@ -863,6 +863,17 @@ textarea {
   flex: 1;
   min-width: 0;
   overflow-wrap: break-word;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
+.mc-text .katex,
+.tf-stmt-text .katex {
+  font-size: 1.24em;
+}
+
+.feedback-box .katex {
+  font-size: 1.15em;
 }
 
 /* ==========================================================================
@@ -922,6 +933,8 @@ textarea {
   flex: 1;
   min-width: 0;
   overflow-wrap: break-word;
+  font-size: 1.05rem;
+  line-height: 1.6;
 }
 
 .tf-actions {
