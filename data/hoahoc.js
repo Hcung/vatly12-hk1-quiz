@@ -2621,7 +2621,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(Ag) = 27 / 108 = 0,25 mol. 1 mol glucose (C₆H₁₂O₆, M = 180) tráng bạc tạo 2 mol Ag ⇒ n(glucose) = 0,25 / 2 = 0,125 mol ⇒ m = 0,125 × 180 = 22,5 (g)."
     },
     {
-      "id": "chem-sa-9",
+      "id": "chem-sa-8",
       "num": "Câu 8",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Tiến hành các thí nghiệm sau:\n(1) Cho glucose tác dụng với dung dịch AgNO₃ dư (trong dung dịch NH₃, t°).\n(2) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)₂.\n(3) Cho glucose tác dụng với dung dịch bromine.\n(4) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)₂, đun nóng.\nSau khi các phản ứng kết thúc, sắp xếp thí nghiệm xảy ra phản ứng oxi hóa - khử thành một dãy số theo thứ tự giảm dần?",
@@ -2642,7 +2642,7 @@ window.HOAHOC_DATA = {
       "explanation": "- (1) Có phản ứng oxi hóa - khử: Ag+ bị khử xuống Ag₀, nhóm CHO bị oxi hóa.\n- (2) Không phải oxi hóa - khử: glucose hòa tan Cu(OH)₂ ở nhiệt độ thường tạo phức đồng-glucose màu xanh lam (phản ứng tạo phức chất của polyalcohol).\n- (3) Có phản ứng oxi hóa - khử: Br₂ bị khử xuống Br-, glucose bị oxi hóa thành gluconic acid.\n- (4) Có phản ứng oxi hóa - khử: khi đun nóng, Cu₂+ trong Cu(OH)₂ bị khử xuống Cu+ (kết tủa đỏ gạch Cu₂O).\nCác thí nghiệm xảy ra phản ứng oxi hóa - khử là (1), (3), (4). Sắp xếp theo thứ tự giảm dần: 431."
     },
     {
-      "id": "chem-sa-10",
+      "id": "chem-sa-9",
       "num": "Câu 9",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 7,5 gam glycine tác dụng vừa đủ với dung dịch KOH thu được m gam muối. Tính giá trị của m.",
@@ -2663,7 +2663,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(Gly) = 7,5 / 75 = 0,1 mol. Muối thu được là H₂NCH₂COOK (M = 75 - 1 + 39 = 113 g/mol). Khối lượng muối m = 0,1 × 113 = 11,3 (g)."
     },
     {
-      "id": "chem-sa-11",
+      "id": "chem-sa-10",
       "num": "Câu 10",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 18 gam glucose tác dụng hết với lượng dư dung dịch AgNO₃ trong NH₃, thu được m gam Ag. Giá trị của m là bao nhiêu?",
@@ -2684,7 +2684,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(glucose) = 18 / 180 = 0,1 mol ⇒ n(Ag) = 2 × 0,1 = 0,2 mol ⇒ m(Ag) = 0,2 × 108 = 21,6 (g)."
     },
     {
-      "id": "chem-sa-12",
+      "id": "chem-sa-11",
       "num": "Câu 11",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho các polymer: poly(vinyl chloride), cellulose, polycaproamide, polystyrene, cellulose triacetate, nylon-6,6. Số polymer tổng hợp là",
@@ -2705,7 +2705,7 @@ window.HOAHOC_DATA = {
       "explanation": "Phân loại nguồn gốc:\n- Polymer tổng hợp (4): poly(vinyl chloride), polycaproamide (tơ capron / nylon-6), polystyrene, nylon-6,6.\n- Polymer thiên nhiên (1): cellulose.\n- Polymer bán tổng hợp / nhân tạo (1): cellulose triacetate (tơ acetate).\nVậy có 4 polymer tổng hợp."
     },
     {
-      "id": "chem-sa-13",
+      "id": "chem-sa-12",
       "num": "Câu 12",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cellulose trinitrate được điều chế từ phản ứng giữa nitric acid với cellulose (hiệu suất phản ứng 60% tính theo cellulose). Nếu dùng 2 tấn cellulose thì khối lượng cellulose trinitrate thu được là bao nhiêu kg?",
@@ -2726,7 +2726,7 @@ window.HOAHOC_DATA = {
       "explanation": "Đổi 2 tấn = 2000 kg. Phản ứng: [C₆H₇O₂(OH)₃]ₙ (M mắt xích = 162) + 3n HNO₃ → [C₆H₇O₂(ONO₂)₃]ₙ (M mắt xích = 297) + 3n H₂O. Với hiệu suất 60%, khối lượng cellulose trinitrate thu được là: m = 2000 × (297 / 162) × 0,60 = 2200 (kg)."
     },
     {
-      "id": "chem-sa-14",
+      "id": "chem-sa-13",
       "num": "Câu 13",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Thủy phân m gam saccharose với hiệu suất 75%, thu được hỗn hợp X. Cho toàn bộ X vào lượng dư dung dịch AgNO₃ trong NH₃, đun nóng, sau khi các phản ứng xảy ra hoàn toàn, thu được 3,24 gam Ag. Tính giá trị m.",
@@ -2747,7 +2747,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(Ag) = 3,24 / 108 = 0,03 mol. Saccharose không tráng bạc; thủy phân 1 mol saccharose tạo 1 mol glucose + 1 mol fructose, cả hai đều tráng bạc cho 2 mol Ag trong AgNO₃/NH₃ đun nóng ⇒ 1 mol saccharose phản ứng tạo tổng cộng 4 mol Ag. Suy ra n(saccharose phản ứng) = 0,03 / 4 = 0,0075 mol. Với hiệu suất 75%, n(saccharose ban đầu) = 0,0075 / 0,75 = 0,01 mol ⇒ m = 0,01 × 342 = 3,42 (g)."
     },
     {
-      "id": "chem-sa-15",
+      "id": "chem-sa-14",
       "num": "Câu 14",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho các amine sau:\n(1) CH₃NH₂; (2) (C₆H₅)₃N ; (3) C₆H₅NH₂; (4) C₂H₅NH₂; (5) (CH₃)₃N; (6) (C₆H₅)₂NH; (7) (CH₃)₂NH;\nLiệt kê các alkylamine theo thứ tự tăng dần. (ví dụ: 1234, 456...)",
@@ -2768,7 +2768,7 @@ window.HOAHOC_DATA = {
       "explanation": "Alkylamine có nguyên tử N chỉ liên kết với gốc alkyl (no, mạch hở):\n(1) CH₃NH₂ (alkylamine), (2) (C₆H₅)₃N (arylamine), (3) C₆H₅NH₂ (arylamine), (4) C₂H₅NH₂ (alkylamine), (5) (CH₃)₃N (alkylamine), (6) (C₆H₅)₂NH (arylamine), (7) (CH₃)₂NH (alkylamine).\nDãy số theo thứ tự tăng dần: 1457."
     },
     {
-      "id": "chem-sa-16",
+      "id": "chem-sa-15",
       "num": "Câu 15",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 15 gam glycine tác dụng vừa đủ với dung dịch HCl thu được m gam muối. Tính giá trị của m.",
@@ -2789,7 +2789,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(Gly) = 15 / 75 = 0,2 mol. Muối là ClH₃NCH₂COOH (M = 75 + 36,5 = 111,5 g/mol). Khối lượng muối m = 0,2 × 111,5 = 22,3 (g)."
     },
     {
-      "id": "chem-sa-17",
+      "id": "chem-sa-16",
       "num": "Câu 16",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Để phản ứng hết với m gam alanine cần vừa đủ 100 mL dung dịch NaOH 1 M. Giá trị của m là bao nhiêu?",
@@ -2810,7 +2810,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(NaOH) = 0,1 × 1 = 0,1 mol. Alanine (M = 89) phản ứng với NaOH theo tỉ lệ 1:1 ⇒ n(Ala) = 0,1 mol ⇒ m = 0,1 × 89 = 8,9 (g)."
     },
     {
-      "id": "chem-sa-18",
+      "id": "chem-sa-17",
       "num": "Câu 17",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 8,9 gam alanine tác dụng với HCl thu được muối X. Lấy toàn bộ muối X tác dụng với 200mL dung dịch NaOH 2M thu được dung dịch Y, cô cạn dung dịch thu được m gam chất rắn. Tính khối lượng chất rắn.",
@@ -2831,7 +2831,7 @@ window.HOAHOC_DATA = {
       "explanation": "n(Ala) = 8,9 / 89 = 0,1 mol ⇒ muối X là ClH₃NCH(CH₃)COOH (0,1 mol). n(NaOH) = 0,2 × 2 = 0,4 mol.\nPhản ứng: ClH₃NCH(CH₃)COOH + 2NaOH → H₂NCH(CH₃)COONa + NaCl + 2H₂O.\nSau phản ứng thu được: 0,1 mol Ala-Na (M = 111 ⇒ 11,1 g), 0,1 mol NaCl (M = 58,5 ⇒ 5,85 g), và NaOH dư = 0,4 - 0,2 = 0,2 mol (M = 40 ⇒ 8,0 g).\nTổng khối lượng chất rắn khan: m = 11,1 + 5,85 + 8,0 = 24,95 (g)."
     },
     {
-      "id": "chem-sa-19",
+      "id": "chem-sa-18",
       "num": "Câu 18",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 4,5 gam một amine no, đơn chức, mạch hở X tác dụng vừa đủ với dung dịch HCl thu được 8,15 gam muối. Tính phân tử khối của amine X.",
@@ -2852,7 +2852,7 @@ window.HOAHOC_DATA = {
       "explanation": "Bảo toàn khối lượng: m(HCl) = 8,15 - 4,5 = 3,65 g ⇒ n(HCl) = 3,65 / 36,5 = 0,1 mol. Vì X đơn chức nên n(X) = 0,1 mol ⇒ M(X) = 4,5 / 0,1 = 45 (g/mol; công thức C₂H₇N)."
     },
     {
-      "id": "chem-sa-20",
+      "id": "chem-sa-19",
       "num": "Câu 19",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho các amine sau:\n(1) C₆H₅NH₂; (2) C₂H₅NH₂; (3) (CH₃)₃N; (4) (C₆H₅)₂NH; (5) (C₆H₅)₃N; (6) CH₃NH₂ ; (7) (CH₃)₂NH;\nLiệt kê các arylamine theo thứ tự tăng dần. (ví dụ: 1234, 456...)",

@@ -1428,35 +1428,6 @@ window.SINHHOC_DATA = {
       "id": "bio-mc-47",
       "num": "Câu 47",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
-      "stem": "Ở một loài hoa, kiểu gene DD quy định hoa đỏ, Dd quy định hoa hồng, dd quy định hoa trắng. Phép lai giữa cây hoa đỏ với cây hoa trắng, ở thế hệ sau sẽ xuất hiện kiểu hình nào sau đây?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Toàn hoa đỏ"
-        },
-        {
-          "key": "B",
-          "text": "Toàn hoa hồng"
-        },
-        {
-          "key": "C",
-          "text": "1 hoa đỏ: 1 hoa trắng"
-        },
-        {
-          "key": "D",
-          "text": "1 hoa hồng: 1 hoa trắng"
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B: Phép lai $DD$ (hoa đỏ) $\\times$ $dd$ (hoa trắng) cho $100\\%$ $Dd$ (hoa hồng).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-48",
-      "num": "Câu 48",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
       "stem": "Ở đậu thơm, sự có mặt của 2 gene trội A, B trong cùng kiểu gene qui định màu hoa đỏ, các tổ hợp gene khác chỉ có 1 trong 2 loại gene trội trên, cũng như kiểu gene đồng hợp lặn sẽ cho kiểu hình hoa màu trắng. Cho biết các gene phân li độc lập trong quá trình di truyền. Lai 2 giống đậu hoa trắng thuần chủng, $F_1$ thu được toàn hoa màu đỏ. Cho $F_1$ tự thụ phấn thu được $F_2$ phân li theo tỉ lệ 9 cây hoa đỏ: 7 cây hoa trắng. Kiểu gene hoa trắng $F_2$ có thể là:",
       "options": [
         {
@@ -1483,8 +1454,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-49",
-      "num": "Câu 49",
+      "id": "bio-mc-48",
+      "num": "Câu 48",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
       "stem": "Ở một loài thực vật, khi cho lai giữa cây có hạt màu đỏ với cây có hạt màu trắng đều thuần chủng, $F_1$ thu được 100% hạt màu đỏ, $F_2$ thu được tỉ lệ 15 hạt màu đỏ: 1 hạt màu trắng. Biết rằng các gene qui định tính trạng nằm trên nhiễm sắc thể thường. Tính trạng trên chịu sự chi phối của quy luật",
       "options": [
@@ -1512,8 +1483,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-50",
-      "num": "Câu 50",
+      "id": "bio-mc-49",
+      "num": "Câu 49",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
       "stem": "Quá trình tổng hợp sắc tố ở cánh hoa của một loài thực vật do 2 cặp gene Aa và Bb nằm trên các cặp NST khác nhau quy định, trong kiểu gene nếu có cả A và B thì cho kiểu hình hoa đỏ, các kiểu gene khác đều cho kiểu hình hoa trắng. Dự đoán nào sau đây đúng?",
       "options": [
@@ -1541,8 +1512,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-51",
-      "num": "Câu 51",
+      "id": "bio-mc-50",
+      "num": "Câu 50",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
       "stem": "NST giới tính là gì?",
       "options": [
@@ -1570,8 +1541,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-52",
-      "num": "Câu 52",
+      "id": "bio-mc-51",
+      "num": "Câu 51",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 1)",
       "stem": "Mục đích của việc phân biệt sớm giới tính ở vật nuôi dựa trên các đặc điểm do gene trên NST giới tính là:",
       "options": [
@@ -1599,153 +1570,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-53",
-      "num": "Câu 53",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Đối tượng nghiên cứu di truyền học chính của Mendel là",
-      "options": [
-        {
-          "key": "A",
-          "text": "hoa phấn."
-        },
-        {
-          "key": "B",
-          "text": "lúa mì."
-        },
-        {
-          "key": "C",
-          "text": "ruồi giấm."
-        },
-        {
-          "key": "D",
-          "text": "đậu Hà Lan."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D (đậu Hà Lan).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-54",
-      "num": "Câu 54",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Những phép lai nào sau đây được gọi là phép lai phân tích?",
-      "options": [
-        {
-          "key": "A",
-          "text": "P: Aa × aa và P: AaBb × aabb."
-        },
-        {
-          "key": "B",
-          "text": "P: Aa × aa và P: Aabb × aaBb."
-        },
-        {
-          "key": "C",
-          "text": "P: Aa × aa và P: AaBb × AaBb."
-        },
-        {
-          "key": "D",
-          "text": "P: Aa × Aa và P: AaBb × aabb."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A (P: Aa × aa và P: AaBb × aabb).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-55",
-      "num": "Câu 55",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở đậu Hà Lan, hạt vàng trội hoàn toàn so với hạt xanh. Khi cho cây hạt vàng thuần chủng giao phấn với cây hạt xanh, kiểu hình thu được ở đời $F_{1}$ là",
-      "options": [
-        {
-          "key": "A",
-          "text": "1 hạt vàng: 1 hạt xanh."
-        },
-        {
-          "key": "B",
-          "text": "3 hạt vàng: 1 hạt xanh."
-        },
-        {
-          "key": "C",
-          "text": "1 hạt vàng: 3 hạt xanh."
-        },
-        {
-          "key": "D",
-          "text": "100% hạt vàng."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D (100% hạt vàng).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-56",
-      "num": "Câu 56",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Trong trường hợp một gene quy định một tính trạng (trội không hoàn toàn), tỉ lệ kiểu gene và tỉ lệ kiểu hình của phép lai P: Aa × Aa lần lượt là",
-      "options": [
-        {
-          "key": "A",
-          "text": "3: 1 và 1: 2: 1."
-        },
-        {
-          "key": "B",
-          "text": "1: 2: 1 và 3: 1."
-        },
-        {
-          "key": "C",
-          "text": "1: 2: 1 và 1: 2: 1."
-        },
-        {
-          "key": "D",
-          "text": "3: 1 và 3: 1."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C (1: 2: 1 và 1: 2: 1).",
-      "isCalc": true,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-57",
-      "num": "Câu 57",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở người, hệ nhóm máu ABO do 3 allele $I^{A}$, $I^{B}$, $I^{O}$ quy định. Người có kiểu gene $I^{A}I^{B}$ có nhóm máu AB. Nhận xét nào sau đây đúng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Allele $I^{A}$ và $I^{B}$ không cùng thuộc một locus gene."
-        },
-        {
-          "key": "B",
-          "text": "Allele $I^{A}$ và $I^{B}$ tương tác theo kiểu đồng trội."
-        },
-        {
-          "key": "C",
-          "text": "Allele $I^{A}$ trội hoàn toàn so với allele $I^{B}$."
-        },
-        {
-          "key": "D",
-          "text": "Allele $I^{A}$ và $I^{B}$ tương tác theo kiểu trội không hoàn toàn."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Allele $I^{A}$ và $I^{B}$ tương tác theo kiểu đồng trội).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-58",
-      "num": "Câu 58",
+      "id": "bio-mc-52",
+      "num": "Câu 52",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
       "stem": "Trong phép lai hai cơ thể dị hợp 2 cặp gene phân li độc lập (AaBb × AaBb), tỉ lệ phân li kiểu hình nào sau đây đặc trưng cho hiện tượng tương tác bổ sung?",
       "options": [
@@ -1773,37 +1599,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-59",
-      "num": "Câu 59",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Khi một gene đa hiệu bị đột biến (như gene quy định chuỗi β-hemoglobin gây bệnh hồng cầu hình liềm ở người) sẽ dẫn tới sự biến đổi",
-      "options": [
-        {
-          "key": "A",
-          "text": "ở toàn bộ kiểu hình của cơ thể."
-        },
-        {
-          "key": "B",
-          "text": "ở một loạt các tính trạng do nó chi phối."
-        },
-        {
-          "key": "C",
-          "text": "ở duy nhất một tính trạng hình dạng hồng cầu."
-        },
-        {
-          "key": "D",
-          "text": "chỉ ở các tính trạng liên kết với giới tính."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (ở một loạt các tính trạng do nó chi phối).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-60",
-      "num": "Câu 60",
+      "id": "bio-mc-53",
+      "num": "Câu 53",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
       "stem": "Về cơ sở sinh hóa, hiện tượng tương tác bổ sung giữa hai gene không allele cùng quy định màu sắc hoa được giải thích là",
       "options": [
@@ -1831,66 +1628,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-61",
-      "num": "Câu 61",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Xét 3 cặp gene phân li độc lập (Bb, Dd, Ee) quy định 3 tính trạng, trong đó 2 tính trạng đầu trội hoàn toàn, tính trạng thứ ba trội không hoàn toàn. Phép lai nào sau đây cho đời con có 12 loại kiểu hình và 27 loại kiểu gene?",
-      "options": [
-        {
-          "key": "A",
-          "text": "BbDdee × bbDdee."
-        },
-        {
-          "key": "B",
-          "text": "BbDdEe × BbDdEe."
-        },
-        {
-          "key": "C",
-          "text": "BBDdEe × BbDdee."
-        },
-        {
-          "key": "D",
-          "text": "BBDdee × BbDdEe."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (BbDdEe × BbDdEe).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-62",
-      "num": "Câu 62",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Động vật nào sau đây có cặp nhiễm sắc thể giới tính ở giới cái là XX và ở giới đực là XO?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Thỏ."
-        },
-        {
-          "key": "B",
-          "text": "Châu chấu."
-        },
-        {
-          "key": "C",
-          "text": "Gà."
-        },
-        {
-          "key": "D",
-          "text": "Ruồi giấm."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Châu chấu).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-63",
-      "num": "Câu 63",
+      "id": "bio-mc-54",
+      "num": "Câu 54",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
       "stem": "Trong quy luật di truyền liên kết với giới tính, kết quả của phép lai thuận và phép lai nghịch có đặc điểm là",
       "options": [
@@ -1918,182 +1657,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-64",
-      "num": "Câu 64",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Một gia đình có ông nội, bố, các con trai và các cháu trai đều bị tật có túm lông vành tai, còn các thành viên nữ đều bình thường. Đây là hiện tượng di truyền",
-      "options": [
-        {
-          "key": "A",
-          "text": "liên kết giới tính, gene quy định nằm trên vùng không tương đồng của NST Y."
-        },
-        {
-          "key": "B",
-          "text": "phân li độc lập, gene quy định nằm trên NST thường."
-        },
-        {
-          "key": "C",
-          "text": "di truyền ngoài nhân theo dòng mẹ."
-        },
-        {
-          "key": "D",
-          "text": "liên kết giới tính, gene quy định nằm trên vùng không tương đồng của NST X."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A (liên kết giới tính, gene quy định nằm trên vùng không tương đồng của NST Y).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-65",
-      "num": "Câu 65",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở ruồi giấm, thực hiện phép lai P: $X^{D}X^{d} \\times X^{D}Y$, tạo ra $F_{1}$. Theo lí thuyết, $F_{1}$ có tối đa bao nhiêu loại kiểu gene?",
-      "options": [
-        {
-          "key": "A",
-          "text": "1."
-        },
-        {
-          "key": "B",
-          "text": "3."
-        },
-        {
-          "key": "C",
-          "text": "4."
-        },
-        {
-          "key": "D",
-          "text": "2."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C (4).",
-      "isCalc": true,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-66",
-      "num": "Câu 66",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở ruồi giấm, allele D quy định mắt đỏ trội hoàn toàn so với allele d quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Ruồi bố và ruồi mẹ đều có mắt đỏ, trong số con lai thấy xuất hiện ruồi mắt trắng. Kiểu gene của cặp bố mẹ là",
-      "options": [
-        {
-          "key": "A",
-          "text": "$X^{D}X^{D} \\times X^{d}Y$."
-        },
-        {
-          "key": "B",
-          "text": "$X^{D}X^{D} \\times X^{D}Y$."
-        },
-        {
-          "key": "C",
-          "text": "$X^{D}X^{d} \\times X^{D}Y$."
-        },
-        {
-          "key": "D",
-          "text": "$X^{d}X^{d} \\times X^{D}Y$."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C ($X^{D}X^{d} \\times X^{D}Y$).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-67",
-      "num": "Câu 67",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở một loài động vật (giới đực XY, giới cái XX), mỗi gene quy định một tính trạng, trội hoàn toàn, không đột biến. Phép lai P: $AaX^{B}X^{b} \\times AaX^{B}Y$ cho đời con có bao nhiêu loại kiểu gene và bao nhiêu loại kiểu hình (xét trên cả phương diện giới tính)?",
-      "options": [
-        {
-          "key": "A",
-          "text": "12 loại kiểu gene, 6 loại kiểu hình."
-        },
-        {
-          "key": "B",
-          "text": "12 loại kiểu gene, 4 loại kiểu hình."
-        },
-        {
-          "key": "C",
-          "text": "10 loại kiểu gene, 6 loại kiểu hình."
-        },
-        {
-          "key": "D",
-          "text": "8 loại kiểu gene, 6 loại kiểu hình."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A (12 loại kiểu gene, 6 loại kiểu hình).",
-      "isCalc": true,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-68",
-      "num": "Câu 68",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Kiểu gene nào sau đây là kiểu gene không thuần chủng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "AaBb."
-        },
-        {
-          "key": "B",
-          "text": "AAbb."
-        },
-        {
-          "key": "C",
-          "text": "aaBB."
-        },
-        {
-          "key": "D",
-          "text": "aabb."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A (AaBb).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-69",
-      "num": "Câu 69",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Theo lí thuyết, phép lai nào sau đây cho đời con có đúng 2 loại kiểu gene?",
-      "options": [
-        {
-          "key": "A",
-          "text": "AA × aa."
-        },
-        {
-          "key": "B",
-          "text": "Aa × aa."
-        },
-        {
-          "key": "C",
-          "text": "AA × AA."
-        },
-        {
-          "key": "D",
-          "text": "Aa × Aa."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Aa × aa).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-70",
-      "num": "Câu 70",
+      "id": "bio-mc-55",
+      "num": "Câu 55",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Trong thí nghiệm lai hai cặp tính trạng ở đậu Hà Lan (hạt vàng, trơn thuần chủng × hạt xanh, nhăn thuần chủng), Mendel thu được tỉ lệ kiểu hình ở $F_{2}$ là",
       "options": [
@@ -2121,66 +1686,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-71",
-      "num": "Câu 71",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở đậu Hà Lan, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định hạt vàng trội hoàn toàn so với allele b quy định hạt xanh (các gene phân li độc lập). Phép lai nào sau đây cho đời con đồng loạt thân cao, hạt màu vàng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "AAbb × aaBB."
-        },
-        {
-          "key": "B",
-          "text": "AaBB × aabb."
-        },
-        {
-          "key": "C",
-          "text": "AABb × Aabb."
-        },
-        {
-          "key": "D",
-          "text": "AABb × aabb."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A (AAbb × aaBB).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-72",
-      "num": "Câu 72",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Tính trạng do 1 cặp allele quy định có quan hệ trội – lặn không hoàn toàn thì sự phân li kiểu hình ở $F_{2}$ (từ P thuần chủng tương phản) được biểu hiện theo tỉ lệ",
-      "options": [
-        {
-          "key": "A",
-          "text": "3 trội: 1 lặn."
-        },
-        {
-          "key": "B",
-          "text": "1 trội: 2 trung gian: 1 lặn."
-        },
-        {
-          "key": "C",
-          "text": "2 trội: 1 trung gian: 2 lặn."
-        },
-        {
-          "key": "D",
-          "text": "100% trung gian."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (1 trội: 2 trung gian: 1 lặn).",
-      "isCalc": true,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-73",
-      "num": "Câu 73",
+      "id": "bio-mc-56",
+      "num": "Câu 56",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Hiện tượng nhiều gene không allele cùng quy định một tính trạng số lượng, trong đó mỗi allele trội đóng góp một phần như nhau vào sự biểu hiện tính trạng được gọi là",
       "options": [
@@ -2208,8 +1715,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-74",
-      "num": "Câu 74",
+      "id": "bio-mc-57",
+      "num": "Câu 57",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Khi lai hai cơ thể dị hợp 2 cặp gene phân li độc lập (AaBb × AaBb) tương tác cộng gộp quy định màu sắc hạt lúa mì, tỉ lệ phân li kiểu hình ở đời con $F_{2}$ là",
       "options": [
@@ -2237,153 +1744,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-75",
-      "num": "Câu 75",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Thế nào là hiện tượng gene đa allele?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Một gene chi phối sự biểu hiện của nhiều tính trạng khác nhau."
-        },
-        {
-          "key": "B",
-          "text": "Một gene có thể bị đột biến tạo nên nhiều allele khác nhau trong quần thể."
-        },
-        {
-          "key": "C",
-          "text": "Nhiều gene không allele cùng quy định một tính trạng duy nhất."
-        },
-        {
-          "key": "D",
-          "text": "Một gene chi phối tạo nên nhiều loại tRNA khác nhau."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Một gene có thể bị đột biến tạo nên nhiều allele khác nhau trong quần thể).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-76",
-      "num": "Câu 76",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Một gene chi phối sự biểu hiện của nhiều tính trạng khác nhau được gọi là",
-      "options": [
-        {
-          "key": "A",
-          "text": "gene đa allele."
-        },
-        {
-          "key": "B",
-          "text": "gene tăng cường."
-        },
-        {
-          "key": "C",
-          "text": "gene đa hiệu."
-        },
-        {
-          "key": "D",
-          "text": "gene điều hòa."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C (gene đa hiệu).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-77",
-      "num": "Câu 77",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở một loài hoa, kiểu gene DD quy định hoa đỏ, Dd quy định hoa hồng, dd quy định hoa trắng. Lai phân tích cây hoa màu đỏ sẽ thu được đời con có kiểu hình",
-      "options": [
-        {
-          "key": "A",
-          "text": "100% hoa hồng."
-        },
-        {
-          "key": "B",
-          "text": "1 hoa đỏ: 1 hoa trắng."
-        },
-        {
-          "key": "C",
-          "text": "1 hoa hồng: 1 hoa trắng."
-        },
-        {
-          "key": "D",
-          "text": "100% hoa đỏ."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A (100% hoa hồng).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-78",
-      "num": "Câu 78",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở loài động vật nào sau đây, giới đực có cặp nhiễm sắc thể giới tính là XY?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Vịt."
-        },
-        {
-          "key": "B",
-          "text": "Trâu."
-        },
-        {
-          "key": "C",
-          "text": "Bồ câu."
-        },
-        {
-          "key": "D",
-          "text": "Gà."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Trâu).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-79",
-      "num": "Câu 79",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Bệnh mù màu đỏ - lục và bệnh máu khó đông ở người tuân theo quy luật di truyền",
-      "options": [
-        {
-          "key": "A",
-          "text": "theo dòng mẹ (di truyền ngoài nhân)."
-        },
-        {
-          "key": "B",
-          "text": "thẳng (bố truyền trực tiếp cho con trai)."
-        },
-        {
-          "key": "C",
-          "text": "chéo (mẹ truyền cho con trai, bố truyền cho con gái)."
-        },
-        {
-          "key": "D",
-          "text": "giống các gene nằm trên nhiễm sắc thể thường."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C (chéo (mẹ truyền cho con trai, bố truyền cho con gái)).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-80",
-      "num": "Câu 80",
+      "id": "bio-mc-58",
+      "num": "Câu 58",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Ứng dụng quan trọng của hiện tượng di truyền liên kết với giới tính trong chăn nuôi tằm và gia cầm là",
       "options": [
@@ -2411,153 +1773,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-81",
-      "num": "Câu 81",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở ruồi giấm, xét một gene có 2 allele A và a nằm ở vùng không tương đồng trên NST giới tính X. Cách viết kiểu gene nào sau đây sai?",
-      "options": [
-        {
-          "key": "A",
-          "text": "$X^{A}Y^{A}$."
-        },
-        {
-          "key": "B",
-          "text": "$X^{A}Y$."
-        },
-        {
-          "key": "C",
-          "text": "$X^{a}X^{a}$."
-        },
-        {
-          "key": "D",
-          "text": "$X^{A}X^{a}$."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A ($X^{A}Y^{A}$).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-82",
-      "num": "Câu 82",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Khi nói về nhiễm sắc thể giới tính ở người, phát biểu nào sau đây đúng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Trên vùng tương đồng của NST giới tính, gene trên NST X không có allele tương ứng trên NST Y."
-        },
-        {
-          "key": "B",
-          "text": "Trên vùng không tương đồng của NST giới tính X và Y, các gene tồn tại thành từng cặp."
-        },
-        {
-          "key": "C",
-          "text": "Trên vùng không tương đồng của NST giới tính X và Y đều không mang gene."
-        },
-        {
-          "key": "D",
-          "text": "Trên vùng tương đồng của NST giới tính X và Y, gene tồn tại thành từng cặp allele."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D (Trên vùng tương đồng của NST giới tính X và Y, gene tồn tại thành từng cặp allele).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-83",
-      "num": "Câu 83",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở người, bệnh mù màu do gene lặn m nằm trên vùng không tương đồng của NST X quy định. Cặp bố mẹ nào sau đây có thể sinh con trai bị bệnh mù màu với xác suất 25%?",
-      "options": [
-        {
-          "key": "A",
-          "text": "$X^{M}X^{M} \\times X^{m}Y$."
-        },
-        {
-          "key": "B",
-          "text": "$X^{M}X^{M} \\times X^{M}Y$."
-        },
-        {
-          "key": "C",
-          "text": "$X^{M}X^{m} \\times X^{m}Y$."
-        },
-        {
-          "key": "D",
-          "text": "$X^{m}X^{m} \\times X^{m}Y$."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C ($X^{M}X^{m} \\times X^{m}Y$).",
-      "isCalc": true,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-84",
-      "num": "Câu 84",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở người, tính trạng mù màu do gene lặn m nằm trên vùng không tương đồng của NST giới tính X quy định (không đột biến). Cặp bố mẹ nào sau đây sinh ra tất cả các con đều phân biệt màu bình thường?",
-      "options": [
-        {
-          "key": "A",
-          "text": "$X^{m}X^{m} \\times X^{M}Y$."
-        },
-        {
-          "key": "B",
-          "text": "$X^{M}X^{m} \\times X^{m}Y$."
-        },
-        {
-          "key": "C",
-          "text": "$X^{M}X^{m} \\times X^{M}Y$."
-        },
-        {
-          "key": "D",
-          "text": "$X^{M}X^{M} \\times X^{m}Y$."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D ($X^{M}X^{M} \\times X^{m}Y$).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-85",
-      "num": "Câu 85",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở đời con của phép lai nào sau đây ở ruồi giấm (gene nằm trên vùng không tương đồng của NST X, trội hoàn toàn), tỉ lệ kiểu hình ở giới đực khác với tỉ lệ kiểu hình ở giới cái?",
-      "options": [
-        {
-          "key": "A",
-          "text": "$X^{A}X^{A} \\times X^{a}Y$."
-        },
-        {
-          "key": "B",
-          "text": "$X^{a}X^{a} \\times X^{a}Y$."
-        },
-        {
-          "key": "C",
-          "text": "$X^{A}X^{a} \\times X^{A}Y$."
-        },
-        {
-          "key": "D",
-          "text": "$X^{A}X^{a} \\times X^{a}Y$."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C ($X^{A}X^{a} \\times X^{A}Y$).",
-      "isCalc": true,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-86",
-      "num": "Câu 86",
+      "id": "bio-mc-59",
+      "num": "Câu 59",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Trong phương pháp lai và phân tích con lai của Mendel, bước đầu tiên ông thực hiện là",
       "options": [
@@ -2585,8 +1802,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-87",
-      "num": "Câu 87",
+      "id": "bio-mc-60",
+      "num": "Câu 60",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Trong thí nghiệm lai một cặp tính trạng của Mendel ở đậu Hà Lan (hoa tím thuần chủng × hoa trắng thuần chủng), tỉ lệ phân li kiểu hình ở thế hệ $F_{2}$ xấp xỉ",
       "options": [
@@ -2614,8 +1831,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-88",
-      "num": "Câu 88",
+      "id": "bio-mc-61",
+      "num": "Câu 61",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Kiểu gene nào sau đây là kiểu gene đồng hợp (thuần chủng) về cả hai cặp gene?",
       "options": [
@@ -2643,8 +1860,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-89",
-      "num": "Câu 89",
+      "id": "bio-mc-62",
+      "num": "Câu 62",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Theo lí thuyết, cơ thể có kiểu gene AabbDd giảm phân bình thường không xảy ra đột biến tạo ra loại giao tử abD chiếm tỉ lệ bao nhiêu?",
       "options": [
@@ -2672,8 +1889,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-90",
-      "num": "Câu 90",
+      "id": "bio-mc-63",
+      "num": "Câu 63",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở hoa mõm chó, kiểu gene AA quy định hoa đỏ, Aa quy định hoa hồng, aa quy định hoa trắng. Đây là ví dụ về kiểu tương tác giữa các allele cùng một gene nào sau đây?",
       "options": [
@@ -2701,8 +1918,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-91",
-      "num": "Câu 91",
+      "id": "bio-mc-64",
+      "num": "Câu 64",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Hiện tượng sản phẩm của hai hay nhiều gene không allele tác động qua lại với nhau cùng quy định một tính trạng mới được gọi là",
       "options": [
@@ -2730,8 +1947,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-92",
-      "num": "Câu 92",
+      "id": "bio-mc-65",
+      "num": "Câu 65",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Trong phép lai hai cơ thể dị hợp 2 cặp gene phân li độc lập (AaBb × AaBb), tỉ lệ kiểu hình nào sau đây có thể là kết quả của tương tác bổ sung?",
       "options": [
@@ -2759,37 +1976,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-93",
-      "num": "Câu 93",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Tính đa hiệu của gene được hiểu là",
-      "options": [
-        {
-          "key": "A",
-          "text": "hiện tượng một gene có nhiều allele khác nhau trong quần thể."
-        },
-        {
-          "key": "B",
-          "text": "hiện tượng nhiều gene không allele cùng quy định một tính trạng."
-        },
-        {
-          "key": "C",
-          "text": "hiện tượng một gene chi phối hai hay nhiều tính trạng khác nhau."
-        },
-        {
-          "key": "D",
-          "text": "hiện tượng một gene luôn tạo ra sản phẩm có năng suất cao."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C (hiện tượng một gene chi phối hai hay nhiều tính trạng khác nhau).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-94",
-      "num": "Câu 94",
+      "id": "bio-mc-66",
+      "num": "Câu 66",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Về cơ sở sinh hóa, đặc trưng của hiện tượng tương tác cộng gộp là",
       "options": [
@@ -2817,8 +2005,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-95",
-      "num": "Câu 95",
+      "id": "bio-mc-67",
+      "num": "Câu 67",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở các loài chim (như gà, vịt, bồ câu) và bướm, cặp nhiễm sắc thể giới tính ở giới đực và giới cái lần lượt là",
       "options": [
@@ -2846,8 +2034,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-96",
-      "num": "Câu 96",
+      "id": "bio-mc-68",
+      "num": "Câu 68",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Hiện tượng di truyền các tính trạng thường do các gene nằm trên nhiễm sắc thể giới tính quy định được gọi là",
       "options": [
@@ -2875,8 +2063,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-97",
-      "num": "Câu 97",
+      "id": "bio-mc-69",
+      "num": "Câu 69",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Trong thí nghiệm phát hiện di truyền liên kết với giới tính ở ruồi giấm, T. H. Morgan đã tiến hành phép lai nào sau đây?",
       "options": [
@@ -2904,95 +2092,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-98",
-      "num": "Câu 98",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Kiểu gene của ruồi đực mắt đỏ có kí hiệu là",
-      "options": [
-        {
-          "key": "A",
-          "text": "$X^{A}Y$."
-        },
-        {
-          "key": "B",
-          "text": "$X^{A}X^{A}$."
-        },
-        {
-          "key": "C",
-          "text": "$X^{A}X^{a}$."
-        },
-        {
-          "key": "D",
-          "text": "$X^{a}X^{a}$."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A ($X^{A}Y$).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-99",
-      "num": "Câu 99",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Khi nói về đặc điểm di truyền liên kết với giới tính, nhận định nào sau đây sai?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Ở người, cặp nhiễm sắc thể giới tính có thể là XX hoặc XY."
-        },
-        {
-          "key": "B",
-          "text": "Nhiễm sắc thể giới tính chỉ chứa gene quy định giới tính."
-        },
-        {
-          "key": "C",
-          "text": "Ở người, bệnh do gene lặn trên NST X biểu hiện ở nam nhiều hơn nữ."
-        },
-        {
-          "key": "D",
-          "text": "Gene SRY trên nhiễm sắc thể Y quyết định giới tính nam."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Nhiễm sắc thể giới tính chỉ chứa gene quy định giới tính).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-100",
-      "num": "Câu 100",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X, không đột biến). Phép lai P: $X^{a}X^{a} \\times X^{A}Y$ cho đời con có",
-      "options": [
-        {
-          "key": "A",
-          "text": "4 loại kiểu gene, 2 loại kiểu hình."
-        },
-        {
-          "key": "B",
-          "text": "1 loại kiểu gene, 1 loại kiểu hình."
-        },
-        {
-          "key": "C",
-          "text": "2 loại kiểu gene, 1 loại kiểu hình."
-        },
-        {
-          "key": "D",
-          "text": "2 loại kiểu gene, 2 loại kiểu hình."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D (2 loại kiểu gene, 2 loại kiểu hình).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-101",
-      "num": "Câu 101",
+      "id": "bio-mc-70",
+      "num": "Câu 70",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở người, bệnh máu khó đông do gene lặn h nằm trên vùng không tương đồng của NST X quy định. Một cặp vợ chồng đều không bị bệnh sinh ra một người con trai bị bệnh máu khó đông. Kiểu gene của cặp vợ chồng này là",
       "options": [
@@ -3020,8 +2121,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-102",
-      "num": "Câu 102",
+      "id": "bio-mc-71",
+      "num": "Câu 71",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở gà (giới đực ZZ, giới cái ZW), allele B quy định lông vằn trội hoàn toàn so với allele b quy định lông đen (gene nằm trên vùng không tương đồng của NST Z). Phép lai nào sau đây giúp phân biệt được gà trống và gà mái ngay khi mới nở dựa vào màu lông?",
       "options": [
@@ -3049,37 +2150,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-103",
-      "num": "Câu 103",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Ở người, hệ nhóm máu ABO do 3 allele IA, IB, IO quy định. Mẹ có nhóm máu AB, sinh con có nhóm máu AB. Nhóm máu nào dưới đây chắc chắn không phải là nhóm máu của người bố?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Nhóm máu B."
-        },
-        {
-          "key": "B",
-          "text": "Nhóm máu A."
-        },
-        {
-          "key": "C",
-          "text": "Nhóm máu O."
-        },
-        {
-          "key": "D",
-          "text": "Nhóm máu AB."
-        }
-      ],
-      "answer": "C",
-      "explanation": "Đáp án đúng là C (Nhóm máu O).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-104",
-      "num": "Câu 104",
+      "id": "bio-mc-72",
+      "num": "Câu 72",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Trong thí nghiệm trên đậu Hà Lan, Mendel đã tiến hành nghiên cứu bao nhiêu cặp tính trạng tương phản?",
       "options": [
@@ -3107,8 +2179,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-105",
-      "num": "Câu 105",
+      "id": "bio-mc-73",
+      "num": "Câu 73",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Trong thí nghiệm lai một cặp tính trạng của Mendel, khi cho $F_{1}$ dị hợp (Aa) tự thụ phấn, tỉ lệ phân li kiểu gene ở $F_{2}$ là",
       "options": [
@@ -3136,8 +2208,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-106",
-      "num": "Câu 106",
+      "id": "bio-mc-74",
+      "num": "Câu 74",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Phép lai phân tích cơ thể dị hợp 2 cặp gene phân li độc lập (AaBb × aabb) cho đời con có tỉ lệ phân li kiểu hình là",
       "options": [
@@ -3165,8 +2237,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-107",
-      "num": "Câu 107",
+      "id": "bio-mc-75",
+      "num": "Câu 75",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở đậu Hà Lan, A quy định hạt vàng trội hoàn toàn so với a quy định hạt xanh; B quy định vỏ trơn trội hoàn toàn so với b quy định vỏ nhăn (các gene phân li độc lập). Khi lai hai cây đậu với nhau thu được đời con phân li theo tỉ lệ 3 vàng, trơn: 3 vàng, nhăn: 1 xanh, trơn: 1 xanh, nhăn. Kiểu gene của hai cây bố mẹ là",
       "options": [
@@ -3194,8 +2266,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-108",
-      "num": "Câu 108",
+      "id": "bio-mc-76",
+      "num": "Câu 76",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Các kiểu tương tác giữa các allele thuộc cùng một gene bao gồm",
       "options": [
@@ -3223,8 +2295,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-109",
-      "num": "Câu 109",
+      "id": "bio-mc-77",
+      "num": "Câu 77",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, tính trạng màu da có nhiều sắc thái biến thiên liên tục do nhiều cặp gene không allele cùng quy định, càng nhiều allele trội da càng sẫm màu. Đây là hiện tượng",
       "options": [
@@ -3252,8 +2324,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-110",
-      "num": "Câu 110",
+      "id": "bio-mc-78",
+      "num": "Câu 78",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, kiểu gene nào sau đây quy định nhóm máu O trong hệ nhóm máu ABO?",
       "options": [
@@ -3281,8 +2353,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-111",
-      "num": "Câu 111",
+      "id": "bio-mc-79",
+      "num": "Câu 79",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Khi nói về gene đa allele và gene đa hiệu, phát biểu nào sau đây đúng?",
       "options": [
@@ -3310,8 +2382,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-112",
-      "num": "Câu 112",
+      "id": "bio-mc-80",
+      "num": "Câu 80",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở một loài ốc, enzyme A (do allele A quy định) chuyển hóa chất I không màu thành chất II không màu, sau đó enzyme B (do allele B quy định) chuyển hóa chất II thành chất III tạo vỏ màu nâu. Cơ thể có kiểu gene Aabb có vỏ màu trắng vì",
       "options": [
@@ -3339,37 +2411,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-113",
-      "num": "Câu 113",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
-      "stem": "Cho biết allele D quy định hoa đỏ trội không hoàn toàn so với allele d quy định hoa trắng, tính trạng trung gian có hoa màu hồng. Phép lai nào sau đây tạo ra đời con có 3 loại kiểu hình?",
-      "options": [
-        {
-          "key": "A",
-          "text": "DD × dd."
-        },
-        {
-          "key": "B",
-          "text": "Dd × Dd."
-        },
-        {
-          "key": "C",
-          "text": "Dd × dd."
-        },
-        {
-          "key": "D",
-          "text": "DD × Dd."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B (Dd × Dd).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-114",
-      "num": "Câu 114",
+      "id": "bio-mc-81",
+      "num": "Câu 81",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở ruồi giấm và động vật có vú, cặp nhiễm sắc thể giới tính ở giới cái và giới đực lần lượt là",
       "options": [
@@ -3397,8 +2440,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-115",
-      "num": "Câu 115",
+      "id": "bio-mc-82",
+      "num": "Câu 82",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Cơ chế tế bào học của hiện tượng di truyền giới tính là",
       "options": [
@@ -3426,8 +2469,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-116",
-      "num": "Câu 116",
+      "id": "bio-mc-83",
+      "num": "Câu 83",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Trong nghề nuôi tằm, người ta ứng dụng di truyền liên kết với giới tính để sớm chọn lọc tằm đực (cho nhiều tơ hơn) dựa vào đặc điểm nào sau đây?",
       "options": [
@@ -3455,8 +2498,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-117",
-      "num": "Câu 117",
+      "id": "bio-mc-84",
+      "num": "Câu 84",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở ruồi giấm (gene quy định màu mắt nằm trên vùng không tương đồng của NST X; A: mắt đỏ trội hoàn toàn so với a: mắt trắng), các kiểu gene quy định kiểu hình mắt đỏ là",
       "options": [
@@ -3484,37 +2527,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-118",
-      "num": "Câu 118",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
-      "stem": "Khi nói về đặc điểm di truyền liên kết với giới tính ở người, nhận định nào sau đây đúng?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Gene nằm trên vùng không tương đồng của NST Y có thể truyền từ mẹ sang con trai."
-        },
-        {
-          "key": "B",
-          "text": "Người con gái không bao giờ nhận allele lặn gây bệnh mù màu từ bố."
-        },
-        {
-          "key": "C",
-          "text": "Di truyền liên kết giới tính luôn chỉ tuân theo quy luật di truyền chéo."
-        },
-        {
-          "key": "D",
-          "text": "Ở người, tỉ lệ giới tính trong tự nhiên xấp xỉ 1 nam: 1 nữ."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D (Ở người, tỉ lệ giới tính trong tự nhiên xấp xỉ 1 nam: 1 nữ).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "bio-mc-119",
-      "num": "Câu 119",
+      "id": "bio-mc-85",
+      "num": "Câu 85",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Phép lai P: $X^{A}X^{a} \\times X^{a}Y$ cho đời con $F_{1}$ có tỉ lệ kiểu hình là",
       "options": [
@@ -3542,8 +2556,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-120",
-      "num": "Câu 120",
+      "id": "bio-mc-86",
+      "num": "Câu 86",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, bệnh máu khó đông do gene lặn h nằm trên vùng không tương đồng của NST X quy định. Một người phụ nữ dị hợp ($X^{H}X^{h}$) kết hôn với một người đàn ông bình thường ($X^{H}Y$). Xác suất để cặp vợ chồng này sinh ra người con gái bị bệnh máu khó đông là",
       "options": [
@@ -3571,8 +2585,8 @@ window.SINHHOC_DATA = {
       "explanations": []
     },
     {
-      "id": "bio-mc-121",
-      "num": "Câu 121",
+      "id": "bio-mc-87",
+      "num": "Câu 87",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở một loài thú (đực XY, cái XX), mỗi gene quy định một tính trạng, trội hoàn toàn. Phép lai P: $AaX^{B}X^{b} \\times aaX^{b}Y$ cho đời con có bao nhiêu loại kiểu gene và bao nhiêu loại kiểu hình (xét trên cả phương diện giới tính)?",
       "options": [
@@ -4087,41 +3101,6 @@ window.SINHHOC_DATA = {
       "id": "bio-tf-15",
       "num": "Câu 15",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở một loài thực vật, tính trạng chiều cao cây do 3 cặp gene phân li độc lập A, a; B, b và D, d tương tác cộng gộp quy định, trong đó cứ có thêm 1 allele trội thì cây cao thêm 5 cm. Cây thấp nhất có chiều cao 120 cm. Lai cây cao nhất với cây thấp nhất thu được $F_{1}$. Cho $F_{1}$ tự thụ phấn thu được $F_{2}$. Các kết luận sau đây về $F_{2}$ là đúng hay sai?",
-      "statements": [
-        {
-          "key": "a",
-          "text": "Ở $F_{2}$, chỉ có 1 loại kiểu gene quy định chiều cao 150 cm.",
-          "isTrue": true
-        },
-        {
-          "key": "b",
-          "text": "Ở $F_{2}$, có 7 loại kiểu gene quy định chiều cao 135 cm.",
-          "isTrue": true
-        },
-        {
-          "key": "c",
-          "text": "Ở $F_{2}$, cây cao 145 cm có 4 allele trội trong kiểu gene.",
-          "isTrue": false
-        },
-        {
-          "key": "d",
-          "text": "Ở $F_{2}$, số kiểu gene quy định chiều cao 130 cm nhiều hơn số kiểu gene quy định chiều cao 140 cm.",
-          "isTrue": false
-        }
-      ],
-      "explanation": "a) Đúng; b) Đúng; c) Sai; d) Sai.",
-      "explanations": [
-        "• a) Đúng.",
-        "• b) Đúng.",
-        "• c) Sai.",
-        "• d) Sai."
-      ]
-    },
-    {
-      "id": "bio-tf-16",
-      "num": "Câu 16",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Khi nói về sự di truyền của các gene nằm trên NST X và NST Y ở người, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
         {
@@ -4154,8 +3133,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-17",
-      "num": "Câu 17",
+      "id": "bio-tf-16",
+      "num": "Câu 16",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Khi nói về ý nghĩa và cơ sở tế bào học của các quy luật di truyền Mendel, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4189,8 +3168,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-18",
-      "num": "Câu 18",
+      "id": "bio-tf-17",
+      "num": "Câu 17",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở đậu Hà Lan, xét 2 cặp gene phân li độc lập quy định 2 tính trạng, trội hoàn toàn: A (hạt vàng) > a (hạt xanh); B (vỏ trơn) > b (vỏ nhăn). Thực hiện phép lai P: AaBb × Aabb thu được đời con $F_{1}$. Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4224,8 +3203,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-19",
-      "num": "Câu 19",
+      "id": "bio-tf-18",
+      "num": "Câu 18",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở một loài thực vật, xét 2 cặp gene phân li độc lập: cặp allele A, a quy định chiều cao thân (A: thân cao trội hoàn toàn so với a: thân thấp); cặp allele B, b quy định màu sắc hoa (BB: hoa đỏ, Bb: hoa hồng, bb: hoa trắng). Thực hiện phép lai P: AaBb × AaBb thu được $F_{1}$. Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4259,8 +3238,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-20",
-      "num": "Câu 20",
+      "id": "bio-tf-19",
+      "num": "Câu 19",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở động vật có vú, xét một tính trạng do 1 gene có 2 allele nằm trên vùng không tương đồng của NST giới tính X quy định (không đột biến, trội hoàn toàn). Theo lí thuyết, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4294,8 +3273,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-21",
-      "num": "Câu 21",
+      "id": "bio-tf-20",
+      "num": "Câu 20",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Khi nói về quy luật phân li và quy luật phân li độc lập của Mendel, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4329,8 +3308,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-22",
-      "num": "Câu 22",
+      "id": "bio-tf-21",
+      "num": "Câu 21",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, hệ nhóm máu ABO do 1 gene có 3 allele $I^{A}$, $I^{B}$, $I^{O}$ quy định ($I^{A}$, $I^{B}$ đồng trội và trội hoàn toàn so với $I^{O}$). Xét một cặp vợ chồng: người chồng có nhóm máu A ($I^{A}I^{O}$) và người vợ có nhóm máu B ($I^{B}I^{O}$). Theo lí thuyết, mỗi nhận định sau đây về các con của cặp vợ chồng này là đúng hay sai?",
       "statements": [
@@ -4364,8 +3343,8 @@ window.SINHHOC_DATA = {
       ]
     },
     {
-      "id": "bio-tf-23",
-      "num": "Câu 23",
+      "id": "bio-tf-22",
+      "num": "Câu 22",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Khi nói về di truyền liên kết với giới tính ở người, mỗi nhận định sau đây là đúng hay sai?",
       "statements": [
@@ -4630,7 +3609,7 @@ window.SINHHOC_DATA = {
       "id": "bio-sa-11",
       "num": "Câu 11",
       "part": "Phần 3: Di truyền liên kết với giới tính",
-      "stem": "Ở ruồi giấm, tính trạng màu mắt do một gene có hai allele nằm trên vùng không tương đồng của NST giới tính X quy định; allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng. Cho biết không xảy ra đột biến. Theo lí thuyết, có mấy phép lai cho đời con gồm toàn ruồi mắt đỏ?\n(1) $X^aX^a \\times X^AY$\n(2) $X^AX^A \\times X^aY$\n(3) $X^AX^a \\times X^AY$\n(4) $X^AX^A \\times X^aY$",
+      "stem": "Ở ruồi giấm, tính trạng màu mắt do một gene có hai allele nằm trên vùng không tương đồng của NST giới tính X quy định; allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng. Cho biết không xảy ra đột biến. Theo lí thuyết, trong các phép lai sau đây, có bao nhiêu phép lai cho đời con gồm toàn ruồi mắt đỏ?\n(1) $X^{a}X^{a} \\times X^{A}Y$ (2) $X^{A}X^{a} \\times X^{a}Y$ (3) $X^{A}X^{a} \\times X^{A}Y$ (4) $X^{A}X^{A} \\times X^{a}Y$",
       "given": "• Ở ruồi giấm: allele $A$ (mắt đỏ) trội hoàn toàn so với $a$ (mắt trắng), nằm trên vùng không tương đồng của NST X.\n• 4 phép lai: (1) $X^aX^a \\times X^AY$; (2) $X^AX^A \\times X^aY$; (3) $X^AX^a \\times X^AY$; (4) $X^AX^A \\times X^aY$.\n• Yêu cầu: Đếm số phép lai cho đời con 100% ruồi mắt đỏ.",
       "steps": [
         {
@@ -4643,9 +3622,9 @@ window.SINHHOC_DATA = {
         }
       ],
       "answer": "1",
-      "solution": "Mẹ $X^AX^A$ lai với $X^aY$ cho 100% ruồi mắt đỏ (lưu ý đề in trùng phép lai (2) và (4), đáp án đề ôn tập tính là 1).",
+      "solution": "Chỉ có phép lai (4) $X^AX^A \\times X^aY$ cho $100\\%$ ruồi mắt đỏ. Đáp số: 1.",
       "explanations": [],
-      "explanation": "Mẹ $X^AX^A$ lai với $X^aY$ cho 100% ruồi mắt đỏ (lưu ý đề in trùng phép lai (2) và (4), đáp án đề ôn tập tính là 1)."
+      "explanation": "Chỉ có phép lai (4) $X^AX^A \\times X^aY$ cho $100\\%$ ruồi mắt đỏ. Đáp số: 1."
     },
     {
       "id": "bio-sa-12",
@@ -5218,42 +4197,6 @@ window.SINHHOC_DATA = {
       "id": "bio-sa-39",
       "num": "Câu 39",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở một loài thực vật, allele A quy định hoa đỏ trội hoàn toàn so với allele a quy định hoa trắng. Phép lai P: Cây hoa đỏ × Cây hoa trắng thu được $F_{1}$ gồm toàn cây hoa đỏ. Cho các cây $F_{1}$ giao phấn ngẫu nhiên, thu được $F_{2}$ có cả cây hoa đỏ và cây hoa trắng. Theo lí thuyết, tỉ lệ kiểu hình hoa trắng ở $F_{2}$ chiếm tỉ lệ bao nhiêu? (Thể hiện kết quả bằng số thập phân và làm tròn đến 2 chữ số sau dấu phẩy).",
-      "given": "",
-      "steps": [],
-      "answer": "0.25",
-      "solution": "Đáp án: 0.25.",
-      "explanations": [],
-      "explanation": "Đáp án: 0.25."
-    },
-    {
-      "id": "bio-sa-40",
-      "num": "Câu 40",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Theo lí thuyết, nếu không xảy ra đột biến, các gene phân li độc lập và trội hoàn toàn thì phép lai P: AabbDdEe × AabbDdEe tạo ra ở thế hệ $F_{1}$ tối đa bao nhiêu loại kiểu gene?",
-      "given": "",
-      "steps": [],
-      "answer": "27",
-      "solution": "Đáp án: 27.",
-      "explanations": [],
-      "explanation": "Đáp án: 27."
-    },
-    {
-      "id": "bio-sa-41",
-      "num": "Câu 41",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Màu sắc hạt ngô (Zea mays) do hai cặp gene không allele thuộc hai cặp NST khác nhau quy định. Những cây có đủ hai gene trội (A-B-) có hạt màu tím, những cây không đủ hai gene trội (A-bb; aaB-; aabb) có hạt màu trắng. Cho $F_{1}$ tự thụ phấn được $F_{2}$ có 43,75% cây hạt màu trắng: 56,25% cây hạt màu tím. Nếu cho cây $F_{1}$ lai với cây hạt màu tím thuần chủng thì ở đời con loại kiểu hình hạt màu tím chiếm tỉ lệ bao nhiêu phần trăm?",
-      "given": "",
-      "steps": [],
-      "answer": "100",
-      "solution": "Đáp án: 100.",
-      "explanations": [],
-      "explanation": "Đáp án: 100."
-    },
-    {
-      "id": "bio-sa-42",
-      "num": "Câu 42",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
       "stem": "Ở một loài ốc, vỏ màu nâu do hai cặp gene phân li độc lập tương tác bổ sung quy định (kiểu gene A-B- cho vỏ nâu, các kiểu gene còn lại cho vỏ trắng). Cho ốc vỏ nâu dị hợp 2 cặp gene lai với nhau thu được $F_{1}$. Ở $F_{1}$ có bao nhiêu loại kiểu gene mà khi đem lai phân tích sẽ sinh ra ốc vỏ nâu?",
       "given": "",
       "steps": [],
@@ -5263,68 +4206,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 4."
     },
     {
-      "id": "bio-sa-43",
-      "num": "Câu 43",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở ruồi giấm, allele D quy định mắt đỏ trội hoàn toàn so với allele d quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Thực hiện phép lai P: $X^{D}X^{d} \\times X^{D}Y$, tạo ra $F_{1}$. Theo lí thuyết, nếu xét trên cả phương diện giới tính thì $F_{1}$ có tối đa bao nhiêu loại kiểu hình?",
-      "given": "",
-      "steps": [],
-      "answer": "3",
-      "solution": "Đáp án: 3.",
-      "explanations": [],
-      "explanation": "Đáp án: 3."
-    },
-    {
-      "id": "bio-sa-44",
-      "num": "Câu 44",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 5)",
-      "stem": "Ở ruồi giấm, tính trạng màu mắt do một gene có hai allele nằm trên vùng không tương đồng của NST giới tính X quy định; allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng. Cho biết không xảy ra đột biến. Theo lí thuyết, trong các phép lai sau đây, có bao nhiêu phép lai cho đời con gồm toàn ruồi mắt đỏ?\n(1) $X^{a}X^{a} \\times X^{A}Y$ (2) $X^{A}X^{a} \\times X^{a}Y$ (3) $X^{A}X^{a} \\times X^{A}Y$ (4) $X^{A}X^{A} \\times X^{a}Y$",
-      "given": "",
-      "steps": [],
-      "answer": "1",
-      "solution": "Đáp án: 1.",
-      "explanations": [],
-      "explanation": "Đáp án: 1."
-    },
-    {
-      "id": "bio-sa-45",
-      "num": "Câu 45",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Cho lúa hạt tròn lai với lúa hạt dài, $F_{1}$ thu được 100% lúa hạt dài. Biết tính trạng hình dạng hạt lúa do 1 cặp gene quy định, trội – lặn hoàn toàn. Cho $F_{1}$ tự thụ phấn được $F_{2}$. Trong số các cây lúa hạt dài ở $F_{2}$, tính theo lí thuyết thì số cây hạt dài khi tự thụ phấn cho $F_{3}$ có sự phân tính chiếm tỉ lệ bao nhiêu? (Thể hiện kết quả bằng số thập phân và làm tròn đến 2 chữ số sau dấu phẩy).",
-      "given": "",
-      "steps": [],
-      "answer": "0.67",
-      "solution": "Đáp án: 0.67.",
-      "explanations": [],
-      "explanation": "Đáp án: 0.67."
-    },
-    {
-      "id": "bio-sa-46",
-      "num": "Câu 46",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Theo lí thuyết, nếu không xảy ra đột biến, các gene phân li độc lập và trội hoàn toàn thì phép lai P: AabbDdEe × AabbDdEe có thể hình thành ở thế hệ $F_{1}$ tối đa bao nhiêu loại kiểu hình?",
-      "given": "",
-      "steps": [],
-      "answer": "8",
-      "solution": "Đáp án: 8.",
-      "explanations": [],
-      "explanation": "Đáp án: 8."
-    },
-    {
-      "id": "bio-sa-47",
-      "num": "Câu 47",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Màu sắc hạt ngô (Zea mays) do hai cặp gene không allele thuộc hai cặp NST khác nhau quy định. Những cây có đủ hai gene trội (A-B-) có hạt màu tím, những cây không đủ hai gene trội (A-bb; aaB-; aabb) có hạt màu trắng. Trong quần thể, cây có hạt màu tím có bao nhiêu loại kiểu gene quy định?",
-      "given": "",
-      "steps": [],
-      "answer": "4",
-      "solution": "Đáp án: 4.",
-      "explanations": [],
-      "explanation": "Đáp án: 4."
-    },
-    {
-      "id": "bio-sa-48",
-      "num": "Câu 48",
+      "id": "bio-sa-40",
+      "num": "Câu 40",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Ở một loài thực vật, chiều cao cây do 2 cặp gene phân li độc lập (A, a; B, b) tương tác cộng gộp quy định, cứ mỗi allele trội làm cây cao thêm 10 cm. Cây thấp nhất (aabb) cao 100 cm. Cho hai cây có kiểu gene AaBb lai với nhau thu được $F_{1}$. Theo lí thuyết, ở $F_{1}$, cây có chiều cao 120 cm chiếm tỉ lệ bao nhiêu phần trăm? (Làm tròn đến 1 chữ số sau dấu phẩy).",
       "given": "",
@@ -5335,8 +4218,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 37.5."
     },
     {
-      "id": "bio-sa-49",
-      "num": "Câu 49",
+      "id": "bio-sa-41",
+      "num": "Câu 41",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
       "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Thực hiện phép lai P: $X^{A}X^{a} \\times X^{A}Y$ thu được $F_{1}$. Theo lí thuyết, ở $F_{1}$, tỉ lệ ruồi đực mắt trắng chiếm bao nhiêu phần trăm?",
       "given": "",
@@ -5347,44 +4230,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 25."
     },
     {
-      "id": "bio-sa-50",
-      "num": "Câu 50",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 6)",
-      "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Biết không xảy ra đột biến. Theo lí thuyết, trong các phép lai sau đây, có bao nhiêu phép lai cho đời con có kiểu hình phân li theo tỉ lệ: 2 ruồi cái mắt đỏ: 1 ruồi đực mắt đỏ: 1 ruồi đực mắt trắng?\n(1) $X^{A}X^{A} \\times X^{a}Y$ (2) $X^{a}X^{a} \\times X^{A}Y$ (3) $X^{A}X^{a} \\times X^{a}Y$ (4) $X^{A}X^{a} \\times X^{A}Y$",
-      "given": "",
-      "steps": [],
-      "answer": "1",
-      "solution": "Đáp án: 1.",
-      "explanations": [],
-      "explanation": "Đáp án: 1."
-    },
-    {
-      "id": "bio-sa-51",
-      "num": "Câu 51",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Xét 2 cặp allele A, a và B, b nằm trên 2 cặp nhiễm sắc thể thường khác nhau. Hãy cho biết có tối đa bao nhiêu loại kiểu gene khác nhau về 2 cặp allele này trong quần thể?",
-      "given": "",
-      "steps": [],
-      "answer": "9",
-      "solution": "Đáp án: 9.",
-      "explanations": [],
-      "explanation": "Đáp án: 9."
-    },
-    {
-      "id": "bio-sa-52",
-      "num": "Câu 52",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Biết mỗi gene quy định một tính trạng, các gene phân li độc lập và allele trội là trội hoàn toàn. Trong các phép lai sau đây, có bao nhiêu phép lai cho tỉ lệ phân li kiểu hình ở đời con là 3: 3: 1: 1?\n(1) AAbbDd × AaBBDd (2) Aabbdd × aaBbDD\n(3) aaBbdd × AaBbdd (4) AaBbDd × AabbDD",
-      "given": "",
-      "steps": [],
-      "answer": "2",
-      "solution": "Đáp án: 2.",
-      "explanations": [],
-      "explanation": "Đáp án: 2."
-    },
-    {
-      "id": "bio-sa-53",
-      "num": "Câu 53",
+      "id": "bio-sa-42",
+      "num": "Câu 42",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở một loài thực vật, màu hoa do 2 cặp gene phân li độc lập quy định theo kiểu tương tác bổ sung: kiểu gene (A-B-) cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho hai cây hoa đỏ dị hợp 2 cặp gene (AaBb) lai với nhau thu được $F_{1}$. Ở $F_{1}$, có bao nhiêu loại kiểu gene quy định hoa trắng?",
       "given": "",
@@ -5395,8 +4242,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 5."
     },
     {
-      "id": "bio-sa-54",
-      "num": "Câu 54",
+      "id": "bio-sa-43",
+      "num": "Câu 43",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở một loài hoa, allele D quy định hoa đỏ trội không hoàn toàn so với allele d quy định hoa trắng, kiểu gene Dd cho hoa hồng. Cho cây hoa hồng tự thụ phấn thu được $F_{1}$. Theo lí thuyết, tỉ lệ cây hoa hồng ở $F_{1}$ chiếm bao nhiêu phần trăm?",
       "given": "",
@@ -5407,8 +4254,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 50."
     },
     {
-      "id": "bio-sa-55",
-      "num": "Câu 55",
+      "id": "bio-sa-44",
+      "num": "Câu 44",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
       "stem": "Ở người, bệnh máu khó đông do gene lặn h nằm trên vùng không tương đồng của NST X quy định. Một người phụ nữ có kiểu gene dị hợp ($X^{H}X^{h}$) kết hôn với người đàn ông bình thường ($X^{H}Y$). Theo lí thuyết, xác suất sinh người con đầu tiên bị bệnh máu khó đông là bao nhiêu? (Thể hiện bằng số thập phân, làm tròn đến 2 chữ số sau dấu phẩy).",
       "given": "",
@@ -5419,20 +4266,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 0.25."
     },
     {
-      "id": "bio-sa-56",
-      "num": "Câu 56",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 7)",
-      "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Biết không xảy ra đột biến. Theo lí thuyết, trong các phép lai sau đây, có bao nhiêu phép lai cho đời con có tỉ lệ kiểu hình: 1 ruồi cái mắt đỏ: 1 ruồi đực mắt trắng?\n(1) $X^{a}X^{a} \\times X^{A}Y$ (2) $X^{A}X^{a} \\times X^{a}Y$ (3) $X^{A}X^{A} \\times X^{a}Y$ (4) $X^{A}X^{a} \\times X^{A}Y$",
-      "given": "",
-      "steps": [],
-      "answer": "1",
-      "solution": "Đáp án: 1.",
-      "explanations": [],
-      "explanation": "Đáp án: 1."
-    },
-    {
-      "id": "bio-sa-57",
-      "num": "Câu 57",
+      "id": "bio-sa-45",
+      "num": "Câu 45",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở người, allele B quy định da bình thường trội hoàn toàn so với allele b quy định bệnh bạch tạng (gene nằm trên NST thường). Một cặp vợ chồng đều có kiểu gene dị hợp (Bb). Theo lí thuyết, xác suất để cặp vợ chồng này sinh người con đầu tiên bình thường là bao nhiêu phần trăm?",
       "given": "",
@@ -5443,8 +4278,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 75."
     },
     {
-      "id": "bio-sa-58",
-      "num": "Câu 58",
+      "id": "bio-sa-46",
+      "num": "Câu 46",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Xét phép lai P: AaBbDd × aaBbdd (các gene phân li độc lập, không đột biến). Theo lí thuyết, ở đời con $F_{1}$, tỉ lệ cá thể có kiểu gene thuần chủng (đồng hợp về cả 3 cặp gene) chiếm bao nhiêu phần trăm? (Làm tròn đến 1 chữ số sau dấu phẩy).",
       "given": "",
@@ -5455,8 +4290,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 12.5."
     },
     {
-      "id": "bio-sa-59",
-      "num": "Câu 59",
+      "id": "bio-sa-47",
+      "num": "Câu 47",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở một loài thực vật, màu hoa do 2 cặp gene phân li độc lập tương tác bổ sung quy định: kiểu gene (A-B-) cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho cây hoa đỏ dị hợp 2 cặp gene (AaBb) lai với cây hoa trắng có kiểu gene Aabb. Theo lí thuyết, tỉ lệ cây hoa đỏ ở đời con chiếm bao nhiêu phần trăm? (Làm tròn đến 1 chữ số sau dấu phẩy).",
       "given": "",
@@ -5467,8 +4302,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 37.5."
     },
     {
-      "id": "bio-sa-60",
-      "num": "Câu 60",
+      "id": "bio-sa-48",
+      "num": "Câu 48",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở một loài thực vật, chiều cao cây do 3 cặp gene phân li độc lập (A, a; B, b; D, d) tương tác cộng gộp quy định, cứ có thêm 1 allele trội cây cao thêm 5 cm. Cây thấp nhất (aabbdd) cao 120 cm. Lai cây cao nhất với cây thấp nhất thu được $F_{1}$, cho $F_{1}$ tự thụ phấn thu được $F_{2}$. Ở $F_{2}$, có bao nhiêu loại kiểu gene quy định cây cao 130 cm?",
       "given": "",
@@ -5479,20 +4314,8 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án: 6."
     },
     {
-      "id": "bio-sa-61",
-      "num": "Câu 61",
-      "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
-      "stem": "Cho các bệnh và hội chứng bệnh sau ở người: hội chứng Klinefelter, mù màu đỏ - lục, hội chứng Triple X, tật dính ngón tay 2-3, hội chứng Jacobs, bệnh máu khó đông, hội chứng Turner. Có bao nhiêu bệnh và hội chứng bệnh liên quan đến nhiễm sắc thể giới tính X?",
-      "given": "",
-      "steps": [],
-      "answer": "5",
-      "solution": "Đáp án: 5.",
-      "explanations": [],
-      "explanation": "Đáp án: 5."
-    },
-    {
-      "id": "bio-sa-62",
-      "num": "Câu 62",
+      "id": "bio-sa-49",
+      "num": "Câu 49",
       "part": "Đề Ôn tập HK1 — Tự nhiên (Đề 8)",
       "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng (gene nằm trên vùng không tương đồng của NST X). Biết không xảy ra đột biến. Theo lí thuyết, trong các phép lai sau đây, có bao nhiêu phép lai cho đời con có tỉ lệ kiểu hình giống nhau ở cả hai giới (giới đực và giới cái đều có cùng tỉ lệ mắt đỏ: mắt trắng)?\n(1) $X^{A}X^{A} \\times X^{a}Y$ (2) $X^{A}X^{a} \\times X^{a}Y$ (3) $X^{a}X^{a} \\times X^{A}Y$ (4) $X^{A}X^{a} \\times X^{A}Y$",
       "given": "",

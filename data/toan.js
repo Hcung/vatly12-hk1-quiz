@@ -3463,35 +3463,6 @@ window.TOAN_DATA = {
     },
     {
       "id": "toan-mc-120",
-      "num": "Câu 10",
-      "part": "CK1 — Đề 5 (Trung Mỹ Tây)",
-      "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1; -2; 3)$ và $\\vec{b} = (2; 1; -1)$. Tọa độ của vectơ $\\vec{a} + \\vec{b}$ là",
-      "options": [
-        {
-          "key": "A",
-          "text": "$(-1; -3; 4)$"
-        },
-        {
-          "key": "B",
-          "text": "$(3; 1; 2)$"
-        },
-        {
-          "key": "C",
-          "text": "$(3; -1; 2)$"
-        },
-        {
-          "key": "D",
-          "text": "$(2; -2; -3)$"
-        }
-      ],
-      "answer": "C",
-      "explanation": "$\\vec{a} + \\vec{b} = (1 + 2; -2 + 1; 3 - 1) = (3; -1; 2)$.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": []
-    },
-    {
-      "id": "toan-mc-121",
       "num": "Câu 11",
       "part": "CK1 — Đề 5 (Trung Mỹ Tây)",
       "stem": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = -2\\vec{i} + 5\\vec{k}$. Tọa độ của vectơ $\\vec{a}$ là",
@@ -3520,7 +3491,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-122",
+      "id": "toan-mc-121",
       "num": "Câu 12",
       "part": "CK1 — Đề 5 (Trung Mỹ Tây)",
       "stem": "Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(1; 2; 3)$, $B(3; -1; 0)$, $C(2; 5; -6)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là",
@@ -3549,7 +3520,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-123",
+      "id": "toan-mc-122",
       "num": "Câu 1",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Cho hàm số $y = f(x)$ có bảng xét dấu đạo hàm như sau:\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
@@ -3578,7 +3549,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-124",
+      "id": "toan-mc-123",
       "num": "Câu 2",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau:\nĐiểm cực đại của hàm số đã cho là",
@@ -3607,7 +3578,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-125",
+      "id": "toan-mc-124",
       "num": "Câu 3",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Cho hàm số $y = f(x)$ có đồ thị như hình bên dưới. Giá trị nhỏ nhất của hàm số trên đoạn $[1; 3]$ bằng",
@@ -3636,7 +3607,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-126",
+      "id": "toan-mc-125",
       "num": "Câu 4",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Đồ thị hàm số $y = \\dfrac{x - 2}{2x + 1}$ có tiệm cận đứng và tiệm cận ngang lần lượt là",
@@ -3665,7 +3636,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-127",
+      "id": "toan-mc-126",
       "num": "Câu 5",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Đường cong trong hình bên dưới là đồ thị của hàm số nào?",
@@ -3694,7 +3665,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-128",
+      "id": "toan-mc-127",
       "num": "Câu 6",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Chiều cao của $50$ học viên khối $12$ được thống kê trong bảng sau:\nKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
@@ -3723,7 +3694,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-129",
+      "id": "toan-mc-128",
       "num": "Câu 7",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Cỡ mẫu của mẫu số liệu ghép nhóm ở Câu 6 bằng",
@@ -3752,7 +3723,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-130",
+      "id": "toan-mc-129",
       "num": "Câu 8",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Độ lệch chuẩn của mẫu số liệu ghép nhóm ở Câu 6 (làm tròn kết quả đến hàng phần trăm) bằng",
@@ -3781,7 +3752,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-131",
+      "id": "toan-mc-130",
       "num": "Câu 9",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Cho hình hộp $ABCD.A'B'C'D'$ (hình vẽ bên dưới). Vectơ $\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'}$ bằng vectơ nào dưới đây?",
@@ -3810,7 +3781,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-132",
+      "id": "toan-mc-131",
       "num": "Câu 10",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2; 0; -1)$ và $\\vec{b} = (1; -3; 2)$. Tọa độ của vectơ $\\vec{a} - \\vec{b}$ là",
@@ -3839,7 +3810,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-133",
+      "id": "toan-mc-132",
       "num": "Câu 11",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = \\vec{i} - 4\\vec{j} + 3\\vec{k}$. Tọa độ của vectơ $\\vec{a}$ là",
@@ -3868,7 +3839,7 @@ window.TOAN_DATA = {
       "explanations": []
     },
     {
-      "id": "toan-mc-134",
+      "id": "toan-mc-133",
       "num": "Câu 12",
       "part": "CK1 — Đề 6 (Trung Mỹ Tây)",
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(3; -2; 5)$ và $B(-1; 4; 1)$. Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là",
