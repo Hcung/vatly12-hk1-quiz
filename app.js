@@ -217,6 +217,7 @@
           currentIndex: Number.isInteger(parsed.exam.currentIndex) && parsed.exam.currentIndex >= 0 ? parsed.exam.currentIndex : 0,
           instantReveal: Boolean(parsed.exam.instantReveal),
           items: Array.isArray(parsed.exam.items) ? parsed.exam.items : [],
+          optionOrders: parsed.exam.optionOrders && typeof parsed.exam.optionOrders === 'object' ? parsed.exam.optionOrders : {},
           answers: parsed.exam.answers && typeof parsed.exam.answers === 'object' ? parsed.exam.answers : {},
           submitted: Boolean(parsed.exam.submitted),
           exhausted: Boolean(parsed.exam.exhausted)
@@ -913,18 +914,42 @@
         modeState.optionOrders = {};
       }
       const existing = modeState.optionOrders[q.id];
+      const alreadyAnswered = Boolean(modeState.answers?.[q.id]?.selected || modeState.answers?.[q.id]?.checked || (modeState.answers?.[q.id]?.selections && Object.keys(modeState.answers[q.id].selections).length > 0));
+      const answerSameSlot =
+        isExamLikeMode(mode) &&
+        !alreadyAnswered &&
+        q.answer &&
+        origKeys.length > 1 &&
+        existing &&
+        existing[q.answer] === q.answer;
       const isValid =
+        !answerSameSlot &&
         existing &&
         typeof existing === 'object' &&
         origKeys.every((slot) => typeof existing[slot] === 'string' && origKeys.includes(existing[slot])) &&
         new Set(origKeys.map((slot) => existing[slot])).size === origKeys.length;
       if (isValid) return existing;
 
-      const shuffled = fisherYatesShuffle(origKeys);
-      const map = {};
-      origKeys.forEach((slot, idx) => {
-        map[slot] = shuffled[idx];
-      });
+      let map = {};
+      for (let attempt = 0; attempt < 16; attempt++) {
+        const shuffled = fisherYatesShuffle(origKeys);
+        const cand = {};
+        origKeys.forEach((slot, idx) => {
+          cand[slot] = shuffled[idx];
+        });
+        const ansMoved = !q.answer || origKeys.length <= 1 || cand[q.answer] !== q.answer;
+        const anyMoved = origKeys.length <= 1 || origKeys.some((slot) => cand[slot] !== slot);
+        map = cand;
+        if (ansMoved && anyMoved) break;
+      }
+      if (q.answer && origKeys.length > 1 && map[q.answer] === q.answer) {
+        const other = origKeys.find((k) => k !== q.answer);
+        if (other) {
+          const tmp = map[other];
+          map[other] = map[q.answer];
+          map[q.answer] = tmp;
+        }
+      }
       modeState.optionOrders[q.id] = map;
       saveState(state);
       return map;
