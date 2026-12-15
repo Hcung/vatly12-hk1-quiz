@@ -57,6 +57,38 @@
     }
   }
 
+  const CHEM_UNIT_RE = '(?:[A-Z][a-z]?[₀-₉ₙₓ]*|\\((?:[^()\\s]|\\([^()\\s]*\\))+\\)[₀-₉ₙₓ]*|\\[(?:[^\\[\\]\\s]|\\[[^\\[\\]\\s]*\\])+\\][₀-₉ₙₓ]*)';
+  const CHEM_FORMULA_RE = '(?:\\d+)?' + CHEM_UNIT_RE + '(?:[-=≡/]' + CHEM_UNIT_RE + '|' + CHEM_UNIT_RE + ')*(?:[⁰¹²³⁴⁵⁶⁷⁸⁹]*[⁺⁻]|[↑↓])?';
+  const CHEM_MASS_RE = '\\b(?:M|C|H|O|N|S|P|Cl|Na|K|Ca|Fe|Cu|Ag|Al|Zn|Mg|Ba|Br)\\s*=\\s*\\d+(?:[.,]\\d+)?';
+  const CHEM_TOKEN_RE = new RegExp(`(${CHEM_FORMULA_RE}|${CHEM_MASS_RE})`, 'g');
+
+  /**
+   * Append plain text while wrapping chemical formulas and atomic mass notes
+   * in <span class="chem-formula"> so they never wrap mid-formula.
+   */
+  function appendChemWrappedText(frag, text) {
+    CHEM_TOKEN_RE.lastIndex = 0;
+    let lastIndex = 0;
+    let match;
+    while ((match = CHEM_TOKEN_RE.exec(text)) !== null) {
+      const token = match[0];
+      if (!/[₀-₉ₙₓ]/.test(token) && !token.includes('=')) {
+        continue;
+      }
+      if (match.index > lastIndex) {
+        frag.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+      }
+      const span = document.createElement('span');
+      span.className = 'chem-formula';
+      span.textContent = token;
+      frag.appendChild(span);
+      lastIndex = match.index + token.length;
+    }
+    if (lastIndex < text.length) {
+      frag.appendChild(document.createTextNode(text.slice(lastIndex)));
+    }
+  }
+
   /**
    * Set element HTML/text safely from question content with math normalization.
    */
@@ -65,18 +97,21 @@
     const normalized = normalizeMathUnicode(rawText || '');
     el.textContent = '';
 
-    const parts = normalized.split(/(\$\$[\s\S]*?\$\$)/g);
+    const parts = normalized.split(/(\$\$[\s\S]*?\$\$|\$[^$\n]+?\$)/g);
     const frag = document.createDocumentFragment();
 
     for (const part of parts) {
       if (!part) continue;
-      if (part.startsWith('$$') && part.endsWith('$$')) {
+      if (
+        (part.startsWith('$$') && part.endsWith('$$')) ||
+        (part.startsWith('$') && part.endsWith('$'))
+      ) {
         frag.appendChild(document.createTextNode(part));
       } else {
         const lines = part.split(/\r?\n/);
         lines.forEach((line, idx) => {
           if (idx > 0) frag.appendChild(document.createElement('br'));
-          if (line) frag.appendChild(document.createTextNode(line));
+          if (line) appendChemWrappedText(frag, line);
         });
       }
     }
