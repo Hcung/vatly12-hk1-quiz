@@ -436,6 +436,7 @@
         }
       }
       state.exam.submitted = true;
+      state.exam.lastScore = Number(computeExamScore().total.toFixed(2));
       saveState(state);
       renderCurrentView();
     }
@@ -1131,7 +1132,7 @@
 
       const doneBtn = document.createElement('button');
       doneBtn.type = 'button';
-      doneBtn.className = saved.done ? 'btn btn-primary' : 'btn btn-secondary';
+      doneBtn.className = saved.done ? 'btn btn-primary sa-done-btn' : 'btn btn-secondary sa-done-btn';
       doneBtn.textContent = saved.done ? 'Đã làm ✓' : 'Đánh dấu đã làm';
       doneBtn.disabled = isLocked;
 

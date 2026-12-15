@@ -2,7 +2,7 @@
   'use strict';
 
   function getActiveSubject() {
-    return (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'vatly';
+    return (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'toan';
   }
 
   function getQuizStateKey() {
@@ -300,24 +300,39 @@
       const saAns = st.sa?.answers || {};
 
       let mcCorrect = 0;
+      let mcAnswered = 0;
       let tfCorrect = 0;
+      let tfAnswered = 0;
       let saCorrect = 0;
+      let saAnswered = 0;
 
       if (window.QUIZ_DATA) {
         const mcList = window.QUIZ_DATA.mc || [];
         for (const q of mcList) {
           const a = mcAns[q.id];
+          if (a && (a.checked || a.selected)) mcAnswered++;
           if (a && a.checked && a.selected === q.answer) mcCorrect++;
         }
         const tfList = window.QUIZ_DATA.tf || [];
         for (const q of tfList) {
           const a = tfAns[q.id];
-          if (a && a.checked && a.allCorrect) tfCorrect++;
+          const hasSel = Boolean(a && a.selections && Object.keys(a.selections).length > 0);
+          if (a && (a.checked || hasSel)) tfAnswered++;
+          if (
+            a &&
+            a.checked &&
+            Array.isArray(q.statements) &&
+            q.statements.length > 0 &&
+            q.statements.every((s) => a.selections && a.selections[s.key] === s.isTrue)
+          ) {
+            tfCorrect++;
+          }
         }
         const saList = window.QUIZ_DATA.sa || [];
         for (const q of saList) {
           const a = saAns[q.id];
-          if (a && a.checked && a.correct) saCorrect++;
+          if (a && (a.done || (typeof a.note === 'string' && a.note.trim()))) saAnswered++;
+          if (a && a.done) saCorrect++;
         }
       }
 
@@ -326,11 +341,11 @@
         currentQuestion,
         stats: {
           mcCorrect,
-          mcAnswered: Object.keys(mcAns).length,
+          mcAnswered,
           tfCorrect,
-          tfAnswered: Object.keys(tfAns).length,
+          tfAnswered,
           saCorrect,
-          saAnswered: Object.keys(saAns).length,
+          saAnswered,
           examScore: typeof st.exam?.lastScore === 'number' ? st.exam.lastScore : null,
           examSubmitted: Boolean(st.exam?.submitted),
         },
@@ -449,6 +464,7 @@
       const data = await apiPost('/api/quiz/heartbeat', {
         sessionId: session.sessionId,
         subject: getActiveSubject(),
+        subjectName: (window.SUBJECT_META && window.SUBJECT_META[getActiveSubject()]?.name) || getActiveSubject(),
         currentMode: progress?.currentMode || 'mc',
         currentQuestion: progress?.currentQuestion || 1,
         stats: progress?.stats || {},
@@ -668,6 +684,7 @@
       if (!target || !target.closest) return;
       const qBadge = document.getElementById('q-badge')?.textContent?.trim() || '';
       if (target.closest('#submit-exam-btn')) {
+        queueEvent('submit_exam', 'Nộp bài thi thử');
         scheduleProgressSync('submit_exam');
       } else if (target.closest('#check-btn')) {
         queueEvent('answer_check', `Kiểm tra đáp án (${qBadge})`);
@@ -676,16 +693,29 @@
         const key = target.closest('.mc-option')?.querySelector('.mc-key')?.textContent?.trim() || '';
         queueEvent('select_option', `Chọn đáp án ${key} (${qBadge})`);
         scheduleProgressSync('');
+      } else if (target.closest('.tf-btn')) {
+        const val = target.closest('.tf-btn')?.textContent?.trim() || '';
+        queueEvent('select_tf', `Chọn ${val} (${qBadge})`);
+        scheduleProgressSync('');
+      } else if (target.closest('.sa-done-btn')) {
+        queueEvent('sa_done', `Đánh dấu TLN (${qBadge})`);
+        scheduleProgressSync('');
       } else if (target.closest('#retry-wrong-btn')) {
         queueEvent('retry_wrong', 'Bấm làm lại câu sai');
         scheduleProgressSync('');
       } else if (target.closest('#reset-btn')) {
         queueEvent('reset_all', 'Bấm làm lại tất cả');
         scheduleProgressSync('');
+      } else if (target.closest('#clear-cache-btn')) {
+        queueEvent('clear_cache', 'Xóa cache làm bài');
+        scheduleProgressSync('');
+      } else if (target.closest('#shuffle-btn')) {
+        queueEvent('shuffle_questions', 'Xáo trộn câu hỏi');
+        scheduleProgressSync('');
       } else if (target.closest('#new-exam-btn, #quick-exam-btn')) {
         queueEvent('new_exam', 'Tạo đề thi thử mới');
         scheduleProgressSync('');
-      } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-grid-btn, .q-num-btn')) {
+      } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-num-btn, #calc-only-toggle, #shuffle-options-toggle')) {
         scheduleProgressSync('');
       }
     });
@@ -693,9 +723,15 @@
     const existing = loadSession();
     if (existing && existing.sessionId) {
       try {
+        const initProgress = readQuizProgress();
         const res = await apiPost('/api/quiz/heartbeat', {
           sessionId: existing.sessionId,
           subject: getActiveSubject(),
+          subjectName: (window.SUBJECT_META && window.SUBJECT_META[getActiveSubject()]?.name) || getActiveSubject(),
+          currentMode: initProgress?.currentMode || 'mc',
+          currentQuestion: initProgress?.currentQuestion || 1,
+          stats: initProgress?.stats || {},
+          events: pendingEvents.splice(0, 20),
           clientPublicIp,
           fbStatus: fbDetectResult.status,
           fbDetail: fbDetectResult.detail,
