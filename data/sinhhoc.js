@@ -1,4 +1,4 @@
-// Sinh hoc 12 - HK1 Quiz Data
+// Auto-updated with per-option explanations
 window.SINHHOC_DATA = {
   "mc": [
     {
@@ -28,7 +28,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Mendel chọn đậu Hà Lan (Pisum sativum) làm đối tượng nghiên cứu chính vì loài này tự thụ phấn nghiêm ngặt, thời gian thế hệ ngắn, nhiều cặp tính trạng tương phản rõ rệt và dễ tạo dòng thuần chủng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Mendel chọn đậu Hà Lan (Pisum sativum) vì hoa lưỡng tính tự thụ phấn nghiêm ngặt, thời gian thế hệ ngắn, nhiều cặp tính trạng tương phản và dễ tạo dòng thuần chủng.",
+        "B": "Sai: Ruồi giấm là đối tượng nghiên cứu kinh điển của T. H. Morgan (di truyền liên kết gene và liên kết giới tính), không phải của Mendel.",
+        "C": "Sai: Cây hoa phấn (Mirabilis jalapa) là đối tượng được Carl Correns dùng để phát hiện di truyền ngoài nhân (màu lá khảm), không phải đối tượng chính của Mendel.",
+        "D": "Sai: Lúa mì là đối tượng nổi tiếng trong nghiên cứu tương tác cộng gộp (Nilsson-Ehle về màu hạt lúa mì), không phải đối tượng nghiên cứu của Mendel."
+      }
     },
     {
       "id": "bio-mc-2",
@@ -57,7 +63,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B: lai phân tích là phép lai giữa cá thể mang tính trạng trội cần kiểm tra kiểu gene với cá thể mang tính trạng lặn tương ứng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phép lai $Aa \\times Aa$ là tự thụ phấn (hoặc giao phối giữa hai cá thể dị hợp), không phải lai phân tích vì không lai với cá thể đồng hợp lặn $aa$.",
+        "B": "Đúng: Cả $Aa \\times aa$ và $AaBb \\times aabb$ đều là phép lai giữa cá thể mang tính trạng trội ($Aa$ hoặc $AaBb$) với cá thể đồng hợp lặn tương ứng ($aa$ hoặc $aabb$).",
+        "C": "Sai: Phép lai $Aabb \\times aaBb$ là lai giữa hai cá thể dị hợp một cặp và lặn cặp kia, không có cá thể đồng hợp lặn hoàn toàn $aabb$ nên không phải lai phân tích.",
+        "D": "Sai: Phép lai $AaBb \\times AaBb$ là lai hai cá thể dị hợp 2 cặp gene với nhau, không phải lai với cá thể đồng hợp lặn $aabb$."
+      }
     },
     {
       "id": "bio-mc-3",
@@ -86,7 +98,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Trong thực tiễn chọn giống, quy luật phân li giúp xác định đâu là tính trạng trội, đâu là tính trạng lặn; từ đó chủ động giữ lại các tính trạng trội có lợi hoặc loại bỏ tính trạng lặn xấu, đồng thời kiểm tra độ thuần chủng của giống.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Quy luật phân li giúp xác định tính trạng nào là trội, tính trạng nào là lặn để ứng dụng vào chọn giống (giữ lại trội tốt, loại bỏ lặn xấu).",
+        "B": "Sai: Sự phân li của tính trạng ở các thế hệ lai là nội dung mô tả hiện tượng di truyền, chưa nêu bật mục đích ứng dụng thực tiễn trong chọn giống.",
+        "C": "Sai: Việc xác định phương thức di truyền của tính trạng là ý nghĩa về mặt lí thuyết nghiên cứu, không phải ý nghĩa thực tiễn chủ yếu trong chọn giống.",
+        "D": "Sai: Quy luật phân li giúp kiểm tra độ thuần chủng (qua lai phân tích), nhưng mục đích thực tiễn rộng và chủ yếu nhất vẫn là xác định tính trội – lặn để định hướng chọn giống."
+      }
     },
     {
       "id": "bio-mc-4",
@@ -115,7 +133,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A ($AA \\times aa \\rightarrow 100\\% Aa$ hạt vàng).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Cây hạt vàng thuần chủng ($AA$) lai với cây hạt xanh ($aa$) cho $F_1$ có kiểu gene $100\\%\\,Aa$, biểu hiện $100\\%$ hạt vàng do vàng trội hoàn toàn.",
+        "B": "Sai: Tỉ lệ $1$ vàng : $3$ xanh không thể xuất hiện ở $F_1$ từ phép lai $AA \\times aa$ (và ngay cả $Aa \\times Aa$ cũng cho $3$ vàng : $1$ xanh, không phải $1:3$).",
+        "C": "Sai: Tỉ lệ $3$ hạt vàng : $1$ hạt xanh là kết quả phân li ở $F_2$ ($Aa \\times Aa$), không phải ở $F_1$ của phép lai $AA \\times aa$.",
+        "D": "Sai: Tỉ lệ $1$ hạt vàng : $1$ hạt xanh là kết quả của phép lai phân tích $Aa \\times aa$, còn ở đây cây hạt vàng là thuần chủng ($AA$)."
+      }
     },
     {
       "id": "bio-mc-5",
@@ -153,7 +177,13 @@ window.SINHHOC_DATA = {
           "text": "Tỉ lệ bình thường ($B-$) $= \\dfrac{3}{4} = 75\\%$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $25\\%$ ($\\frac{1}{4}$) là xác suất sinh con bị bệnh bạch tạng ($bb$) từ phép lai $Bb \\times Bb$, không phải xác suất con bình thường.",
+        "B": "Sai: $12{,}5\\%$ ($\\frac{1}{8}$) là xác suất sinh con trai hoặc con gái bị bệnh ($\\frac{1}{4} \\times \\frac{1}{2}$), không phải xác suất con bình thường không phân biệt giới tính.",
+        "C": "Sai: $56{,}25\\%$ ($\\frac{9}{16} = \\frac{3}{4} \\times \\frac{3}{4}$) là xác suất sinh 2 người con bình thường liên tiếp, còn đề chỉ hỏi người con đầu tiên.",
+        "D": "Đúng: Bố mẹ đều dị hợp ($Bb \\times Bb$) cho đời con $\\frac{1}{4}BB : \\frac{2}{4}Bb : \\frac{1}{4}bb$, nên tỉ lệ con bình thường ($B-$) là $\\frac{3}{4} = 75\\%$."
+      }
     },
     {
       "id": "bio-mc-6",
@@ -182,7 +212,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B ($Aa \\times aa \\rightarrow 1 Aa : 1 aa$, 2 loại kiểu gene).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $AA \\times aa \\rightarrow 100\\%\\,Aa$, chỉ cho $1$ loại kiểu gene duy nhất.",
+        "B": "Đúng: $Aa \\times aa \\rightarrow \\frac{1}{2}Aa : \\frac{1}{2}aa$, tạo ra đúng $2$ loại kiểu gene là $Aa$ và $aa$.",
+        "C": "Sai: $Aa \\times Aa \\rightarrow \\frac{1}{4}AA : \\frac{2}{4}Aa : \\frac{1}{4}aa$, tạo ra $3$ loại kiểu gene.",
+        "D": "Sai: $AA \\times AA \\rightarrow 100\\%\\,AA$, chỉ cho $1$ loại kiểu gene duy nhất."
+      }
     },
     {
       "id": "bio-mc-7",
@@ -211,7 +247,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C (AaBb dị hợp cả 2 cặp gene).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $aaBB$ là kiểu gene đồng hợp ở cả 2 cặp gene ($aa$ và $BB$) nên đây là dòng thuần chủng.",
+        "B": "Sai: $aabb$ là kiểu gene đồng hợp lặn ở cả 2 cặp gene nên đây là dòng thuần chủng.",
+        "C": "Đúng: $AaBb$ dị hợp ở cả 2 cặp gene ($Aa$ và $Bb$), khi tự thụ phấn sẽ phân li ở đời sau nên không thuần chủng.",
+        "D": "Sai: $AAbb$ là kiểu gene đồng hợp ở cả 2 cặp gene ($AA$ và $bb$) nên đây là dòng thuần chủng."
+      }
     },
     {
       "id": "bio-mc-8",
@@ -249,7 +291,13 @@ window.SINHHOC_DATA = {
           "text": "Số loại giao tử $= 2^n = 2^2 = 4$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $8 = 2^3$ chỉ đúng khi cơ thể dị hợp cả $3$ cặp gene, nhưng $AaBBDd$ có cặp $BB$ đồng hợp nên chỉ có $2$ cặp dị hợp.",
+        "B": "Sai: $2 = 2^1$ là số loại giao tử khi chỉ có $1$ cặp gene dị hợp, trong khi $AaBBDd$ có tới $2$ cặp dị hợp ($Aa$ và $Dd$).",
+        "C": "Đúng: Kiểu gene $AaBBDd$ có $n = 2$ cặp gene dị hợp ($Aa$ và $Dd$) nên tạo tối đa $2^2 = 4$ loại giao tử ($ABD, ABd, aBD, aBd$).",
+        "D": "Sai: Số loại giao tử tối đa khi giảm phân bình thường luôn có dạng $2^n$ (lũy thừa của $2$), không thể bằng $6$."
+      }
     },
     {
       "id": "bio-mc-9",
@@ -287,7 +335,13 @@ window.SINHHOC_DATA = {
           "text": "Tỉ lệ cá thể thuần chủng ở đời con $= \\dfrac{1}{2} \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{8} = 12{,}5\\%$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $6{,}25\\% = \\frac{1}{16}$ là tỉ lệ của một kiểu gene đồng hợp cụ thể (như $aabbdd$), trong khi thuần chủng còn gồm cả $aaBBdd$ nên tổng phải là $\\frac{2}{16} = 12{,}5\\%$.",
+        "B": "Đúng: Tỉ lệ thuần chủng là $\\frac{1}{2}(aa) \\times \\frac{1}{2}(BB + bb) \\times \\frac{1}{2}(dd) = \\frac{1}{8} = 12{,}5\\%$.",
+        "C": "Sai: $18{,}75\\% = \\frac{3}{16}$ không khớp với tích xác suất đồng hợp từng cặp $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$.",
+        "D": "Sai: Phép lai $AaBbDd \\times aaBbdd$ vẫn tạo được các cá thể đồng hợp cả 3 cặp gene là $aaBBdd$ và $aabbdd$, nên tỉ lệ thuần chủng khác $0\\%$."
+      }
     },
     {
       "id": "bio-mc-10",
@@ -316,7 +370,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B. Khi các cặp gene phân li độc lập trong giảm phân và tổ hợp tự do trong thụ tinh sẽ tạo ra số lượng lớn các kiểu tổ hợp allele mới, giải thích nguồn biến dị tổ hợp vô cùng phong phú ở các loài sinh sản hữu tính.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Các gene cùng nằm trên 1 cặp NST tương đồng tuân theo quy luật liên kết gene hoặc hoán vị gene (Morgan), không phải phân li độc lập.",
+        "B": "Đúng: Sự phân li độc lập của các cặp gene trong giảm phân và tổ hợp tự do trong thụ tinh tạo ra vô số tổ hợp allele mới, giải thích nguồn biến dị tổ hợp phong phú.",
+        "C": "Sai: Sự thay đổi vị trí giữa các gene trên cặp NST tương đồng là hiện tượng hoán vị gene (trao đổi chéo), không phải phân li độc lập.",
+        "D": "Sai: Đây là nội dung cơ chế tế bào học của định luật phân li độc lập, không phải hiện tượng thực tiễn/tiến hóa mà định luật này giải thích (biến dị tổ hợp)."
+      }
     },
     {
       "id": "bio-mc-11",
@@ -345,7 +405,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C ($AAbb \\times aaBB \\rightarrow 100\\% AaBb$ thân cao, hạt vàng).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $AaBB \\times aabb$ cho $\\frac{1}{2}AaBb$ (cao, vàng) : $\\frac{1}{2}aaBb$ (thấp, vàng), không đồng loạt thân cao.",
+        "B": "Sai: $AABb \\times aabb$ cho $\\frac{1}{2}AaBb$ (cao, vàng) : $\\frac{1}{2}Aabb$ (cao, xanh), không đồng loạt hạt vàng.",
+        "C": "Đúng: $AAbb \\times aaBB \\rightarrow 100\\%\\,AaBb$, toàn bộ đời con đều có kiểu hình thân cao, hạt màu vàng.",
+        "D": "Sai: $AABb \\times Aabb$ cho $\\frac{1}{2}A-Bb$ (cao, vàng) : $\\frac{1}{2}A-bb$ (cao, xanh), xuất hiện hạt xanh."
+      }
     },
     {
       "id": "bio-mc-12",
@@ -383,7 +449,13 @@ window.SINHHOC_DATA = {
           "text": "Tỉ lệ $A-Bb = \\dfrac{3}{4} \\times \\dfrac{1}{2} = \\dfrac{3}{8}$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\frac{1}{4}$ là tỉ lệ của kiểu hình $A-bb$ (hoặc $\\frac{1}{4}$ nếu nhầm $Bb \\times bb$ ra $\\frac{1}{3}$), không phải $\\frac{3}{4} \\times \\frac{1}{2}$.",
+        "B": "Sai: $\\frac{9}{16}$ là tỉ lệ $A-B-$ của phép lai $AaBb \\times AaBb$, nhưng ở đây bố/mẹ thứ hai là $Aabb$ (mang $bb$).",
+        "C": "Đúng: Xét từng cặp: $Aa \\times Aa \\rightarrow \\frac{3}{4}A-$; $Bb \\times bb \\rightarrow \\frac{1}{2}Bb$. Tỉ lệ $A-B- = \\frac{3}{4} \\times \\frac{1}{2} = \\frac{3}{8}$.",
+        "D": "Sai: $\\frac{1}{8} = \\frac{1}{4} \\times \\frac{1}{2}$ là tỉ lệ kiểu hình $aaBb$ (lặn $aa$, trội $B-$), không phải $A-B-$."
+      }
     },
     {
       "id": "bio-mc-13",
@@ -421,7 +493,13 @@ window.SINHHOC_DATA = {
           "text": "Tỉ lệ kiểu hình chung $= (3:1) \\times 1 = 3$ vàng trơn : $1$ xanh trơn."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cặp $BB \\times Bb$ cho $100\\%\\,B-$ (trơn), nên đời con không thể xuất hiện kiểu hình hạt nhăn ($bb$).",
+        "B": "Đúng: $Aa \\times Aa \\rightarrow 3$ vàng : $1$ xanh; $BB \\times Bb \\rightarrow 100\\%$ trơn. Nhân lại được $3$ vàng, trơn : $1$ xanh, trơn.",
+        "C": "Sai: Tỉ lệ $1$ vàng, trơn : $1$ xanh, trơn chỉ thu được nếu cặp đầu là $Aa \\times aa$, còn ở đây là $Aa \\times Aa$ nên vàng : xanh phải là $3:1$.",
+        "D": "Sai: Vì $BB \\times Bb$ cho $100\\%$ trơn nên không có kiểu hình vàng, nhăn ở đời con."
+      }
     },
     {
       "id": "bio-mc-14",
@@ -459,7 +537,13 @@ window.SINHHOC_DATA = {
           "text": "Số KG $= 3\\times 2\\times 2 = 12$; số KH $= 2\\times 1\\times 2 = 4$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Số kiểu gene là $3 \\times 2 \\times 2 = 12$ chứ không phải $27$ ($27 = 3^3$ chỉ đúng khi cả 3 cặp đều dị hợp $AaBbDd \\times AaBbDd$).",
+        "B": "Sai: Cả số kiểu gene ($12$) và số kiểu hình ($4$) đều không phải $27$ và $8$ vì cặp $Bb \\times BB$ chỉ cho $2$ kiểu gene và $1$ kiểu hình.",
+        "C": "Sai: Số kiểu hình là $2 \\times 1 \\times 2 = 4$, không phải $8$ (do $Bb \\times BB$ chỉ cho $1$ loại kiểu hình trội $B-$).",
+        "D": "Đúng: $Aa \\times Aa$ ($3$ KG, $2$ KH); $Bb \\times BB$ ($2$ KG, $1$ KH); $dd \\times Dd$ ($2$ KG, $2$ KH). Tổng số KG $= 3\\times 2\\times 2 = 12$; số KH $= 2\\times 1\\times 2 = 4$."
+      }
     },
     {
       "id": "bio-mc-15",
@@ -497,7 +581,13 @@ window.SINHHOC_DATA = {
           "text": "Do trội không hoàn toàn, $Aa$ biểu hiện kiểu hình trung gian $\\rightarrow$ tỉ lệ kiểu hình là $1:2:1$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $Aa \\times Aa \\rightarrow 1\\,AA : 2\\,Aa : 1\\,aa$. Do trội không hoàn toàn ($Aa$ mang tính trạng trung gian), tỉ lệ kiểu gene và kiểu hình đều là $1:2:1$.",
+        "B": "Sai: Tỉ lệ kiểu gene của $Aa \\times Aa$ luôn là $1:2:1$, không bao giờ là $3:1$.",
+        "C": "Sai: Tỉ lệ kiểu hình $3:1$ chỉ xảy ra khi $A$ trội hoàn toàn so với $a$; với trội không hoàn toàn thì $AA$ và $Aa$ có kiểu hình khác nhau nên tỉ lệ KH là $1:2:1$.",
+        "D": "Sai: Cả tỉ lệ kiểu gene ($1:2:1$) lẫn tỉ lệ kiểu hình trội không hoàn toàn ($1:2:1$) đều không phải $3:1$."
+      }
     },
     {
       "id": "bio-mc-16",
@@ -526,7 +616,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B ($DD \\times dd \\rightarrow 100\\% Dd$ hoa hồng).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Lai phân tích cây hoa đỏ ($DD$) là lai với cây hoa trắng ($dd$), đời con mang kiểu gene $100\\%\\,Dd$ nên biểu hiện hoa hồng, không có hoa đỏ ($DD$).",
+        "B": "Đúng: Cây hoa đỏ ($DD$) lai phân tích với cây hoa trắng ($dd$) tạo $100\\%\\,Dd$, biểu hiện toàn hoa hồng.",
+        "C": "Sai: Phép lai $DD \\times dd$ chỉ cho duy nhất kiểu gene $Dd$ (hoa hồng), không tạo ra $DD$ (hoa đỏ) hay $dd$ (hoa trắng).",
+        "D": "Sai: Tỉ lệ $1$ hoa hồng : $1$ hoa trắng là kết quả của phép lai $Dd \\times dd$ (lai phân tích cây hoa hồng), không phải cây hoa đỏ."
+      }
     },
     {
       "id": "bio-mc-17",
@@ -564,7 +660,13 @@ window.SINHHOC_DATA = {
           "text": "$Dd \\times Dd \\rightarrow 1\\,DD : 2\\,Dd : 1\\,dd$ (3 kiểu hình). Các phép lai khác chỉ cho 1 hoặc 2 kiểu hình."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $Dd \\times Dd \\rightarrow 1\\,DD$ (hoa đỏ) : $2\\,Dd$ (hoa hồng) : $1\\,dd$ (hoa trắng), cho đủ $3$ loại kiểu hình.",
+        "B": "Sai: $DD \\times Dd \\rightarrow 1\\,DD : 1\\,Dd$, chỉ cho $2$ loại kiểu hình là hoa đỏ và hoa hồng (không có hoa trắng $dd$).",
+        "C": "Sai: $Dd \\times dd \\rightarrow 1\\,Dd : 1\\,dd$, chỉ cho $2$ loại kiểu hình là hoa hồng và hoa trắng (không có hoa đỏ $DD$).",
+        "D": "Sai: $DD \\times dd \\rightarrow 100\\%\\,Dd$, chỉ cho $1$ loại kiểu hình duy nhất là hoa hồng."
+      }
     },
     {
       "id": "bio-mc-18",
@@ -593,7 +695,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B. Kiểu gene dị hợp $I^AI^B$ biểu hiện đồng thời cả kháng nguyên A và kháng nguyên B trên bề mặt hồng cầu (nhóm máu AB), đây là hiện tượng đồng trội.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trội không hoàn toàn sẽ tạo kiểu hình trung gian giữa A và B, trong khi $I^AI^B$ biểu hiện đồng thời cả hai loại kháng nguyên A và B.",
+        "B": "Đúng: Trong kiểu gene $I^AI^B$, cả $I^A$ và $I^B$ đều biểu hiện độc lập ra kháng nguyên A và B trên màng hồng cầu (nhóm máu AB), gọi là đồng trội.",
+        "C": "Sai: Nếu trội hoàn toàn thì $I^AI^B$ chỉ biểu hiện tính trạng của một allele (nhóm A hoặc nhóm B), không thể cho nhóm máu AB.",
+        "D": "Sai: Hai allele $I^A$ và $I^B$ cùng nằm tại một locus quy định tính trạng nhóm máu và có quan hệ đồng trội, không phải không tương tác."
+      }
     },
     {
       "id": "bio-mc-19",
@@ -622,7 +730,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B: bố nhóm máu O ($I^OI^O$) chỉ truyền được allele $I^O$, không thể sinh con $I^AI^B$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Bố nhóm máu AB ($I^AI^B$) có thể cho giao tử $I^A$ hoặc $I^B$, kết hợp với mẹ $I^AI^B$ hoàn toàn sinh được con $I^AI^B$ (nhóm AB).",
+        "B": "Đúng: Bố nhóm máu O có kiểu gene $I^OI^O$ chỉ tạo giao tử $I^O$, nên con sinh ra bắt buộc mang $I^O$ ($I^AI^O$ hoặc $I^BI^O$), không thể có kiểu gene $I^AI^B$.",
+        "C": "Sai: Bố nhóm máu B ($I^BI^B$ hoặc $I^BI^O$) có thể truyền $I^B$ kết hợp với $I^A$ từ mẹ để sinh con $I^AI^B$ (nhóm AB).",
+        "D": "Sai: Bố nhóm máu A ($I^AI^A$ hoặc $I^AI^O$) có thể truyền $I^A$ kết hợp với $I^B$ từ mẹ để sinh con $I^AI^B$ (nhóm AB)."
+      }
     },
     {
       "id": "bio-mc-20",
@@ -651,7 +765,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Trong trội không hoàn toàn, khi lai $P$ thuần chủng tương phản ($AA \\times aa$) thu được $F_1$ ($Aa$) mang tính trạng trung gian; cho $F_1$ tự thụ phấn thu được $F_2$ phân li kiểu hình $1$ trội : $2$ trung gian : $1$ lặn.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ở $F_2$ ($Aa \\times Aa$), tỉ lệ kiểu gene $1\\,AA : 2\\,Aa : 1\\,aa$ tương ứng với tỉ lệ kiểu hình $1$ trội : $2$ trung gian : $1$ lặn.",
+        "B": "Sai: Tổng hệ số $2+1+2 = 5$ không phù hợp với $4$ tổ hợp giao tử ở $F_2$, và tỉ lệ đúng phải là $1$ trội : $2$ trung gian : $1$ lặn.",
+        "C": "Sai: Tỉ lệ $3$ trội : $1$ lặn là đặc trưng của trội hoàn toàn, không phải trội không hoàn toàn.",
+        "D": "Sai: $100\\%$ trung gian là kiểu hình ở thế hệ $F_1$ ($AA \\times aa \\rightarrow Aa$), không phải ở $F_2$."
+      }
     },
     {
       "id": "bio-mc-21",
@@ -680,7 +800,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C. Gene đa hiệu là một gene nhưng sản phẩm của nó tham gia vào nhiều con đường sinh hóa hoặc phát triển khác nhau, từ đó chi phối sự biểu hiện của nhiều tính trạng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Gene tăng cường (enhancer) là trình tự DNA điều hòa làm tăng mức độ phiên mã, không phải khái niệm chỉ một gene chi phối nhiều tính trạng.",
+        "B": "Sai: Gene điều hòa là gene tổng hợp sản phẩm (như protein ức chế) để kiểm soát hoạt động của các gene khác, không phải khái niệm gene chi phối nhiều tính trạng.",
+        "C": "Đúng: Gene đa hiệu là hiện tượng một gene chi phối sự biểu hiện của nhiều tính trạng khác nhau.",
+        "D": "Sai: Gene trội chỉ nói về mối quan hệ át chế biểu hiện giữa các allele cùng locus, không liên quan đến số lượng tính trạng bị chi phối."
+      }
     },
     {
       "id": "bio-mc-22",
@@ -709,7 +835,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B. Vì một gene đa hiệu chi phối đồng thời nhiều tính trạng, nên khi gene này bị đột biến thì hàng loạt tính trạng do nó kiểm soát đều có thể bị biến đổi theo.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Vì gene đa hiệu chi phối nhiều tính trạng nên đột biến ở gene này thường kéo theo biến đổi ở nhiều tính trạng, không chỉ duy nhất một tính trạng.",
+        "B": "Đúng: Khi một gene đa hiệu bị đột biến, sản phẩm của nó thay đổi làm biến đổi một loạt tính trạng mà nó chi phối.",
+        "C": "Sai: Đột biến gene đa hiệu tác động lên sản phẩm chung chi phối cả chuỗi/nhóm tính trạng nên thường ảnh hưởng đồng loạt nhiều tính trạng chứ không chỉ một.",
+        "D": "Sai: Một gene đa hiệu chỉ chi phối một nhóm tính trạng nhất định liên quan đến sản phẩm của nó, không chi phối toàn bộ kiểu hình cơ thể."
+      }
     },
     {
       "id": "bio-mc-23",
@@ -738,7 +870,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B. Tính đa hiệu của gene là hiện tượng một gene duy nhất tác động đến sự hình thành và biểu hiện của hai hay nhiều tính trạng khác nhau trên cơ thể.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tính đa hiệu mô tả số lượng tính trạng do một gene chi phối, không liên quan đến năng suất hay chất lượng sản phẩm.",
+        "B": "Đúng: Tính đa hiệu của gene là hiện tượng một gene chi phối hai hay nhiều tính trạng khác nhau.",
+        "C": "Sai: Một gene chỉ mã hóa một loại phân tử RNA (hoặc chuỗi polypeptide), không quy định nhiều loại tRNA khác nhau.",
+        "D": "Sai: Một gene quy định một tính trạng là trường hợp đơn hiệu (1 gene – 1 tính trạng), trái ngược với tính đa hiệu."
+      }
     },
     {
       "id": "bio-mc-24",
@@ -767,7 +905,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Gene đa allele là hiện tượng một gene tại một locus xác định bị đột biến theo nhiều hướng khác nhau tạo nên từ 3 allele trở lên trong quần thể (ví dụ gene nhóm máu ABO có 3 allele $I^A, I^B, I^O$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Gene đa allele là hiện tượng một gene tại một locus bị đột biến theo nhiều hướng tạo ra nhiều allele khác nhau (từ $3$ allele trở lên) trong quần thể.",
+        "B": "Sai: Một gene chi phối nhiều tính trạng là định nghĩa của gene đa hiệu, không phải gene đa allele.",
+        "C": "Sai: Gene đa allele nói về số lượng biến thể (allele) của cùng một gene trong quần thể, không phải việc tạo nhiều loại tRNA.",
+        "D": "Sai: Khái niệm gene đa allele không đề cập đến năng suất hay chất lượng sản phẩm."
+      }
     },
     {
       "id": "bio-mc-25",
@@ -805,7 +949,13 @@ window.SINHHOC_DATA = {
           "text": "Số KG $= 3\\times 3\\times 3 = 27$; số KH $= 2\\times 2\\times 3 = 12$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $BbDdee \\times bbDdee$ có cặp $ee \\times ee$ chỉ cho $1$ kiểu gene và $1$ kiểu hình, nên số KG $= 2\\times 3\\times 1 = 6$, số KH $= 2\\times 2\\times 1 = 4$.",
+        "B": "Sai: $BBDdEe \\times BbDdee$ có cặp $BB \\times Bb$ ($2$ KG, $1$ KH) và $Ee \\times ee$ ($2$ KG, $2$ KH), nên số KG $= 2\\times 3\\times 2 = 12$, số KH $= 1\\times 2\\times 2 = 4$.",
+        "C": "Đúng: $BbDdEe \\times BbDdEe$ cho số KG $= 3\\times 3\\times 3 = 27$ và số KH $= 2\\times 2\\times 3 = 12$ (vì cặp $Ee \\times Ee$ trội không hoàn toàn cho $3$ KH).",
+        "D": "Sai: $BBDdee \\times BbDdEe$ cho số KG $= 2\\times 3\\times 2 = 12$ và số KH $= 1\\times 2\\times 2 = 4$, nhỏ hơn nhiều so với $27$ KG và $12$ KH."
+      }
     },
     {
       "id": "bio-mc-26",
@@ -834,7 +984,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C. Năm 1910, T.H. Morgan khi thực hiện phép lai thuận nghịch tính trạng màu mắt ở ruồi giấm đã phát hiện ra quy luật di truyền liên kết với giới tính (gene nằm trên NST X).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: J. Monod (cùng F. Jacob) nổi tiếng với phát hiện cơ chế điều hòa hoạt động gene (mô hình Operon Lac ở E. coli), không phải di truyền liên kết giới tính.",
+        "B": "Sai: K. Correns là một trong những người tái phát hiện quy luật Mendel và phát hiện di truyền ngoài nhân ở cây hoa phấn, không phải ở ruồi giấm.",
+        "C": "Đúng: T. H. Morgan đã phát hiện ra quy luật di truyền liên kết với giới tính khi nghiên cứu màu mắt ở ruồi giấm.",
+        "D": "Sai: G. J. Mendel phát hiện quy luật phân li và phân li độc lập trên đậu Hà Lan, chưa phát hiện di truyền liên kết với giới tính."
+      }
     },
     {
       "id": "bio-mc-27",
@@ -863,7 +1019,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C. Bệnh mù màu và máu khó đông do gene lặn nằm trên vùng không tương đồng của NST X quy định, nên biểu hiện kiểu di truyền chéo (bố truyền X cho con gái, mẹ truyền X cho con trai).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Gene gây bệnh mù màu, máu khó đông nằm trên NST X (không có trên Y) nên tỉ lệ biểu hiện khác nhau giữa hai giới, khác với gene trên NST thường.",
+        "B": "Sai: Di truyền thẳng (bố truyền cho con trai) là đặc điểm của gene nằm trên NST Y, còn bệnh mù màu và máu khó đông nằm trên NST X.",
+        "C": "Đúng: Bệnh do gene lặn trên vùng không tương đồng của NST X quy định nên di truyền chéo (bố truyền X cho con gái, mẹ truyền X cho con trai).",
+        "D": "Sai: Di truyền theo dòng mẹ là đặc điểm của gene ngoài nhân (ti thể, lục lạp), không phải gene trên NST X."
+      }
     },
     {
       "id": "bio-mc-28",
@@ -892,7 +1054,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D. Vì gene nằm trên vùng không tương đồng của NST X ($A$ mắt đỏ > $a$ mắt trắng), ruồi cái mắt trắng phải đồng hợp lặn $X^aX^a$, còn ruồi đực chỉ cần 1 allele lặn $X^aY$ đã biểu hiện mắt trắng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^AX^a$ và $X^AY$ đều mang allele trội $A$ nên có kiểu hình mắt đỏ, không phải mắt trắng.",
+        "B": "Sai: $X^AY$ có kiểu hình mắt đỏ, chỉ có $X^aY$ mới là mắt trắng.",
+        "C": "Sai: $X^AX^a$ mang allele $A$ nên biểu hiện mắt đỏ, chỉ có $X^aX^a$ mới là cái mắt trắng.",
+        "D": "Đúng: Trên vùng không tương đồng của X, ruồi đực mắt trắng có kiểu gene $X^aY$ và ruồi cái mắt trắng có kiểu gene $X^aX^a$."
+      }
     },
     {
       "id": "bio-mc-29",
@@ -921,7 +1089,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D: vùng không tương đồng trên X thì Y không mang allele tương ứng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^AX^a$ là cách viết đúng cho ruồi cái dị hợp về gene nằm trên NST X.",
+        "B": "Sai: $X^AY$ là cách viết đúng cho ruồi đực mang allele $A$ trên X (và Y không mang allele tương ứng).",
+        "C": "Sai: $X^aX^a$ là cách viết đúng cho ruồi cái đồng hợp lặn về gene nằm trên NST X.",
+        "D": "Đúng: Vì gene nằm ở vùng không tương đồng trên X nên NST Y không có locus/allele tương ứng; viết $X^AY^A$ là sai."
+      }
     },
     {
       "id": "bio-mc-30",
@@ -950,7 +1124,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D. Ở ruồi giấm, giới đực mang cặp NST giới tính $XY$; vì gene nằm trên vùng không tương đồng của X nên ruồi đực mắt đỏ có kiểu gene $X^AY$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^AX^A$ là kiểu gene của ruồi cái ($XX$) mắt đỏ, không phải ruồi đực.",
+        "B": "Sai: $X^aX^a$ là kiểu gene của ruồi cái ($XX$) mắt trắng.",
+        "C": "Sai: $X^AX^a$ là kiểu gene của ruồi cái ($XX$) mắt đỏ dị hợp.",
+        "D": "Đúng: Ruồi đực có cặp NST $XY$; vì gene chỉ nằm trên X và $A$ quy định mắt đỏ nên kiểu gene ruồi đực mắt đỏ là $X^AY$."
+      }
     },
     {
       "id": "bio-mc-31",
@@ -979,7 +1159,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Trong di truyền liên kết với giới tính (gene trên X hoặc Y), phép lai thuận và phép lai nghịch cho kết quả khác nhau và tỉ lệ phân li kiểu hình thường khác nhau giữa hai giới.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Do sự phân bố khác nhau của NST giới tính ở hai giới, phép lai thuận và nghịch cho kết quả khác nhau và tỉ lệ kiểu hình ở hai giới thường khác nhau.",
+        "B": "Sai: Con lai luôn có kiểu hình giống mẹ là đặc điểm của di truyền ngoài nhân (theo dòng mẹ), không phải di truyền liên kết giới tính.",
+        "C": "Sai: Con lai $F_1$ đồng tính theo một bên bố hoặc mẹ là đặc điểm của lai thuận nghịch theo quy luật Mendel trên NST thường (khi P thuần chủng).",
+        "D": "Sai: Tỉ lệ kiểu hình giống nhau ở cả hai giới là đặc điểm của gene nằm trên NST thường, không phải trên NST giới tính."
+      }
     },
     {
       "id": "bio-mc-32",
@@ -1008,7 +1194,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A: NST giới tính còn chứa nhiều gene quy định tính trạng thường.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng (nhận định sai): Ngoài gene quy định giới tính, NST giới tính còn mang nhiều gene quy định tính trạng thường (như màu mắt ở ruồi giấm, máu khó đông ở người).",
+        "B": "Sai (nhận định này đúng): Ở người, nữ có cặp NST giới tính $XX$ và nam có cặp $XY$.",
+        "C": "Sai (nhận định này đúng): Gene $SRY$ nằm trên NST Y đóng vai trò quyết định sự phát triển giới tính nam.",
+        "D": "Sai (nhận định này đúng): Vì nam chỉ có 1 NST X ($XY$) nên chỉ cần 1 allele lặn đã biểu hiện bệnh/tính trạng, làm tỉ lệ biểu hiện ở nam cao hơn nữ ($XX$)."
+      }
     },
     {
       "id": "bio-mc-33",
@@ -1037,7 +1229,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B. Châu chấu (và một số loài côn trùng bộ Cánh thẳng) có cơ chế xác định giới tính kiểu XX – XO: con cái có cặp $XX$, con đực chỉ có một NST giới tính $XO$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Thỏ là động vật có vú nên giới cái là $XX$, giới đực là $XY$.",
+        "B": "Đúng: Châu chấu (và một số côn trùng bộ Cánh thẳng) có cơ chế xác định giới tính kiểu cái $XX$ – đực $XO$.",
+        "C": "Sai: Gà thuộc lớp Chim nên giới đực là $ZZ$, giới cái là $ZW$.",
+        "D": "Sai: Ruồi giấm có cơ chế xác định giới tính giống động vật có vú: cái $XX$, đực $XY$."
+      }
     },
     {
       "id": "bio-mc-34",
@@ -1066,7 +1264,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A (động vật có vú: đực XY, cái XX).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Trâu là động vật có vú nên giới đực mang cặp NST giới tính $XY$, giới cái mang $XX$.",
+        "B": "Sai: Gà thuộc lớp Chim, giới đực có cặp NST $ZZ$, giới cái là $ZW$.",
+        "C": "Sai: Bồ câu thuộc lớp Chim, giới đực có cặp NST $ZZ$, giới cái là $ZW$.",
+        "D": "Sai: Vịt thuộc lớp Chim, giới đực có cặp NST $ZZ$, giới cái là $ZW$."
+      }
     },
     {
       "id": "bio-mc-35",
@@ -1095,7 +1299,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (di truyền thẳng theo dòng bố trên NST Y).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Nếu gene nằm trên NST X thì có thể truyền qua con gái và di truyền chéo, không chỉ xuất hiện ở tất cả con trai, cháu trai theo dòng bố.",
+        "B": "Đúng: Tật chỉ truyền thẳng từ ông $\\rightarrow$ các con trai $\\rightarrow$ các cháu trai chứng tỏ gene quy định nằm trên vùng không tương đồng của NST Y.",
+        "C": "Sai: Nếu gene nằm trên NST thường thì cả nam và nữ đều có khả năng mắc tật ngang nhau, không chỉ giới hạn ở dòng nam.",
+        "D": "Sai: Nếu gene nằm trên cả X và Y (vùng tương đồng) thì nữ cũng có thể nhận và biểu hiện tính trạng, không truyền thẳng độc quyền cho nam."
+      }
     },
     {
       "id": "bio-mc-36",
@@ -1124,7 +1334,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C. Trên vùng tương đồng của cặp NST giới tính X và Y có các locus giống nhau nên các gene tồn tại thành từng cặp allele tương ứng; ngược lại, trên vùng không tương đồng thì gene chỉ có ở X hoặc chỉ có ở Y.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trên vùng không tương đồng của X và Y, mỗi gene chỉ có trên X hoặc chỉ có trên Y nên không tồn tại thành từng cặp allele.",
+        "B": "Sai: Vùng không tương đồng của X và Y vẫn mang rất nhiều gene quan trọng (như $SRY$ trên Y, gene đông máu trên X).",
+        "C": "Đúng: Vùng tương đồng chứa các đoạn DNA tương ứng giống nhau giữa X và Y, nên các gene tại đây tồn tại thành từng cặp allele.",
+        "D": "Sai: Ngược lại, trên vùng tương đồng thì gene nằm trên X có allele tương ứng trên Y; chỉ vùng không tương đồng mới không có allele tương ứng."
+      }
     },
     {
       "id": "bio-mc-37",
@@ -1153,7 +1369,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Ở người, nữ ($XX$) tạo 1 loại trứng mang $X$, nam ($XY$) tạo $50\\%$ tinh trùng $X$ và $50\\%$ tinh trùng $Y$ nên tỉ lệ giới tính sinh ra theo lí thuyết xấp xỉ $1:1$. Các nhận định còn lại sai vì gene trên Y chỉ truyền thẳng từ bố sang con trai, còn người con gái vẫn có thể nhận allele lặn $a$ từ mẹ dị hợp $X^AX^a$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Do nữ ($XX$) chỉ tạo trứng $X$, nam ($XY$) tạo $\\frac{1}{2}X : \\frac{1}{2}Y$, nên tỉ lệ giới tính $XX : XY$ theo lí thuyết xấp xỉ $1:1$.",
+        "B": "Sai: Mẹ có cặp $XX$ không có NST Y nên không thể truyền gene trên NST Y cho con trai; con trai luôn nhận Y từ bố.",
+        "C": "Sai: Di truyền liên kết giới tính còn có kiểu di truyền thẳng (đối với gene trên NST Y), không phải lúc nào cũng di truyền chéo.",
+        "D": "Sai: Mẹ không bị bệnh vẫn có thể mang kiểu gene dị hợp $X^AX^a$ và truyền allele lặn $a$ cho con gái."
+      }
     },
     {
       "id": "bio-mc-38",
@@ -1191,7 +1413,13 @@ window.SINHHOC_DATA = {
           "text": "$X^mY = \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{4} = 25\\%$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^MX^M \\times X^mY$ sinh ra con trai $100\\%\\,X^MY$ (bình thường), xác suất con trai mù màu là $0\\%$.",
+        "B": "Đúng: Mẹ $X^MX^m$ cho $\\frac{1}{2}X^m$, bố $X^mY$ cho $\\frac{1}{2}Y$, nên xác suất sinh con trai mù màu ($X^mY$) là $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4} = 25\\%$.",
+        "C": "Sai: Gene $m$ nằm trên vùng không tương đồng của X nên trên Y không có allele $m$; cách viết $X^mY^m$ là sai.",
+        "D": "Sai: $X^mX^m \\times X^mY$ cho $\\frac{1}{2}X^mX^m : \\frac{1}{2}X^mY$, tức xác suất con trai bị mù màu là $50\\%$, không phải $25\\%$."
+      }
     },
     {
       "id": "bio-mc-39",
@@ -1220,7 +1448,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C ($X^MX^M \\times X^mY \\rightarrow 100\\%$ con bình thường).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^MX^m \\times X^mY$ có thể sinh ra con gái $X^mX^m$ và con trai $X^mY$ đều bị mù màu.",
+        "B": "Sai: $X^MX^m \\times X^MY$ vẫn có thể sinh ra con trai $X^mY$ bị mù màu (xác suất $25\\%$).",
+        "C": "Đúng: $X^MX^M \\times X^mY \\rightarrow \\frac{1}{2}X^MX^m : \\frac{1}{2}X^MY$, mọi con gái và con trai đều nhận $X^M$ từ mẹ nên $100\\%$ phân biệt màu bình thường.",
+        "D": "Sai: $X^mX^m \\times X^MY$ sẽ sinh ra $100\\%$ con trai có kiểu gene $X^mY$ bị mù màu."
+      }
     },
     {
       "id": "bio-mc-40",
@@ -1258,7 +1492,13 @@ window.SINHHOC_DATA = {
           "text": "$F_1$: $\\dfrac{1}{4}X^DX^D : \\dfrac{1}{4}X^DX^d : \\dfrac{1}{4}X^DY : \\dfrac{1}{4}X^dY$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phép lai $X^DX^d \\times X^DY$ có $2$ loại giao tử cái ($X^D, X^d$) kết hợp $2$ loại giao tử đực ($X^D, Y$) cho $2 \\times 2 = 4$ tổ hợp kiểu gene khác nhau, không thể là $1$.",
+        "B": "Sai: $3$ là số loại kiểu hình xét cả giới tính (cái mắt đỏ, đực mắt đỏ, đực mắt trắng) hoặc bỏ sót 1 trong $4$ kiểu gene ($X^DX^D, X^DX^d, X^DY, X^dY$).",
+        "C": "Sai: $2$ là số loại giao tử của mỗi bên bố/mẹ (hoặc số kiểu hình màu mắt đỏ/trắng nếu không xét giới tính), còn số kiểu gene là $2 \\times 2 = 4$.",
+        "D": "Đúng: $X^DX^d \\times X^DY$ tạo ra $4$ kiểu gene riêng biệt ở $F_1$ là $X^DX^D, X^DX^d, X^DY, X^dY$."
+      }
     },
     {
       "id": "bio-mc-41",
@@ -1296,7 +1536,13 @@ window.SINHHOC_DATA = {
           "text": "Đời con có mắt trắng ($X^dY$ nhận $Y$ từ bố và $X^d$ từ mẹ) $\\rightarrow$ mẹ mắt đỏ phải dị hợp $X^DX^d$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^DX^D \\times X^DY$ chỉ tạo $X^DX^D$ và $X^DY$, $100\\%$ đời con mắt đỏ, không thể xuất hiện mắt trắng.",
+        "B": "Sai: Bố $X^aY$ là mắt trắng (và dùng sai kí hiệu allele $a$ thay vì $d$), trái giả thiết bố mẹ đều mắt đỏ.",
+        "C": "Đúng: Bố mắt đỏ là $X^DY$; để sinh con mắt trắng ($X^dY$) thì mẹ mắt đỏ phải dị hợp $X^DX^d$ để truyền giao tử $X^d$.",
+        "D": "Sai: Mẹ $X^dX^d$ có kiểu hình mắt trắng, trái với giả thiết đề bài cho cả ruồi bố và ruồi mẹ đều mắt đỏ."
+      }
     },
     {
       "id": "bio-mc-42",
@@ -1334,7 +1580,13 @@ window.SINHHOC_DATA = {
           "text": "Số KG $= 3\\times 4 = 12$; số KH $= 2\\times 3 = 6$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $Aa \\times Aa$ cho $3$ KG, $2$ KH; $X^BX^b \\times X^BY$ cho $4$ KG, $3$ KH (cái trội, đực trội, đực lặn). Tổng số KG $= 3\\times 4 = 12$; số KH $= 2\\times 3 = 6$.",
+        "B": "Sai: $4$ loại kiểu hình ($2 \\times 2$) là khi không phân biệt giới tính ở cặp $X^BX^b \\times X^BY$; đề yêu cầu xét trên cả phương diện giới tính nên cặp này có $3$ KH.",
+        "C": "Sai: Số kiểu gene phải là $3 \\times 4 = 12$, không phải $8$ ($8$ là khi nhầm $Aa \\times Aa$ chỉ cho $2$ kiểu gene).",
+        "D": "Sai: Số kiểu gene phải là $3 \\times 4 = 12$, không phải $10$."
+      }
     },
     {
       "id": "bio-mc-43",
@@ -1363,7 +1615,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (giới cái 100% trội, giới đực 1 trội : 1 lặn).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^AX^A \\times X^aY$ cho $1\\,X^AX^a : 1\\,X^AY$, cả giới đực và giới cái đều $100\\%$ kiểu hình trội.",
+        "B": "Sai: $X^AX^a \\times X^aY$ cho $1\\,X^AX^a : 1\\,X^aX^a : 1\\,X^AY : 1\\,X^aY$, cả hai giới đều phân li theo tỉ lệ $1$ trội : $1$ lặn.",
+        "C": "Sai: $X^aX^a \\times X^aY$ cho $1\\,X^aX^a : 1\\,X^aY$, cả hai giới đều $100\\%$ kiểu hình lặn.",
+        "D": "Đúng: $X^AX^a \\times X^AY$ cho giới cái $100\\%$ trội ($X^AX^A, X^AX^a$), còn giới đực phân li $1$ trội ($X^AY$) : $1$ lặn ($X^aY$)."
+      }
     },
     {
       "id": "bio-mc-44",
@@ -1392,7 +1650,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B ($X^AX^a$ mắt đỏ và $X^aY$ mắt trắng).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Đời con có $X^AX^a$ (mắt đỏ) và $X^aY$ (mắt trắng) nên có $2$ loại kiểu hình, không phải $1$.",
+        "B": "Đúng: $X^aX^a \\times X^AY \\rightarrow \\frac{1}{2}X^AX^a$ (cái mắt đỏ) : $\\frac{1}{2}X^aY$ (đực mắt trắng), gồm $2$ loại kiểu gene và $2$ loại kiểu hình.",
+        "C": "Sai: Mẹ $X^aX^a$ chỉ tạo $1$ loại giao tử $X^a$, bố $X^AY$ tạo $2$ loại giao tử ($X^A, Y$), nên số kiểu gene là $1 \\times 2 = 2$, không phải $4$.",
+        "D": "Sai: Bố $X^AY$ tạo $2$ loại giao tử ($X^A$ và $Y$) nên đời con phải có $2$ kiểu gene và $2$ kiểu hình khác nhau, không phải $1$."
+      }
     },
     {
       "id": "bio-mc-45",
@@ -1421,7 +1685,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A: Mendel nhận thấy ở $F_2$ có sự phân li kiểu hình theo tỉ lệ xấp xỉ $3$ trội : $1$ lặn.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ở thế hệ $F_2$ ($Aa \\times Aa$), Mendel thu được tỉ lệ phân li kiểu hình xấp xỉ $3$ trội : $1$ lặn.",
+        "B": "Sai: Tỉ lệ $1$ trội : $1$ lặn thu được ở phép lai phân tích ($Aa \\times aa$), không phải ở $F_2$ của phép lai một cặp tính trạng.",
+        "C": "Sai: Ở $F_2$, kiểu hình mang tính trạng trội giống $F_1$ và giống một bên bố/mẹ thuần chủng, không phải tất cả đều khác bố mẹ.",
+        "D": "Sai: Thực tế $F_2$ luôn có sự phân li tính trạng (chỉ $F_1$ mới đồng tính giống một bên bố/mẹ trội, hoặc các dòng thuần chủng tự thụ mới đồng nhất)."
+      }
     },
     {
       "id": "bio-mc-46",
@@ -1450,7 +1720,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A: Cơ thể $AaBbDd$ có $3$ cặp gene dị hợp phân li độc lập nên tạo tối đa $2^3 = 8$ loại giao tử.",
       "isCalc": true,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Cơ thể $AaBbDd$ có $n = 3$ cặp gene dị hợp phân li độc lập nên giảm phân tạo tối đa $2^3 = 8$ loại giao tử.",
+        "B": "Sai: $2 = 2^1$ là số loại giao tử của cơ thể chỉ dị hợp $1$ cặp gene, trong khi $AaBbDd$ dị hợp cả $3$ cặp.",
+        "C": "Sai: $4 = 2^2$ là số loại giao tử của cơ thể dị hợp $2$ cặp gene, còn ở đây có $3$ cặp dị hợp.",
+        "D": "Sai: Số loại giao tử tối đa khi giảm phân bình thường luôn là $2^n$, không có giá trị $6$."
+      }
     },
     {
       "id": "bio-mc-47",
@@ -1479,7 +1755,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A: Hoa trắng thiếu ít nhất một trong hai allele trội $A$ hoặc $B$; kiểu gene $Aabb$ chỉ có $A$ mà không có $B$ nên cho hoa trắng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Để có hoa đỏ cần cả $A$ và $B$ ($A-B-$); kiểu gene $Aabb$ thiếu allele trội $B$ nên biểu hiện hoa trắng.",
+        "B": "Sai: $AaBB$ có mặt cả hai allele trội $A$ và $B$ nên cho kiểu hình hoa đỏ, không phải hoa trắng.",
+        "C": "Sai: $AABB$ có mặt cả $A$ và $B$ nên cho kiểu hình hoa đỏ.",
+        "D": "Sai: $AABb$ có mặt cả $A$ và $B$ nên cho kiểu hình hoa đỏ."
+      }
     },
     {
       "id": "bio-mc-48",
@@ -1508,7 +1790,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A: Tỉ lệ $15$ đỏ : $1$ trắng $= (15/16)$ có ít nhất 1 allele trội : $(1/16)\\;aabb$ là đặc trưng của tương tác cộng gộp (hoặc tương tác át chế/bổ trợ $15:1$, ở đây đáp án chuẩn là tương tác cộng gộp).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Tỉ lệ $15$ hạt đỏ : $1$ hạt trắng ($15$ tổ hợp có ít nhất $1$ allele trội : $1\\,aabb$ không có allele trội nào) là trường hợp đặc biệt của tương tác cộng gộp (hoặc kiểu tương tác $15:1$).",
+        "B": "Sai: Tương tác bổ trợ ở $F_2$ thường cho các tỉ lệ đặc trưng như $9:7$, $9:6:1$ hoặc $9:3:3:1$, không phải $15:1$.",
+        "C": "Sai: Tương tác át chế ở $F_2$ thường cho tỉ lệ $12:3:1$ hoặc $13:3$, khác với tỉ lệ $15:1$ ở đề bài.",
+        "D": "Sai: Liên kết gene hoàn toàn ở $F_2$ (dị hợp $2$ cặp lai với nhau) cho tỉ lệ $3:1$ hoặc $1:2:1$, không thể tạo $15:1$ ($16$ tổ hợp)."
+      }
     },
     {
       "id": "bio-mc-49",
@@ -1537,7 +1825,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B: Cây hoa trắng thuần chủng gồm $3$ kiểu gene là $AAbb$, $aaBB$ và $aabb$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cây hoa đỏ ($A-B-$) thuần chủng chỉ có duy nhất $1$ kiểu gene là $AABB$, không phải $2$.",
+        "B": "Đúng: Cây hoa trắng là các kiểu gene thiếu $A$ hoặc $B$ (hoặc cả hai), trong đó có đúng $3$ kiểu gene thuần chủng là $AAbb$, $aaBB$ và $aabb$.",
+        "C": "Sai: $Aabb$ thiếu allele trội $B$ nên cho hoa trắng, chỉ $AaBb$ mới cho hoa đỏ.",
+        "D": "Sai: $AABB \\times aabb \\rightarrow 100\\%\\,AaBb$, đời con đồng loạt $100\\%$ hoa đỏ chứ không phân li $1:1$."
+      }
     },
     {
       "id": "bio-mc-50",
@@ -1566,7 +1860,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B: NST giới tính vừa mang gene quy định giới tính vừa mang gene quy định tính trạng thường.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Định nghĩa này thiếu yếu tố quan trọng nhất của NST giới tính là mang gene quy định giới tính.",
+        "B": "Đúng: NST giới tính vừa mang các gene quy định giới tính (như $SRY$ trên Y) vừa mang nhiều gene quy định tính trạng thường.",
+        "C": "Sai: NST giới tính có ở cả hai giới (như X và Y ở người, Z và W ở chim), không chỉ riêng giới tính nam.",
+        "D": "Sai: NST X (ở hệ XY) hay NST Z (ở hệ ZW) tồn tại ở cả hai giới đực và cái, không phải chỉ tồn tại ở một giới."
+      }
     },
     {
       "id": "bio-mc-51",
@@ -1595,7 +1895,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B: Phân biệt sớm giới tính ở vật nuôi giúp nhận biết giới tính ngay từ nhỏ để phục vụ công tác chọn giống và điều chỉnh tỉ lệ đực cái.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Việc phân biệt sớm giới tính không nhằm đo khả năng sinh sản của từng cá thể.",
+        "B": "Đúng: Dựa vào tính trạng liên kết giới tính giúp nhận biết đực – cái ngay từ nhỏ (thậm chí từ trứng/mới nở) để phục vụ chọn lọc và điều chỉnh tỉ lệ đực cái theo nhu cầu sản xuất.",
+        "C": "Sai: Phân biệt giới tính là tách riêng cá thể đực/cái sẵn có dựa vào kiểu hình, không phải gây đột biến để biến đổi tỉ lệ đực cái.",
+        "D": "Sai: Mục đích chính là phân loại giới tính sớm để tối ưu hiệu quả chăn nuôi (ví dụ chọn tằm đực cho nhiều tơ, gà mái đẻ trứng), không phải loại bỏ gene xấu."
+      }
     },
     {
       "id": "bio-mc-52",
@@ -1633,7 +1939,13 @@ window.SINHHOC_DATA = {
           "text": "Nhóm $A-B-$ chiếm $\\dfrac{9}{16}$; ba nhóm còn lại ($A-bb, aaB-, aabb$) cho cùng kiểu hình chiếm $\\dfrac{7}{16} \\Rightarrow$ tỉ lệ $9:7$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Với $AaBb \\times AaBb$, khi chỉ $9/16\\,A-B-$ cho kiểu hình trội còn $7/16$ ($A-bb, aaB-, aabb$) cho cùng kiểu hình thì tỉ lệ đặc trưng của tương tác bổ sung là $9:7$.",
+        "B": "Sai: $1:2:1$ là tỉ lệ phân li của phép lai $1$ cặp gene dị hợp ($Aa \\times Aa$) khi trội không hoàn toàn hoặc đồng trội, không phải tương tác $2$ cặp gene.",
+        "C": "Sai: $1:4:6:4:1$ là tỉ lệ phân li kiểu hình đặc trưng của tương tác cộng gộp (theo số allele trội từ $4$ đến $0$), không phải tương tác bổ sung.",
+        "D": "Sai: $3:1$ là tỉ lệ phân li kiểu hình của $1$ cặp tính trạng trội hoàn toàn ($Aa \\times Aa$), không phải tương tác $2$ cặp gene."
+      }
     },
     {
       "id": "bio-mc-53",
@@ -1662,7 +1974,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (sản phẩm enzyme của các gene cùng tham gia vào một chuỗi phản ứng sinh hóa tạo sắc tố).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Mỗi allele trội đóng góp một lượng sản phẩm/sắc tố như nhau là cơ sở sinh hóa của tương tác cộng gộp, không phải tương tác bổ sung.",
+        "B": "Sai: Các gene không allele phân li độc lập nằm trên các NST khác nhau, chúng tương tác thông qua sản phẩm (enzyme/protein) chứ không trực tiếp trao đổi đoạn nucleotide.",
+        "C": "Sai: Allele trội của gene này ức chế sự biểu hiện của gene kia là bản chất của tương tác át chế, không phải tương tác bổ sung.",
+        "D": "Đúng: Trong tương tác bổ sung, sản phẩm (enzyme) của các gene khác nhau cùng tham gia vào một con đường chuyển hóa sinh hóa để tạo ra sản phẩm cuối cùng (sắc tố hoa)."
+      }
     },
     {
       "id": "bio-mc-54",
@@ -1700,7 +2018,13 @@ window.SINHHOC_DATA = {
           "text": "$(3:1) \\times (3:1) = 9$ vàng, trơn : $3$ vàng, nhăn : $3$ xanh, trơn : $1$ xanh, nhăn."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Phép lai $P$ thuần chủng $AABB \\times aabb \\rightarrow F_1: AaBb$; cho $F_1$ tự thụ phấn thu được $F_2$ phân li kiểu hình $(3:1)(3:1) = 9:3:3:1$.",
+        "B": "Sai: $1:2:1$ là tỉ lệ kiểu gene của $1$ cặp gene ở $F_2$ ($Aa \\times Aa$), không phải tỉ lệ kiểu hình $2$ cặp tính trạng.",
+        "C": "Sai: $3:1$ là tỉ lệ kiểu hình ở $F_2$ khi lai $1$ cặp tính trạng trội hoàn toàn, không phải $2$ cặp tính trạng.",
+        "D": "Sai: $1:1:1:1$ là tỉ lệ kiểu hình của phép lai phân tích $AaBb \\times aabb$, không phải của $F_2$ ($AaBb \\times AaBb$)."
+      }
     },
     {
       "id": "bio-mc-55",
@@ -1729,7 +2053,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (tương tác cộng gộp).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trội không hoàn toàn là tương tác giữa các allele thuộc cùng $1$ gene, không phải nhiều gene không allele.",
+        "B": "Sai: Tương tác bổ sung thường quy định tính trạng chất lượng (như màu hoa), trong đó các gene hỗ trợ nhau tạo tính trạng mới chứ không cộng dồn tuyến tính theo số allele trội.",
+        "C": "Sai: Đồng trội là tương tác giữa các allele cùng $1$ gene (như $I^AI^B$), không phải tương tác giữa nhiều gene không allele.",
+        "D": "Đúng: Tương tác cộng gộp xảy ra khi nhiều gene không allele cùng quy định một tính trạng số lượng và mỗi allele trội đóng góp một phần tương đương nhau."
+      }
     },
     {
       "id": "bio-mc-56",
@@ -1767,7 +2097,13 @@ window.SINHHOC_DATA = {
           "text": "Tỉ lệ các nhóm màu từ đậm nhất đến trắng là $1:4:6:4:1$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $9:7$ là tỉ lệ của tương tác bổ sung, không phải tương tác cộng gộp.",
+        "B": "Đúng: Với $AaBb \\times AaBb$, số allele trội trong $16$ tổ hợp biến thiên từ $4$ đến $0$ với số tổ hợp tương ứng $\\binom{4}{4}:\\binom{4}{3}:\\binom{4}{2}:\\binom{4}{1}:\\binom{4}{0} = 1:4:6:4:1$.",
+        "C": "Sai: $9:3:3:1$ là tỉ lệ kiểu hình khi $2$ cặp gene phân li độc lập quy định $2$ tính trạng riêng biệt (hoặc một dạng tương tác bổ sung), không phải cộng gộp theo số allele trội.",
+        "D": "Sai: $9:6:1$ là tỉ lệ của tương tác bổ sung (khi $A-B-$ một kiểu hình, $A-bb$ và $aaB-$ gộp chung một kiểu hình, $aabb$ một kiểu hình), không phải cộng gộp."
+      }
     },
     {
       "id": "bio-mc-57",
@@ -1796,7 +2132,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (sớm phân biệt giới tính đực, cái ngay từ giai đoạn trứng hoặc con non để tăng hiệu quả kinh tế).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Gene trên NST giới tính không dùng để loại bỏ các đột biến lặn trên NST thường.",
+        "B": "Sai: Việc ứng dụng di truyền liên kết giới tính là phân loại đực/cái dựa vào tính trạng trên Z/W, không làm thay đổi số lượng NST giới tính.",
+        "C": "Sai: Tạo giống đa bội là ứng dụng của gây đột biến đa bội, không phải ứng dụng của di truyền liên kết với giới tính.",
+        "D": "Đúng: Nhờ các tính trạng liên kết giới tính (như màu trứng tằm, màu lông gà), người ta sớm phân biệt được đực – cái để chọn nuôi giới cho năng suất cao hơn (tằm đực nhiều tơ, gà mái đẻ trứng)."
+      }
     },
     {
       "id": "bio-mc-58",
@@ -1825,7 +2167,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (tạo các dòng thuần chủng về từng tính trạng bằng cách cho tự thụ phấn qua nhiều thế hệ).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sử dụng toán xác suất để thống kê kết quả là bước phân tích số liệu sau khi đã tiến hành các phép lai và thu thập đời con.",
+        "B": "Đúng: Bước đầu tiên trong phương pháp nghiên cứu của Mendel là tạo các dòng thuần chủng về từng tính trạng bằng cách cho tự thụ phấn liên tiếp qua nhiều thế hệ.",
+        "C": "Sai: Lai các dòng thuần chủng khác nhau là bước tiếp theo, chỉ thực hiện được sau khi đã tạo xong các dòng thuần chủng.",
+        "D": "Sai: Lai phân tích để kiểm tra kiểu gene là bước sau cùng nhằm kiểm chứng giả thuyết về sự phân li giao tử."
+      }
     },
     {
       "id": "bio-mc-59",
@@ -1854,7 +2202,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (3 hoa tím: 1 hoa trắng).",
       "isCalc": true,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tỉ lệ $1$ hoa tím : $1$ hoa trắng là kết quả của phép lai phân tích ($Aa \\times aa$), không phải thế hệ $F_2$ ($Aa \\times Aa$).",
+        "B": "Đúng: Ở $F_2$ ($Aa \\times Aa$), hoa tím ($AA, Aa$) trội hoàn toàn so với hoa trắng ($aa$) nên phân li xấp xỉ $3$ hoa tím : $1$ hoa trắng.",
+        "C": "Sai: Tỉ lệ $1$ đỏ : $2$ hồng : $1$ trắng chỉ xảy ra với trội không hoàn toàn; ở đậu Hà Lan, hoa tím trội hoàn toàn so với hoa trắng nên không có màu trung gian (hoa hồng).",
+        "D": "Sai: Tỉ lệ $9:7$ là kết quả của tương tác bổ sung giữa $2$ cặp gene ở $F_2$, không phải thí nghiệm lai $1$ cặp tính trạng."
+      }
     },
     {
       "id": "bio-mc-60",
@@ -1892,7 +2246,13 @@ window.SINHHOC_DATA = {
           "text": "Tỉ lệ giao tử $abD = \\dfrac{1}{2} \\times 1 \\times \\dfrac{1}{2} = \\dfrac{1}{4} = 25\\%$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $50\\%$ là tỉ lệ giao tử của cơ thể chỉ dị hợp $1$ cặp gene (hoặc tỉ lệ của $1$ allele trong $1$ cặp dị hợp), còn $AabbDd$ có $2$ cặp dị hợp.",
+        "B": "Đúng: Cơ thể $AabbDd$ cho $\\frac{1}{2}a$, $1\\,b$ và $\\frac{1}{2}D$, nên tỉ lệ giao tử $abD = \\frac{1}{2} \\times 1 \\times \\frac{1}{2} = \\frac{1}{4} = 25\\%$.",
+        "C": "Sai: $12{,}5\\% = \\frac{1}{8}$ chỉ đúng khi cơ thể dị hợp cả $3$ cặp gene ($AaBbDd$), nhưng ở đây cặp $bb$ đồng hợp.",
+        "D": "Sai: $6{,}25\\% = \\frac{1}{16}$ là tỉ lệ của một kiểu tổ hợp ở cơ thể dị hợp $4$ cặp gene, không phù hợp với $AabbDd$ (chỉ có $2$ cặp dị hợp)."
+      }
     },
     {
       "id": "bio-mc-61",
@@ -1921,7 +2281,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (Trội không hoàn toàn).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tương tác bổ sung là sự tác động qua lại giữa các gene không allele (khác locus), trong khi đề bài chỉ xét $1$ gene có $2$ allele $A$ và $a$.",
+        "B": "Sai: Nếu trội hoàn toàn thì kiểu gene $Aa$ phải biểu hiện hoa đỏ giống $AA$, không xuất hiện màu hoa hồng trung gian.",
+        "C": "Sai: Đồng trội là khi kiểu gene dị hợp biểu hiện đồng thời cả hai tính trạng riêng biệt của hai allele (như nhóm máu AB), chứ không pha trộn thành kiểu hình trung gian (hoa hồng).",
+        "D": "Đúng: Kiểu gene dị hợp $Aa$ biểu hiện kiểu hình hoa hồng trung gian giữa $AA$ (đỏ) và $aa$ (trắng) là đặc trưng của trội không hoàn toàn."
+      }
     },
     {
       "id": "bio-mc-62",
@@ -1950,7 +2316,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (tương tác bổ sung).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trội hoàn toàn là tương tác giữa các allele thuộc cùng một gene, không phải giữa các gene không allele.",
+        "B": "Sai: Tương tác cộng gộp là mỗi allele trội đóng góp một phần như nhau vào tính trạng số lượng, không phải tương tác tạo tính trạng mới kiểu sản phẩm chung.",
+        "C": "Sai: Đồng trội là hiện tượng hai allele của cùng một gene cùng biểu hiện ra kiểu hình ở cơ thể dị hợp.",
+        "D": "Đúng: Khi sản phẩm của hai hay nhiều gene không allele tác động qua lại với nhau để cùng quy định một tính trạng mới thì gọi là tương tác bổ sung."
+      }
     },
     {
       "id": "bio-mc-63",
@@ -1979,7 +2351,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C (mỗi allele trội thuộc các gene khác nhau đều đóng góp một lượng sản phẩm như nhau làm tăng mức độ biểu hiện của tính trạng).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cơ thể đồng hợp trội (ví dụ $AABB$) vẫn tổng hợp đủ các enzyme bình thường và biểu hiện kiểu hình tương ứng, không phải chỉ cơ thể dị hợp mới tổng hợp được.",
+        "B": "Sai: Các enzyme xúc tác liên tiếp hai phản ứng trong cùng một chuỗi chuyển hóa là cơ sở sinh hóa của tương tác bổ sung, không phải cộng gộp.",
+        "C": "Đúng: Trong tương tác cộng gộp, mỗi allele trội của các gene không allele đóng góp một lượng sản phẩm tương đương, tích lũy dần làm tăng mức độ biểu hiện của tính trạng.",
+        "D": "Sai: Allele trội của gene này ức chế sự biểu hiện của gene kia là cơ sở của tương tác át chế, không phải cộng gộp."
+      }
     },
     {
       "id": "bio-mc-64",
@@ -2008,7 +2386,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Ở các loài chim (gà, vịt, bồ câu) và bướm, giới tính được xác định theo kiểu ZZ – ZW ngược với động vật có vú: giới đực là đồng giao tử ($ZZ$), giới cái là dị giao tử ($ZW$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ở lớp Chim (gà, vịt, bồ câu) và bướm, giới đực là đồng giao tử ($ZZ$), còn giới cái là dị giao tử ($ZW$).",
+        "B": "Sai: Cách viết đực $ZW$, cái $ZZ$ bị đảo ngược giới tính so với thực tế ở chim và bướm.",
+        "C": "Sai: Cặp đực $XY$, cái $XX$ là cơ chế xác định giới tính ở động vật có vú và ruồi giấm, không phải ở chim và bướm.",
+        "D": "Sai: Cặp đực $XO$, cái $XX$ là cơ chế ở châu chấu và một số côn trùng bộ Cánh thẳng."
+      }
     },
     {
       "id": "bio-mc-65",
@@ -2037,7 +2421,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (di truyền liên kết với giới tính).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Di truyền ngoài nhân là di truyền các tính trạng do gene nằm ở ti thể hoặc lục lạp (trong tế bào chất) quy định.",
+        "B": "Sai: Di truyền tương tác cộng gộp thường xét các gene nằm trên NST thường cùng quy định một tính trạng số lượng.",
+        "C": "Sai: Di truyền phân li độc lập nói về sự phân li của các cặp gene nằm trên các cặp NST tương đồng khác nhau.",
+        "D": "Đúng: Hiện tượng các tính trạng thường do gene nằm trên NST giới tính (X/Y hoặc Z/W) quy định gọi là di truyền liên kết với giới tính."
+      }
     },
     {
       "id": "bio-mc-66",
@@ -2066,7 +2456,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A (Lai thuận nghịch).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: T. H. Morgan đã thực hiện phép lai thuận nghịch tính trạng màu mắt ở ruồi giấm (mắt đỏ $\\times$ mắt trắng và ngược lại) và thấy kết quả khác nhau ở hai giới.",
+        "B": "Sai: Lai cận huyết qua nhiều đời dùng để tạo dòng thuần hoặc nghiên cứu thoái hóa giống, không phải phép lai phát hiện liên kết giới tính của Morgan.",
+        "C": "Sai: Lai xa và đa bội hóa là phương pháp tạo loài mới (thể song nhị bội) ở thực vật, không liên quan đến thí nghiệm của Morgan trên ruồi giấm.",
+        "D": "Sai: Ruồi giấm là động vật phân tính, không thể tự thụ phấn."
+      }
     },
     {
       "id": "bio-mc-67",
@@ -2095,7 +2491,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A ($X^{H}X^{h} \\times X^{H}Y$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Bố không bị bệnh có kiểu gene $X^HY$; để sinh con trai bị bệnh ($X^hY$) thì mẹ không bị bệnh bắt buộc phải dị hợp $X^HX^h$ để truyền $X^h$.",
+        "B": "Sai: Người mẹ $X^hX^h$ sẽ bị bệnh máu khó đông, trái với giả thiết cặp vợ chồng đều không bị bệnh.",
+        "C": "Sai: Người bố $X^hY$ sẽ bị bệnh máu khó đông, trái với giả thiết cặp vợ chồng đều bình thường.",
+        "D": "Sai: $X^HX^H \\times X^HY$ chỉ sinh ra con trai $100\\%\\,X^HY$ bình thường, không thể sinh con trai bị bệnh."
+      }
     },
     {
       "id": "bio-mc-68",
@@ -2124,7 +2526,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A ($Z^{b}Z^{b} \\times Z^{B}W$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $Z^bZ^b \\times Z^BW \\rightarrow \\frac{1}{2}Z^BZ^b$ (gà trống lông vằn) : $\\frac{1}{2}Z^bW$ (gà mái lông đen), phân biệt được ngay trống – mái qua màu lông.",
+        "B": "Sai: $Z^BZ^b \\times Z^bW$ tạo ra cả trống và mái đều có 2 loại lông vằn và đen ($1\\,Z^BZ^b : 1\\,Z^bZ^b : 1\\,Z^BW : 1\\,Z^bW$), không phân biệt được giới tính.",
+        "C": "Sai: $Z^BZ^B \\times Z^bW \\rightarrow \\frac{1}{2}Z^BZ^b : \\frac{1}{2}Z^BW$, cả gà trống và gà mái đều có lông vằn nên không thể phân biệt.",
+        "D": "Sai: $Z^BZ^B \\times Z^BW \\rightarrow \\frac{1}{2}Z^BZ^B : \\frac{1}{2}Z^BW$, $100\\%$ đời con lông vằn ở cả hai giới."
+      }
     },
     {
       "id": "bio-mc-69",
@@ -2153,7 +2561,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A (7 cặp tính trạng).",
       "isCalc": true,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Mendel đã nghiên cứu $7$ cặp tính trạng tương phản ở đậu Hà Lan (màu hoa, vị trí hoa, màu hạt, dạng hạt, màu quả, dạng quả, chiều cao thân).",
+        "B": "Sai: $4$ không phải số cặp tính trạng Mendel nghiên cứu (Mendel chọn $7$ cặp tính trạng tương phản rõ rệt trên $7$ cặp NST của đậu Hà Lan $2n=14$).",
+        "C": "Sai: $14$ là số NST lưỡng bội ($2n = 14$) hoặc tổng số tính trạng đơn lẻ ($7 \\times 2$), không phải số cặp tính trạng tương phản.",
+        "D": "Sai: $2$ chỉ là số cặp tính trạng được xét trong thí nghiệm lai $2$ cặp tính trạng (vàng/xanh, trơn/nhăn), còn tổng số cặp ông nghiên cứu là $7$."
+      }
     },
     {
       "id": "bio-mc-70",
@@ -2182,7 +2596,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (1 AA: 2 Aa: 1 aa).",
       "isCalc": true,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tỉ lệ $1\\,Aa : 1\\,aa$ là kết quả kiểu gene của phép lai phân tích ($Aa \\times aa$), không phải $F_1$ tự thụ phấn.",
+        "B": "Đúng: Phép lai $Aa \\times Aa$ tạo ra tỉ lệ kiểu gene ở $F_2$ là $1\\,AA : 2\\,Aa : 1\\,aa$.",
+        "C": "Sai: $Aa \\times Aa$ có $50\\%$ cá thể mang kiểu gene dị hợp $Aa$, nên không thể chỉ có $1\\,AA : 1\\,aa$.",
+        "D": "Sai: $3:1$ là tỉ lệ kiểu hình ($3$ trội : $1$ lặn), không phải tỉ lệ kiểu gene $3\\,AA : 1\\,aa$."
+      }
     },
     {
       "id": "bio-mc-71",
@@ -2220,7 +2640,13 @@ window.SINHHOC_DATA = {
           "text": "Đời con gồm $1\\,AaBb : 1\\,Aabb : 1\\,aaBb : 1\\,aabb$, tương ứng tỉ lệ kiểu hình $1:1:1:1$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $3:1$ là tỉ lệ kiểu hình ở $F_2$ của phép lai $1$ cặp tính trạng ($Aa \\times Aa$), không phải lai phân tích $2$ cặp gene.",
+        "B": "Sai: $1:2:1$ là tỉ lệ kiểu gene của phép lai $Aa \\times Aa$ (hoặc kiểu hình trội không hoàn toàn $1$ cặp gene).",
+        "C": "Đúng: $AaBb$ tạo $4$ loại giao tử tỉ lệ ngang nhau ($AB, Ab, aB, ab$) kết hợp với giao tử $ab$ của $aabb$ cho $4$ kiểu hình tỉ lệ $1:1:1:1$.",
+        "D": "Sai: $9:3:3:1$ là tỉ lệ kiểu hình của phép lai $AaBb \\times AaBb$, không phải lai phân tích $AaBb \\times aabb$."
+      }
     },
     {
       "id": "bio-mc-72",
@@ -2258,7 +2684,13 @@ window.SINHHOC_DATA = {
           "text": "Ghép hai cặp gene phân li độc lập ta được phép lai $AaBb \\times Aabb$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $AABb \\times aaBb$ cho $100\\%$ hạt vàng ($Aa$), không thể xuất hiện hạt xanh ở đời con.",
+        "B": "Sai: $AaBB \\times aabb$ cho tỉ lệ $1$ vàng, trơn : $1$ xanh, trơn ($100\\%$ vỏ trơn), không có vỏ nhăn.",
+        "C": "Sai: $AaBb \\times AaBb$ cho tỉ lệ kiểu hình $9:3:3:1$, khác với tỉ lệ $3:3:1:1$ của đề bài.",
+        "D": "Đúng: Tách riêng từng cặp: vàng : xanh $= 6:2 = 3:1 \\Rightarrow Aa \\times Aa$; trơn : nhăn $= 4:4 = 1:1 \\Rightarrow Bb \\times bb$. Ghép lại được $AaBb \\times Aabb$."
+      }
     },
     {
       "id": "bio-mc-73",
@@ -2287,7 +2719,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C (trội hoàn toàn, trội không hoàn toàn và đồng trội).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tương tác bổ sung và tương tác cộng gộp đều là tương tác giữa các gene không allele (khác locus), không phải giữa các allele cùng một gene.",
+        "B": "Sai: Tương tác cộng gộp là tương tác giữa nhiều gene không allele, không thuộc nhóm tương tác giữa các allele cùng một gene.",
+        "C": "Đúng: Các kiểu tương tác giữa các allele thuộc cùng một gene gồm: trội hoàn toàn, trội không hoàn toàn và đồng trội.",
+        "D": "Sai: Tương tác bổ sung là tương tác giữa các gene không allele, không phải giữa các allele cùng một gene."
+      }
     },
     {
       "id": "bio-mc-74",
@@ -2316,7 +2754,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A (tương tác cộng gộp).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Màu da người do nhiều cặp gene không allele cùng quy định, càng nhiều allele trội da càng sẫm màu (tích lũy liều lượng) là ví dụ điển hình của tương tác cộng gộp.",
+        "B": "Sai: Đồng trội chỉ sự biểu hiện đồng thời hai allele của cùng một gene (như nhóm máu AB), không phải nhiều cặp gene không allele cộng dồn.",
+        "C": "Sai: Trội không hoàn toàn là tương tác giữa $2$ allele của cùng $1$ gene, không giải thích được phổ biến thiên liên tục do nhiều cặp gene quy định.",
+        "D": "Sai: Tương tác bổ sung tạo ra các nhóm kiểu hình gián đoạn (như $9:7, 9:6:1$), không tạo dãy biến thiên liên tục theo số lượng allele trội như màu da."
+      }
     },
     {
       "id": "bio-mc-75",
@@ -2345,7 +2789,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Trong hệ nhóm máu ABO, hai allele $I^A, I^B$ trội hoàn toàn so với $I^O$, nên chỉ kiểu gene đồng hợp lặn $I^OI^O$ mới quy định nhóm máu O.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Trong hệ ABO, $I^A$ và $I^B$ trội hoàn toàn so với $I^O$, nên chỉ kiểu gene đồng hợp lặn $I^OI^O$ mới quy định nhóm máu O.",
+        "B": "Sai: Kiểu gene $I^AI^O$ quy định nhóm máu A vì $I^A$ trội hoàn toàn so với $I^O$.",
+        "C": "Sai: Kiểu gene $I^BI^O$ quy định nhóm máu B vì $I^B$ trội hoàn toàn so với $I^O$.",
+        "D": "Sai: Kiểu gene $I^AI^B$ quy định nhóm máu AB do $I^A$ và $I^B$ đồng trội."
+      }
     },
     {
       "id": "bio-mc-76",
@@ -2374,7 +2824,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C (Hệ nhóm máu ABO ở người là ví dụ về gene đa allele; bệnh hồng cầu hình liềm ở người là ví dụ về gene đa hiệu).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Một gene chi phối nhiều tính trạng là định nghĩa của gene đa hiệu, không phải gene đa allele.",
+        "B": "Sai: Nhóm máu ABO là ví dụ về gene đa allele (và đồng trội), còn bệnh hồng cầu hình liềm là ví dụ về gene đa hiệu; cả hai đều không phải tương tác cộng gộp.",
+        "C": "Đúng: Hệ nhóm máu ABO do $3$ allele ($I^A, I^B, I^O$) của một gene quy định (gene đa allele); gene đột biến $Hb^S$ gây hồng cầu hình liềm đồng thời gây thiếu máu, suy tim, tổn thương não... (gene đa hiệu).",
+        "D": "Sai: Phát biểu này bị đảo ngược hai khái niệm gene đa allele (hệ ABO) và gene đa hiệu (bệnh hồng cầu hình liềm)."
+      }
     },
     {
       "id": "bio-mc-77",
@@ -2403,7 +2859,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D (không có enzyme B để xúc tác chuyển hóa chất II thành chất III).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Allele $A$ không ức chế allele $b$; thực chất $A$ vẫn tổng hợp enzyme A chuyển chất I thành chất II bình thường, nhưng chuỗi bị tắc ở bước sau.",
+        "B": "Sai: Kiểu gene $Aabb$ có allele trội $A$ nên vẫn tạo được enzyme A để chuyển chất I thành chất II.",
+        "C": "Sai: Chất II không bị phân hủy bởi môi trường ngoài, mà bị ứ đọng ở dạng không màu do thiếu enzyme xúc tác bước tiếp theo.",
+        "D": "Đúng: Kiểu gene $Aabb$ đồng hợp lặn $bb$ nên không tạo được enzyme B để chuyển chất II không màu thành chất III (vỏ màu nâu), dẫn đến vỏ màu trắng."
+      }
     },
     {
       "id": "bio-mc-78",
@@ -2432,7 +2894,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là A. Ở ruồi giấm và động vật có vú (kể cả người), cặp NST giới tính ở giới cái là đồng giao tử ($XX$) và ở giới đực là dị giao tử ($XY$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ở ruồi giấm và động vật có vú (kể cả người), giới cái mang cặp NST giới tính đồng giao tử $XX$, giới đực mang cặp dị giao tử $XY$.",
+        "B": "Sai: Cặp cái $XY$, đực $XX$ bị đảo ngược so với thực tế ở ruồi giấm và động vật có vú.",
+        "C": "Sai: Cái $XX$, đực $XO$ là cơ chế xác định giới tính của châu chấu và một số loài côn trùng, không phải ruồi giấm và động vật có vú.",
+        "D": "Sai: Cái $ZW$, đực $ZZ$ là cơ chế xác định giới tính của các loài chim và bướm."
+      }
     },
     {
       "id": "bio-mc-79",
@@ -2461,7 +2929,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (sự phân li của cặp nhiễm sắc thể giới tính trong giảm phân và tổ hợp lại trong thụ tinh).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trao đổi chéo giữa các NST không tương đồng là đột biến chuyển đoạn, không phải cơ chế di truyền giới tính.",
+        "B": "Đúng: Cơ chế tế bào học của di truyền giới tính là sự phân li của cặp NST giới tính trong giảm phân (tạo giao tử mang X hoặc Y) và tổ hợp lại qua thụ tinh ($XX$ hoặc $XY$).",
+        "C": "Sai: Nhân đôi DNA ngoài nhân (ti thể, lục lạp) là cơ sở của di truyền theo dòng mẹ, không phải cơ chế xác định giới tính.",
+        "D": "Sai: Tương tác bổ sung giữa các gene trên NST thường không quyết định giới tính đực/cái."
+      }
     },
     {
       "id": "bio-mc-80",
@@ -2490,7 +2964,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (Màu sắc trứng tằm do gene nằm trên nhiễm sắc thể giới tính Z quy định).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Kích thước kén tằm chỉ quan sát được ở giai đoạn cuối vòng đời sâu tằm (khi đã nhả tơ), không giúp chọn lọc sớm tằm đực trước khi nuôi.",
+        "B": "Đúng: Nhờ chuyển đoạn gene quy định màu sắc trứng tằm lên NST giới tính Z (hoặc W), người ta phân biệt được trứng nở ra tằm đực hay tằm cái ngay từ giai đoạn trứng.",
+        "C": "Sai: Nhiệt độ ấp trứng là yếu tố môi trường chung, không dùng để phân biệt di truyền giữa tằm đực và tằm cái.",
+        "D": "Sai: Tốc độ ăn lá dâu ở tuổi thứ năm không phải đặc điểm di truyền liên kết giới tính để phân biệt sớm đực – cái."
+      }
     },
     {
       "id": "bio-mc-81",
@@ -2519,7 +2999,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là D ($X^{A}X^{A}$, $X^{A}X^{a}$, $X^{A}Y$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $X^aY$ biểu hiện kiểu hình mắt trắng (chỉ có $1$ allele lặn $a$ trên X), không phải mắt đỏ.",
+        "B": "Sai: $X^aX^a$ có kiểu hình mắt trắng, không phải mắt đỏ.",
+        "C": "Sai: Cả $X^aX^a$ và $X^aY$ đều là các kiểu gene quy định kiểu hình mắt trắng.",
+        "D": "Đúng: Vì $A$ (mắt đỏ) trội hoàn toàn so với $a$ (mắt trắng), mọi kiểu gene có ít nhất một allele $A$ là $X^AX^A$, $X^AX^a$ (cái) và $X^AY$ (đực) đều cho mắt đỏ."
+      }
     },
     {
       "id": "bio-mc-82",
@@ -2548,7 +3034,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là B (1 cái mắt đỏ: 1 cái mắt trắng: 1 đực mắt đỏ: 1 đực mắt trắng).",
       "isCalc": true,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Đời con nhận $X^a$ từ bố ($X^aY$) kết hợp với $X^a$ từ mẹ ($X^AX^a$) sẽ tạo ra cả ruồi cái và đực mắt trắng, không thể $100\\%$ mắt đỏ.",
+        "B": "Đúng: $X^AX^a \\times X^aY \\rightarrow \\frac{1}{4}X^AX^a$ (cái đỏ) : $\\frac{1}{4}X^aX^a$ (cái trắng) : $\\frac{1}{4}X^AY$ (đực đỏ) : $\\frac{1}{4}X^aY$ (đực trắng), tỉ lệ $1:1:1:1$.",
+        "C": "Sai: Tỉ lệ $1$ cái mắt đỏ : $1$ đực mắt trắng là kết quả của phép lai $X^aX^a \\times X^AY$, còn phép lai ở đây mẹ dị hợp $X^AX^a$.",
+        "D": "Sai: Phép lai cho $2$ cái đỏ : $1$ đực đỏ : $1$ đực trắng là $X^AX^a \\times X^AY$, không phải $X^AX^a \\times X^aY$."
+      }
     },
     {
       "id": "bio-mc-83",
@@ -2586,7 +3078,13 @@ window.SINHHOC_DATA = {
           "text": "Không có tổ hợp $X^hX^h$ ở đời con $\\Rightarrow$ xác suất sinh con gái bị bệnh là $0\\%$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Bố bình thường ($X^HY$) luôn truyền NST $X^H$ cho mọi người con gái, nên con gái luôn có kiểu gene $X^HX^H$ hoặc $X^HX^h$ và không thể bị bệnh ($0\\%$).",
+        "B": "Sai: $50\\%$ là xác suất sinh con gái nói chung (hoặc tỉ lệ con trai bị bệnh trong tổng số con trai), không phải xác suất con gái bị bệnh.",
+        "C": "Sai: $25\\%$ là xác suất cặp vợ chồng này sinh ra người con trai bị bệnh máu khó đông ($X^hY$), không phải con gái.",
+        "D": "Sai: Con gái bắt buộc nhận $X^H$ từ bố nên xác suất bị bệnh ($X^hX^h$) là $0\\%$, không thể là $12{,}5\\%$."
+      }
     },
     {
       "id": "bio-mc-84",
@@ -2615,7 +3113,13 @@ window.SINHHOC_DATA = {
       "explanation": "Đáp án đúng là C (8 loại kiểu gene, 8 loại kiểu hình).",
       "isCalc": true,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cặp $X^BX^b \\times X^bY$ xét cả giới tính cho $4$ loại kiểu hình (cái trội, cái lặn, đực trội, đực lặn), nên tổng số KH là $2 \\times 4 = 8$, không phải $4$.",
+        "B": "Sai: $Aa \\times aa$ chỉ cho $2$ loại kiểu gene ($Aa, aa$), nên tổng số kiểu gene là $2 \\times 4 = 8$, không phải $12$.",
+        "C": "Đúng: $Aa \\times aa$ cho $2$ KG, $2$ KH; $X^BX^b \\times X^bY$ cho $4$ KG, $4$ KH (tính cả giới tính). Tổng số KG $= 2 \\times 4 = 8$; tổng số KH $= 2 \\times 4 = 8$.",
+        "D": "Sai: Cả số kiểu gene ($2 \\times 4 = 8$) và số kiểu hình ($2 \\times 4 = 8$) đều không phải $6$ và $4$."
+      }
     }
   ],
   "tf": [

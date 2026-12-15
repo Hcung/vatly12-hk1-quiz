@@ -1,4 +1,4 @@
-// Auto-generated from audited lichsu_merged.json
+// Auto-updated with per-option explanations
 window.LICHSU_DATA = {
   "mc": [
     {
@@ -28,7 +28,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tiêu diệt tận gốc chủ nghĩa phát xít là mục tiêu của phe Đồng minh trong Chiến tranh thế giới thứ hai (quyết định tại Hội nghị I-an-ta 2/1945), không phải mục tiêu của Hiến chương Liên hợp quốc.",
+        "B": "Đúng: Duy trì hòa bình và an ninh thế giới là mục tiêu hàng đầu được quy định trong Hiến chương Liên hợp quốc.",
+        "C": "Sai: Liên hợp quốc không có chức năng phân chia lại thị trường thế giới; tổ chức này hoạt động theo nguyên tắc bình đẳng chủ quyền giữa các quốc gia.",
+        "D": "Sai: Hiến chương Liên hợp quốc hướng tới hợp tác quốc tế bình đẳng, cùng phát triển chứ không thúc đẩy độc quyền kinh tế tư bản chủ nghĩa."
+      }
     },
     {
       "id": "his-mc-2",
@@ -57,7 +63,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Thúc đẩy hợp tác kinh tế quốc tế là một mục tiêu quan trọng nhưng chỉ thực hiện hiệu quả khi có môi trường hòa bình, ổn định.",
+        "B": "Sai: Bảo vệ quyền con người và phát triển văn hóa là mục tiêu nhân văn của Liên hợp quốc, không phải cơ sở tiên quyết cho mọi mục tiêu khác.",
+        "C": "Đúng: Duy trì hòa bình và an ninh thế giới là mục tiêu trọng tâm, làm nền tảng để triển khai các hoạt động hợp tác kinh tế, văn hóa, xã hội.",
+        "D": "Sai: Giải quyết tranh chấp thương mại toàn cầu chủ yếu thuộc phạm vi của Tổ chức Thương mại Thế giới (WTO), không phải mục tiêu cơ sở của Liên hợp quốc."
+      }
     },
     {
       "id": "his-mc-3",
@@ -86,7 +98,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Hội nghị I-an-ta (2/1945) giữa Liên Xô, Mỹ, Anh đã thống nhất quyết định thành lập tổ chức Liên hợp quốc.",
+        "B": "Sai: Hội nghị Pốt-xđam (7/1945) bàn về việc giải quyết hậu quả chiến tranh ở Đức và phân chia nhiệm vụ giải giáp quân Nhật, không phải hội nghị quyết định thành lập Liên hợp quốc.",
+        "C": "Sai: Hội nghị Véc-xai (1919) diễn ra sau Chiến tranh thế giới thứ nhất và dẫn tới sự ra đời của Hội Quốc liên, không phải Liên hợp quốc.",
+        "D": "Sai: Hội nghị Băng Đung (1955) là Hội nghị Á - Phi đề ra các nguyên tắc chung sống hòa bình, diễn ra sau khi Liên hợp quốc đã thành lập (1945)."
+      }
     },
     {
       "id": "his-mc-4",
@@ -115,7 +133,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "D": "Đúng: Liên minh châu Âu (EU) hình thành từ quá trình liên kết Tây Âu sau này (chính thức đổi tên năm 1993), hoàn toàn không phải quyết định của Hội nghị I-an-ta (2/1945).",
+        "A": "Sai: Tiêu diệt tận gốc chủ nghĩa phát xít Đức và quân phiệt Nhật là một trong ba quyết định quan trọng của Hội nghị I-an-ta.",
+        "B": "Sai: Thành lập tổ chức Liên hợp quốc là quyết định chính thức được thông qua tại Hội nghị I-an-ta.",
+        "C": "Sai: Thỏa thuận khu vực đóng quân và phân chia phạm vi ảnh hưởng ở châu Âu, châu Á là nội dung cốt lõi của Hội nghị I-an-ta."
+      }
     },
     {
       "id": "his-mc-5",
@@ -144,7 +168,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tây Đức, Tây Béc-lin và các nước Tây Âu thuộc phạm vi chiếm đóng và ảnh hưởng của quân đội Mỹ, Anh, Pháp.",
+        "B": "Đúng: Theo thỏa thuận I-an-ta (2/1945), quân đội Liên Xô chiếm đóng miền Đông Đức, Đông Béc-lin và các nước Đông Âu.",
+        "C": "Sai: Bán đảo I-ta-li-a và Hy Lạp nằm trong phạm vi ảnh hưởng của phương Tây (Mỹ, Anh), không do Liên Xô chiếm đóng.",
+        "D": "Sai: Liên Xô không chỉ đóng quân ở Đông Béc-lin mà còn chiếm đóng toàn bộ Đông Đức và khu vực Đông Âu."
+      }
     },
     {
       "id": "his-mc-6",
@@ -173,7 +203,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Liên Xô chiếm đóng Đông Âu (trong đó có Ba Lan), không chiếm đóng Tây Đức hay Tây Âu.",
+        "B": "Đúng: Theo Hội nghị I-an-ta, Mỹ, Anh, Pháp chiếm đóng vùng Tây Đức, Tây Béc-lin và ảnh hưởng ở các nước Tây Âu.",
+        "C": "Sai: Nhật Bản là nước bại trận bị Mỹ chiếm đóng ở châu Á, không tham gia chiếm đóng Tây Đức hay Tây Âu.",
+        "D": "Sai: Liên Xô chỉ chiếm đóng khu vực phía Đông (Đông Đức, Đông Béc-lin, Đông Âu), không cùng Anh chiếm đóng Tây Âu."
+      }
     },
     {
       "id": "his-mc-7",
@@ -202,7 +238,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Nam Triều Tiên (phía Nam vĩ tuyến 38) thuộc phạm vi chiếm đóng của quân đội Mỹ.",
+        "B": "Sai: Sau Chiến tranh thế giới thứ hai, Nhật Bản do quân đội Mỹ trực tiếp chiếm đóng.",
+        "C": "Đúng: Theo thỏa thuận I-an-ta, quân đội Liên Xô chiếm đóng vùng Bắc Triều Tiên (phía Bắc vĩ tuyến 38).",
+        "D": "Sai: Đông Nam Á thuộc phạm vi ảnh hưởng truyền thống của các nước thực dân phương Tây (Anh, Pháp, Hà Lan...), không do Liên Xô chiếm đóng."
+      }
     },
     {
       "id": "his-mc-8",
@@ -231,7 +273,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Theo Hội nghị I-an-ta, Trung Quốc cần trở thành quốc gia thống nhất, dân chủ chứ không do quân đội Mỹ trực tiếp chiếm đóng.",
+        "B": "Đúng: Sau Chiến tranh thế giới thứ hai, quân đội Mỹ trực tiếp chiếm đóng Nhật Bản và Nam Triều Tiên (phía Nam vĩ tuyến 38).",
+        "C": "Sai: Ấn Độ thuộc phạm vi ảnh hưởng truyền thống của thực dân Anh, không do quân đội Mỹ chiếm đóng.",
+        "D": "Sai: Mông Cổ được giữ nguyên trạng theo thỏa thuận I-an-ta (gắn với ảnh hưởng của Liên Xô), không do Mỹ chiếm đóng."
+      }
     },
     {
       "id": "his-mc-9",
@@ -260,7 +308,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Liên Xô và Trung Quốc không nắm phạm vi ảnh hưởng truyền thống tại Đông Nam Á, Nam Á, Tây Á theo thỏa thuận I-an-ta.",
+        "B": "Đúng: Hội nghị I-an-ta quy định các vùng còn lại của châu Á (Đông Nam Á, Nam Á, Tây Á) vẫn thuộc phạm vi ảnh hưởng của các nước phương Tây (Anh, Pháp, Hà Lan...).",
+        "C": "Sai: Nhật Bản là nước bại trận bị Mỹ chiếm đóng, bị tước bỏ toàn bộ thuộc địa và phạm vi ảnh hưởng ở châu Á.",
+        "D": "Sai: Các nước Đông Âu nằm trong phạm vi ảnh hưởng của Liên Xô tại châu Âu, không có thuộc địa hay ảnh hưởng ở châu Á."
+      }
     },
     {
       "id": "his-mc-10",
@@ -289,7 +343,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chạy đua vũ trang và đối đầu quân sự là đặc trưng của thời kỳ Chiến tranh lạnh (1947–1989), không phải trọng tâm sau năm 1991.",
+        "B": "Đúng: Sau Chiến tranh lạnh (1991), các quốc gia đều điều chỉnh chiến lược phát triển lấy kinh tế làm trọng tâm để tăng cường sức mạnh tổng hợp.",
+        "C": "Sai: Thời kỳ sau Chiến tranh lạnh không còn xu thế xâm chiếm thuộc địa; chủ quyền lãnh thổ được điều chỉnh bằng luật pháp quốc tế.",
+        "D": "Sai: Sau khi khối Vác-sa-va giải thể và Liên Xô tan rã (1991), xu thế chung là đối thoại, hợp tác chứ không lập thêm liên minh quân sự đối kháng."
+      }
     },
     {
       "id": "his-mc-11",
@@ -318,7 +378,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Lấy phát triển kinh tế làm trung tâm là xu thế chủ đạo của các nước sau Chiến tranh lạnh.",
+        "B": "Sai: Toàn cầu hóa và chuyển từ đối đầu sang đối thoại, hợp tác là xu thế lớn của thế giới sau năm 1991.",
+        "C": "Sai: Trật tự thế giới sau Chiến tranh lạnh vận động theo xu thế đa cực, nhiều trung tâm.",
+        "D": "Đúng: Đối đầu quân sự gay gắt giữa hai phe tư bản chủ nghĩa và xã hội chủ nghĩa là đặc trưng của thời kỳ Chiến tranh lạnh, không phải xu thế sau khi Chiến tranh lạnh kết thúc."
+      }
     },
     {
       "id": "his-mc-12",
@@ -347,7 +413,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ngày 8/8/1967 tại Băng Cốc (Thái Lan), 5 nước sáng lập ASEAN gồm In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan.",
+        "B": "Sai: Bru-nây gia nhập ASEAN vào năm 1984 (thành viên thứ 6), không phải nước sáng lập năm 1967; thiếu Phi-líp-pin.",
+        "C": "Sai: Việt Nam (1995), Lào và Mi-an-ma (1997), Cam-pu-chia (1999) đều gia nhập sau này, không phải thành viên sáng lập năm 1967.",
+        "D": "Sai: Việt Nam (1995) và Bru-nây (1984) không nằm trong nhóm 5 nước sáng lập ASEAN năm 1967."
+      }
     },
     {
       "id": "his-mc-13",
@@ -376,7 +448,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Việt Nam gia nhập ASEAN vào năm 1995 (thành viên thứ 7), không phải năm 1984.",
+        "B": "Đúng: Tháng 1/1984, sau khi giành độc lập, Bru-nây gia nhập và trở thành thành viên thứ 6 của ASEAN.",
+        "C": "Sai: Lào gia nhập ASEAN vào năm 1997, không phải năm 1984.",
+        "D": "Sai: Mi-an-ma gia nhập ASEAN cùng với Lào vào năm 1997."
+      }
     },
     {
       "id": "his-mc-14",
@@ -405,7 +483,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Năm 1984 là mốc Bru-nây gia nhập ASEAN (thành viên thứ 6).",
+        "B": "Đúng: Ngày 28/7/1995, Việt Nam chính thức gia nhập và trở thành thành viên thứ 7 của ASEAN.",
+        "C": "Sai: Năm 1997 là mốc Lào và Mi-an-ma gia nhập ASEAN.",
+        "D": "Sai: Năm 1999 là mốc Cam-pu-chia gia nhập ASEAN, hoàn thiện ASEAN-10."
+      }
     },
     {
       "id": "his-mc-15",
@@ -434,7 +518,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Việt Nam gia nhập ASEAN năm 1995, chỉ có Lào gia nhập năm 1997.",
+        "B": "Đúng: Tháng 7/1997, Lào và Mi-an-ma chính thức trở thành thành viên của ASEAN.",
+        "C": "Sai: Mi-an-ma gia nhập năm 1997 nhưng Cam-pu-chia gia nhập năm 1999.",
+        "D": "Sai: Bru-nây gia nhập năm 1984, còn Cam-pu-chia gia nhập năm 1999."
+      }
     },
     {
       "id": "his-mc-16",
@@ -463,7 +553,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Lào gia nhập ASEAN vào năm 1997 cùng với Mi-an-ma.",
+        "B": "Sai: Mi-an-ma gia nhập ASEAN vào năm 1997.",
+        "C": "Đúng: Tháng 4/1999, Cam-pu-chia trở thành thành viên thứ 10, hoàn thiện tổ chức ASEAN-10.",
+        "D": "Sai: Ti-mo Lét-xtê chưa gia nhập ASEAN vào năm 1999 (quốc gia này nộp đơn xin gia nhập vào giai đoạn sau)."
+      }
     },
     {
       "id": "his-mc-17",
@@ -492,7 +588,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Cộng đồng ASEAN hướng tới liên kết sâu rộng trên 3 trụ cột (Chính trị - An ninh, Kinh tế, Văn hóa - Xã hội) và nâng cao vị thế khu vực.",
+        "B": "Sai: ASEAN là tổ chức hợp tác khu vực vì hòa bình, ổn định, không phải liên minh quân sự phòng thủ hay có vũ khí hạt nhân.",
+        "C": "Sai: ASEAN hợp tác phù hợp với Hiến chương Liên hợp quốc, không có mục tiêu thay thế Liên hợp quốc.",
+        "D": "Sai: ASEAN chủ trương mở cửa, hội nhập và mở rộng quan hệ đối ngoại (ASEAN+1, ASEAN+3, RCEP...) chứ không đóng cửa nội khối."
+      }
     },
     {
       "id": "his-mc-18",
@@ -521,7 +623,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phát xít Đức đầu hàng (5/1945) kết thúc chiến tranh ở châu Âu, nhưng ở Đông Dương phát xít Nhật vẫn còn đang chiếm đóng.",
+        "B": "Đúng: Nhật Bản đầu hàng Đồng minh không điều kiện (15/8/1945) làm chính quyền tay sai hoang mang, tạo ra 'thời cơ ngàn năm có một' để nhân dân ta Tổng khởi nghĩa.",
+        "C": "Sai: Quân Trung Hoa Dân quốc tiến vào miền Bắc Việt Nam (cuối 8 – đầu 9/1945) để giải giáp quân Nhật là thách thức làm kết thúc thời cơ thuận lợi, không phải điều kiện thuận lợi.",
+        "D": "Sai: Sự kiện Nhật đảo chính Pháp (9/3/1945) mới tạo ra khủng hoảng chính trị sâu sắc và mở đầu cao trào kháng Nhật cứu nước, chưa phải thời cơ Tổng khởi nghĩa."
+      }
     },
     {
       "id": "his-mc-19",
@@ -550,7 +658,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phong trào Cần vương diễn ra cuối thế kỷ XIX (1885–1896) chống thực dân Pháp, không liên quan trực tiếp đến Cách mạng tháng Tám 1945.",
+        "B": "Đúng: Cao trào kháng Nhật cứu nước (từ tháng 3 đến giữa tháng 8/1945) là cuộc tập dượt trực tiếp, chuẩn bị lực lượng cho Tổng khởi nghĩa tháng Tám.",
+        "C": "Sai: Phong trào Đông Du (1905–1908) do Phan Bội Châu khởi xướng đầu thế kỷ XX, không phải cuộc tập dượt cho Tổng khởi nghĩa 1945.",
+        "D": "Sai: Phong trào Đồng khởi (1959–1960) diễn ra trong thời kỳ kháng chiến chống Mỹ ở miền Nam, sau Cách mạng tháng Tám."
+      }
     },
     {
       "id": "his-mc-20",
@@ -579,7 +693,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Đêm 13/8/1945, Ủy ban Khởi nghĩa toàn quốc được thành lập và ban bố Quân lệnh số 1, chính thức phát lệnh Tổng khởi nghĩa.",
+        "B": "Sai: Bản Tuyên ngôn Độc lập do Chủ tịch Hồ Chí Minh soạn thảo cuối tháng 8/1945 và đọc ngày 2/9/1945 tại Quảng trường Ba Đình.",
+        "C": "Sai: Mặt trận Liên Việt được thành lập vào tháng 3/1951 (hợp nhất Việt Minh và Hội Liên Việt) trong kháng chiến chống Pháp.",
+        "D": "Sai: Cuộc kháng chiến toàn quốc chống thực dân Pháp được phát động ngày 19/12/1946, không phải 13/8/1945."
+      }
     },
     {
       "id": "his-mc-21",
@@ -608,7 +728,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Hội nghị toàn quốc của Đảng ở Tân Trào (14–15/8/1945) đã thông qua kế hoạch lãnh đạo Tổng khởi nghĩa và chính sách đối nội, đối ngoại.",
+        "B": "Sai: Đại hội Quốc dân Tân Trào (16–17/8/1945) tán thành chủ trương Tổng khởi nghĩa và thông qua 10 chính sách lớn của Việt Minh.",
+        "C": "Sai: Đại hội Quốc dân Tân Trào đã cử ra Ủy ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch.",
+        "D": "Đúng: Việc đổi tên Đảng Cộng sản Đông Dương thành Đảng Lao động Việt Nam diễn ra tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), không phải năm 1945."
+      }
     },
     {
       "id": "his-mc-22",
@@ -637,7 +763,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Hà Nội khởi nghĩa giành chính quyền vào ngày 19/8/1945 do nhân dân và lực lượng tại chỗ thực hiện, không phải đích đến của đơn vị từ Tân Trào chiều 16/8.",
+        "B": "Đúng: Chiều 16/8/1945, một đơn vị Giải phóng quân do Võ Nguyên Giáp chỉ huy xuất phát từ Tân Trào tiến về giải phóng thị xã Thái Nguyên.",
+        "C": "Sai: Lạng Sơn không phải địa phương mà đơn vị Giải phóng quân từ Tân Trào tiến đánh chiều 16/8/1945.",
+        "D": "Sai: Hải Phòng không phải nơi đơn vị Giải phóng quân từ Tân Trào tiến về giải phóng chiều 16/8/1945."
+      }
     },
     {
       "id": "his-mc-23",
@@ -666,7 +798,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Bốn tỉnh giành chính quyền ở tỉnh lị sớm nhất cả nước vào ngày 18/8/1945 là Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam.",
+        "B": "Sai: Thái Nguyên và Nghệ An không nằm trong nhóm 4 tỉnh giành chính quyền ở tỉnh lị sớm nhất ngày 18/8/1945.",
+        "C": "Sai: Hà Nội (19/8), Huế (23/8), Sài Gòn (25/8) giành chính quyền sau ngày 18/8/1945.",
+        "D": "Sai: Đồng Nai Thượng là một trong hai địa phương giành chính quyền muộn nhất cả nước (28/8/1945)."
+      }
     },
     {
       "id": "his-mc-24",
@@ -695,7 +833,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Thứ tự giành chính quyền thắng lợi ở các đô thị lớn là Hà Nội (19/8), Huế (23/8) và Sài Gòn (25/8/1945).",
+        "B": "Sai: Ngày 18/8 là ngày 4 tỉnh Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền; Hà Nội là 19/8 và Huế là 23/8.",
+        "C": "Sai: Huế giành chính quyền ngày 23/8, Sài Gòn ngày 25/8; ngày 28/8 là mốc Hà Tiên và Đồng Nai Thượng.",
+        "D": "Sai: Ngày 30/8 là ngày vua Bảo Đại thoái vị, không phải ngày Sài Gòn giành chính quyền."
+      }
     },
     {
       "id": "his-mc-25",
@@ -724,7 +868,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ngày 28/8/1945, Hà Tiên và Đồng Nai Thượng là hai địa phương cuối cùng giành được chính quyền, hoàn thành Tổng khởi nghĩa trên cả nước.",
+        "B": "Sai: Cà Mau và Bạc Liêu không phải hai địa phương giành chính quyền cuối cùng ngày 28/8/1945.",
+        "C": "Sai: Quảng Ninh và Lai Châu không phải hai địa phương được nhắc tới là giành chính quyền cuối cùng ngày 28/8/1945.",
+        "D": "Sai: Phú Quốc và Côn Đảo không phải hai địa phương giành chính quyền cuối cùng ngày 28/8/1945."
+      }
     },
     {
       "id": "his-mc-26",
@@ -753,7 +903,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cuối tháng 8/1945 quân Đồng minh mới bắt đầu tiến vào Đông Dương giải giáp quân Nhật, không phải rút đi.",
+        "B": "Đúng: Ngày 30/8/1945, vua Bảo Đại thoái vị và trao ấn kiếm cho đại diện Chính phủ lâm thời, đánh dấu chế độ phong kiến Việt Nam hoàn toàn sụp đổ.",
+        "C": "Sai: Cuộc kháng chiến chống Pháp kết thúc thắng lợi vào năm 1954 (Hiệp định Giơ-ne-vơ), không phải năm 1945.",
+        "D": "Sai: Sự thống nhất hoàn toàn về mặt nhà nước sau kháng chiến chống Mỹ được hoàn thành vào năm 1976 (Quốc hội khóa VI)."
+      }
     },
     {
       "id": "his-mc-27",
@@ -782,7 +938,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến thắng của quân Đồng minh là nguyên nhân khách quan thuận lợi, không phải nguyên nhân chủ quan quyết định.",
+        "B": "Đúng: Sự lãnh đạo đúng đắn, sáng tạo của Đảng Cộng sản Đông Dương và Chủ tịch Hồ Chí Minh là nhân tố chủ quan giữ vai trò quyết định thắng lợi.",
+        "C": "Sai: Năm 1945, nước CHND Trung Hoa chưa ra đời (1949) và Liên Xô không trực tiếp viện trợ vũ khí cho Cách mạng tháng Tám.",
+        "D": "Sai: Quân Nhật bị mất tinh thần sau khi đầu hàng Đồng minh và bị lực lượng cách mạng ép phải đầu hàng hoặc rút lui, không tự nguyện trao chính quyền."
+      }
     },
     {
       "id": "his-mc-28",
@@ -811,7 +973,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cuộc chiến tranh xâm lược của Mỹ tại Việt Nam chấm dứt vào năm 1975, không phải năm 1945.",
+        "B": "Đúng: Cách mạng tháng Tám năm 1945 góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân và cổ vũ mạnh mẽ phong trào giải phóng dân tộc thế giới.",
+        "C": "Sai: Việt Nam chính thức gia nhập Liên hợp quốc vào năm 1977, không phải năm 1945.",
+        "D": "Sai: Kỷ nguyên xây dựng chủ nghĩa xã hội trên cả nước mở ra sau năm 1975; năm 1945 mở ra kỷ nguyên độc lập, tự do."
+      }
     },
     {
       "id": "his-mc-29",
@@ -840,7 +1008,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Nạn đói, nạn dốt là khó khăn lớn về kinh tế - xã hội nhưng có thể từng bước khắc phục, không đe dọa trực tiếp bằng ngoại xâm.",
+        "B": "Sai: Ngân sách trống rỗng là khó khăn nghiêm trọng về tài chính, nhưng chưa phải mối đe dọa trực tiếp nhất tới nền độc lập.",
+        "C": "Đúng: Quân đội các nước đế quốc, tay sai kéo vào và thực dân Pháp dã tâm xâm lược lần thứ hai là nguy cơ trực tiếp, nghiêm trọng nhất đe dọa nền độc lập.",
+        "D": "Sai: Việc chưa có hiến pháp chính thức là hạn chế về mặt pháp lý nhà nước (được giải quyết năm 1946), không phải nguy cơ đe dọa trực tiếp nhất."
+      }
     },
     {
       "id": "his-mc-30",
@@ -869,7 +1043,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Đêm 22 rạng sáng 23/9/1945, được quân Anh giúp sức, thực dân Pháp đánh úp trụ sở Ủy ban hành chính Nam Bộ tại Sài Gòn, mở đầu xâm lược lần thứ hai.",
+        "B": "Sai: Tháng 11/1946, Pháp khiêu khích tại Hải Phòng, Lạng Sơn là bước leo thang chiến tranh ở miền Bắc sau khi đã đánh chiếm Nam Bộ từ tháng 9/1945.",
+        "C": "Sai: Tối hậu thư ngày 18/12/1946 là giọt nước tràn ly dẫn đến Toàn quốc kháng chiến (19/12/1946), diễn ra sau khi Pháp đã nổ súng ở Nam Bộ hơn một năm.",
+        "D": "Sai: Ngày 7/10/1947, Pháp mở cuộc tiến công lên Việt Bắc khi cuộc kháng chiến toàn quốc đã diễn ra gần một năm."
+      }
     },
     {
       "id": "his-mc-31",
@@ -898,7 +1078,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Đường lối kháng chiến chống Pháp của Đảng là toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế.",
+        "B": "Sai: 'Đánh nhanh, thắng nhanh' là kế hoạch của thực dân Pháp, trái ngược với chủ trương đánh lâu dài (trường kì) của ta.",
+        "C": "Sai: Ta chủ trương kháng chiến toàn diện trên mọi mặt trận (quân sự, chính trị, kinh tế, văn hóa, ngoại giao), không chỉ đấu tranh ngoại giao.",
+        "D": "Sai: Hiệp định Sơ bộ (6/3/1946) và Tạm ước (14/9/1946) chỉ là sách lược hòa hoãn tạm thời để chuẩn bị lực lượng, không phải hòa hoãn lâu dài."
+      }
     },
     {
       "id": "his-mc-32",
@@ -927,7 +1113,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Biên giới thu - đông 1950 là chiến dịch chủ động tiến công lớn đầu tiên của ta, không phải phản công đầu tiên.",
+        "B": "Đúng: Chiến dịch Việt Bắc thu - đông năm 1947 là cuộc phản công lớn đầu tiên của quân dân ta, làm phá sản hoàn toàn kế hoạch 'đánh nhanh, thắng nhanh' của Pháp.",
+        "C": "Sai: Chiến dịch Điện Biên Phủ (1954) là trận quyết chiến chiến lược kết thúc thắng lợi cuộc kháng chiến, không phải phản công đầu tiên.",
+        "D": "Sai: Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 (12/1946–2/1947) nhằm giam chân địch và bảo vệ cơ quan đầu não rút lên căn cứ, chưa phải chiến dịch phản công lớn."
+      }
     },
     {
       "id": "his-mc-33",
@@ -956,7 +1148,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Việt Bắc thu - đông 1947 là chiến dịch phản công chống lại cuộc tiến công của Pháp, chưa phải chủ động tiến công.",
+        "B": "Đúng: Chiến dịch Biên giới thu - đông năm 1950 (mở đầu bằng trận Đông Khê) là chiến dịch chủ động tiến công lớn đầu tiên, giúp ta giành quyền chủ động trên chiến trường chính Bắc Bộ.",
+        "C": "Sai: Chiến dịch Hòa Bình (1951–1952) diễn ra sau khi ta đã giành quyền chủ động từ Chiến dịch Biên giới 1950.",
+        "D": "Sai: Chiến dịch Tây Bắc (1952) nhằm giải phóng một phần Tây Bắc và phá âm mưu lập 'Xứ Thái tự trị', diễn ra sau năm 1950."
+      }
     },
     {
       "id": "his-mc-34",
@@ -985,7 +1183,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tên gọi Đảng Cộng sản Việt Nam được sử dụng khi thành lập năm 1930 và khôi phục lại tại Đại hội IV (12/1976).",
+        "B": "Đúng: Đại hội II của Đảng (2/1951) quyết định đưa Đảng ra hoạt động công khai với tên gọi mới là Đảng Lao động Việt Nam.",
+        "C": "Sai: Đảng Cộng sản Đông Dương là tên gọi từ tháng 10/1930 đến trước tháng 2/1951.",
+        "D": "Sai: Đảng Dân chủ Việt Nam là một đảng phái yêu nước của tư sản dân tộc và tiểu tư sản thành lập năm 1944, không phải tên mới của Đảng ta."
+      }
     },
     {
       "id": "his-mc-35",
@@ -1014,7 +1218,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Hội Phản đế đồng minh (1930) và Mặt trận Dân chủ Đông Dương (1938) là các tổ chức mặt trận thời kỳ trước Cách mạng tháng Tám.",
+        "B": "Đúng: Tháng 3/1951, Mặt trận Việt Minh và Hội Liên Việt hợp nhất thành Mặt trận Liên hiệp quốc dân Việt Nam (gọi tắt là Mặt trận Liên Việt).",
+        "C": "Sai: Mặt trận Tổ quốc Việt Nam thành lập năm 1955; Mặt trận Dân tộc giải phóng miền Nam thành lập năm 1960.",
+        "D": "Sai: Tổng bộ Việt Minh và Ủy ban Khởi nghĩa toàn quốc là cơ quan lãnh đạo trong Cách mạng tháng Tám 1945, không phải hai tổ chức hợp nhất năm 1951."
+      }
     },
     {
       "id": "his-mc-36",
@@ -1043,7 +1253,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Năm 1949 Pháp - Mỹ đề ra Kế hoạch Rơ-ve và đến giữa năm 1953 đề ra Kế hoạch Na-va nhằm xoay chuyển cục diện chiến tranh.",
+        "B": "Sai: Kế hoạch Na-va ra đời năm 1953 (không phải 1949), còn Bô-la-éc là tên Cao ủy Pháp năm 1947.",
+        "C": "Sai: Đờ Lát đơ Tát-xi-nhi đề ra kế hoạch quân sự cuối năm 1950 – đầu 1951, không phải giữa năm 1953.",
+        "D": "Sai: Kế hoạch Xta-lây – Tay-lo thuộc giai đoạn 'Chiến tranh đặc biệt' của Mỹ ở miền Nam (1961–1963), không thuộc kháng chiến chống Pháp."
+      }
     },
     {
       "id": "his-mc-37",
@@ -1072,7 +1288,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cuộc Tiến công chiến lược Đông - Xuân 1953–1954 làm Kế hoạch Na-va bước đầu bị phá sản (buộc địch phân tán lực lượng), chưa đập tan hoàn toàn.",
+        "B": "Đúng: Chiến thắng Điện Biên Phủ (7/5/1954) đập tan hoàn toàn Kế hoạch Na-va và tạo cơ sở quyết định cho việc ký kết Hiệp định Giơ-ne-vơ.",
+        "C": "Sai: Chiến dịch Biên giới thu - đông (1950) làm phá sản Kế hoạch Rơ-ve, diễn ra trước khi Kế hoạch Na-va ra đời.",
+        "D": "Sai: Chiến dịch Việt Bắc thu - đông (1947) làm phá sản kế hoạch 'đánh nhanh, thắng nhanh' của Pháp, không liên quan đến Kế hoạch Na-va."
+      }
     },
     {
       "id": "his-mc-38",
@@ -1101,7 +1323,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sau năm 1954, mới chỉ miền Bắc được giải phóng, miền Nam vẫn chịu sự thống trị của Mỹ và chính quyền Sài Gòn.",
+        "B": "Đúng: Sau Hiệp định Giơ-ne-vơ (1954), đất nước tạm thời bị chia cắt làm hai miền ở vĩ tuyến 17: miền Bắc giải phóng, miền Nam do Mỹ - Ngô Đình Diệm kiểm soát.",
+        "C": "Sai: Theo Hiệp định Giơ-ne-vơ, quân Pháp phải rút khỏi miền Bắc trong thời hạn 300 ngày và rút khỏi miền Nam năm 1956, không ở lại thêm 5 năm.",
+        "D": "Sai: Mỹ chỉ đưa quân viễn chinh ồ ạt vào miền Nam từ năm 1965 (Chiến tranh cục bộ), không phải ngay năm 1954."
+      }
     },
     {
       "id": "his-mc-39",
@@ -1130,7 +1358,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Giai đoạn 1954–1958 ta đấu tranh chính trị hòa bình nhưng bị Mỹ - Diệm đàn áp đẫm máu, nên Hội nghị 15 (1/1959) chuyển hướng sang bạo lực cách mạng.",
+        "B": "Đúng: Hội nghị Trung ương lần thứ 15 (1/1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng (kết hợp đấu tranh chính trị với đấu tranh vũ trang).",
+        "C": "Sai: Cách mạng miền Nam không dựa vào đấu tranh ngoại giao tại Liên hợp quốc để đánh đổ chính quyền Mỹ - Diệm.",
+        "D": "Sai: Mỹ - Diệm đã cự tuyệt tổng tuyển cử thống nhất đất nước theo Hiệp định Giơ-ne-vơ từ năm 1956, nên ta không thể ngồi chờ."
+      }
     },
     {
       "id": "his-mc-40",
@@ -1159,7 +1393,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phong trào 'Ba sẵn sàng' là phong trào thi đua của thanh niên miền Bắc trong kháng chiến chống Mỹ (từ 1964).",
+        "B": "Đúng: Phong trào Đồng khởi (1959–1960), tiêu biểu ở Bến Tre, đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công và dẫn tới sự ra đời của Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+        "C": "Sai: Phong trào phá ấp chiến lược diễn ra trong giai đoạn chống chiến lược 'Chiến tranh đặc biệt' (1961–1965), sau Đồng khởi.",
+        "D": "Sai: Khẩu hiệu 'Tìm Mỹ mà đánh, lùng ngụy mà diệt' gắn với giai đoạn chống 'Chiến tranh cục bộ' (1965–1968)."
+      }
     },
     {
       "id": "his-mc-41",
@@ -1188,7 +1428,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 'Chiến tranh đơn phương' là tên gọi chiến lược của Mỹ - Diệm trong giai đoạn 1954–1960.",
+        "B": "Đúng: Giai đoạn 1961–1965, Mỹ thực hiện chiến lược 'Chiến tranh đặc biệt' bằng quân đội Sài Gòn, cố vấn Mỹ và coi 'Ấp chiến lược' là xương sống.",
+        "C": "Sai: 'Chiến tranh cục bộ' diễn ra giai đoạn 1965–1968 với lực lượng nòng cốt là quân viễn chinh Mỹ và quân đồng minh.",
+        "D": "Sai: 'Việt Nam hóa chiến tranh' được Mỹ triển khai trong giai đoạn 1969–1973 sau thất bại của Chiến tranh cục bộ."
+      }
     },
     {
       "id": "his-mc-42",
@@ -1217,7 +1463,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Chiến thắng Ấp Bắc (1/1963) tại Mỹ Tho đã đánh bại các chiến thuật 'trực thăng vận', 'thiết xa vận', chứng tỏ ta hoàn toàn có khả năng đánh thắng 'Chiến tranh đặc biệt'.",
+        "B": "Sai: Chiến thắng Bình Giã diễn ra cuối năm 1964 – đầu 1965, làm phá sản về cơ bản chứ không phải trận mở màn năm 1963.",
+        "C": "Sai: Chiến thắng Ba Gia (Quảng Ngãi) diễn ra vào tháng 5/1965.",
+        "D": "Sai: Chiến thắng Đồng Xoài (Bình Phước) diễn ra vào tháng 6/1965, góp phần đánh bại hoàn toàn Chiến tranh đặc biệt."
+      }
     },
     {
       "id": "his-mc-43",
@@ -1246,7 +1498,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Ấp Bắc diễn ra năm 1963; Vạn Tường (8/1965) thuộc giai đoạn mở đầu chống 'Chiến tranh cục bộ'.",
+        "B": "Đúng: Các chiến thắng Bình Giã, An Lão, Ba Gia, Đồng Xoài (cuối 1964 – giữa 1965) đã làm phá sản hoàn toàn chiến lược 'Chiến tranh đặc biệt' của Mỹ.",
+        "C": "Sai: Khe Sanh (1968) và Đường 9 – Nam Lào (1971) thuộc giai đoạn chống Chiến tranh cục bộ và Việt Nam hóa chiến tranh.",
+        "D": "Sai: Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 làm phá sản chiến lược 'Chiến tranh cục bộ', không phải 'Chiến tranh đặc biệt'."
+      }
     },
     {
       "id": "his-mc-44",
@@ -1275,7 +1533,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Các thách thức an ninh phi truyền thống như ô nhiễm môi trường, biến đổi khí hậu là thách thức lớn của Cộng đồng ASEAN sau năm 2015. B sai vì ASEAN đa dạng về văn hóa; C và D sai với thực tế lịch sử.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Ô nhiễm môi trường, biến đổi khí hậu và các vấn đề an ninh phi truyền thống là thách thức lớn của Cộng đồng ASEAN sau năm 2015.",
+        "B": "Sai: Các nước ASEAN rất đa dạng về văn hóa, tôn giáo, ngôn ngữ chứ không hoàn toàn tương đồng.",
+        "C": "Sai: Đến năm 2015, tất cả 10 nước thành viên ASEAN đều đã giành được độc lập từ lâu.",
+        "D": "Sai: ASEAN đã có sự hợp tác nội khối sâu rộng trên cả 3 trụ cột trước và sau khi thành lập Cộng đồng ASEAN năm 2015."
+      }
     },
     {
       "id": "his-mc-45",
@@ -1304,7 +1568,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Chiến thắng của quân Đồng minh đánh bại quân phiệt Nhật (8/1945) tạo ra điều kiện khách quan thuận lợi cho Tổng khởi nghĩa tháng Tám ở Việt Nam. Các sự kiện B (1960), C (1947), D (1957) đều diễn ra sau năm 1945.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Chiến thắng của quân Đồng minh đánh thắng quân phiệt Nhật (8/1945) tạo điều kiện khách quan vô cùng thuận lợi cho Cách mạng tháng Tám ở Việt Nam.",
+        "B": "Sai: Sự kiện 17 nước châu Phi giành độc lập ('Năm châu Phi') diễn ra vào năm 1960, sau Cách mạng tháng Tám 15 năm.",
+        "C": "Sai: Mỹ thực hiện Kế hoạch Mác-san ở Tây Âu từ năm 1947, sau năm 1945.",
+        "D": "Sai: Cộng đồng kinh tế châu Âu (EEC) được thành lập năm 1957, không liên quan đến năm 1945."
+      }
     },
     {
       "id": "his-mc-46",
@@ -1333,7 +1603,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Ủy ban Dân tộc giải phóng Việt Nam (do Hồ Chí Minh làm Chủ tịch) được thành lập tại Đại hội Quốc dân Tân Trào tháng 8/1945. A và C thành lập năm 1961; D thành lập tháng 9/1941.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Quân giải phóng miền Nam Việt Nam được thành lập ngày 15/2/1961 trong kháng chiến chống Mỹ.",
+        "B": "Đúng: Ủy ban Dân tộc giải phóng Việt Nam (do Hồ Chí Minh làm Chủ tịch) được thành lập tại Đại hội Quốc dân Tân Trào tháng 8/1945.",
+        "C": "Sai: Trung ương Cục miền Nam được thành lập năm 1951 (tái lập năm 1961), không phải năm 1945.",
+        "D": "Sai: Trung đội Cứu quốc quân II được thành lập ngày 15/9/1941 tại Bắc Sơn - Vũ Nhai."
+      }
     },
     {
       "id": "his-mc-47",
@@ -1362,7 +1638,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Thời cơ “ngàn năm có một” tồn tại từ khi Nhật đầu hàng Đồng minh (15/8/1945) cho đến trước khi quân Đồng minh vào Đông Dương giải giáp quân đội Nhật (đầu tháng 9/1945).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Thời cơ 'ngàn năm có một' kéo dài từ khi Nhật đầu hàng (15/8/1945) đến trước khi quân Đồng minh vào Đông Dương giải giáp quân Nhật (đầu tháng 9/1945).",
+        "B": "Sai: Thực dân Pháp nổ súng xâm lược trở lại ở Sài Gòn vào đêm 22 rạng sáng 23/9/1945, sau khi chính quyền cách mạng đã được thành lập.",
+        "C": "Sai: Quân Anh vào miền Nam (9/1945) đã dung túng cho Pháp và sử dụng quân Nhật chống phá ta, đó là giai đoạn bảo vệ chính quyền sau khởi nghĩa.",
+        "D": "Sai: Không có chuyện Nhật giao Đông Dương cho quân Trung Hoa Dân quốc; quân Trung Hoa Dân quốc vào miền Bắc theo phân công của phe Đồng minh."
+      }
     },
     {
       "id": "his-mc-48",
@@ -1391,7 +1673,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Bốn tỉnh giành chính quyền ở tỉnh lị sớm nhất cả nước (ngày 18/8/1945) là Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam. Hà Tiên và Đồng Nai Thượng giành chính quyền muộn nhất (28/8/1945).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Hải Dương (cùng với Bắc Giang, Hà Tĩnh, Quảng Nam) là bốn tỉnh giành chính quyền ở tỉnh lị sớm nhất cả nước vào ngày 18/8/1945.",
+        "B": "Sai: Hà Tiên là một trong hai địa phương giành chính quyền muộn nhất cả nước (28/8/1945).",
+        "C": "Sai: Đồng Nai Thượng là một trong hai địa phương giành chính quyền muộn nhất cả nước (28/8/1945).",
+        "D": "Sai: Cần Thơ giành chính quyền vào ngày 26/8/1945, sau nhiều tỉnh thành khác."
+      }
     },
     {
       "id": "his-mc-49",
@@ -1420,7 +1708,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Cách mạng tháng Tám là cuộc cách mạng bạo lực giành chính quyền triệt để, không mang tính cải lương. D sai vì Cách mạng tháng Tám mang tính dân tộc sâu sắc đồng thời cũng có tính dân chủ (dù chưa triệt để), không phải “chỉ mang tính chất dân tộc”.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cách mạng tháng Tám sử dụng bạo lực cách mạng của quần chúng (kết hợp lực lượng chính trị và vũ trang) để lật đổ chính quyền địch.",
+        "B": "Sai: Cách mạng tháng Tám là cuộc cách mạng giải phóng dân tộc điển hình, tính dân chủ mới chỉ bước đầu và chưa triệt để (ruộng đất chưa chia hết cho dân cày).",
+        "C": "Đúng: Cách mạng tháng Tám lật đổ hoàn toàn ách thống trị phát xít - phong kiến, thiết lập nhà nước mới nên triệt để và không mang tính cải lương.",
+        "D": "Sai: Cách mạng tháng Tám mang tính dân tộc sâu sắc nhưng vẫn có tính chất dân chủ (xóa bỏ chế độ quân chủ, lập nhà nước dân chủ cộng hòa)."
+      }
     },
     {
       "id": "his-mc-50",
@@ -1449,7 +1743,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, gắn liền với thắng lợi của Cách mạng tháng Tám năm 1945.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Kháng chiến chống Pháp (1945–1954) gắn với Hiệp định Giơ-ne-vơ (1954), không phải Tuyên ngôn Độc lập (1945).",
+        "B": "Sai: Kháng chiến chống Mỹ (1954–1975) gắn với Hiệp định Pa-ri (1973) và Chiến dịch Hồ Chí Minh (1975).",
+        "C": "Đúng: Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, kết tinh thắng lợi của Cách mạng tháng Tám năm 1945.",
+        "D": "Sai: Kỳ họp thứ nhất Quốc hội khóa I diễn ra tháng 3/1946, thông qua danh sách Chính phủ liên hiệp kháng chiến."
+      }
     },
     {
       "id": "his-mc-51",
@@ -1478,7 +1778,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Trong Cách mạng tháng Tám năm 1945, lực lượng chính trị của đông đảo quần chúng nhân dân giữ vai trò quyết định thắng lợi; lực lượng vũ trang giữ vai trò nòng cốt, xung kích.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Trong Cách mạng tháng Tám, lực lượng chính trị của đông đảo quần chúng nhân dân giữ vai trò quyết định thắng lợi.",
+        "B": "Sai: Lực lượng vũ trang (Việt Nam Giải phóng quân) giữ vai trò nòng cốt, xung kích hỗ trợ quần chúng nổi dậy, không phải lực lượng quyết định nhất.",
+        "C": "Sai: Lực lượng du kích là một bộ phận của lực lượng vũ trang, giữ vai trò hỗ trợ tại địa phương.",
+        "D": "Sai: Lực lượng phản động là đối tượng bị cách mạng đánh đổ."
+      }
     },
     {
       "id": "his-mc-52",
@@ -1507,7 +1813,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Thắng lợi ở ba đô thị lớn là Hà Nội (19/8), Huế (23/8) và Sài Gòn (25/8) đã tác động quyết định, cổ vũ các địa phương khác trên cả nước giành chính quyền.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Hà Tĩnh tuy giành chính quyền sớm (18/8/1945) nhưng không phải trung tâm đầu não có sức lan tỏa quyết định như 3 đô thị lớn.",
+        "B": "Đúng: Thắng lợi ở ba đô thị lớn là Hà Nội (19/8), Huế (23/8) và Sài Gòn (25/8) có ý nghĩa quyết định, cổ vũ cả nước giành chính quyền.",
+        "C": "Sai: Nghệ An khởi nghĩa sau 4 tỉnh đầu tiên và không phải đô thị trung tâm có tác động quyết định như Sài Gòn.",
+        "D": "Sai: Hà Tiên giành chính quyền muộn nhất cả nước (28/8/1945)."
+      }
     },
     {
       "id": "his-mc-53",
@@ -1536,7 +1848,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Cách mạng tháng Tám năm 1945 đã lật đổ ách thống trị của phát xít Nhật ở Việt Nam, góp phần vào chiến thắng chủ nghĩa phát xít trên thế giới.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Cách mạng tháng Tám năm 1945 lật đổ ách thống trị của phát xít Nhật ở Việt Nam, góp phần vào chiến thắng chủ nghĩa phát xít trên thế giới.",
+        "B": "Sai: Tổng tiến công và nổi dậy Xuân 1968 là đòn đánh vào đế quốc Mỹ trong kháng chiến chống Mỹ, không phải chống phát xít.",
+        "C": "Sai: Chiến thắng Điện Biên Phủ năm 1954 đánh bại thực dân Pháp (sau Chiến tranh thế giới thứ hai 9 năm).",
+        "D": "Sai: Tổng tiến công và nổi dậy Xuân 1975 đánh bại đế quốc Mỹ và chính quyền Sài Gòn, không phải chống phát xít."
+      }
     },
     {
       "id": "his-mc-54",
@@ -1565,7 +1883,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Thắng lợi của Cách mạng tháng Tám năm 1945 đưa Đảng Cộng sản Đông Dương từ một đảng hoạt động bí mật trở thành Đảng cầm quyền, lãnh đạo chính quyền cách mạng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Điện Biên Phủ thắng lợi năm 1954 khi Đảng đã đổi tên thành Đảng Lao động Việt Nam và đã cầm quyền từ năm 1945.",
+        "B": "Sai: Chiến dịch Hồ Chí Minh (1975) giải phóng miền Nam, thống nhất đất nước, không phải mốc Đảng bắt đầu cầm quyền.",
+        "C": "Sai: Khi mới ra đời năm 1930, Đảng Cộng sản Việt Nam hoạt động bí mật, chưa nắm chính quyền.",
+        "D": "Đúng: Thắng lợi của Cách mạng tháng Tám năm 1945 đưa Đảng Cộng sản Đông Dương từ hoạt động bí mật trở thành Đảng cầm quyền."
+      }
     },
     {
       "id": "his-mc-55",
@@ -1594,7 +1918,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Thắng lợi của Cách mạng tháng Tám dẫn tới sự ra đời của nước Việt Nam Dân chủ Cộng hòa (2/9/1945). C và D sai vì tàn dư phong kiến, thực dân chưa bị xóa bỏ hoàn toàn ngay lúc đó.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Thắng lợi của Cách mạng tháng Tám năm 1945 đưa đến sự ra đời của nước Việt Nam Dân chủ Cộng hòa (2/9/1945).",
+        "B": "Sai: Cách mạng tháng Tám giúp Việt Nam giành độc lập (không phải nguyên nhân làm thay đổi toàn bộ bản đồ chính trị khu vực Đông Nam Á ngay lúc đó; bản đồ khu vực thay đổi dần qua nhiều năm).",
+        "C": "Sai: Tàn dư của chế độ phong kiến (như chế độ sở hữu ruộng đất phong kiến) chưa bị xóa bỏ hoàn toàn ngay năm 1945.",
+        "D": "Sai: Thực dân Pháp còn quay lại xâm lược nước ta lần thứ hai từ tháng 9/1945 nên tàn dư thực dân chưa bị xóa bỏ hoàn toàn."
+      }
     },
     {
       "id": "his-mc-56",
@@ -1623,7 +1953,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Ngày 30/8/1945, vua Bảo Đại đọc chiếu thoái vị và trao ấn kiếm cho đại diện Chính phủ lâm thời tại Huế, đánh dấu sự sụp đổ hoàn toàn của chế độ quân chủ (phong kiến) ở Việt Nam.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Thắng lợi ở Hà Nội (19/8/1945) đánh đổ chính quyền tay sai Nhật tại thủ đô, nhưng triều đình Huế lúc này chưa thoái vị.",
+        "B": "Sai: Mít tinh tại Sài Gòn (25/8/1945) đánh dấu giành chính quyền ở Nam Bộ, không phải sự kiện kết thúc chế độ quân chủ.",
+        "C": "Sai: Ngày 2/9/1945 tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa diễn ra sau khi vua Bảo Đại đã thoái vị (30/8/1945).",
+        "D": "Đúng: Ngày 30/8/1945 tại kinh đô Huế, vua Bảo Đại tuyên bố thoái vị, đánh dấu chế độ quân chủ Việt Nam hoàn toàn sụp đổ."
+      }
     },
     {
       "id": "his-mc-57",
@@ -1652,7 +1988,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Thắng lợi của quân Đồng minh đánh bại phát xít Nhật là nguyên nhân khách quan thuận lợi. D là nguyên nhân chủ quan; A và C không đúng với thực tế năm 1945.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Lực lượng vũ trang ba thứ quân hình thành và phát triển trong kháng chiến chống Pháp, không phải nguyên nhân khách quan năm 1945.",
+        "B": "Đúng: Thắng lợi của quân Đồng minh trong chiến tranh chống phát xít (buộc Nhật đầu hàng 15/8/1945) là nguyên nhân khách quan thuận lợi.",
+        "C": "Sai: Năm 1945 cách mạng Việt Nam giành chính quyền bằng nội lực, không có sự viện trợ kinh tế, quân sự từ Lào, Cam-pu-chia hay Trung Quốc.",
+        "D": "Sai: Truyền thống yêu nước của toàn dân tộc là nguyên nhân chủ quan, không phải nguyên nhân khách quan."
+      }
     },
     {
       "id": "his-mc-58",
@@ -1681,7 +2023,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Năm 1945, hệ thống xã hội chủ nghĩa chưa hình thành, nước CHND Trung Hoa chưa ra đời (1949) và cách mạng Việt Nam giành chính quyền bằng nội lực, không có sự viện trợ trực tiếp từ Liên Xô hay Trung Quốc. D đúng là nguyên nhân khách quan.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Truyền thống yêu nước và chống ngoại xâm là nguyên nhân chủ quan quan trọng làm nên thắng lợi Cách mạng tháng Tám.",
+        "B": "Sai: Đường lối cách mạng đúng đắn của Đảng Cộng sản Đông Dương là nguyên nhân chủ quan hàng đầu.",
+        "C": "Đúng: Năm 1945 nước CHND Trung Hoa chưa ra đời (1949), hệ thống XHCN chưa hình thành và ta không nhận được viện trợ trực tiếp của Liên Xô, Trung Quốc.",
+        "D": "Sai: Chiến thắng của quân Đồng minh chống phát xít là nguyên nhân khách quan dẫn tới thắng lợi Cách mạng tháng Tám."
+      }
     },
     {
       "id": "his-mc-59",
@@ -1710,7 +2058,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Trong Cách mạng tháng Tám 1945, nhân tố chủ quan (sự lãnh đạo của Đảng, lực lượng chuẩn bị sẵn sàng của nhân dân) giữ vai trò quyết định thắng lợi; điều kiện khách quan là yếu tố thuận lợi.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Điều kiện khách quan chỉ là thời cơ thuận lợi, không giữ vai trò quyết định bằng sự chuẩn bị nội lực chủ quan.",
+        "B": "Sai: Nhật đảo chính Pháp (9/3/1945) mở đầu Cao trào kháng Nhật cứu nước, chưa phải điều kiện bùng nổ Tổng khởi nghĩa (15/8/1945 mới bùng nổ).",
+        "C": "Đúng: Những điều kiện chủ quan (sự lãnh đạo của Đảng, lực lượng chính trị - vũ trang đã chuẩn bị kỹ) giữ vai trò quyết định thắng lợi của Tổng khởi nghĩa.",
+        "D": "Sai: Thắng lợi nhanh chóng, ít đổ máu của Tổng khởi nghĩa tháng Tám có sự tác động thuận lợi từ điều kiện khách quan (Nhật đầu hàng Đồng minh)."
+      }
     },
     {
       "id": "his-mc-60",
@@ -1739,7 +2093,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Sự kiện quân phiệt Nhật Bản tuyên bố đầu hàng Đồng minh (15/8/1945) là yếu tố khách quan trực tiếp tạo ra thời cơ “ngàn năm có một” để nhân dân Việt Nam Tổng khởi nghĩa giành chính quyền trước khi quân Đồng minh vào Đông Dương.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến thắng phát xít Nhật là công sức chung của phe Đồng minh (trong đó có Mỹ, Liên Xô...), không chỉ riêng Liên Xô.",
+        "B": "Sai: Quân Đồng minh vào Đông Dương giải giáp quân Nhật là thời điểm kết thúc thời cơ thuận lợi, không phải yếu tố thuận lợi để tranh thủ.",
+        "C": "Sai: Nhật đảo chính Pháp (3/1945) mới tạo ra tình thế tiền khởi nghĩa (cao trào kháng Nhật), chưa phải thời cơ Tổng khởi nghĩa.",
+        "D": "Đúng: Sự kiện quân phiệt Nhật Bản đầu hàng Đồng minh (15/8/1945) là yếu tố khách quan trực tiếp tạo thời cơ cho nhân dân Việt Nam Tổng khởi nghĩa."
+      }
     },
     {
       "id": "his-mc-61",
@@ -1768,7 +2128,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Nghệ thuật chỉ đạo tài tình của Đảng trong Cách mạng tháng Tám là chuẩn bị lực lượng, tạo thời cơ và chớp đúng thời cơ (tổng khởi nghĩa đồng loạt ở cả nông thôn và thành thị).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cách mạng tháng Tám không đi theo con đường nông thôn bao vây thành thị mà nổi dậy đồng loạt ở cả nông thôn và thành thị.",
+        "B": "Sai: Không phải chỉ giành chính quyền ở đô thị lớn rồi tỏa về nông thôn; nhiều vùng nông thôn, tỉnh lị (18/8) giành chính quyền trước cả Hà Nội (19/8).",
+        "C": "Đúng: Nghệ thuật nổi bật của Cách mạng tháng Tám là chuẩn bị lực lượng, tạo ra thời cơ, chờ đón và chớp đúng thời cơ (khởi nghĩa đồng loạt).",
+        "D": "Sai: Cách mạng tháng Tám là cuộc Tổng khởi nghĩa đồng loạt trên cả nước trong thời gian ngắn (15 ngày), không phải khởi nghĩa bộ phận kéo dài."
+      }
     },
     {
       "id": "his-mc-62",
@@ -1797,7 +2163,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Sự lãnh đạo đúng đắn, sáng tạo của Đảng là nhân tố hàng đầu quyết định mọi thắng lợi của cách mạng Việt Nam.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Sự lãnh đạo đúng đắn, sáng tạo của Đảng là bài học kinh nghiệm hàng đầu, nhân tố quyết định mọi thắng lợi của cách mạng Việt Nam.",
+        "B": "Sai: Xây dựng khối đại đoàn kết dân tộc là bài học lớn nhưng phải đặt dưới sự lãnh đạo của Đảng mới phát huy đúng hướng.",
+        "C": "Sai: Xác định và nắm bắt thời cơ là nghệ thuật chỉ đạo chiến lược quan trọng, thuộc về năng lực lãnh đạo của Đảng.",
+        "D": "Sai: Kết hợp sức mạnh dân tộc với sức mạnh thời đại là bài học quan trọng, nhưng nhân tố quyết định hàng đầu vẫn là sự lãnh đạo của Đảng."
+      }
     },
     {
       "id": "his-mc-63",
@@ -1826,7 +2198,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Xây dựng và phát huy sức mạnh khối đại đoàn kết toàn dân tộc là bài học lớn có giá trị trường tồn trong công cuộc xây dựng và bảo vệ Tổ quốc hiện nay.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trong sự nghiệp xây dựng và bảo vệ Tổ quốc hiện nay, phát triển kinh tế là nhiệm vụ trung tâm, còn củng cố quốc phòng - an ninh là nhiệm vụ trọng yếu, thường xuyên.",
+        "B": "Sai: Cách mạng tháng Tám năm 1945 chủ yếu là cuộc đấu tranh giành chính quyền ở Việt Nam; liên minh chiến đấu ba nước Đông Dương phát triển mạnh trong kháng chiến chống Pháp, chống Mỹ.",
+        "C": "Sai: Kết hợp đấu tranh quân sự, chính trị, ngoại giao là bài học nổi bật của các cuộc kháng chiến (1945–1975), không phải bài học vận dụng đặc trưng nhất trong thời bình hiện nay.",
+        "D": "Đúng: Xây dựng và phát huy sức mạnh khối đại đoàn kết toàn dân tộc là bài học lớn từ Cách mạng tháng Tám có giá trị trường tồn trong xây dựng và bảo vệ Tổ quốc hiện nay."
+      }
     },
     {
       "id": "his-mc-64",
@@ -1855,7 +2233,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa, đánh dấu Cách mạng tháng Tám thắng lợi hoàn toàn.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sự kiện vua Bảo Đại thoái vị (30/8/1945) đánh dấu chế độ phong kiến sụp đổ, nhưng chính quyền dân chủ nhân dân mới chính thức ra đời ngày 2/9/1945.",
+        "B": "Đúng: Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa, đánh dấu Cách mạng tháng Tám thắng lợi hoàn toàn.",
+        "C": "Sai: Hội nghị Trung ương 8 (5/1941) là hội nghị đề ra chủ trương chuyển hướng chỉ đạo chiến lược và thành lập Mặt trận Việt Minh, diễn ra trước năm 1945.",
+        "D": "Sai: Giành chính quyền ở Hà Nội (19/8/1945) là thắng lợi mở đầu có ý nghĩa quyết định, chưa phải sự kiện kết thúc thắng lợi hoàn toàn trên cả nước."
+      }
     },
     {
       "id": "his-mc-65",
@@ -1884,7 +2268,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Cuối năm 1946 khi kháng chiến toàn quốc chống Pháp bùng nổ, hệ thống xã hội chủ nghĩa đang hình thành ở Đông Âu và châu Á (Cuba thắng lợi 1959, hòa hoãn Đông - Tây đầu thập niên 1970).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Khi kháng chiến toàn quốc chống Pháp bùng nổ (cuối 1946), hệ thống xã hội chủ nghĩa đang từng bước hình thành ở Đông Âu và châu Á.",
+        "B": "Sai: Cách mạng Cuba giành thắng lợi vào ngày 1/1/1959, sau khi cuộc kháng chiến chống Pháp của Việt Nam đã kết thúc.",
+        "C": "Sai: Xu thế hòa hoãn Đông - Tây xuất hiện từ đầu thập niên 1970 (trong kháng chiến chống Mỹ), không phải giai đoạn 1945–1946.",
+        "D": "Sai: Giai đoạn 1945–1947 Mỹ mới bắt đầu triển khai Chiến lược toàn cầu (Học thuyết Truman năm 1947), chưa rơi vào thế thất bại."
+      }
     },
     {
       "id": "his-mc-66",
@@ -1913,7 +2303,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D (hoặc xét bối cảnh 1945-1946: các nước lớn chưa công nhận Việt Nam Dân chủ Cộng hòa, quân Đồng minh kéo vào, Pháp quay lại xâm lược; phương án A, B, C sai lịch sử giai đoạn này).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Giai đoạn 1945–1946 Chiến tranh lạnh chưa chính thức bùng nổ (1947) và Việt Nam chưa trở thành tâm điểm của cục diện hai cực, hai phe.",
+        "B": "Sai: Từ tháng 9/1945 đến cuối năm 1946, chưa có quốc gia nào (kể cả trong phe Đồng minh) công khai đặt quan hệ ngoại giao và ủng hộ Việt Nam độc lập.",
+        "C": "Sai: Lực lượng Đồng minh có nhiều nước với mục tiêu khác nhau (như Liên Xô, nhân dân tiến bộ), không phải tất cả đều mang bản chất phản cách mạng.",
+        "D": "Đúng: Trong giai đoạn này, các nước đế quốc (trong đó có Mỹ) có thái độ ủng hộ, tiếp tay và viện trợ cho Pháp quay lại xâm lược Đông Dương, gây trở ngại lớn cho Việt Nam."
+      }
     },
     {
       "id": "his-mc-67",
@@ -1942,7 +2338,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Sau Cách mạng tháng Tám năm 1945, nước ta đứng trước tình thế 'ngàn cân treo sợi tóc' với nạn đói, nạn dốt, tài chính kiệt quệ — hậu quả nặng nề của chế độ cũ và chiến tranh để lại.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Giai đoạn sau năm 1975 (chứ không phải 1945) Việt Nam mới bị Mỹ áp đặt chính sách bao vây, cấm vận kinh tế kéo dài.",
+        "B": "Đúng: Sau Cách mạng tháng Tám năm 1945, Việt Nam phải đối mặt với hậu quả nặng nề của chế độ cũ và chiến tranh (nạn đói, nạn dốt, tài chính kiệt quệ).",
+        "C": "Sai: Quân đội các nước Đồng minh vào Việt Nam (Anh ở phía Nam, Trung Hoa Dân quốc ở phía Bắc) mang tính chất giải giáp quân Nhật, tuy gây khó khăn nhưng không phải tất cả lực lượng Đồng minh đều vào cùng lúc.",
+        "D": "Sai: Quân Tưởng (Trung Hoa Dân quốc) vào miền Bắc âm mưu tiêu diệt Đảng Cộng sản, lật đổ chính quyền cách mạng chứ không hỗ trợ Pháp đánh Nam Bộ (quân Anh mới trực tiếp giúp Pháp ở Nam Bộ)."
+      }
     },
     {
       "id": "his-mc-68",
@@ -1971,7 +2373,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Đêm 22 rạng sáng 23-9-1945, thực dân Pháp đánh úp trụ sở Ủy ban nhân dân/hành chính Nam Bộ và cơ quan tự vệ thành phố Sài Gòn, mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Đêm 22 rạng sáng 23/9/1945, thực dân Pháp đánh úp trụ sở Ủy ban hành chính Nam Bộ tại Sài Gòn, mở đầu chiến tranh xâm lược Việt Nam lần thứ hai.",
+        "B": "Sai: Trung ương Cục miền Nam được thành lập năm 1951 (tái lập năm 1961), không tồn tại vào tháng 9/1945.",
+        "C": "Sai: Căn cứ Củ Chi và địa đạo Vĩnh Mốc là những địa danh gắn với cuộc kháng chiến chống Mỹ (1954–1975), không phải năm 1945.",
+        "D": "Sai: Cửa biển Thuận An và kinh đô Huế là mục tiêu tấn công của thực dân Pháp trong cuộc xâm lược lần thứ nhất vào thế kỷ XIX (1883)."
+      }
     },
     {
       "id": "his-mc-69",
@@ -2000,7 +2408,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Đảng và Chính phủ phát động phong trào 'Nam tiến', huy động cả nước chi viện sức người, sức của cho Nam Bộ kháng chiến.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Khi Pháp mới đánh úp Sài Gòn (9/1945), nhân dân Nam Bộ lập tức đứng lên kháng chiến, không phải đàm phán khẩn cấp nhượng bộ Pháp.",
+        "B": "Sai: Tháng 9/1945 Liên hợp quốc mới đang trong quá trình hoàn thiện thành lập (Hiến chương có hiệu lực 24/10/1945) và Việt Nam chưa phải thành viên.",
+        "C": "Sai: Chính phủ không thể đưa toàn bộ quân đội vào Nam vì miền Bắc cũng đang phải đối phó với 20 vạn quân Trung Hoa Dân quốc và lực lượng phản cách mạng.",
+        "D": "Đúng: Đảng và Chính phủ phát động phong trào 'Nam tiến', huy động sức người, sức của từ cả nước để chi viện cho Nam Bộ kháng chiến."
+      }
     },
     {
       "id": "his-mc-70",
@@ -2029,7 +2443,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Ký Hiệp định Sơ bộ (6-3-1946) là sách lược 'hòa để tiến', nhằm đẩy nhanh 20 vạn quân Trung Hoa Dân quốc về nước, tránh phải đối đầu cùng lúc với nhiều kẻ thù.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trong Hiệp định Sơ bộ (6/3/1946), Pháp chỉ công nhận Việt Nam là một quốc gia tự do (nằm trong Liên hiệp Pháp), chưa công nhận độc lập hoàn toàn.",
+        "B": "Sai: Quân Đồng minh đã vào Đông Dương giải giáp quân Nhật từ tháng 9/1945, trước Hiệp định Sơ bộ nửa năm.",
+        "C": "Đúng: Ký Hiệp định Sơ bộ (6/3/1946) là sách lược 'hòa để tiến' nhằm đẩy nhanh 20 vạn quân Trung Hoa Dân quốc về nước, tránh cùng lúc đối đầu nhiều kẻ thù.",
+        "D": "Sai: Hiệp định Sơ bộ không đề cập đến việc công nhận Việt Nam là 'quốc gia dân chủ' mà công nhận là 'quốc gia tự do' có chính phủ, nghị viện, quân đội, tài chính riêng."
+      }
     },
     {
       "id": "his-mc-71",
@@ -2058,7 +2478,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Phát huy tinh thần yêu nước và sức mạnh đại đoàn kết toàn dân tộc là bài học xuyên suốt, còn nguyên giá trị trong sự nghiệp xây dựng và bảo vệ Tổ quốc hiện nay.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Phát huy tinh thần yêu nước, ý chí tự lực tự cường và khối đại đoàn kết toàn dân là bài học xuyên suốt còn nguyên giá trị đến ngày nay.",
+        "B": "Sai: Trong kháng chiến chống Pháp, ta xây dựng lực lượng vũ trang ba thứ quân (chủ lực, địa phương, dân quân du kích); các quân đoàn chủ lực lớn hình thành từ cuối chống Mỹ (1973–1974).",
+        "C": "Sai: Trong kháng chiến chống Pháp, ta thực hiện hai nhiệm vụ chiến lược là kháng chiến và kiến quốc, không phải bốn nhiệm vụ.",
+        "D": "Sai: Việt Nam theo đường lối đối ngoại độc lập, tự chủ, không tham gia liên minh quân sự với nước ngoài (Liên Xô đã tan rã năm 1991)."
+      }
     },
     {
       "id": "his-mc-72",
@@ -2087,7 +2513,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Kết hợp sức mạnh dân tộc với sức mạnh thời đại (tranh thủ sự ủng hộ quốc tế) được Đảng ta kế thừa và phát huy mạnh mẽ trong kháng chiến chống Mỹ.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại trong kháng chiến chống Pháp được kế thừa và phát huy đỉnh cao trong kháng chiến chống Mỹ.",
+        "B": "Sai: Phương châm 'Dĩ bất biến ứng vạn biến' là sách lược ngoại giao linh hoạt của Chủ tịch Hồ Chí Minh giai đoạn 1945–1946, không phải câu hỏi trọng tâm về bài học vận dụng chung nhất của cả giai đoạn 1945–1954.",
+        "C": "Sai: Trong kháng chiến chống Pháp, ta chỉ thực hiện hai nhiệm vụ chiến lược song song là vừa kháng chiến vừa kiến quốc.",
+        "D": "Sai: Việt Nam không gia nhập khối liên minh quân sự của Liên Xô (tổ chức Hiệp ước Vác-sa-va chỉ gồm Liên Xô và các nước Đông Âu)."
+      }
     },
     {
       "id": "his-mc-73",
@@ -2116,7 +2548,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Đường lối kháng chiến chống thực dân Pháp của Đảng là: toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ sự ủng hộ quốc tế.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 'Đoàn kết kháng chiến' là một khẩu hiệu/tinh thần chung, không phải thuật ngữ chuẩn xác trong 5 nội dung đường lối kháng chiến của Đảng.",
+        "B": "Sai: 'Vườn không nhà trống' là chiến thuật tiêu thổ kháng chiến thời Trần (thế kỷ XIII) và được vận dụng cục bộ thời chống Pháp, không phải tên đường lối tổng quát.",
+        "C": "Đúng: Đường lối kháng chiến chống thực dân Pháp (1945–1954) gồm: toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế.",
+        "D": "Sai: 'Đánh nhanh, thắng nhanh' là chiến lược quân sự của thực dân Pháp, trái ngược với chủ trương trường kỳ kháng chiến của ta."
+      }
     },
     {
       "id": "his-mc-74",
@@ -2145,7 +2583,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Trích từ 'Lời kêu gọi toàn quốc kháng chiến' do Chủ tịch Hồ Chí Minh viết tối 19-12-1946.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Câu trích dẫn nổi tiếng này không nằm trong một bức thư thông thường mà thuộc văn kiện phát động toàn quốc kháng chiến.",
+        "B": "Sai: Mặt trận Việt Minh không ban hành 'Lời Hịch' mang nội dung trên vào thời điểm tháng 12/1946.",
+        "C": "Sai: Quân lệnh số 1 do Ủy ban Khởi nghĩa toàn quốc ban bố đêm 13/8/1945 để phát lệnh Tổng khởi nghĩa tháng Tám.",
+        "D": "Đúng: Đoạn văn trên trích từ 'Lời kêu gọi toàn quốc kháng chiến' do Chủ tịch Hồ Chí Minh soạn thảo tối 19/12/1946."
+      }
     },
     {
       "id": "his-mc-75",
@@ -2174,7 +2618,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Ngày 18-12-1946, Pháp gửi tối hậu thư đòi Chính phủ ta giải tán lực lượng tự vệ chiến đấu và giao quyền kiểm soát Hà Nội cho chúng. Trước tình thế không thể nhân nhượng thêm, tối 19-12-1946 ta phát động toàn quốc kháng chiến.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sự kiện Pháp khiêu khích ở Hải Phòng, Lạng Sơn (11/1946) là bước leo thang chiến tranh trước đó một tháng, chưa phải giọt nước tràn ly trực tiếp.",
+        "B": "Đúng: Ngày 18/12/1946, Pháp gửi tối hậu thư đòi Chính phủ ta giải tán lực lượng tự vệ và giao quyền kiểm soát Hà Nội cho chúng, buộc ta phải phát động toàn quốc kháng chiến (19/12/1946).",
+        "C": "Sai: Việc Pháp đánh chiếm trụ sở Bộ Tài chính, Bộ Giao thông - Công chính (12/1946) là hành động khiêu khích trước khi gửi tối hậu thư ngày 18/12.",
+        "D": "Sai: Vụ thảm sát ở phố Hàng Bún, phố Yên Ninh (17/12/1946) làm tình hình cực kỳ căng thẳng, nhưng sự kiện trực tiếp cuối cùng buộc ta phát động kháng chiến là tối hậu thư ngày 18/12."
+      }
     },
     {
       "id": "his-mc-76",
@@ -2203,7 +2653,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Tháng 10-1947, khi Pháp mở cuộc tiến công lên Việt Bắc, Ban Thường vụ Trung ương Đảng ra chỉ thị 'Phải phá tan cuộc tiến công mùa đông của giặc Pháp', dẫn đến thắng lợi Chiến dịch Việt Bắc thu - đông 1947.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Trước cuộc tiến công lên Việt Bắc của Pháp (10/1947), Đảng ra chỉ thị 'Phải phá tan cuộc tiến công mùa đông của giặc Pháp', dẫn đến thắng lợi Chiến dịch Việt Bắc thu - đông 1947.",
+        "B": "Sai: Chiến dịch Biên giới thu - đông năm 1950 là chiến dịch do ta chủ động mở ra để khai thông biên giới, không phải chống cuộc tiến công mùa đông của Pháp.",
+        "C": "Sai: Chiến dịch Tây Bắc diễn ra vào thu - đông năm 1952 (không phải 1953) nhằm giải phóng vùng Tây Bắc.",
+        "D": "Sai: Chiến dịch Điện Biên Phủ (1954) diễn ra vào mùa xuân - hè, nhằm tiêu diệt tập đoàn cứ điểm của Pháp để kết thúc chiến tranh."
+      }
     },
     {
       "id": "his-mc-77",
@@ -2232,7 +2688,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Sau thất bại ở Việt Bắc thu - đông 1947, kế hoạch 'đánh nhanh thắng nhanh' của Pháp bị phá sản, buộc chúng chuyển sang đánh lâu dài, thực hiện chính sách 'dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh'.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Thất bại ở Việt Bắc thu - đông năm 1947 buộc Pháp phải từ bỏ 'đánh nhanh thắng nhanh', chuyển sang đánh lâu dài với chính sách 'dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh'.",
+        "B": "Sai: Cuộc chiến đấu ở Hà Nội (12/1946–2/1947) giúp giam chân địch để rút cơ quan đầu não an toàn, chưa buộc Pháp thay đổi chiến lược chiến tranh.",
+        "C": "Sai: Chiến dịch Biên giới thu - đông năm 1950 đẩy Pháp vào thế phòng ngự bị động trên chiến trường Bắc Bộ, diễn ra sau khi Pháp đã chuyển sang đánh lâu dài từ năm 1947.",
+        "D": "Sai: Tháng 12/1953 là thời điểm Bộ Chính trị quyết định mở Chiến dịch Điện Biên Phủ, không phải Chiến dịch Tây Bắc (1952)."
+      }
     },
     {
       "id": "his-mc-78",
@@ -2261,7 +2723,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Quân đội Việt Nam giành được quyền chủ động trên chiến trường chính Bắc Bộ là ý nghĩa của Chiến dịch Biên giới thu - đông năm 1950 (không phải Việt Bắc 1947).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Thắng lợi Việt Bắc 1947 chứng tỏ sự đúng đắn của đường lối kháng chiến toàn dân, toàn diện, trường kỳ của Đảng.",
+        "B": "Sai: Thắng lợi Việt Bắc 1947 buộc Pháp chuyển từ 'đánh nhanh thắng nhanh' sang 'đánh lâu dài'.",
+        "C": "Đúng: Việc quân đội Việt Nam giành được quyền chủ động trên chiến trường chính Bắc Bộ là ý nghĩa của Chiến dịch Biên giới thu - đông năm 1950, không phải Việt Bắc 1947.",
+        "D": "Sai: Chiến dịch Việt Bắc 1947 đã bảo vệ vững chắc cơ quan đầu não và mở ra giai đoạn phát triển mới cho cuộc kháng chiến."
+      }
     },
     {
       "id": "his-mc-79",
@@ -2290,7 +2758,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Thắng lợi của Chiến dịch Việt Bắc thu - đông năm 1947 đã đánh bại hoàn toàn âm mưu 'đánh nhanh thắng nhanh' của Pháp, buộc Pháp chuyển sang đánh lâu dài.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Biên giới thu - đông 1950 giúp ta giành quyền chủ động trên chiến trường chính Bắc Bộ, sau khi Pháp đã đánh lâu dài từ cuối năm 1947.",
+        "B": "Sai: Chiến dịch Tây Bắc thu - đông 1952 nhằm giải phóng đất đai Tây Bắc và mở rộng vùng tự do.",
+        "C": "Đúng: Thắng lợi của Chiến dịch Việt Bắc thu - đông năm 1947 đánh bại hoàn toàn kế hoạch 'đánh nhanh thắng nhanh', buộc Pháp chuyển sang đánh lâu dài.",
+        "D": "Sai: Chiến dịch Điện Biên Phủ năm 1954 làm phá sản hoàn toàn Kế hoạch Na-va và kết thúc chiến tranh."
+      }
     },
     {
       "id": "his-mc-80",
@@ -2319,7 +2793,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Pháp tấn công lên Việt Bắc (10-1947) nhằm tiêu diệt cơ quan đầu não kháng chiến và bộ đội chủ lực của ta, khóa chặt biên giới Việt - Trung để nhanh chóng kết thúc chiến tranh.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 'Kết thúc chiến tranh trong danh dự' là mục tiêu của Kế hoạch Na-va (1953–1954), không phải mục đích cuộc tiến công Việt Bắc năm 1947.",
+        "B": "Sai: Đưa tù binh Pháp về nước là vấn đề giải quyết sau Hiệp định Giơ-ne-vơ 1954, không phải mục đích tấn công Việt Bắc 1947.",
+        "C": "Đúng: Pháp tấn công lên Việt Bắc (10/1947) nhằm tiêu diệt cơ quan đầu não kháng chiến và bộ đội chủ lực của ta để nhanh chóng kết thúc chiến tranh.",
+        "D": "Sai: 'Liên bang Đông Dương' là mô hình chính trị do Pháp áp đặt từ năm 1887 (tái khẳng định trong tuyên bố 24/3/1945), không phải mục đích mới của chiến dịch Việt Bắc."
+      }
     },
     {
       "id": "his-mc-81",
@@ -2348,7 +2828,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. 'Đánh dấu bước phát triển mới của cuộc kháng chiến, đẩy Pháp vào thế phòng ngự bị động' là ý nghĩa của Chiến dịch Biên giới thu - đông năm 1950 (không phải Điện Biên Phủ 1954).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: 'Đánh dấu bước phát triển mới của cuộc kháng chiến, đẩy Pháp rơi vào thế phòng ngự bị động' là ý nghĩa của Chiến dịch Biên giới thu - đông 1950, không phải Điện Biên Phủ 1954.",
+        "B": "Sai: Chiến thắng Điện Biên Phủ (1954) làm xoay chuyển hoàn toàn cục diện chiến tranh ở Đông Dương.",
+        "C": "Sai: Chiến thắng Điện Biên Phủ tạo cơ sở quyết định cho ta giành thắng lợi trên bàn đàm phán Hội nghị Giơ-ne-vơ 1954.",
+        "D": "Sai: Điện Biên Phủ là chiến dịch chủ động tiến công lớn nhất của quân dân ta trong kháng chiến chống Pháp."
+      }
     },
     {
       "id": "his-mc-82",
@@ -2377,7 +2863,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Đông Khê nằm giữa Cao Bằng và Thất Khê; đánh chiếm Đông Khê sẽ cắt đôi tuyến phòng thủ trên đường số 4 của Pháp, cô lập Cao Bằng và uy hiếp Thất Khê.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Đông Khê không phải nơi tập trung cao nhất binh lực của Pháp (lực lượng mạnh hơn đóng ở Cao Bằng và Thất Khê).",
+        "B": "Sai: Hành lang Đông - Tây của Pháp chạy dọc theo tuyến Hải Phòng - Hà Nội - Hòa Bình - Sơn La, không đi qua Đông Khê.",
+        "C": "Sai: Đông Khê là cứ điểm quan trọng trên đường số 4 được Pháp phòng thủ kiên cố, không phải vị trí ít quan trọng.",
+        "D": "Đúng: Đông Khê nằm giữa Cao Bằng và Thất Khê; đánh chiếm Đông Khê sẽ cắt đôi tuyến phòng thủ đường số 4 của Pháp, cô lập Cao Bằng và uy hiếp Thất Khê."
+      }
     },
     {
       "id": "his-mc-83",
@@ -2406,7 +2898,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Qua Chiến dịch Việt Bắc thu - đông 1947, bộ đội chủ lực của ta ngày càng trưởng thành (các loại hình 'chiến tranh cục bộ', 'chiến tranh đặc biệt' thuộc thời kỳ kháng chiến chống Mỹ).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 'Chiến tranh cục bộ' là chiến lược của đế quốc Mỹ trong giai đoạn 1965–1968, không thuộc kháng chiến chống Pháp.",
+        "B": "Sai: Trong Chiến dịch Việt Bắc 1947, Pháp thực hiện kế hoạch 'đánh nhanh thắng nhanh', không gọi là 'chiến tranh tổng lực'.",
+        "C": "Đúng: Qua Chiến dịch Việt Bắc thu - đông năm 1947, bộ đội chủ lực của ta được rèn luyện và ngày càng trưởng thành trong tác chiến.",
+        "D": "Sai: 'Chiến tranh đặc biệt' là chiến lược của đế quốc Mỹ ở miền Nam giai đoạn 1961–1965."
+      }
     },
     {
       "id": "his-mc-84",
@@ -2435,7 +2933,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Chiến lược 'đánh nhanh thắng nhanh' của Pháp đã bị phá sản từ Chiến dịch Việt Bắc thu - đông 1947. Mục đích của Chiến dịch Biên giới 1950 gồm B, C, D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Chiến lược 'đánh nhanh thắng nhanh' của Pháp đã bị phá sản từ Chiến dịch Việt Bắc thu - đông 1947, không phải mục đích của Chiến dịch Biên giới 1950.",
+        "B": "Sai: Khai thông biên giới Việt - Trung để mở đường liên lạc quốc tế là một mục đích chính của Chiến dịch Biên giới 1950.",
+        "C": "Sai: Tiêu diệt một bộ phận sinh lực quân Pháp là mục đích của Chiến dịch Biên giới 1950.",
+        "D": "Sai: Mở rộng và củng cố căn cứ địa Việt Bắc là mục đích quan trọng của Chiến dịch Biên giới 1950."
+      }
     },
     {
       "id": "his-mc-85",
@@ -2464,7 +2968,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Cả hai chiến dịch đều là chiến dịch chủ động tiến công của lực lượng bộ đội chủ lực chính quy (phương án B chỉ đúng với Điện Biên Phủ 1954 tạo điều kiện quyết định cho Hội nghị Giơ-ne-vơ, còn D chỉ đúng với Điện Biên Phủ).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Cả Chiến dịch Biên giới (1950) và Chiến dịch Điện Biên Phủ (1954) đều do lực lượng bộ đội chủ lực chính quy của ta chủ động mở đòn tiến công chiến lược.",
+        "B": "Sai: Chỉ có Chiến dịch Điện Biên Phủ (1954) mới có ý nghĩa quyết định trực tiếp đến thắng lợi ngoại giao tại Hội nghị Giơ-ne-vơ.",
+        "C": "Sai: Đánh bại cuộc tấn công của Pháp vào cơ quan đầu não kháng chiến là đặc điểm của Chiến dịch Việt Bắc thu - đông 1947.",
+        "D": "Sai: Đánh công kiên vào tập đoàn cứ điểm là phương pháp tác chiến của Chiến dịch Điện Biên Phủ (1954), không phải Chiến dịch Biên giới (1950)."
+      }
     },
     {
       "id": "his-mc-86",
@@ -2493,7 +3003,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Đầu tháng 12-1953, Bộ Chính trị quyết định mở Chiến dịch Điện Biên Phủ nhằm tiêu diệt tập đoàn cứ điểm mạnh nhất của Pháp, làm phá sản hoàn toàn kế hoạch Na-va.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Biên giới thu - đông diễn ra vào năm 1950 nhằm phá sản Kế hoạch Rơ-ve, không phải năm 1953.",
+        "B": "Đúng: Đầu tháng 12/1953, Bộ Chính trị quyết định mở Chiến dịch Điện Biên Phủ nhằm đập tan hoàn toàn Kế hoạch Na-va của Pháp - Mỹ.",
+        "C": "Sai: Chiến dịch Hồ Chí Minh diễn ra vào tháng 4/1975 trong cuộc kháng chiến chống Mỹ, cứu nước.",
+        "D": "Sai: Chiến dịch Việt Bắc thu - đông diễn ra vào năm 1947."
+      }
     },
     {
       "id": "his-mc-87",
@@ -2522,7 +3038,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Từ 4-1953 đến 7-1954, ta phát động quần chúng triệt để giảm tô và thực hiện cải cách ruộng đất ở một số nơi trong vùng tự do, bồi dưỡng sức dân cho tiền tuyến.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Từ tháng 4/1953 đến tháng 7/1954, Chính phủ thực hiện phát động quần chúng triệt để giảm tô và cải cách ruộng đất ở một số nơi trong vùng tự do để bồi dưỡng sức dân.",
+        "B": "Sai: Chính sách không chỉ dừng ở giảm tức, xóa nợ ở vùng thiên tai mà là giảm tô và cải cách ruộng đất mang tính cách mạng.",
+        "C": "Sai: Cải cách ruộng đất được tiến hành ở vùng tự do hậu phương, không phải chỉ hoãn nợ trong vùng có chiến sự.",
+        "D": "Sai: Vùng Pháp tạm chiếm lúc này chưa nằm dưới quyền quản lý trực tiếp của chính quyền cách mạng để chia lại công điền."
+      }
     },
     {
       "id": "his-mc-88",
@@ -2551,7 +3073,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Thắng lợi của Chiến dịch Điện Biên Phủ (7-5-1954) đã đập tan hoàn toàn kế hoạch Na-va của thực dân Pháp và can thiệp Mỹ.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Việt Bắc thu - đông 1947 làm phá sản kế hoạch 'đánh nhanh thắng nhanh' của Pháp, trước khi Kế hoạch Na-va ra đời.",
+        "B": "Sai: Chiến dịch Thượng Lào xuân - hè 1953 diễn ra trước khi Kế hoạch Na-va (5/1953) bắt đầu triển khai.",
+        "C": "Sai: Chiến dịch Biên giới thu - đông 1950 làm phá sản Kế hoạch Rơ-ve (1949).",
+        "D": "Đúng: Thắng lợi của Chiến dịch Điện Biên Phủ (7/5/1954) đã đập tan hoàn toàn Kế hoạch Na-va của thực dân Pháp và can thiệp Mỹ."
+      }
     },
     {
       "id": "his-mc-89",
@@ -2580,7 +3108,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Điện Biên Phủ được Pháp - Mỹ xây dựng thành tập đoàn cứ điểm mạnh nhất Đông Dương và là nơi ta tập trung lực lượng tiêu diệt năm 1954.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cao Bằng là vị trí trong Chiến dịch Biên giới thu - đông năm 1950, không phải tập đoàn cứ điểm năm 1954.",
+        "B": "Đúng: Năm 1954, quân dân Việt Nam tập trung lực lượng tấn công vào tập đoàn cứ điểm Điện Biên Phủ — nơi mạnh nhất của Pháp ở Đông Dương.",
+        "C": "Sai: Thất Khê là cứ điểm trên đường số 4 thuộc Chiến dịch Biên giới năm 1950.",
+        "D": "Sai: Đông Khê là trận mở màn Chiến dịch Biên giới thu - đông năm 1950."
+      }
     },
     {
       "id": "his-mc-90",
@@ -2609,7 +3143,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Chiến lược 'Việt Nam hóa chiến tranh' của Mỹ diễn ra trong giai đoạn 1969 - 1973 (kháng chiến chống Mỹ), không thuộc năm 1954.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến thắng Điện Biên Phủ (1954) đã giáng đòn quyết định vào ý chí xâm lược của thực dân Pháp.",
+        "B": "Sai: Chiến thắng Điện Biên Phủ làm phá sản hoàn toàn Kế hoạch Na-va.",
+        "C": "Đúng: Chiến lược 'Việt Nam hóa chiến tranh' là chiến lược của đế quốc Mỹ giai đoạn 1969–1973 trong kháng chiến chống Mỹ, không liên quan đến Điện Biên Phủ năm 1954.",
+        "D": "Sai: Chiến thắng Điện Biên Phủ làm xoay chuyển cục diện chiến tranh Đông Dương, buộc Pháp phải ký Hiệp định Giơ-ne-vơ."
+      }
     },
     {
       "id": "his-mc-91",
@@ -2638,7 +3178,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Ngày 21-7-1954, Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương được ký kết.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến thắng An Lão (12/1964) là thắng lợi quân sự trong kháng chiến chống Mỹ, không phải thắng lợi ngoại giao năm 1954.",
+        "B": "Sai: Đánh bại cuộc tập kích không quân Mỹ ('Điện Biên Phủ trên không') diễn ra vào tháng 12/1972.",
+        "C": "Sai: Chiến thắng Vạn Tường (8/1965) là thắng lợi quân sự mở đầu chống Chiến tranh cục bộ của Mỹ.",
+        "D": "Đúng: Ngày 21/7/1954, Việt Nam giành thắng lợi ngoại giao lớn với việc ký kết Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương."
+      }
     },
     {
       "id": "his-mc-92",
@@ -2667,7 +3213,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Trong Đông - Xuân 1953 - 1954, ta đánh vào những hướng quan trọng về chiến lược mà địch tương đối yếu để phân tán lực lượng Na-va; riêng Điện Biên Phủ là đánh vào tập đoàn cứ điểm mạnh nhất của địch.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Đông - Xuân 1953–1954 và Điện Biên Phủ không nhằm mục tiêu đánh vào vùng đông dân nhiều của để vơ vét tiềm lực mà nhằm tiêu diệt sinh lực địch.",
+        "B": "Sai: Đánh vào nơi quan trọng về chiến lược mà địch tương đối yếu là phương châm của các hướng tiến công trong Đông - Xuân 1953–1954 (Lai Châu, Trung Lào, Hạ Lào, Bắc Tây Nguyên), không phải điểm khác biệt của Điện Biên Phủ.",
+        "C": "Đúng: Khác với các hướng tiến công Đông - Xuân 1953–1954, Chiến dịch Điện Biên Phủ đánh thẳng vào tập đoàn cứ điểm quan trọng về chiến lược và mạnh nhất của địch.",
+        "D": "Sai: Điện Biên Phủ không phải nơi tập trung cơ quan đầu não của Việt Nam (Hà Nội/Việt Bắc) hay bộ chỉ huy tối cao của Pháp (Hà Nội/Sài Gòn)."
+      }
     },
     {
       "id": "his-mc-93",
@@ -2696,7 +3248,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Công cuộc Đổi mới đất nước bắt đầu từ Đại hội VI (12/1986), không phải bối cảnh giai đoạn 1954–1975.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến tranh lạnh và cục diện đối đầu Đông - Tây là bối cảnh quốc tế bao trùm suốt thời kỳ 1954–1975.",
+        "B": "Đúng: Công cuộc Đổi mới đất nước được khởi xướng từ Đại hội VI (12/1986), hoàn toàn không phải bối cảnh của giai đoạn 1954–1975.",
+        "C": "Sai: Việc Pháp và Mỹ phá hoại, không thi hành Hiệp định Giơ-ne-vơ (từ chối tổng tuyển cử 1956) là nguyên nhân trực tiếp dẫn tới cuộc kháng chiến.",
+        "D": "Sai: Sau năm 1954, miền Bắc hoàn toàn giải phóng và trở thành hậu phương lớn cho tiền tuyến miền Nam."
+      }
     },
     {
       "id": "his-mc-94",
@@ -2725,7 +3283,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Sau Hiệp định Giơ-ne-vơ (1954), Việt Nam tạm thời bị chia cắt làm hai miền theo vĩ tuyến 17.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Sau Hiệp định Giơ-ne-vơ (1954), đất nước tạm thời bị chia cắt làm hai miền ở vĩ tuyến 17 với hai chế độ chính trị khác nhau.",
+        "B": "Sai: Giai đoạn 1954–1975 miền Bắc mới bước đầu xây dựng cơ sở vật chất - kỹ thuật của CNXH, chưa hoàn thành công nghiệp hóa.",
+        "C": "Sai: Xu thế toàn cầu hóa xuất hiện rõ nét từ đầu thập niên 1980, sau khi kháng chiến chống Mỹ đã kết thúc.",
+        "D": "Sai: Chiến tranh lạnh kết thúc giai đoạn 1989–1991, không phải bối cảnh của thời kỳ 1954–1975."
+      }
     },
     {
       "id": "his-mc-95",
@@ -2754,7 +3318,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Trong giai đoạn 1954–1957, miền Bắc hoàn thành cải cách ruộng đất và khôi phục kinh tế, hàn gắn vết thương chiến tranh.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến lược 'Chiến tranh đặc biệt' diễn ra ở miền Nam từ năm 1961–1965, không phải nhiệm vụ của miền Bắc giai đoạn 1954–1960.",
+        "B": "Sai: Cuộc đấu tranh bảo vệ biên giới Tây Nam diễn ra trong giai đoạn 1975–1979.",
+        "C": "Đúng: Trong giai đoạn 1954–1960, miền Bắc thực hiện cải cách ruộng đất, khôi phục kinh tế (1954–1957) và cải tạo quan hệ sản xuất (1958–1960).",
+        "D": "Sai: Kinh tế thị trường định hướng xã hội chủ nghĩa được xây dựng từ thời kỳ Đổi mới (từ 1986), giai đoạn 1954–1960 miền Bắc xây dựng kinh tế kế hoạch hóa tập trung."
+      }
     },
     {
       "id": "his-mc-96",
@@ -2783,7 +3353,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Trong những năm đầu sau Hiệp định Giơ-ne-vơ (1954–1958), nhân dân miền Nam chủ yếu đấu tranh chính trị hòa bình đòi thi hành Hiệp định.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tổng tiến công và nổi dậy diễn ra ở giai đoạn cuối chiến tranh (Mậu Thân 1968, Xuân 1975), không phải hình thức chủ yếu ngay sau 1954.",
+        "B": "Sai: Đường lối bạo lực cách mạng ở miền Nam chỉ được Hội nghị Trung ương 15 thông qua từ tháng 1/1959.",
+        "C": "Đúng: Trong những năm đầu sau Hiệp định Giơ-ne-vơ (1954–1958), nhân dân miền Nam chủ yếu đấu tranh chính trị hòa bình đòi thi hành Hiệp định và tổng tuyển cử.",
+        "D": "Sai: Tổng khởi nghĩa là hình thức giành chính quyền trong Cách mạng tháng Tám năm 1945."
+      }
     },
     {
       "id": "his-mc-97",
@@ -2812,7 +3388,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Do chính sách khủng bố, \"tố cộng, diệt cộng\" và Luật 10/59 của Mỹ – Diệm, lực lượng cách mạng miền Nam bị tổn thất nặng nề.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sự ủng hộ của Liên Xô, Trung Quốc là yếu tố quốc tế, không phải hoàn cảnh bức thiết trực tiếp dẫn tới Nghị quyết 15.",
+        "B": "Sai: Đầu năm 1959 cách mạng miền Nam đang gặp nhiều khó khăn trước sự khủng bố của địch, chưa phải thời cơ tổng tiến công.",
+        "C": "Sai: Năm 1959 lực lượng vũ trang ba thứ quân ở miền Nam chưa phát triển mạnh (Quân giải phóng miền Nam đến năm 1961 mới thành lập).",
+        "D": "Đúng: Do chính sách khủng bố dã man ('tố cộng, diệt cộng', Luật 10/59) của Mỹ - Diệm khiến cách mạng miền Nam tổn thất nặng nề, đòi hỏi phải có Nghị quyết 15 để chuyển hướng đấu tranh."
+      }
     },
     {
       "id": "his-mc-98",
@@ -2841,7 +3423,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Nghị quyết 15 xác định sử dụng bạo lực cách mạng (kết hợp đấu tranh chính trị với đấu tranh vũ trang) để đánh đổ chính quyền Mỹ – Diệm.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Hội nghị 15 (1/1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng, kết hợp đấu tranh chính trị với đấu tranh vũ trang đánh đổ chính quyền Mỹ - Diệm.",
+        "B": "Sai: Tiếp tục đấu tranh chính trị hòa bình đơn thuần là hình thức giai đoạn 1954–1958, đã không còn phù hợp trước sự đàn áp của Mỹ - Diệm.",
+        "C": "Sai: Mỹ - Diệm đã phá hoại tổng tuyển cử năm 1956 nên không thể chỉ đấu tranh chính trị chờ tổng tuyển cử.",
+        "D": "Sai: Nghị quyết 15 chủ trương kết hợp cả đấu tranh chính trị và đấu tranh vũ trang (lấy chính trị làm chủ yếu kết hợp với vũ trang), không phải 'chỉ sử dụng bạo lực vũ trang'."
+      }
     },
     {
       "id": "his-mc-99",
@@ -2870,7 +3458,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Phong trào Đồng khởi (1959–1960) đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phong trào phá ấp chiến lược diễn ra trong giai đoạn chống 'Chiến tranh đặc biệt' (1961–1965).",
+        "B": "Đúng: Phong trào Đồng khởi (1959–1960) là bước nhảy vọt đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công.",
+        "C": "Sai: Chiến thắng Ấp Bắc diễn ra vào tháng 1/1963 (thuộc giai đoạn 1961–1965).",
+        "D": "Sai: Chiến thắng Vạn Tường diễn ra vào tháng 8/1965 (giai đoạn chống Chiến tranh cục bộ)."
+      }
     },
     {
       "id": "his-mc-100",
@@ -2899,7 +3493,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Ngày 20/12/1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Liên minh nhân dân Việt - Miên - Lào được thành lập tháng 3/1951 trong kháng chiến chống Pháp.",
+        "B": "Đúng: Từ thắng lợi của phong trào Đồng khởi, ngày 20/12/1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời.",
+        "C": "Sai: Mặt trận Việt Nam độc lập Đồng minh (Việt Minh) được thành lập năm 1941.",
+        "D": "Sai: Mặt trận Liên hiệp quốc dân Việt Nam (Liên Việt) được thành lập năm 1951."
+      }
     },
     {
       "id": "his-mc-101",
@@ -2928,7 +3528,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Giai đoạn 1961–1965, Mỹ thực hiện chiến lược Chiến tranh đặc biệt.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 'Chiến tranh đơn phương' là chiến lược của Mỹ - Diệm trong giai đoạn 1954–1960.",
+        "B": "Sai: 'Chiến tranh cục bộ' được Mỹ thực hiện từ giữa năm 1965 đến năm 1968.",
+        "C": "Đúng: Trong giai đoạn 1961–1965, đế quốc Mỹ tiến hành chiến lược 'Chiến tranh đặc biệt' ở miền Nam Việt Nam.",
+        "D": "Sai: 'Việt Nam hóa chiến tranh' được Mỹ thực hiện trong giai đoạn 1969–1973."
+      }
     },
     {
       "id": "his-mc-102",
@@ -2957,7 +3563,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Chiến tranh đặc biệt dùng quân đội Sài Gòn là chủ yếu, còn Chiến tranh cục bộ đưa quân Mỹ và quân đồng minh vào trực tiếp tham chiến.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Chiến tranh đặc biệt chủ yếu dùng quân đội Sài Gòn, còn Chiến tranh cục bộ đưa quân viễn chinh Mỹ và quân đồng minh vào trực tiếp tham chiến.",
+        "B": "Sai: Cả hai chiến lược đều sử dụng nhiều vũ khí, phương tiện chiến tranh hiện đại của Mỹ.",
+        "C": "Sai: Cả hai chiến lược đều có sự tham gia của cố vấn quân sự Mỹ (dù mức độ chỉ huy khác nhau).",
+        "D": "Sai: Cả hai chiến lược đều dựa vào chính quyền và quân đội tay sai Sài Gòn làm công cụ."
+      }
     },
     {
       "id": "his-mc-103",
@@ -2986,7 +3598,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 buộc Mỹ phải tuyên bố \"phi Mỹ hóa\" chiến tranh.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Phong trào Đồng khởi (1959–1960) diễn ra trước khi Mỹ đưa quân viễn chinh vào miền Nam, không gắn với 'phi Mỹ hóa'.",
+        "B": "Sai: Cuộc tiến công chiến lược năm 1972 buộc Mỹ phải 'Mỹ hóa' trở lại cuộc chiến tranh.",
+        "C": "Sai: Chiến thắng Vạn Tường (8/1965) mới là trận mở đầu cao trào chống Chiến tranh cục bộ.",
+        "D": "Đúng: Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ phải tuyên bố 'phi Mỹ hóa' chiến tranh."
+      }
     },
     {
       "id": "his-mc-104",
@@ -3015,7 +3633,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Cuộc Tiến công chiến lược năm 1972 giáng đòn nặng nề vào \"Việt Nam hóa chiến tranh\", buộc Mỹ phải \"Mỹ hóa\" trở lại.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Cuộc Tổng tiến công và nổi dậy Xuân 1975 đánh sập hoàn toàn chính quyền Sài Gòn, kết thúc chiến tranh (lúc này Mỹ đã rút quân từ năm 1973).",
+        "B": "Đúng: Cuộc Tiến công chiến lược năm 1972 giáng đòn nặng nề vào 'Việt Nam hóa chiến tranh', buộc Mỹ phải 'Mỹ hóa' trở lại bằng không quân và hải quân.",
+        "C": "Sai: Chiến thắng Vạn Tường (1965) thuộc giai đoạn chống Chiến tranh cục bộ.",
+        "D": "Sai: Cuộc Tổng tiến công và nổi dậy năm 1968 buộc Mỹ phải 'phi Mỹ hóa' (không phải 'Mỹ hóa' trở lại)."
+      }
     },
     {
       "id": "his-mc-105",
@@ -3044,7 +3668,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Quân dân miền Nam tiến công địch trên cả ba vùng chiến lược: rừng núi, nông thôn đồng bằng và đô thị.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Trong giai đoạn 1961–1965 (Chiến tranh đặc biệt), quân chiến đấu Mỹ chưa đóng quân ồ ạt ở các đô thị như giai đoạn 1965–1968.",
+        "B": "Sai: Thiếu địa bàn đô thị — một trong ba vùng chiến lược quan trọng.",
+        "C": "Sai: Chỉ nêu vùng nông thôn là chưa đầy đủ các địa bàn chiến lược mà ta tiến công.",
+        "D": "Đúng: Quân dân miền Nam kết hợp đấu tranh và tiến công địch trên cả ba vùng chiến lược: rừng núi, nông thôn đồng bằng và đô thị."
+      }
     },
     {
       "id": "his-mc-106",
@@ -3073,7 +3703,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Chiến thắng Đồng Xoài (1965) góp phần làm phá sản chiến lược Chiến tranh đặc biệt.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến thắng Núi Thành (5/1965) là trận đánh đầu tiên tiêu diệt quân Mỹ trong giai đoạn chuyển sang Chiến tranh cục bộ.",
+        "B": "Đúng: Chiến thắng Đồng Xoài (6/1965) cùng với Bình Giã, An Lão, Ba Gia đã làm phá sản hoàn toàn chiến lược 'Chiến tranh đặc biệt'.",
+        "C": "Sai: Chiến thắng Vạn Tường (8/1965) thuộc giai đoạn chống chiến lược 'Chiến tranh cục bộ'.",
+        "D": "Sai: Phong trào Đồng khởi (1959–1960) diễn ra trước khi chiến lược 'Chiến tranh đặc biệt' bắt đầu (1961)."
+      }
     },
     {
       "id": "his-mc-107",
@@ -3102,7 +3738,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Chiến thắng Vạn Tường (8/1965) mở đầu cao trào đánh Mỹ trong Chiến tranh cục bộ.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến thắng Ấp Bắc (1/1963) thuộc giai đoạn chống 'Chiến tranh đặc biệt'.",
+        "B": "Đúng: Chiến thắng Vạn Tường (8/1965) ở Quảng Ngãi là thắng lợi mở đầu cao trào đánh Mỹ trong chiến lược 'Chiến tranh cục bộ'.",
+        "C": "Sai: Chiến thắng An Lão (12/1964) thuộc giai đoạn đánh bại 'Chiến tranh đặc biệt'.",
+        "D": "Sai: Chiến thắng Bình Giã (12/1964) thuộc giai đoạn đánh bại 'Chiến tranh đặc biệt'."
+      }
     },
     {
       "id": "his-mc-108",
@@ -3131,7 +3773,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 buộc Mỹ phải chấp nhận đàm phán tại Hội nghị Pa-ri.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 buộc Mỹ phải xuống thang chiến tranh và chấp nhận ngồi vào bàn đàm phán tại Hội nghị Pa-ri.",
+        "B": "Sai: Chiến thắng Vạn Tường (8/1965) mới mở đầu giai đoạn chống Chiến tranh cục bộ, lúc này Mỹ vẫn đang tăng quân leo thang.",
+        "C": "Sai: Chiến thắng Núi Thành (5/1965) là trận đánh quân Mỹ quy mô nhỏ đầu năm 1965, chưa buộc Mỹ phải đàm phán.",
+        "D": "Sai: Chiến thắng Phước Long diễn ra tháng 1/1975, sau khi Hiệp định Pa-ri đã được ký kết (1/1973)."
+      }
     },
     {
       "id": "his-mc-109",
@@ -3160,7 +3808,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Chiến thắng Đường 14 – Phước Long (1/1975) là trận trinh sát chiến lược giúp Bộ Chính trị hoàn chỉnh kế hoạch giải phóng miền Nam.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Tổng tiến công và nổi dậy Mậu Thân 1968 buộc Mỹ đàm phán Pa-ri, chưa phải cơ sở trực tiếp cho kế hoạch giải phóng hoàn toàn miền Nam năm 1975.",
+        "B": "Sai: Chiến thắng Vạn Tường diễn ra năm 1965 trong giai đoạn đầu chống Chiến tranh cục bộ.",
+        "C": "Sai: Chiến thắng Núi Thành diễn ra vào tháng 5/1965.",
+        "D": "Đúng: Chiến thắng Đường 14 – Phước Long (1/1975) đóng vai trò trận trinh sát chiến lược, khẳng định quân Sài Gòn suy yếu và Mỹ khó có khả năng can thiệp trở lại, giúp Đảng hoàn chỉnh quyết tâm giải phóng miền Nam."
+      }
     },
     {
       "id": "his-mc-110",
@@ -3189,7 +3843,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Chiến dịch Hồ Chí Minh diễn ra từ 26/4 đến 30/4/1975.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chiến dịch Điện Biên Phủ diễn ra vào năm 1954 trong kháng chiến chống Pháp.",
+        "B": "Sai: Trận 'Điện Biên Phủ trên không' diễn ra vào tháng 12/1972 (12 ngày đêm bảo vệ bầu trời miền Bắc).",
+        "C": "Đúng: Chiến dịch Hồ Chí Minh (26/4 – 30/4/1975) là chiến dịch quyết chiến chiến lược kết thúc thắng lợi cuộc kháng chiến chống Mỹ, giải phóng hoàn toàn miền Nam.",
+        "D": "Sai: Chiến dịch Việt Bắc thu - đông diễn ra vào năm 1947 trong kháng chiến chống Pháp."
+      }
     },
     {
       "id": "his-mc-111",
@@ -3218,7 +3878,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Tất cả các chiến lược chiến tranh của Mỹ ở miền Nam đều dựa vào chính quyền và quân đội Sài Gòn dưới sự chỉ huy của hệ thống cố vấn Mỹ.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Quân đồng minh của Mỹ chỉ trực tiếp tham chiến trong giai đoạn 'Chiến tranh cục bộ' (1965–1968), không phải từ đầu năm 1954.",
+        "B": "Sai: Chiến tranh phá hoại miền Bắc chỉ được Mỹ tiến hành từ năm 1964–1968 và năm 1972, không phải ở mọi giai đoạn từ 1954.",
+        "C": "Sai: Quân Mỹ chỉ trực tiếp tham chiến ồ ạt từ năm 1965 (Chiến tranh cục bộ), không phải từ năm 1954.",
+        "D": "Đúng: Điểm chung xuyên suốt các chiến lược chiến tranh của Mỹ (1954–1975) là đều dựa vào chính quyền và quân đội Sài Gòn, do hệ thống cố vấn Mỹ chỉ huy."
+      }
     },
     {
       "id": "his-mc-112",
@@ -3247,7 +3913,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Các phương án A, C, D là ý nghĩa trong nước; B là ý nghĩa quốc tế.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 'Kết thúc 30 năm chiến tranh giải phóng và bảo vệ' là ý nghĩa lịch sử trong nước đối với dân tộc Việt Nam.",
+        "B": "Đúng: Thắng lợi của Việt Nam giáng đòn mạnh vào chủ nghĩa thực dân mới của Mỹ, góp phần to lớn vào sự nghiệp giải trừ chủ nghĩa thực dân và cổ vũ phong trào giải phóng dân tộc thế giới.",
+        "C": "Sai: 'Chấm dứt ách thống trị của thực dân mới' ở miền Nam là ý nghĩa trong nước.",
+        "D": "Sai: 'Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân trên cả nước' là ý nghĩa lịch sử trong nước."
+      }
     },
     {
       "id": "his-mc-113",
@@ -3276,7 +3948,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Xu thế hòa hoãn Đông - Tây xuất hiện từ đầu thập niên 1970 (trước 1975) và toàn cầu hóa xuất hiện từ đầu thập niên 1980.",
+        "B": "Đúng: Thắng lợi năm 1975 mở ra kỷ nguyên mới cho dân tộc Việt Nam: đất nước độc lập, thống nhất, cùng đi lên chủ nghĩa xã hội.",
+        "C": "Sai: Đảng Cộng sản Đông Dương trở thành Đảng cầm quyền từ Cách mạng tháng Tám năm 1945.",
+        "D": "Sai: Cách mạng tháng Tám năm 1945 (không phải năm 1975) góp phần vào chiến thắng chủ nghĩa phát xít."
+      }
     },
     {
       "id": "his-mc-114",
@@ -3305,7 +3983,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Sự lãnh đạo đúng đắn, sáng tạo của Đảng Lao động Việt Nam đứng đầu là Chủ tịch Hồ Chí Minh là nhân tố hàng đầu quyết định thắng lợi.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Sự lãnh đạo sáng suốt, đường lối đúng đắn, sáng tạo của Đảng Lao động Việt Nam đứng đầu là Chủ tịch Hồ Chí Minh là nhân tố hàng đầu quyết định thắng lợi.",
+        "B": "Sai: Liên minh chiến đấu ba nước Đông Dương là nhân tố quan trọng nhưng mang tính phối hợp khu vực, không phải nhân tố hàng đầu quyết định.",
+        "C": "Sai: Sự giúp đỡ của Liên Xô, Trung Quốc là nguồn lực quốc tế quan trọng (nguyên nhân khách quan), không thay thế vai trò quyết định của nhân tố chủ quan trong nước.",
+        "D": "Sai: Chiến thắng của phe Đồng minh chống phát xít thuộc Chiến tranh thế giới thứ hai (1945), không thuộc kháng chiến chống Mỹ (1954–1975)."
+      }
     },
     {
       "id": "his-mc-115",
@@ -3334,7 +4018,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Xây dựng thế trận chiến tranh nhân dân là bài học kinh nghiệm quý báu còn nguyên giá trị trong sự nghiệp bảo vệ Tổ quốc hiện nay.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Bài học xây dựng và thực hiện thế trận chiến tranh nhân dân, kết hợp toàn dân đánh giặc vẫn còn nguyên giá trị trong chiến lược bảo vệ Tổ quốc hiện nay.",
+        "B": "Sai: Việt Nam thực hiện chính sách quốc phòng 'bốn không', không xây dựng liên minh quân sự với Ấn Độ hay bất kỳ nước nào.",
+        "C": "Sai: Chính sách đối ngoại và quốc phòng của Việt Nam hiện nay là không gia nhập các khối liên minh quân sự.",
+        "D": "Sai: Các nước Đông Âu đã chuyển đổi chế độ xã hội từ năm 1989–1991, không còn khối liên kết XHCN Đông Âu."
+      }
     },
     {
       "id": "his-mc-116",
@@ -3363,7 +4053,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Giai đoạn 1965–1968, Mỹ vừa thực hiện Chiến tranh cục bộ ở miền Nam, vừa mở rộng chiến tranh phá hoại miền Bắc lần thứ nhất.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Các nước Đông Âu là đồng minh xã hội chủ nghĩa ủng hộ Việt Nam, không nhận viện trợ kinh tế của Mỹ để đánh Việt Nam.",
+        "B": "Sai: Mỹ chỉ thực hiện hòa hoãn với Liên Xô và thỏa hiệp với Trung Quốc từ đầu năm 1972 (giai đoạn Việt Nam hóa chiến tranh), không phải giai đoạn 1965–1968.",
+        "C": "Đúng: Trong quá trình thực hiện 'Chiến tranh cục bộ' ở miền Nam (1965–1968), Mỹ đồng thời mở rộng chiến tranh phá hoại miền Bắc lần thứ nhất bằng không quân và hải quân.",
+        "D": "Sai: Mỹ chỉ bắt đầu rút dần quân từ giữa năm 1969 khi chuyển sang chiến lược 'Việt Nam hóa chiến tranh', còn giai đoạn 1965–1968 là lúc Mỹ tăng quân ồ ạt."
+      }
     },
     {
       "id": "his-mc-117",
@@ -3392,7 +4088,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Ba mũi giáp công là chính trị, quân sự và binh vận.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Đấu tranh ngoại giao giữ vai trò quan trọng ở giai đoạn sau (1968–1973), không nằm trong 'ba mũi giáp công' trên chiến trường miền Nam.",
+        "B": "Đúng: Đảng chỉ đạo quân dân miền Nam đánh địch trên cả ba mũi giáp công là chính trị, quân sự và binh vận.",
+        "C": "Sai: Thiếu mũi đấu tranh quân sự (mũi tiến công trực tiếp tiêu diệt sinh lực địch) và thay nhầm bằng ngoại giao.",
+        "D": "Sai: Thiếu mũi đấu tranh chính trị của quần chúng nhân dân và thay nhầm bằng ngoại giao."
+      }
     },
     {
       "id": "his-mc-118",
@@ -3421,7 +4123,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Trận \"Điện Biên Phủ trên không\" (12/1972) buộc Mỹ phải kí Hiệp định Pa-ri (27/1/1973).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Thắng lợi của trận 'Điện Biên Phủ trên không' (12 ngày đêm cuối tháng 12/1972) đập tan cuộc tập kích chiến lược B-52, buộc Mỹ phải ký Hiệp định Pa-ri (27/1/1973).",
+        "B": "Sai: Chiến dịch Hồ Chí Minh diễn ra năm 1975, sau khi Hiệp định Pa-ri đã được ký kết hơn hai năm.",
+        "C": "Sai: Tiến công chiến lược năm 1972 buộc Mỹ phải 'Mỹ hóa' trở lại và quay lại bàn đàm phán, nhưng vẫn lật lọng không ký Hiệp định vào tháng 10/1972 cho đến sau trận tháng 12/1972.",
+        "D": "Sai: Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 buộc Mỹ bắt đầu đàm phán ở Pa-ri, chưa buộc Mỹ ký kết Hiệp định."
+      }
     },
     {
       "id": "his-mc-119",
@@ -3450,7 +4158,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Sự chi viện của hậu phương miền Bắc xã hội chủ nghĩa là nguyên nhân chủ quan (bên trong), không phải nguyên nhân khách quan.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sự đoàn kết chiến đấu của nhân dân ba nước Đông Dương là nhân tố quốc tế (khách quan) góp phần vào thắng lợi.",
+        "B": "Đúng: Sự chi viện của hậu phương lớn miền Bắc xã hội chủ nghĩa là nhân tố chủ quan (nội lực của dân tộc Việt Nam), không phải nguyên nhân khách quan.",
+        "C": "Sai: Sự ủng hộ, giúp đỡ to lớn của Liên Xô, Trung Quốc và các nước XHCN là nguyên nhân khách quan quan trọng.",
+        "D": "Sai: Sự ủng hộ của phong trào hòa bình, dân chủ trên thế giới là nguyên nhân khách quan thuận lợi."
+      }
     },
     {
       "id": "his-mc-120",
@@ -3479,7 +4193,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Chiến thắng Đường 14 – Phước Long (1/1975) chứng tỏ sự lớn mạnh của quân ta, sự suy yếu và bất lực của quân đội Sài Gòn, và khả năng can thiệp trở lại của Mỹ rất hạn chế.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Chiến thắng Đường 14 – Phước Long (1/1975) chứng tỏ sự lớn mạnh của quân giải phóng và sự suy yếu, bất lực của quân đội Sài Gòn (Mỹ cũng không can thiệp trở lại).",
+        "B": "Sai: Quân đội Mỹ đã rút khỏi miền Nam từ năm 1973; quân đội Sài Gòn thất bại nhanh chóng tại Phước Long chứng tỏ sự suy yếu chứ không lớn mạnh.",
+        "C": "Sai: Sau khi mất hoàn toàn tỉnh Phước Long, Mỹ chỉ phản ứng yếu ớt bằng ngoại giao, cho thấy khả năng Mỹ can thiệp trở lại rất hạn chế.",
+        "D": "Sai: Sự sụp đổ hoàn toàn của chính quyền Sài Gòn diễn ra vào ngày 30/4/1975 (Chiến dịch Hồ Chí Minh), không phải tháng 1/1975."
+      }
     },
     {
       "id": "his-mc-121",
@@ -3508,7 +4228,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là B. Đảng luôn tận dụng mọi khả năng hòa bình; chỉ phát động bạo lực cách mạng khi kẻ thù ngoan cố, không còn khả năng đấu tranh bằng hòa bình.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Đảng luôn kiên trì tìm kiếm giải pháp hòa bình (như Hiệp định Sơ bộ 1946, đấu tranh chính trị 1954–1958), không phải phát động bạo lực ngay lập tức nếu còn khả năng hòa hoãn.",
+        "B": "Đúng: Xuất phát từ tinh thần yêu chuộng hòa bình, Đảng chỉ tiến hành bạo lực cách mạng khi kẻ thù ngoan cố xâm lược, không còn khả năng đấu tranh bằng con đường hòa bình.",
+        "C": "Sai: Cách mạng tháng Tám và những ngày đầu Toàn quốc kháng chiến 1946 cho thấy ta phát động đấu tranh khi tương quan lực lượng chưa hoàn toàn áp đảo, không chờ lực lượng ba thứ quân phát triển đầy đủ.",
+        "D": "Sai: Cả Cách mạng tháng Tám 1945 và Toàn quốc kháng chiến 1946 đều nổ ra khi ta chưa có sự viện trợ của các nước xã hội chủ nghĩa."
+      }
     },
     {
       "id": "his-mc-122",
@@ -3537,7 +4263,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là D. Thắng lợi của Việt Nam đã cổ vũ phong trào giải phóng dân tộc và thúc đẩy sự phát triển của phong trào đấu tranh vì hòa bình, dân chủ trên thế giới.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Chủ nghĩa thực dân mới chưa sụp đổ hoàn toàn trên thế giới chỉ sau thắng lợi năm 1975 ở Việt Nam.",
+        "B": "Sai: Quá trình sụp đổ của chủ nghĩa thực dân cũ bắt đầu từ sau Chiến tranh thế giới thứ hai (Cách mạng tháng Tám 1945, Ấn Độ 1947...), không phải năm 1975.",
+        "C": "Sai: Đến năm 1975, hầu hết các nước Đông Nam Á đã giành được độc lập từ trước đó, không phải mới cổ vũ phong trào đấu tranh vũ trang ở Đông Nam Á.",
+        "D": "Đúng: Thắng lợi của cuộc kháng chiến chống Mỹ đã cổ vũ mạnh mẽ phong trào giải phóng dân tộc và thúc đẩy phong trào đấu tranh vì hòa bình, dân chủ trên toàn thế giới."
+      }
     },
     {
       "id": "his-mc-123",
@@ -3566,7 +4298,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là C. Sau tháng 4-1975, thuận lợi cơ bản trong nước là đất nước đã độc lập, thống nhất, đi lên chủ nghĩa xã hội (D là bối cảnh quốc tế).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: Sau tháng 4/1975, Việt Nam mới bước vào thời kỳ khắc phục hậu quả chiến tranh, chưa hoàn thành công nghiệp hóa, hiện đại hóa.",
+        "B": "Sai: Sau năm 1975, Việt Nam vẫn chưa thiết lập quan hệ ngoại giao với nhiều nước, thậm chí bị Mỹ bao vây, cấm vận.",
+        "C": "Đúng: Thuận lợi cơ bản trong nước sau tháng 4/1975 là đất nước đã hoàn toàn độc lập, thống nhất và cùng đi lên chủ nghĩa xã hội.",
+        "D": "Sai: Xu thế hòa hoãn Đông - Tây là bối cảnh quốc tế (bên ngoài), không phải bối cảnh trong nước."
+      }
     },
     {
       "id": "his-mc-124",
@@ -3595,7 +4333,13 @@ window.LICHSU_DATA = {
       "explanation": "Đáp án đúng là A. Xu thế hợp tác giữa các quốc gia là thuận lợi về bối cảnh quốc tế, không phải khó khăn.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: Xu thế đối thoại, hợp tác giữa các quốc gia trên thế giới là điều kiện quốc tế thuận lợi, không phải khó khăn đối với Việt Nam sau tháng 4/1975.",
+        "B": "Sai: Hậu quả chiến tranh kéo dài 30 năm để lại rất nặng nề là khó khăn lớn trong nước sau năm 1975.",
+        "C": "Sai: Việc bị Mỹ bao vây, cấm vận kinh tế là khó khăn lớn về đối ngoại của Việt Nam giai đoạn sau 1975.",
+        "D": "Sai: Mối quan hệ với Trung Quốc diễn biến phức tạp (dẫn tới xung đột biên giới phía Bắc 1979) là thách thức nghiêm trọng của nước ta."
+      }
     }
   ],
   "tf": [

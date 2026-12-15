@@ -1,3 +1,4 @@
+// Auto-updated with per-option explanations
 window.DIALY_DATA = {
   "mc": [
     {
@@ -27,7 +28,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Đồng bằng sông Hồng có diện tích nhỏ, lịch sử khai thác lâu đời và kinh tế phát triển nên có mật độ dân số cao nhất cả nước (trên 1.000 người/km²).",
+        "B": "Sai. Đồng bằng sông Cửu Long có mật độ dân số khá cao nhưng vẫn thấp hơn nhiều so với Đồng bằng sông Hồng do diện tích rộng hơn và được khai thác muộn hơn.",
+        "C": "Sai. Duyên hải Nam Trung Bộ có địa hình hẹp ngang, nhiều đồi núi lan ra sát biển nên mật độ dân số thấp hơn Đồng bằng sông Hồng.",
+        "D": "Sai. Đông Nam Bộ có mật độ dân số cao thứ hai cả nước nhờ công nghiệp và đô thị phát triển mạnh, nhưng vẫn đứng sau Đồng bằng sông Hồng."
+      }
     },
     {
       "id": "geo-mc-2",
@@ -56,7 +63,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là đặc điểm đúng: dân cư nước ta tập trung rất đông ở vùng đồng bằng (khoảng 3/4 dân số) và thưa thớt ở miền núi.",
+        "B": "Sai vì đây là đặc điểm đúng: mật độ dân số trung bình của Việt Nam thuộc mức khá cao so với thế giới (trên 300 người/km²).",
+        "C": "Đúng. Phát biểu này sai vì ngay trong cùng một vùng, dân cư vẫn phân bố không đều (tập trung đông ở trung tâm, vùng đồng bằng, trục giao thông; thưa ở vùng ven, đồi núi).",
+        "D": "Sai vì đây là đặc điểm đúng: phần lớn dân số nước ta vẫn sinh sống ở khu vực nông thôn, tỉ lệ dân thành thị còn thấp hơn nông thôn."
+      }
     },
     {
       "id": "geo-mc-3",
@@ -85,7 +98,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Phát biểu này sai vì hiện nay nhờ thực hiện tốt chính sách dân số và tiến bộ y tế, cả tỉ suất sinh và tỉ suất tử của nước ta đều đã giảm xuống mức thấp.",
+        "B": "Sai vì đây là đặc điểm đúng: tuy tốc độ tăng đã chậm lại nhưng do quy mô dân số lớn nên hằng năm dân số nước ta vẫn tăng thêm khoảng 1 triệu người.",
+        "C": "Sai vì đây là đặc điểm đúng: nước ta đang ở thời kì cơ cấu dân số vàng với tỉ trọng nhóm tuổi lao động (15–64 tuổi) chiếm đa số.",
+        "D": "Sai vì đây là đặc điểm đúng: Việt Nam là quốc gia đông dân (khoảng 100 triệu người) với 54 dân tộc cùng sinh sống."
+      }
     },
     {
       "id": "geo-mc-4",
@@ -114,7 +133,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Vùng đồng bằng thường có tỉ suất sinh thấp hơn vùng miền núi nhờ trình độ dân trí cao, điều kiện kinh tế - xã hội và dịch vụ kế hoạch hóa gia đình phát triển hơn.",
+        "B": "Sai. Các dân tộc ít người chủ yếu sinh sống ở vùng trung du và miền núi; vùng đồng bằng chủ yếu là người Kinh.",
+        "C": "Sai. Mật độ dân số ở vùng đồng bằng rất cao, gấp nhiều lần so với vùng miền núi.",
+        "D": "Đúng. Vùng đồng bằng tuy chỉ chiếm khoảng 1/4 diện tích tự nhiên nhưng tập trung tới khoảng 3/4 (phần lớn) số dân cả nước."
+      }
     },
     {
       "id": "geo-mc-5",
@@ -143,7 +168,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là đặc điểm đúng: nước ta có 54 dân tộc, trong đó có 53 dân tộc ít người.",
+        "B": "Đúng. Phát biểu này sai vì tỉ lệ gia tăng tự nhiên của dân số nước ta hiện nay đã giảm mạnh xuống mức khá thấp (dưới 1%/năm), không còn rất cao.",
+        "C": "Sai vì đây là đặc điểm đúng: dân tộc Kinh là dân tộc đông nhất, chiếm khoảng 85% dân số cả nước.",
+        "D": "Sai vì đây là đặc điểm đúng: Việt Nam có quy mô dân số lớn, đứng thứ 3 Đông Nam Á và thuộc nhóm các nước đông dân trên thế giới."
+      }
     },
     {
       "id": "geo-mc-6",
@@ -172,7 +203,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Vùng đồng bằng (nhất là Đồng bằng sông Hồng) có lịch sử khai thác lãnh thổ sớm hơn, không phải trung du và miền núi sớm hơn.",
+        "B": "Sai. Cơ sở vật chất kĩ thuật hạn chế chỉ là một biểu hiện hệ quả của kinh tế chậm phát triển, không phải nguyên nhân bao trùm nhất.",
+        "C": "Sai. Quỹ đất trung du và miền núi chủ yếu dành cho lâm nghiệp, trồng cây công nghiệp và chăn nuôi gia súc, không phải phát triển công nghiệp.",
+        "D": "Đúng. Địa hình dốc, đi lại khó khăn cùng kinh tế - xã hội chậm phát triển khiến vùng trung du và miền núi ít thu hút dân cư."
+      }
     },
     {
       "id": "geo-mc-7",
@@ -201,7 +238,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là thuận lợi thực tế: dân số đông cung cấp nguồn lao động dồi dào cho các ngành kinh tế.",
+        "B": "Sai vì đây là thuận lợi thực tế: quy mô dân số lớn tạo ra thị trường tiêu thụ hàng hóa và dịch vụ rộng lớn.",
+        "C": "Sai vì đây là thuận lợi thực tế: lao động dồi dào và thị trường lớn giúp thu hút nhiều vốn đầu tư trong và ngoài nước.",
+        "D": "Đúng. Dân số đông chỉ tạo ra số lượng lao động lớn, không tự động làm nâng cao trình độ đào tạo mà còn gây sức ép lên hệ thống giáo dục, đào tạo."
+      }
     },
     {
       "id": "geo-mc-8",
@@ -230,7 +273,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Miền núi giàu tài nguyên (khoáng sản, rừng, thủy điện) nhưng thiếu lao động, còn đồng bằng đông dân lại hạn chế tài nguyên đất, gây khó khăn cho việc khai thác tài nguyên.",
+        "B": "Sai. Khó khăn nâng cao mức sống chủ yếu do gia tăng dân số nhanh và năng suất lao động thấp, không phải tác động đặc trưng nhất của phân bố dân cư.",
+        "C": "Sai. Vấn đề việc làm và nhà ở là sức ép về mặt xã hội (nhất là ở đô thị lớn), không phải ảnh hưởng trực tiếp tới khai thác kinh tế như tài nguyên.",
+        "D": "Sai. Ô nhiễm môi trường chỉ tập trung cục bộ ở các đô thị lớn và khu công nghiệp, không xảy ra ở tất cả các vùng."
+      }
     },
     {
       "id": "geo-mc-9",
@@ -259,7 +308,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là hậu quả trực tiếp: dân số tăng nhanh tạo sức ép lớn lên việc làm, y tế, giáo dục và tăng trưởng kinh tế.",
+        "B": "Sai vì đây là hậu quả trực tiếp: nhu cầu đất ở, lương thực, năng lượng tăng làm suy giảm tài nguyên và gây ô nhiễm môi trường.",
+        "C": "Đúng. Cơ cấu dân số giữa thành thị và nông thôn thay đổi chủ yếu do quá trình công nghiệp hóa và đô thị hóa (chuyển cư), không phải hệ quả trực tiếp của gia tăng dân số nhanh.",
+        "D": "Sai vì đây là hậu quả trực tiếp: thu nhập và phúc lợi xã hội bình quân đầu người bị chia nhỏ, ảnh hưởng đến nâng cao chất lượng cuộc sống."
+      }
     },
     {
       "id": "geo-mc-10",
@@ -288,7 +343,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Lịch sử định cư và khai thác lãnh thổ sớm giải thích cho mật độ dân cư cao ở đồng bằng, không giải thích sự đa dạng về thành phần dân tộc.",
+        "B": "Sai. Nền văn hóa đa dạng giàu bản sắc là kết quả của việc có nhiều dân tộc cùng sinh sống, không phải nguyên nhân.",
+        "C": "Đúng. Việt Nam nằm ở vị trí giao lưu của nhiều luồng di cư lớn trong lịch sử (từ phía Bắc, phía Tây, đường biển...), tạo nên thành phần dân tộc đa dạng với 54 dân tộc.",
+        "D": "Sai. Tiếp thu tinh hoa văn hóa thế giới diễn ra trong quá trình giao lưu, hội nhập, không phải nguyên nhân hình thành các dân tộc."
+      }
     },
     {
       "id": "geo-mc-11",
@@ -317,7 +378,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Trong thời kì cơ cấu dân số vàng, tỉ trọng người trong độ tuổi lao động rất cao, tạo thế mạnh nổi bật là lực lượng lao động dồi dào và trẻ.",
+        "B": "Sai. Nguồn dự trữ lao động lớn (tỉ lệ trẻ em cao) là đặc điểm của cơ cấu dân số trẻ trước đây, hiện nay tỉ trọng trẻ em đã giảm.",
+        "C": "Sai. Lao động nước ta đông nhưng tỉ lệ lao động có trình độ chuyên môn cao vẫn còn hạn chế, chưa ở mức cao.",
+        "D": "Sai. Lao động nước ta trẻ nhưng phần lớn vẫn là lao động phổ thông, trình độ chuyên môn kĩ thuật chưa cao."
+      }
     },
     {
       "id": "geo-mc-12",
@@ -346,7 +413,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Khoáng sản khó khai thác chỉ ảnh hưởng đến ngành khai khoáng, không phải nguyên nhân chủ yếu khiến toàn vùng núi thưa dân.",
+        "B": "Sai. Vùng núi và cao nguyên có lịch sử khai thác lãnh thổ muộn hơn nhiều so với vùng đồng bằng.",
+        "C": "Đúng. Giao thông cách trở, kinh tế chậm phát triển và trình độ dân trí, điều kiện sống còn thấp khiến vùng núi và cao nguyên ít thu hút dân cư.",
+        "D": "Sai. Đô thị hóa chậm và ít thành phố lớn là hệ quả của việc thưa dân và kinh tế kém phát triển, không phải nguyên nhân gốc."
+      }
     },
     {
       "id": "geo-mc-13",
@@ -375,7 +448,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Điều kiện tự nhiên chỉ có ảnh hưởng quan trọng đến sinh hoạt và sản xuất ban đầu, không phải nhân tố quyết định sự phân bố dân cư hiện đại.",
+        "B": "Sai. Chuyển cư chỉ là quá trình di chuyển dân số diễn ra dưới tác động của các yếu tố kinh tế - xã hội, không phải nhân tố quyết định gốc.",
+        "C": "Sai. Lịch sử khai thác lãnh thổ mang tính kế thừa truyền thống, ngày nay vai trò quyết định thuộc về trình độ phát triển kinh tế.",
+        "D": "Đúng. Trình độ phát triển kinh tế (công nghiệp, dịch vụ, cơ hội việc làm, thu nhập) là nhân tố quyết định đến sự tập trung và phân bố dân cư."
+      }
     },
     {
       "id": "geo-mc-14",
@@ -404,7 +483,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Sự khác biệt về trình độ phát triển kinh tế (công nghiệp, dịch vụ, việc làm) kết hợp với điều kiện tự nhiên (địa hình bằng phẳng so với đồi núi) tạo nên sự phân bố không đều giữa hai khu vực.",
+        "B": "Sai. Khoáng sản tập trung nhiều ở miền núi nhưng miền núi vẫn thưa dân, nên sự phân bố khoáng sản không quyết định sự chênh lệch này.",
+        "C": "Sai. Phương án này chỉ nêu các yếu tố tự nhiên mà thiếu hẳn nhân tố kinh tế - xã hội mang tính quyết định.",
+        "D": "Sai. Hệ thống giao thông chỉ là một bộ phận của cơ sở hạ tầng, không bao quát bằng trình độ phát triển kinh tế."
+      }
     },
     {
       "id": "geo-mc-15",
@@ -433,7 +518,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Lao động trong các công ty liên doanh chỉ chiếm một bộ phận nhỏ, không đủ làm thay đổi chất lượng chung của toàn bộ nguồn lao động cả nước.",
+        "B": "Sai. Công nghiệp và dịch vụ nông thôn chủ yếu giúp giải quyết việc làm tại chỗ, không trực tiếp nâng cao trình độ văn hóa, sức khỏe như giáo dục và y tế.",
+        "C": "Đúng. Những thành tựu trong phát triển văn hóa, giáo dục, đào tạo nghề và y tế giúp nâng cao cả trình độ chuyên môn lẫn thể lực của người lao động.",
+        "D": "Sai. Mở thêm trung tâm đào tạo và hướng nghiệp chỉ là một phần của giáo dục - đào tạo, chưa bao gồm yếu tố y tế và văn hóa."
+      }
     },
     {
       "id": "geo-mc-16",
@@ -462,7 +553,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Khu vực đồi trung du chủ yếu làm nông - lâm nghiệp nên ít thất nghiệp hoàn toàn, phổ biến hơn là tình trạng thiếu việc làm.",
+        "B": "Sai. Vùng cao nguyên cũng có kinh tế nông - lâm nghiệp là chính nên tỉ lệ thất nghiệp thấp hơn nhiều so với thành thị.",
+        "C": "Đúng. Khu vực thành thị tập trung đông lao động và có sự cạnh tranh việc làm gay gắt nên có tỉ lệ thất nghiệp cao nhất cả nước.",
+        "D": "Sai. Nông thôn có tỉ lệ thiếu việc làm cao (do tính mùa vụ của nông nghiệp), nhưng tỉ lệ thất nghiệp hoàn toàn lại thấp hơn thành thị."
+      }
     },
     {
       "id": "geo-mc-17",
@@ -491,7 +588,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là ưu điểm của lao động nước ta: có khả năng tiếp thu nhanh khoa học và công nghệ hiện đại.",
+        "B": "Sai vì đây là lợi thế lớn: nguồn lao động nước ta đông đảo và bổ sung nhanh mỗi năm.",
+        "C": "Sai vì đây là ưu điểm truyền thống: cần cù, chịu khó và giàu kinh nghiệm sản xuất nông - lâm - ngư nghiệp, tiểu thủ công nghiệp.",
+        "D": "Đúng. Lao động có trình độ chuyên môn cao còn ít (thiếu lao động lành nghề) là hạn chế lớn của nguồn lao động nước ta, không phải ưu điểm."
+      }
     },
     {
       "id": "geo-mc-18",
@@ -520,7 +623,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là đặc điểm đúng: nguồn lao động nước ta dồi dào và tiếp tục tăng nhanh.",
+        "B": "Đúng. Phát biểu này sai vì phần lớn lao động nước ta hiện vẫn chưa qua đào tạo chuyên môn kĩ thuật, nên lao động trình độ cao chưa thể chiếm ưu thế.",
+        "C": "Sai vì đây là đặc điểm đúng: lao động phân bố không đều, tập trung quá đông ở đồng bằng và đô thị, thiếu ở miền núi.",
+        "D": "Sai vì đây là đặc điểm đúng: do gắn bó lâu đời với sản xuất nông nghiệp nên một bộ phận lao động còn thiếu tác phong công nghiệp."
+      }
     },
     {
       "id": "geo-mc-19",
@@ -549,7 +658,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Tỉ lệ lao động đã qua đào tạo của nước ta đang có xu hướng tăng lên, không phải giảm.",
+        "B": "Sai. Tỉ lệ lao động có trình độ trung cấp, cao đẳng, đại học nhìn chung tăng lên để đáp ứng yêu cầu công nghiệp hóa, không giảm nhanh.",
+        "C": "Đúng. Nhờ chú trọng giáo dục và đào tạo nghề, cơ cấu lao động chuyển dịch theo hướng tích cực: tỉ trọng đã qua đào tạo tăng và chưa qua đào tạo giảm.",
+        "D": "Sai. Xu hướng thực tế ngược lại hoàn toàn: chưa qua đào tạo giảm xuống và trình độ đại học trở lên tăng lên."
+      }
     },
     {
       "id": "geo-mc-20",
@@ -578,7 +693,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Chỉ xây dựng nhà máy quy mô lớn đòi hỏi vốn rất lớn và không thể giải quyết việc làm kịp thời cho số đông lao động thành thị đa dạng trình độ.",
+        "B": "Sai. Xuất khẩu lao động chỉ giải quyết được một phần nhỏ lực lượng lao động (chủ yếu ở nông thôn), không phải giải pháp chính ở thành thị.",
+        "C": "Sai. Phân bố lại lực lượng lao động trên quy mô cả nước giúp khai thác tài nguyên ở vùng khác, không trực tiếp tạo việc làm tại chỗ ở thành thị.",
+        "D": "Đúng. Đẩy mạnh phát triển công nghiệp và các ngành dịch vụ ở đô thị là hướng tạo ra nhiều việc làm trực tiếp và bền vững nhất cho lao động thành thị."
+      }
     },
     {
       "id": "geo-mc-21",
@@ -607,7 +728,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Năng suất lao động xã hội chưa cao (do hạn chế về máy móc, công nghệ và tay nghề) khiến giá trị tạo ra trên mỗi lao động thấp, dẫn đến thu nhập bình quân thấp.",
+        "B": "Sai. Tỉ lệ lao động nông nghiệp còn lớn chỉ là một nguyên nhân bộ phận; yếu tố quyết định trực tiếp đến thu nhập của lao động nói chung là năng suất lao động.",
+        "C": "Sai. Cơ sở hạ tầng lạc hậu chỉ tác động gián tiếp qua chi phí vận tải và thu hút đầu tư, không phải nguyên nhân trực tiếp nhất.",
+        "D": "Sai. Thiếu tác phong công nghiệp chỉ là một yếu tố ảnh hưởng đến năng suất, không bao quát bằng chính năng suất lao động."
+      }
     },
     {
       "id": "geo-mc-22",
@@ -636,7 +763,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Xuất khẩu lao động là đưa người đi làm việc có thời hạn ở nước ngoài, không làm phân bố lại dân cư trong nước.",
+        "B": "Sai. Đa dạng hóa hoạt động sản xuất là giải pháp phát triển kinh tế tại chỗ trong nước, không phải tác dụng của xuất khẩu lao động.",
+        "C": "Đúng. Xuất khẩu lao động giúp giải quyết đầu ra cho một bộ phận lao động trong nước, qua đó trực tiếp hạn chế thất nghiệp và thiếu việc làm, đồng thời tăng thu nhập.",
+        "D": "Sai. Đa dạng hóa loại hình đào tạo là khâu chuẩn bị nhân lực trong nước, không phải kết quả do xuất khẩu lao động mang lại."
+      }
     },
     {
       "id": "geo-mc-23",
@@ -665,7 +798,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là đặc điểm đúng: nguồn lao động nước ta dồi dào và đang tăng nhanh.",
+        "B": "Sai vì đây là đặc điểm đúng: đội ngũ công nhân kĩ thuật lành nghề của nước ta còn ít so với nhu cầu phát triển.",
+        "C": "Sai vì đây là đặc điểm đúng: chất lượng lao động đang ngày càng được nâng lên nhờ giáo dục và y tế.",
+        "D": "Đúng. Phát biểu này sai vì lực lượng lao động có trình độ chuyên môn cao ở nước ta vẫn còn ít, chưa đông đảo."
+      }
     },
     {
       "id": "geo-mc-24",
@@ -694,7 +833,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Nghề thủ công truyền thống quy mô nhỏ, sử dụng nhiều lao động thủ công nên không phải động lực chính thúc đẩy công nghiệp hóa hiện đại.",
+        "B": "Sai. Nghề thủ công có góp phần chuyển dịch cơ cấu kinh tế nông thôn nhưng tác động cấp thiết và quan trọng nhất là giải quyết việc làm lúc nông nhàn.",
+        "C": "Sai. Phát triển nghề thủ công tại chỗ giúp giữ lao động ở lại địa phương chứ không làm thay đổi phân bố dân cư giữa các vùng.",
+        "D": "Đúng. Nông thôn có tỉ lệ thiếu việc làm cao do tính mùa vụ; phát triển nghề thủ công truyền thống giúp tận dụng thời gian nông nhàn, giải quyết sức ép việc làm."
+      }
     },
     {
       "id": "geo-mc-25",
@@ -723,7 +868,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Chính sách dân số chỉ làm thay đổi quy mô và tốc độ tăng lao động, không quyết định tỉ trọng lao động giữa các ngành kinh tế.",
+        "B": "Sai. Cơ giới hóa nông nghiệp giúp giải phóng lao động nông thôn, nhưng nếu công nghiệp và dịch vụ không phát triển thì lao động cũng không thể chuyển sang.",
+        "C": "Sai. Phân bố dân cư và lao động giữa các vùng là sự chuyển dịch theo lãnh thổ, không phải theo ngành kinh tế.",
+        "D": "Đúng. Chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa, hiện đại hóa làm mở rộng các ngành công nghiệp và dịch vụ, hút lao động từ nông nghiệp sang."
+      }
     },
     {
       "id": "geo-mc-26",
@@ -752,7 +903,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Thu hút đầu tư và xuất khẩu lao động chỉ là tác dụng phụ trợ; mục đích trực tiếp nhất là nâng cao cơ hội việc làm cho người lao động trong nước.",
+        "B": "Đúng. Mở rộng và đa dạng hóa loại hình đào tạo giúp người lao động có tay nghề, kiến thức phù hợp để dễ tìm việc hoặc tự tạo việc làm.",
+        "C": "Sai. Đào tạo nghề không nhằm mục đích đẩy mạnh chuyển dịch cơ cấu dân số nông thôn và thành thị.",
+        "D": "Sai. Kiềm chế tốc độ tăng dân số là mục tiêu của chính sách dân số và kế hoạch hóa gia đình, không phải mục tiêu của đào tạo nghề."
+      }
     },
     {
       "id": "geo-mc-27",
@@ -781,7 +938,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Tăng cường quản lí của nhà nước chỉ là biện pháp hỗ trợ, thiếu yếu tố căn bản là phát triển kinh tế và kiểm soát tăng dân số.",
+        "B": "Sai. Khu công nghiệp, khu chế xuất chỉ tạo việc làm cho một bộ phận lao động ở các vùng trọng điểm, chưa bao phủ hết nhu cầu cả nước.",
+        "C": "Sai. Xuất khẩu lao động và đào tạo chỉ là giải pháp bổ trợ, không giải quyết được gốc rễ tạo việc làm từ tăng trưởng kinh tế.",
+        "D": "Đúng. Kết hợp đồng bộ giữa kiểm soát tốc độ tăng dân số (giảm sức ép nguồn cung) và phát triển kinh tế, đẩy mạnh công nghiệp hóa (mở rộng cầu lao động) là phương hướng quan trọng nhất."
+      }
     },
     {
       "id": "geo-mc-28",
@@ -810,7 +973,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Xuất khẩu lao động là đi làm việc theo hợp đồng ở nước ngoài, không giúp người lao động tự tạo việc làm trong nước.",
+        "B": "Sai. Sản xuất hàng xuất khẩu phụ thuộc vào doanh nghiệp và thị trường ngoài nước, không trực tiếp trang bị kĩ năng tự tạo việc làm cho cá nhân.",
+        "C": "Sai. Đa dạng hóa hoạt động sản xuất tạo ra nhiều lĩnh vực kinh doanh, nhưng muốn tự tạo việc làm hay tham gia sản xuất dễ dàng thì lao động phải được đào tạo nghề.",
+        "D": "Đúng. Đa dạng hóa loại hình đào tạo lao động giúp người dân có chuyên môn, tay nghề đa dạng để dễ dàng xin việc tại các đơn vị hoặc tự mở cơ sở sản xuất."
+      }
     },
     {
       "id": "geo-mc-29",
@@ -839,7 +1008,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Tỉ lệ dân thành thị thấp phản ánh trình độ công nghiệp hóa, đô thị hóa còn thấp chứ không chứng tỏ nông nghiệp phát triển mạnh mẽ.",
+        "B": "Đúng. Tỉ lệ dân thành thị là chỉ tiêu phản ánh trực tiếp trình độ đô thị hóa; tỉ lệ này còn thấp cho thấy quá trình đô thị hóa nước ta chưa phát triển mạnh.",
+        "C": "Sai. Dân cư tập trung nhiều ở nông thôn là do nền kinh tế còn nặng về nông nghiệp và đô thị hóa chậm, không phải vì điều kiện sống ở nông thôn cao.",
+        "D": "Sai. Nếu điều kiện sống và việc làm ở thành thị phát triển cao và hấp dẫn mạnh thì tỉ lệ dân thành thị đã tăng lên rất cao."
+      }
     },
     {
       "id": "geo-mc-30",
@@ -868,7 +1043,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Quá trình đô thị hóa ở nước ta diễn ra còn chậm, không phải diễn ra nhanh so với thế giới và khu vực.",
+        "B": "Đúng. Hệ thống đô thị nước ta phân bố không đều giữa các vùng: tập trung dày đặc ở Đồng bằng sông Hồng, Đông Nam Bộ, ven biển và thưa thớt ở miền núi.",
+        "C": "Sai. Trình độ đô thị hóa của nước ta còn thấp, cơ sở hạ tầng đô thị còn nhiều hạn chế.",
+        "D": "Sai. Dân thành thị nước ta hiện vẫn chiếm tỉ lệ thấp hơn so với dân nông thôn."
+      }
     },
     {
       "id": "geo-mc-31",
@@ -897,7 +1078,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Quá trình đô thị hóa làm tăng tỉ lệ dân thành thị, đồng nghĩa với việc tỉ lệ dân nông thôn có xu hướng giảm dần chứ không tăng.",
+        "B": "Sai vì đây là biểu hiện đúng của đô thị hóa: số dân và tỉ lệ dân cư thành thị tăng lên.",
+        "C": "Sai vì đây là biểu hiện đúng của đô thị hóa: dân cư tập trung ngày càng đông vào các thành phố lớn.",
+        "D": "Sai vì đây là biểu hiện đúng của đô thị hóa: lối sống thành thị ngày càng được phổ biến rộng rãi."
+      }
     },
     {
       "id": "geo-mc-32",
@@ -926,7 +1113,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là nhận định đúng: do tổng dân số vẫn tăng nên số lượng dân thành thị và nông thôn đều tăng (chỉ khác tốc độ).",
+        "B": "Đúng. Phát biểu này sai vì hiện nay số dân nông thôn ở nước ta vẫn chiếm đa số (hơn 60%), nhiều hơn số dân thành thị.",
+        "C": "Sai vì đây là nhận định đúng: nhờ đô thị hóa, số dân thành thị có tốc độ tăng nhanh hơn số dân nông thôn.",
+        "D": "Sai vì đây là nhận định đúng: số dân nông thôn nước ta hiện vẫn đông hơn số dân thành thị."
+      }
     },
     {
       "id": "geo-mc-33",
@@ -955,7 +1148,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Đô thị nước ta phân bố không đều theo vùng, tập trung nhiều ở đồng bằng và ven biển, ít ở trung du và miền núi.",
+        "B": "Đúng. Nhờ công nghiệp hóa và mở rộng không gian đô thị, tỉ lệ dân thành thị nước ta liên tục tăng lên qua các năm.",
+        "C": "Sai. Quá trình đô thị hóa làm phổ biến rộng rãi lối sống thành thị chứ không hạn chế.",
+        "D": "Sai. Nước ta đã hình thành nhiều chuỗi và chùm đô thị lớn (như tại Đồng bằng sông Hồng, Đông Nam Bộ)."
+      }
     },
     {
       "id": "geo-mc-34",
@@ -984,7 +1183,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Tăng thu nhập cho người lao động là kết quả trực tiếp của tăng trưởng và năng suất, chưa phản ánh tác động toàn diện nhất của đô thị hóa.",
+        "B": "Sai. Tạo thêm việc làm mới chỉ thể hiện riêng khía cạnh xã hội, chưa bao quát tác động kinh tế - xã hội.",
+        "C": "Sai. Phổ biến lối sống thành thị là một biểu hiện của đô thị hóa, không phải tác động tới cơ cấu kinh tế - xã hội.",
+        "D": "Đúng. Đô thị hóa là động lực thúc đẩy mạnh mẽ sự chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa, hiện đại hóa và tác động sâu sắc tới phát triển kinh tế - xã hội."
+      }
     },
     {
       "id": "geo-mc-35",
@@ -1013,7 +1218,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Các thành phố ven biển nước ta (như Đà Nẵng, Nha Trang, Hạ Long, Vũng Tàu...) có bãi biển, vịnh, đảo đẹp nên có khả năng lớn để phát triển du lịch biển.",
+        "B": "Sai. Cây công nghiệp phát triển mạnh ở trung du, miền núi và cao nguyên (như Tây Nguyên, Đông Nam Bộ), không phải trong các thành phố ven biển.",
+        "C": "Sai. Chăn nuôi gia súc lớn là thế mạnh của vùng trung du và miền núi có nhiều đồng cỏ, không phải của các thành phố ven biển.",
+        "D": "Sai. Nhiều thành phố ven biển nước ta đã xây dựng và phát triển mạnh các khu công nghiệp, khu kinh tế ven biển (Hải Phòng, Đà Nẵng, Vũng Tàu...)."
+      }
     },
     {
       "id": "geo-mc-36",
@@ -1042,7 +1253,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Thiếu việc làm ở nông thôn là đặc điểm vốn có do tính mùa vụ của nông nghiệp, không phải hậu quả do đô thị hóa gây ra.",
+        "B": "Đúng. Dòng người di cư vào đô thị nhanh hơn tốc độ tạo chỗ làm mới của nền kinh tế đô thị, gây sức ép lớn tới vấn đề việc làm, nhà ở và môi trường.",
+        "C": "Sai. Phân bố dân cư không đều giữa đồng bằng và miền núi đã hình thành lâu đời do tự nhiên và lịch sử, không phải hậu quả mới của đô thị hóa.",
+        "D": "Sai. Trình độ đô thị hóa thấp là thực trạng hạn chế của quá trình đô thị hóa nước ta, không phải hậu quả xã hội."
+      }
     },
     {
       "id": "geo-mc-37",
@@ -1071,7 +1288,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Cơ sở hạ tầng đô thị phát triển là điều kiện hỗ trợ, không phải động lực gốc tạo ra việc làm phi nông nghiệp.",
+        "B": "Đúng. Quá trình công nghiệp hóa thúc đẩy xây dựng các khu công nghiệp, đô thị mới và tạo nhiều việc làm, là nguyên nhân chủ yếu làm tăng tỉ lệ dân thành thị.",
+        "C": "Sai. Gia tăng dân số tự nhiên ở thành thị thường thấp hơn nông thôn do mức sinh ở đô thị thấp hơn.",
+        "D": "Sai. Di dân từ nông thôn ra thành thị chỉ là hiện tượng bề mặt; nguyên nhân sâu xa thúc đẩy dòng di dân này chính là quá trình công nghiệp hóa."
+      }
     },
     {
       "id": "geo-mc-38",
@@ -1100,7 +1323,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Đô thị hóa là xu thế tất yếu gắn với phát triển kinh tế; không thể giảm tốc độ một cách chủ quan mà cần nâng cao chất lượng đô thị hóa.",
+        "B": "Sai. Hạn chế hành chính việc di dân ra thành thị sẽ làm thiếu hụt lao động cho công nghiệp, dịch vụ đô thị và cản trở phát triển.",
+        "C": "Sai. Mở rộng lối sống nông thôn đi ngược lại xu hướng hiện đại hóa của quá trình đô thị hóa.",
+        "D": "Đúng. Đô thị hóa phải gắn liền với công nghiệp hóa để phát triển đồng bộ kinh tế đô thị, tạo đủ việc làm và nguồn lực đầu tư hạ tầng, giảm quá tải và ô nhiễm."
+      }
     },
     {
       "id": "geo-mc-39",
@@ -1129,7 +1358,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Tạo ra nhiều việc làm mới cho người lao động là tác động trực tiếp về mặt xã hội (cùng với nâng cao thu nhập, cải thiện chất lượng sống).",
+        "B": "Sai. Tăng cường cơ sở vật chất kĩ thuật là tác động thuộc lĩnh vực hạ tầng - kinh tế.",
+        "C": "Sai. Tạo ra sự chuyển dịch cơ cấu kinh tế là tác động về mặt kinh tế.",
+        "D": "Sai. Thúc đẩy công nghiệp và dịch vụ cũng là tác động về mặt kinh tế."
+      }
     },
     {
       "id": "geo-mc-40",
@@ -1158,7 +1393,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Đô thị là nơi tập trung vốn, lao động kĩ thuật và thị trường tiêu thụ lớn nên thúc đẩy công nghiệp và dịch vụ phát triển, làm chuyển dịch cơ cấu ngành kinh tế.",
+        "B": "Sai. Thay đổi sự phân bố dân cư và lao động là tác động về mặt dân cư - xã hội, không phải chuyển dịch cơ cấu ngành kinh tế.",
+        "C": "Sai. Tăng nhanh số lượng và quy mô đô thị là biểu hiện của đô thị hóa, không phải tác động đến chuyển dịch cơ cấu kinh tế.",
+        "D": "Sai. Tạo việc làm và thu nhập cho nhân dân là tác động về mặt xã hội."
+      }
     },
     {
       "id": "geo-mc-41",
@@ -1187,7 +1428,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Địa hình khó khăn và dân ít chỉ phản ánh yếu tố tự nhiên và dân cư, thiếu nhân tố quyết định là trình độ phát triển kinh tế - xã hội.",
+        "B": "Sai. Công nghiệp hóa diễn ra muộn chỉ là một khía cạnh của kinh tế, chưa bao quát bằng trình độ phát triển kinh tế - xã hội chung.",
+        "C": "Sai. Chất lượng cuộc sống thấp và hạ tầng hạn chế là hệ quả của kinh tế chậm phát triển, không phải nguyên nhân gốc.",
+        "D": "Đúng. Vùng núi có trình độ phát triển kinh tế - xã hội thấp (công nghiệp, dịch vụ kém phát triển) và dân cư thưa thớt nên mức độ đô thị hóa thấp hơn đồng bằng."
+      }
     },
     {
       "id": "geo-mc-42",
@@ -1216,7 +1463,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là nhận định đúng: kết cấu hạ tầng kinh tế và đô thị ngày càng phát triển đã tạo đà cho ngành dịch vụ mở rộng.",
+        "B": "Sai vì đây là nhận định đúng: khu vực dịch vụ có những bước tăng trưởng rõ rệt ở nhiều lĩnh vực như thương mại, du lịch, tài chính.",
+        "C": "Đúng. Phát biểu này sai vì khu vực dịch vụ hiện chiếm tỉ trọng lớn nhất trong cơ cấu GDP nước ta (trên 40%), đóng góp rất lớn chứ không phải đóng góp nhỏ.",
+        "D": "Sai vì đây là nhận định đúng: nhiều loại hình dịch vụ mới (logistics, tài chính ngân hàng số, viễn thông...) đã ra đời và phát triển."
+      }
     },
     {
       "id": "geo-mc-43",
@@ -1245,7 +1498,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Xu hướng chung là giảm tỉ trọng nông nghiệp (thuần nông) và tăng tỉ trọng thủy sản, không phải cùng tăng.",
+        "B": "Đúng. Cơ cấu giá trị sản xuất nông, lâm, thủy sản đang được cơ cấu lại theo hướng nâng cao giá trị, phát triển bền vững gắn với xây dựng nông thôn mới.",
+        "C": "Sai. Tỉ trọng ngành thủy sản đang tăng lên nhanh chóng chứ không giảm.",
+        "D": "Sai. Thực tế tỉ trọng nông nghiệp giảm dần và tỉ trọng thủy sản tăng lên, phương án này nêu ngược lại."
+      }
     },
     {
       "id": "geo-mc-44",
@@ -1274,7 +1533,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là đặc điểm đúng: khu vực kinh tế Nhà nước quản lí các ngành và lĩnh vực kinh tế then chốt của đất nước.",
+        "B": "Sai vì đây là đặc điểm đúng: kinh tế Nhà nước giữ vai trò chủ đạo trong nền kinh tế.",
+        "C": "Sai vì đây là đặc điểm đúng: tỉ trọng của khu vực Nhà nước giảm dần nhưng vẫn có sự biến động nhẹ qua từng giai đoạn.",
+        "D": "Đúng. Phát biểu này sai vì trong quá trình đổi mới và hội nhập, tỉ trọng khu vực kinh tế Nhà nước trong GDP có xu hướng giảm chứ không giữ ổn định."
+      }
     },
     {
       "id": "geo-mc-45",
@@ -1303,7 +1568,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Cơ cấu ngành kinh tế nước ta chuyển dịch đúng hướng (tăng công nghiệp - xây dựng và dịch vụ, giảm nông - lâm - thủy sản) nhưng tốc độ diễn ra còn chậm.",
+        "B": "Sai. Các ngành phát triển không đồng đều nhau; công nghiệp và dịch vụ tăng trưởng nhanh hơn nhiều so với nông nghiệp.",
+        "C": "Sai. Do tốc độ chuyển dịch còn chậm nên chưa đáp ứng đầy đủ yêu cầu phát triển nhanh và bền vững của đất nước.",
+        "D": "Sai. Chuyển dịch cơ cấu ngành kinh tế nước ta đang đi đúng theo hướng công nghiệp hóa, hiện đại hóa."
+      }
     },
     {
       "id": "geo-mc-46",
@@ -1332,7 +1603,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Ngành công nghiệp và xây dựng tăng tỉ trọng là sự chuyển dịch cơ cấu theo ngành kinh tế, không phải theo lãnh thổ.",
+        "B": "Sai. Ngành nông, lâm nghiệp, thủy sản giảm tỉ trọng là sự chuyển dịch cơ cấu theo ngành kinh tế.",
+        "C": "Sai. Nhà nước quản lí các ngành kinh tế then chốt thể hiện vai trò trong cơ cấu theo thành phần kinh tế.",
+        "D": "Đúng. Việc xuất hiện nhiều khu công nghiệp quy mô lớn, vùng kinh tế trọng điểm hay vùng chuyên canh là biểu hiện của chuyển dịch cơ cấu kinh tế theo lãnh thổ."
+      }
     },
     {
       "id": "geo-mc-47",
@@ -1361,7 +1638,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Nước ta nằm trong vùng khí hậu nhiệt đới ẩm gió mùa nên sản phẩm nông nghiệp chủ yếu có nguồn gốc nhiệt đới (lúa gạo, cà phê, cao su, hồ tiêu...).",
+        "B": "Sai. Sản phẩm ôn đới chỉ trồng được trên diện tích rất nhỏ ở vùng núi cao (Sa Pa, Đà Lạt) và vụ đông lạnh ở miền Bắc.",
+        "C": "Sai. Cây trồng cận nhiệt chỉ chiếm tỉ trọng nhỏ ở một số vùng núi phía Bắc và cao nguyên có mùa đông lạnh.",
+        "D": "Sai. Việt Nam không có khí hậu hàn đới nên không có sản phẩm nông nghiệp nguồn gốc hàn đới."
+      }
     },
     {
       "id": "geo-mc-48",
@@ -1390,7 +1673,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Đồng bằng duyên hải khí hậu nắng nóng, thiếu đồng cỏ và xa các thị trường tiêu thụ lớn tập trung nếu không gần đô thị.",
+        "B": "Sai. Các đồng bằng ven sông chủ yếu ưu tiên trồng cây lương thực (lúa) và hoa màu.",
+        "C": "Đúng. Sữa tươi rất dễ hư hỏng và cần tiêu thụ hoặc chế biến nhanh, nên chăn nuôi bò sữa phát triển mạnh ở ven các thành phố lớn (như TP.HCM, Hà Nội) có thị trường rộng và nhà máy chế biến.",
+        "D": "Sai. Vùng núi cao hiểm trở gây khó khăn cho vận chuyển sữa tươi và thiếu cơ sở chế biến công nghiệp."
+      }
     },
     {
       "id": "geo-mc-49",
@@ -1419,7 +1708,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Hoa màu lương thực và phụ phẩm trồng trọt là nguồn thức ăn chủ yếu cho chăn nuôi lợn và gia cầm ở vùng đồng bằng.",
+        "B": "Sai. Phụ phẩm thủy sản không phải nguồn thức ăn chính cho trâu, bò ăn cỏ ở miền núi.",
+        "C": "Sai. Thức ăn công nghiệp chủ yếu dùng trong chăn nuôi lợn, gia cầm hoặc bò sữa trang trại, chưa phổ biến cho đàn gia súc lớn ở miền núi.",
+        "D": "Đúng. Trung du và miền núi có nhiều đồng cỏ tự nhiên rộng lớn, là nguồn thức ăn chủ yếu cho chăn nuôi gia súc lớn (trâu, bò)."
+      }
     },
     {
       "id": "geo-mc-50",
@@ -1448,7 +1743,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Nguồn thức ăn chỉ là điều kiện đảm bảo cho sản xuất, không phải động lực trực tiếp thúc đẩy mở rộng quy mô đàn nếu thiếu sức mua.",
+        "B": "Đúng. Đời sống nhân dân cải thiện làm nhu cầu tiêu thụ thịt, trứng tăng nhanh, trở thành động lực thị trường chủ yếu khiến đàn gia cầm tăng mạnh.",
+        "C": "Sai. Dịch vụ thú y giúp phòng chống dịch bệnh và bảo vệ đàn, không phải động lực chính làm tăng số lượng đàn.",
+        "D": "Sai. Chính sách của Nhà nước mang tính định hướng và hỗ trợ, còn nhu cầu thị trường mới là yếu tố quyết định trực tiếp."
+      }
     },
     {
       "id": "geo-mc-51",
@@ -1477,7 +1778,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là nhận định đúng: tỉ trọng ngành chăn nuôi trong giá trị sản xuất nông nghiệp đang ngày càng tăng.",
+        "B": "Sai vì đây là nhận định đúng: xu hướng nổi bật hiện nay là phát triển chăn nuôi trang trại theo hướng sản xuất hàng hóa.",
+        "C": "Sai vì đây là nhận định đúng: sản phẩm không qua giết thịt (trứng, sữa) ngày càng chiếm tỉ trọng tăng.",
+        "D": "Đúng. Phát biểu này sai vì hiệu quả chăn nuôi nước ta chưa thật sự cao và còn bấp bênh do dịch bệnh vật nuôi thường xuyên đe dọa và giá cả biến động."
+      }
     },
     {
       "id": "geo-mc-52",
@@ -1506,7 +1813,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai vì đây là nhận định đúng: sản lượng khai thác thủy sản chủ yếu đến từ biển, còn khai thác nội địa (sông, hồ) chỉ chiếm tỉ trọng nhỏ.",
+        "B": "Đúng. Phát biểu này sai vì từ năm 2007 đến nay, sản lượng thủy sản nuôi trồng đã vượt qua và luôn cao hơn sản lượng khai thác.",
+        "C": "Sai vì đây là nhận định đúng: trong cơ cấu sản lượng khai thác, cá biển chiếm tỉ trọng lớn nhất.",
+        "D": "Sai vì đây là nhận định đúng: nước ta đang đẩy mạnh đánh bắt hải sản xa bờ để tăng sản lượng và bảo vệ nguồn lợi ven bờ."
+      }
     },
     {
       "id": "geo-mc-53",
@@ -1535,7 +1848,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Vùng biển rộng lớn và tài nguyên sinh vật đa dạng là thuận lợi tự nhiên to lớn, không phải khó khăn.",
+        "B": "Sai. Có nhiều ngư trường trọng điểm và bãi cá lớn là điều kiện thuận lợi cho đánh bắt hải sản.",
+        "C": "Đúng. Bão và áp thấp nhiệt đới gây nguy hiểm cho tàu thuyền, hư hại vùng nuôi; còn ô nhiễm môi trường nước làm suy giảm nguồn lợi và phát sinh dịch bệnh.",
+        "D": "Sai. Nhiều vũng, vịnh, đầm phá ven bờ là thuận lợi tự nhiên để phát triển nuôi trồng thủy sản nước lợ, nước mặn."
+      }
     },
     {
       "id": "geo-mc-54",
@@ -1564,7 +1883,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Khí hậu nhiệt đới nóng ẩm gió mùa là thuận lợi cơ bản giúp cây công nghiệp nhiệt đới phát triển quanh năm.",
+        "B": "Sai. Địa hình đồi núi với đất badan, đất feralit rộng lớn là thế mạnh tự nhiên để hình thành các vùng chuyên canh cây công nghiệp.",
+        "C": "Đúng. Nông sản cây công nghiệp (cà phê, cao su, hồ tiêu, điều...) chủ yếu phục vụ xuất khẩu nên chịu tác động lớn nhất khi giá cả và nhu cầu thị trường thế giới biến động.",
+        "D": "Sai. Nước ta có nguồn lao động dồi dào, không gặp tình trạng thiếu hụt lao động."
+      }
     },
     {
       "id": "geo-mc-55",
@@ -1593,7 +1918,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Vùng trung du và miền núi không có diện tích mặt nước mặn, lợ rộng lớn như vùng ven biển hay đồng bằng để lấy nuôi trồng thủy sản làm thế mạnh chính.",
+        "B": "Sai. Cây hàng năm (lúa gạo) và nuôi trồng thủy sản là thế mạnh đặc trưng của các vùng đồng bằng.",
+        "C": "Sai. Cây hàng năm thích hợp với đất phù sa bằng phẳng ở đồng bằng hơn là đất dốc ở trung du và miền núi.",
+        "D": "Đúng. Trung du và miền núi có nhiều đất feralit, đất badan trên địa hình đồi núi và đồng cỏ tự nhiên nên rất thuận lợi trồng cây công nghiệp lâu năm và chăn nuôi gia súc lớn."
+      }
     },
     {
       "id": "geo-mc-56",
@@ -1622,7 +1953,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Sự phân mùa khí hậu (mùa mưa - mùa khô ở phía Nam, mùa hạ - mùa đông ở phía Bắc) giúp các vùng bố trí lịch thời vụ và cơ cấu mùa vụ khác nhau, tránh thu hoạch ồ ạt.",
+        "B": "Sai. Đa dạng hóa sản phẩm nông nghiệp chủ yếu nhờ sự phân hóa khí hậu theo chiều Bắc - Nam và theo độ cao địa hình (nhiệt đới, cận nhiệt, ôn đới).",
+        "C": "Sai. Có nhiều phương thức canh tác khác nhau chủ yếu do sự đa dạng của địa hình (ruộng bậc thang, đồi gò, đồng bằng trũng...).",
+        "D": "Sai. Đẩy mạnh nông sản xuất khẩu phụ thuộc chủ yếu vào thị trường, công nghiệp chế biến và năng suất, không phải kết quả trực tiếp của phân mùa khí hậu."
+      }
     },
     {
       "id": "geo-mc-57",
@@ -1651,7 +1988,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là B.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Điều kiện tự nhiên thuận lợi chỉ giúp cây sinh trưởng tốt, không giải quyết được tình trạng được mùa mất giá nếu thiếu đầu ra.",
+        "B": "Đúng. Cây công nghiệp là cây hàng hóa chủ lực, nên việc ổn định thị trường tiêu thụ (đầu ra) là nhân tố quan trọng nhất để phát triển bền vững và ổn định.",
+        "C": "Sai. Lao động giàu kinh nghiệm giúp nâng cao kĩ thuật chăm sóc nhưng không quyết định giá cả và khả năng tiêu thụ sản phẩm.",
+        "D": "Sai. Phát triển công nghiệp chế biến giúp nâng cao giá trị và bảo quản nông sản, nhưng cuối cùng vẫn phụ thuộc vào thị trường tiêu thụ."
+      }
     },
     {
       "id": "geo-mc-58",
@@ -1680,7 +2023,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là A.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng. Đa dạng hóa nông nghiệp giúp khai thác hợp lí sự phân hóa của tự nhiên (đất, khí hậu, mùa vụ), đồng thời sử dụng hiệu quả lao động quanh năm và giảm rủi ro.",
+        "B": "Sai. Chưa nêu được ý nghĩa khai thác hợp lí tự nhiên; đa dạng hóa không phải biện pháp trực tiếp nhất để bảo vệ môi trường.",
+        "C": "Sai. Thiếu ý nghĩa sử dụng hiệu quả nguồn lao động (giải quyết tình trạng thiếu việc làm theo mùa vụ ở nông thôn).",
+        "D": "Sai. Chỉ nhấn mạnh khía cạnh lao động và việc làm mà bỏ qua ý nghĩa khai thác hợp lí điều kiện tự nhiên."
+      }
     },
     {
       "id": "geo-mc-59",
@@ -1709,7 +2058,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Cơ sở thức ăn được đảm bảo giúp nâng cao năng suất nuôi, nhưng động lực thúc đẩy chuyển sang sản xuất hàng hóa là sức mua của thị trường.",
+        "B": "Sai. Dịch vụ thú y tiến bộ giúp hạn chế dịch bệnh, đảm bảo an toàn đàn vật nuôi chứ không trực tiếp thúc đẩy sản xuất hàng hóa.",
+        "C": "Sai. Trình độ lao động nâng cao giúp áp dụng kĩ thuật tốt hơn, mang tính hỗ trợ cho quá trình sản xuất.",
+        "D": "Đúng. Sản xuất hàng hóa hướng tới bán ra thị trường; nhu cầu thị trường tăng nhanh là động lực chủ yếu thúc đẩy chăn nuôi mở rộng quy mô hàng hóa."
+      }
     },
     {
       "id": "geo-mc-60",
@@ -1738,7 +2093,13 @@ window.DIALY_DATA = {
       "explanation": "Đáp án đúng là C.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai. Chuồng trại quy mô nhỏ làm hạn chế năng suất và khó áp dụng công nghệ cao, nhưng không gây thiệt hại hàng loạt đột ngột như dịch bệnh.",
+        "B": "Sai. Lao động kĩ thuật cao chưa nhiều làm ngành phát triển chậm hơn tiềm năng, không phải nguyên nhân chính gây bấp bênh.",
+        "C": "Đúng. Các đợt dịch bệnh (dịch tả lợn châu Phi, cúm gia cầm, lở mồm long móng...) đe dọa trên diện rộng thường xuyên gây thiệt hại nặng, làm hiệu quả chăn nuôi chưa ổn định.",
+        "D": "Sai. Chưa phổ biến giống năng suất cao chỉ làm sản lượng chưa đạt mức tối đa, không trực tiếp gây mất ổn định như dịch bệnh."
+      }
     }
   ],
   "tf": [

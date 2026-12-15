@@ -1,4 +1,4 @@
-// Auto-generated Toán 12 HKI dataset
+// Auto-updated with per-option explanations
 window.TOAN_DATA = {
   "mc": [
     {
@@ -28,7 +28,13 @@ window.TOAN_DATA = {
       "explanation": "Trên $(0;2)$, $f'(x)<0$ nên hàm số nghịch biến.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: trên khoảng $(0;2)$, $f'(x)<0$ nên hàm số nghịch biến.",
+        "B": "Sai: trên $(-\\infty;0)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "C": "Sai: trên $(2;+\\infty)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "D": "Sai: trên $(-\\infty;0)$ thì $f'(x)>0$ (đồng biến) còn trên $(0;2)$ thì $f'(x)<0$ (nghịch biến), nên hàm số không nghịch biến trên toàn khoảng $(-\\infty;2)$."
+      }
     },
     {
       "id": "toan-mc-2",
@@ -57,7 +63,13 @@ window.TOAN_DATA = {
       "explanation": "$f'(x)$ đổi dấu khi qua $x=-1$ và $x=3$; khi qua $x=1$ thì $f'(x)$ không đổi dấu. Hàm số có $2$ điểm cực trị.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $f'(x)$ đổi dấu đúng $2$ lần khi qua $x=-1$ và $x=3$ nên hàm số có $2$ điểm cực trị.",
+        "B": "Sai: $x=1$ làm $f'(x)=0$ nhưng $f'(x)$ không đổi dấu khi qua $x=1$ nên $x=1$ không phải điểm cực trị.",
+        "C": "Sai: bỏ sót một trong hai điểm mà $f'(x)$ đổi dấu là $x=-1$ và $x=3$.",
+        "D": "Sai: $f'(x)$ có đổi dấu tại $x=-1$ và $x=3$ nên hàm số có cực trị."
+      }
     },
     {
       "id": "toan-mc-3",
@@ -86,7 +98,13 @@ window.TOAN_DATA = {
       "explanation": "Hàm số đạt cực đại tại $x=2$, giá trị cực đại $y_{\\text{CĐ}}=3$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $-1$ là điểm cực tiểu $x_{\\text{CT}}$ (hoặc giá trị khác trên bảng), không phải giá trị cực đại $y_{\\text{CĐ}}$.",
+        "B": "Sai: $2$ là điểm cực đại $x_{\\text{CĐ}}=2$ (hoành độ), không phải giá trị cực đại $y_{\\text{CĐ}}$.",
+        "C": "Đúng: hàm số đạt cực đại tại $x=2$ với giá trị cực đại $y_{\\text{CĐ}}=f(2)=3$.",
+        "D": "Sai: $-2$ là giá trị cực tiểu $y_{\\text{CT}}$ (hoặc giá trị tại biên), không phải giá trị cực đại."
+      }
     },
     {
       "id": "toan-mc-4",
@@ -115,7 +133,13 @@ window.TOAN_DATA = {
       "explanation": "Trên $[-2;1]$: điểm cao nhất $(-1;2)$, điểm thấp nhất $(-2;-2)$ và $(1;-2)$. $M=2$, $m=-2$, $M-m=4$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $2$ chỉ là giá trị $M=2$ (hoặc $|m|=2$), chưa tính hiệu $M-m=2-(-2)=4$.",
+        "B": "Đúng: trên $[-2;1]$ có $M=2$ tại $(-1;2)$ và $m=-2$ tại $(-2;-2), (1;-2)$ nên $M-m=2-(-2)=4$.",
+        "C": "Sai: tính nhầm thành $M+m=2+(-2)=0$ thay vì $M-m$.",
+        "D": "Sai: xác định sai giá trị $M$ hoặc $m$ trên $[-2;1]$; hiệu đúng là $M-m=2-(-2)=4$."
+      }
     },
     {
       "id": "toan-mc-5",
@@ -144,7 +168,13 @@ window.TOAN_DATA = {
       "explanation": "$x-2=0\\Leftrightarrow x=2$ và tử số khác $0$ tại $x=2$. Tiệm cận đứng $x=2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tại $x=-2$, mẫu số $x-2=-4\\ne 0$ nên $x=-2$ không phải tiệm cận đứng (nhầm dấu nghiệm mẫu).",
+        "B": "Sai: $1$ là hệ số tỉ lệ cho tiệm cận ngang $y=1$, tại $x=1$ mẫu số $x-2=-1\\ne 0$.",
+        "C": "Đúng: nghiệm của mẫu $x-2=0\\Leftrightarrow x=2$ và tử số $x+1=3\\ne 0$ nên $x=2$ là tiệm cận đứng.",
+        "D": "Sai: $x=-1$ là nghiệm của tử số $x+1=0$, không phải nghiệm của mẫu số $x-2=0$."
+      }
     },
     {
       "id": "toan-mc-6",
@@ -173,7 +203,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to\\pm\\infty}y=-2$. Tiệm cận ngang $y=-2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $3$ là hệ số tự do trên tử số, không phải tỉ số hệ số bậc nhất $\\dfrac{-2}{1}=-2$.",
+        "B": "Đúng: $\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{-2x+3}{x+1}=\\dfrac{-2}{1}=-2$ nên tiệm cận ngang là $y=-2$.",
+        "C": "Sai: $x=-1$ là tiệm cận đứng (nghiệm mẫu $x+1=0$), không phải tiệm cận ngang $y=-2$.",
+        "D": "Sai: nhầm dấu tỉ số hệ số của $x$ ở tử và mẫu ($\\dfrac{-2}{1}=-2$, không phải $2$)."
+      }
     },
     {
       "id": "toan-mc-7",
@@ -202,7 +238,13 @@ window.TOAN_DATA = {
       "explanation": "Nhánh cuối đi lên nên $a>0$. Cực trị tại $(0;0)$ và $(2;-4)$: $y=x^3-3x^2$ có $y'=3x^2-6x=0\\Leftrightarrow x=0;\\ x=2$, $y(2)=-4$. Khớp.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hệ số $a=-1<0$ nên nhánh cuối phải đi xuống, trái với đồ thị đi lên.",
+        "B": "Sai: $y'=3x^2+6x=0\\Leftrightarrow x=0$ hoặc $x=-2$, cực trị nằm bên trái trục tung thay vì $x=2$.",
+        "C": "Sai: $y'=3x^2-3=0\\Leftrightarrow x=\\pm 1$, không đạt cực trị tại $(0;0)$ và $(2;-4)$.",
+        "D": "Đúng: $a=1>0$ (nhánh cuối đi lên) và $y'=3x^2-6x=0$ cho cực trị tại $(0;0)$ và $(2;-4)$."
+      }
     },
     {
       "id": "toan-mc-8",
@@ -231,7 +273,13 @@ window.TOAN_DATA = {
       "explanation": "Nhánh cuối đi xuống nên $a<0$; đồ thị cắt trục tung tại $(0;1)$ nên $d=1$; có hai cực trị (loại $y=-x^3-3x+1$). $y=-x^3+3x+1$: $y(-1)=-1$, $y(1)=3$. Khớp.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $a=-1<0$ (nhánh cuối đi xuống), qua $(0;1)$ nên $d=1$, và $y'=-3x^2+3=0$ cho cực trị $(-1;-1)$ và $(1;3)$.",
+        "B": "Sai: hệ số $a=1>0$ nên nhánh cuối đi lên, trái với đồ thị đi xuống.",
+        "C": "Sai: cắt trục tung tại $(0;-1)$ vì $d=-1$, không khớp điểm $(0;1)$ trên đồ thị.",
+        "D": "Sai: $y'=-3x^2-3<0$ với mọi $x\\in\\mathbb{R}$ nên hàm số nghịch biến, không có hai điểm cực trị."
+      }
     },
     {
       "id": "toan-mc-9",
@@ -260,7 +308,13 @@ window.TOAN_DATA = {
       "explanation": "$R=18-8=10$ (dm).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $8$ là đầu mút nhỏ nhất của bảng số liệu, không phải khoảng biến thiên $R=18-8$.",
+        "B": "Sai: $18$ là đầu mút lớn nhất, chưa trừ đi đầu mút nhỏ nhất $8$.",
+        "C": "Sai: $2$ là độ rộng của một nhóm ghép, không phải khoảng biến thiên toàn mẫu.",
+        "D": "Đúng: khoảng biến thiên bằng hiệu giữa đầu mút lớn nhất và đầu mút nhỏ nhất: $R=18-8=10$ dm."
+      }
     },
     {
       "id": "toan-mc-10",
@@ -289,7 +343,13 @@ window.TOAN_DATA = {
       "explanation": "$n=5+12+18+10+5=50$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=5+12+18+10+5=50$.",
+        "B": "Sai: $5$ là số nhóm (hoặc tần số nhóm đầu/cuối), không phải tổng tần số.",
+        "C": "Sai: $18$ chỉ là tần số lớn nhất của một nhóm, không phải cỡ mẫu.",
+        "D": "Sai: cộng thiếu một nhóm có tần số $5$ ($50-5=45$)."
+      }
     },
     {
       "id": "toan-mc-11",
@@ -318,7 +378,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện $9;\\,11;\\,13;\\,15;\\,17$. $\\overline x=12{,}92$; $s^2=\\dfrac{5\\cdot9^2+12\\cdot11^2+18\\cdot13^2+10\\cdot15^2+5\\cdot17^2}{50}-12{,}92^2\\approx4{,}95$; $s\\approx2{,}23$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $4{,}95$ là phương sai $s^2$, chưa lấy căn bậc hai để ra độ lệch chuẩn $s$.",
+        "B": "Đúng: $\\overline{x}=12{,}92$ và $s^2\\approx 4{,}95$ nên độ lệch chuẩn $s=\\sqrt{s^2}\\approx 2{,}23$.",
+        "C": "Sai: $12{,}92$ là số trung bình $\\overline{x}$, không phải độ lệch chuẩn $s$.",
+        "D": "Sai: tính sai phương sai hoặc làm tròn sai; $\\sqrt{4{,}95}\\approx 2{,}23$ chứ không phải $2{,}05$."
+      }
     },
     {
       "id": "toan-mc-12",
@@ -347,7 +413,13 @@ window.TOAN_DATA = {
       "explanation": "$\\dfrac{3n}4=37{,}5$. Tần số tích lũy: $5;\\,17;\\,35;\\,45;\\,50$ nên vị trí $37{,}5$ thuộc nhóm $[14;16)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tần số tích lũy hết nhóm $[12;14)$ mới là $35<37{,}5$ (chỉ chứa trung vị $Q_2$, chưa tới $Q_3$).",
+        "B": "Sai: nhóm $[16;18)$ chứa các giá trị từ vị trí $46$ đến $50$, lớn hơn vị trí $37{,}5$.",
+        "C": "Đúng: vị trí $Q_3$ là $\\dfrac{3n}{4}=37{,}5$, nằm giữa tần số tích lũy $35$ và $45$ nên thuộc nhóm $[14;16)$.",
+        "D": "Sai: nhóm $[10;12)$ chỉ chứa các giá trị từ vị trí $6$ đến $17$ (chứa $Q_1$), không chứa $Q_3$."
+      }
     },
     {
       "id": "toan-mc-13",
@@ -376,7 +448,13 @@ window.TOAN_DATA = {
       "explanation": "$ABCD$ là hình bình hành nên $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{AC'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}$ theo quy tắc hình hộp, ở đây thiếu $\\overrightarrow{AA'}$.",
+        "B": "Đúng: $ABCD$ là hình bình hành nên theo quy tắc hình bình hành, $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$.",
+        "C": "Sai: $\\overrightarrow{BD}=\\overrightarrow{AD}-\\overrightarrow{AB}$ (hiệu hai vectơ), không phải tổng $\\overrightarrow{AB}+\\overrightarrow{AD}$.",
+        "D": "Sai: $\\overrightarrow{DB}=\\overrightarrow{AB}-\\overrightarrow{AD}$ (hiệu hai vectơ), không phải tổng."
+      }
     },
     {
       "id": "toan-mc-14",
@@ -405,7 +483,13 @@ window.TOAN_DATA = {
       "explanation": "$AA'C'C$ là hình bình hành nên $\\overrightarrow{AA'}=\\overrightarrow{CC'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{C'C}$ ngược hướng với $\\overrightarrow{AA'}$ ($\\overrightarrow{C'C}=-\\overrightarrow{AA'}$).",
+        "B": "Sai: $\\overrightarrow{A'A}=-\\overrightarrow{AA'}$ là vectơ đối của $\\overrightarrow{AA'}$, ngược hướng nhau.",
+        "C": "Đúng: $AA'C'C$ là hình bình hành nên $\\overrightarrow{AA'}$ và $\\overrightarrow{CC'}$ cùng hướng và cùng độ dài.",
+        "D": "Sai: $\\overrightarrow{BC'}$ là đường chéo mặt bên, không cùng phương với cạnh bên $\\overrightarrow{AA'}$."
+      }
     },
     {
       "id": "toan-mc-15",
@@ -434,7 +518,13 @@ window.TOAN_DATA = {
       "explanation": "$\\overrightarrow{B'C'}=\\overrightarrow{BC}$, $\\overrightarrow{DD'}=\\overrightarrow{CC'}$ nên tổng bằng $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CC'}=\\overrightarrow{AC'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{AD'}=\\overrightarrow{AD}+\\overrightarrow{DD'}$, không khớp vì có thành phần $\\overrightarrow{AB}$ chứ không phải $\\overrightarrow{AD}$.",
+        "B": "Sai: $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}$, còn thiếu thành phần cạnh bên $\\overrightarrow{DD'}=\\overrightarrow{CC'}$.",
+        "C": "Sai: điểm đầu của tổng vectơ khi áp dụng quy tắc cộng nối tiếp là $A$, không phải $B$.",
+        "D": "Đúng: thay $\\overrightarrow{B'C'}=\\overrightarrow{BC}$ và $\\overrightarrow{DD'}=\\overrightarrow{CC'}$ được $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CC'}=\\overrightarrow{AC'}$."
+      }
     },
     {
       "id": "toan-mc-16",
@@ -463,7 +553,13 @@ window.TOAN_DATA = {
       "explanation": "$C'$ có hoành độ $AB=4$, tung độ $AD=3$, cao độ $AA'=2$: $C'(4;3;2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: điểm $C'$ có hoành độ $x=AB=4$, tung độ $y=AD=3$, cao độ $z=AA'=2$ nên $C'(4;3;2)$.",
+        "B": "Sai: hoán đổi nhầm hoành độ $x=AB=4$ với tung độ $y=AD=3$.",
+        "C": "Sai: thiếu tung độ $y=3$ (tọa độ $(4;0;2)$ là của điểm $B'$).",
+        "D": "Sai: thiếu hoành độ $x=4$ (tọa độ $(0;3;2)$ là của điểm $D'$)."
+      }
     },
     {
       "id": "toan-mc-17",
@@ -492,7 +588,13 @@ window.TOAN_DATA = {
       "explanation": "$2\\vec a=(4;-2;0)$; $2\\vec a-\\vec b=(4+1;-2-3;0-4)=(5;-5;-4)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tính nhầm thành $\\vec{a}+\\vec{b}=(1;2;4)$ hoặc cộng nhầm ở hoành/cao độ.",
+        "B": "Đúng: $2\\vec{a}=(4;-2;0)$ nên $2\\vec{a}-\\vec{b}=(4-(-1);-2-3;0-4)=(5;-5;-4)$.",
+        "C": "Sai: sai dấu cao độ: $0-4=-4$, không phải $+4$.",
+        "D": "Sai: đây là tọa độ của $\\vec{a}+\\vec{b}=(1;2;4)$, không phải $2\\vec{a}-\\vec{b}$."
+      }
     },
     {
       "id": "toan-mc-18",
@@ -521,7 +623,13 @@ window.TOAN_DATA = {
       "explanation": "Không có $\\vec i$ nên hoành độ bằng $0$: $\\vec a=(0;3;-2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: đặt nhầm hệ số của $\\vec{j},\\vec{k}$ vào $x,y$; thực chất thiếu $\\vec{i}$ nên hoành độ $x=0$.",
+        "B": "Sai: nhầm $\\vec{j}$ là vectơ đơn vị trục $Ox$ (thực ra $\\vec{j}$ ứng với trục $Oy$).",
+        "C": "Sai: ngược dấu cả tung độ và cao độ ($3\\vec{j}-2\\vec{k}$ có tung độ $+3$, cao độ $-2$).",
+        "D": "Đúng: $\\vec{a}=0\\vec{i}+3\\vec{j}-2\\vec{k}$ nên tọa độ của $\\vec{a}$ là $(0;3;-2)$."
+      }
     },
     {
       "id": "toan-mc-19",
@@ -550,7 +658,13 @@ window.TOAN_DATA = {
       "explanation": "$I\\left(\\dfrac{-1+3}2;\\dfrac{4+0}2;\\dfrac{2-6}2\\right)=(1;2;-2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(2;4;-4)$ là tổng tọa độ $A+B$, quên chia cho $2$.",
+        "B": "Đúng: trung điểm $I=\\left(\\dfrac{-1+3}{2};\\dfrac{4+0}{2};\\dfrac{2-6}{2}\\right)=(1;2;-2)$.",
+        "C": "Sai: tính nhầm thành $\\dfrac{A-B}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$).",
+        "D": "Sai: sai dấu tung độ: $\\dfrac{4+0}{2}=2$, không phải $-2$."
+      }
     },
     {
       "id": "toan-mc-20",
@@ -579,7 +693,13 @@ window.TOAN_DATA = {
       "explanation": "$G\\left(\\dfrac{2-1+2}3;\\dfrac{0+3+3}3;\\dfrac{1+2-6}3\\right)=(1;2;-1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(3;6;-3)$ là tổng tọa độ $A+B+C$, quên chia cho $3$.",
+        "B": "Sai: sai dấu tung độ và cao độ ($y_G=2$, $z_G=-1$).",
+        "C": "Sai: hoán đổi nhầm hoành độ $x_G=1$ và tung độ $y_G=2$.",
+        "D": "Đúng: trọng tâm $G=\\left(\\dfrac{2-1+2}{3};\\dfrac{0+3+3}{3};\\dfrac{1+2-6}{3}\\right)=(1;2;-1)$."
+      }
     },
     {
       "id": "toan-mc-21",
@@ -608,7 +728,13 @@ window.TOAN_DATA = {
       "explanation": "Phía tây: $x=-50$; phía bắc: $y=30$; độ cao: $z=40$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hướng đông là chiều dương $Ox$; phía tây $50$ m phải có $x=-50$.",
+        "B": "Đúng: phía tây $x=-50$, phía bắc $y=30$, độ cao $z=40$ nên tọa độ là $(-50;30;40)$.",
+        "C": "Sai: hoán đổi nhầm trục $Ox$ (đông–tây) với trục $Oy$ (bắc–nam) và sai dấu.",
+        "D": "Sai: phía bắc là chiều dương $Oy$ ($y=30$), còn $y=-30$ là phía nam."
+      }
     },
     {
       "id": "toan-mc-22",
@@ -637,7 +763,13 @@ window.TOAN_DATA = {
       "explanation": "Phía đông: $x=20$; phía nam: $y=-60$; độ sâu $15$ m: $z=-15$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: phía đông $x=20$, phía nam $y=-60$, độ sâu $15$ m dưới mặt nước nên $z=-15$.",
+        "B": "Sai: phía nam ngược chiều dương $Oy$ (hướng bắc) nên $y=-60$, không phải $+60$.",
+        "C": "Sai: sai dấu cả $x$ (phía đông phải $+20$) lẫn $z$ (dưới mặt nước phải $-15$).",
+        "D": "Sai: độ sâu $15$ m dưới mặt nước phải có cao độ âm $z=-15$, không phải $+15$."
+      }
     },
     {
       "id": "toan-mc-23",
@@ -666,7 +798,13 @@ window.TOAN_DATA = {
       "explanation": "$\\overrightarrow{AB}=(20;30;2)$; mỗi phút dịch chuyển $\\dfrac14\\overrightarrow{AB}=(5;7{,}5;0{,}5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(20;30;2)$ là vectơ dịch chuyển $\\overrightarrow{AB}$ trong cả $4$ phút, chưa chia cho $4$.",
+        "B": "Sai: $(10;15;1)$ mới chia cho $2$ (dịch chuyển trong $2$ phút), chưa chia cho $4$.",
+        "C": "Đúng: $\\overrightarrow{AB}=(20;30;2)$, chia cho $4$ phút được vectơ dịch chuyển mỗi phút là $(5;7{,}5;0{,}5)$.",
+        "D": "Sai: $(40;60;4)=2\\overrightarrow{AB}$ là nhân $2$ thay vì chia $4$."
+      }
     },
     {
       "id": "toan-mc-24",
@@ -704,7 +842,13 @@ window.TOAN_DATA = {
           "text": "$P'(x) = 0 \\Leftrightarrow x = 20 \\in (0; 35]$; $P'$ đổi dấu từ $+$ sang $-$ qua $x = 20$ nên lợi nhuận lớn nhất tại $x = 20$ tấn."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tại $x=10$, $P'(10)=20>0$ nên lợi nhuận vẫn đang tăng, chưa đạt cực đại.",
+        "B": "Đúng: $P'(x)=-2x+40=0\\Leftrightarrow x=20\\in(0;35]$ và $P''(20)=-2<0$ nên $P$ lớn nhất tại $x=20$ tấn.",
+        "C": "Sai: $35$ là biên phải của miền xác định; tại $x=35$, $P(35)=75<P(20)=300$.",
+        "D": "Sai: $300$ (triệu đồng) là giá trị lợi nhuận lớn nhất $P(20)$, không phải sản lượng $x$ cần tìm."
+      }
     },
     {
       "id": "toan-mc-25",
@@ -733,7 +877,13 @@ window.TOAN_DATA = {
       "explanation": "$\\overline C'(x)=1-\\dfrac{400}{x^2}=0\\Leftrightarrow x=20$; $\\overline C(20)=20+20=40$ nghìn đồng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $20$ là số lượng sản phẩm $x$ để chi phí nhỏ nhất, không phải giá trị chi phí $\\overline{C}(20)=40$.",
+        "B": "Sai: $400$ là hệ số trong biểu thức $\\dfrac{400}{x}$, không phải giá trị nhỏ nhất của $\\overline{C}(x)$.",
+        "C": "Đúng: $\\overline{C}'(x)=1-\\dfrac{400}{x^2}=0\\Rightarrow x=20$, suy ra $\\overline{C}_{\\min}=\\overline{C}(20)=20+20=40$ nghìn đồng.",
+        "D": "Sai: theo bất đẳng thức AM-GM với $x>0$, $x+\\dfrac{400}{x}\\ge 2\\sqrt{400}=40$, không thể bằng $10$."
+      }
     },
     {
       "id": "toan-mc-26",
@@ -762,7 +912,13 @@ window.TOAN_DATA = {
       "explanation": "Hai cạnh vuông góc với tường dài $x$, cạnh còn lại $60-2x$ ($0<x<30$). $S=x(60-2x)$, $S'=60-4x=0\\Leftrightarrow x=15$, $S_{\\max}=15\\cdot30=450$ m².",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $900=30\\cdot 30$ là diện tích nếu cạnh vuông góc tường dài $30$ m, khi đó tổng lưới cần $90>60$ m.",
+        "B": "Sai: $225=15^2$ là diện tích hình vuông rào cả $4$ cạnh với $60$ m, chưa tận dụng việc không rào phía tường.",
+        "C": "Sai: $400=10\\cdot 40$ (hoặc $20\\cdot 20$) chưa phải cực đại vì $S'(x)=60-4x=0$ tại $x=15$.",
+        "D": "Đúng: $S(x)=x(60-2x)$ đạt cực đại tại $x=15$, cho $S_{\\max}=15\\cdot 30=450$ m²."
+      }
     },
     {
       "id": "toan-mc-27",
@@ -791,7 +947,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(-2;1)$ ta có $f'(x)>0$ nên hàm số đồng biến trên $(-2;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-2)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "B": "Đúng: trên khoảng $(-2;1)$, $f'(x)>0$ nên hàm số đồng biến.",
+        "C": "Sai: trên $(1;+\\infty)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "D": "Sai: trên $(-\\infty;-2)$ thì $f'(x)<0$ (nghịch biến), chỉ có $(-2;1)$ mới có $f'(x)>0$."
+      }
     },
     {
       "id": "toan-mc-28",
@@ -820,7 +982,13 @@ window.TOAN_DATA = {
       "explanation": "Hàm số đạt cực tiểu tại $x=3$, giá trị cực tiểu $y_{CT}=f(3)=-2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $3$ là điểm cực tiểu $x_{\\text{CT}}=3$ (hoành độ), không phải giá trị cực tiểu $y_{\\text{CT}}$.",
+        "B": "Sai: $4$ là giá trị cực đại $y_{\\text{CĐ}}$ (tại $x=-1$), không phải giá trị cực tiểu.",
+        "C": "Sai: $-1$ là điểm cực đại $x_{\\text{CĐ}}=-1$, không phải giá trị cực tiểu $y_{\\text{CT}}$.",
+        "D": "Đúng: hàm số đạt cực tiểu tại $x=3$ với giá trị cực tiểu $y_{\\text{CT}}=f(3)=-2$."
+      }
     },
     {
       "id": "toan-mc-29",
@@ -849,7 +1017,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[-1;2]$, điểm cao nhất của đồ thị là $(0;1)$. Vậy $\\max\\limits_{[-1;2]}f(x)=f(0)=1$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $-3$ là giá trị nhỏ hơn (hoặc giá trị âm của hàm số), không phải giá trị lớn nhất.",
+        "B": "Sai: $2$ là đầu mút phải của đoạn $[-1;2]$ (hoặc giá trị ngoài đoạn), trên $[-1;2]$ đồ thị cao nhất tại $(0;1)$.",
+        "C": "Đúng: trên đoạn $[-1;2]$, điểm cao nhất của đồ thị là $(0;1)$ nên $\\max_{[-1;2]}f(x)=f(0)=1$.",
+        "D": "Sai: $0$ là hoành độ tại điểm đạt giá trị lớn nhất, còn giá trị lớn nhất là tung độ $f(0)=1$."
+      }
     },
     {
       "id": "toan-mc-30",
@@ -878,7 +1052,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to -3^{+}}y=-\\infty$ nên $x=-3$ là tiệm cận đứng; $\\lim\\limits_{x\\to\\pm\\infty}y=2$ nên $y=2$ là tiệm cận ngang.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $x+3=0\\Leftrightarrow x=-3$ (tử khác $0$) là tiệm cận đứng; $\\lim_{x\\to\\pm\\infty}y=2$ là tiệm cận ngang.",
+        "B": "Sai: sai dấu tiệm cận đứng; nghiệm của $x+3=0$ là $x=-3$, không phải $x=3$.",
+        "C": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{-1}{3}$ thay vì tỉ số hệ số bậc nhất $\\dfrac{2}{1}=2$.",
+        "D": "Sai: đảo ngược hai đường tiệm cận ($x=-3$ là tiệm cận đứng và $y=2$ là tiệm cận ngang)."
+      }
     },
     {
       "id": "toan-mc-31",
@@ -907,7 +1087,13 @@ window.TOAN_DATA = {
       "explanation": "Đồ thị có nhánh cuối đi lên nên $a>0$ (loại $y=-x^3+3x+2$). Hàm số có hai cực trị tại $x=\\pm1$ (loại $y=x^3+3x+2$ vì không có cực trị, loại $y=x^3-3x^2+2$ vì cực trị tại $x=0,\\ x=2$). Kiểm tra: $y=x^3-3x+2$ có $y(-1)=4$, $y(1)=0$, $y(0)=2$, khớp với đồ thị.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hệ số $a=-1<0$ nên nhánh cuối đi xuống, trái với đồ thị đi lên.",
+        "B": "Sai: $y'=3x^2+3>0$ với mọi $x\\in\\mathbb{R}$ nên hàm số luôn đồng biến, không có cực trị.",
+        "C": "Đúng: $a=1>0$ (nhánh cuối đi lên), $y'=3x^2-3=0\\Leftrightarrow x=\\pm 1$ và $y(-1)=4, y(0)=2, y(1)=0$.",
+        "D": "Sai: $y'=3x^2-6x=0\\Leftrightarrow x=0$ hoặc $x=2$, không khớp vị trí cực trị tại $x=\\pm 1$."
+      }
     },
     {
       "id": "toan-mc-32",
@@ -936,7 +1122,13 @@ window.TOAN_DATA = {
       "explanation": "$R=40-15=25$ (phút).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: thiếu $5$ phút do lấy sai đầu mút; hiệu đúng là $40-15=25$ phút.",
+        "B": "Sai: lấy sai hiệu đầu mút của bảng số liệu (khoảng biến thiên đúng là $40-15=25$ phút).",
+        "C": "Đúng: khoảng biến thiên bằng hiệu giữa đầu mút lớn nhất và nhỏ nhất: $R=40-15=25$ phút.",
+        "D": "Sai: $5$ là độ rộng của một khoảng ghép, không phải khoảng biến thiên toàn mẫu."
+      }
     },
     {
       "id": "toan-mc-33",
@@ -965,7 +1157,13 @@ window.TOAN_DATA = {
       "explanation": "$n=5+9+14+8+4=40$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $5$ là số nhóm (hoặc tần số nhóm đầu), không phải tổng tần số.",
+        "B": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=5+9+14+8+4=40$.",
+        "C": "Sai: cộng nhầm thiếu $2$ đơn vị trong tổng tần số ($5+9+14+8+4=40$).",
+        "D": "Sai: $65$ là mốc giá trị cân nặng, không phải tổng tần số."
+      }
     },
     {
       "id": "toan-mc-34",
@@ -994,7 +1192,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $2;\\,4;\\,6;\\,8;\\,10$. $\\overline{x}=\\dfrac{4\\cdot2+10\\cdot4+16\\cdot6+8\\cdot8+2\\cdot10}{40}=5{,}7$.\n$s^2=\\dfrac{4\\cdot2^2+10\\cdot4^2+16\\cdot6^2+8\\cdot8^2+2\\cdot10^2}{40}-5{,}7^2=4{,}11$; $s=\\sqrt{4{,}11}\\approx2{,}03$ (giờ).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $\\overline{x}=5{,}7$ và phương sai $s^2=4{,}11$ nên độ lệch chuẩn $s=\\sqrt{4{,}11}\\approx 2{,}03$.",
+        "B": "Sai: $4{,}11$ là phương sai $s^2$, chưa lấy căn bậc hai để ra độ lệch chuẩn $s$.",
+        "C": "Sai: tính sai phương sai hoặc giá trị trung bình (kết quả đúng là $\\sqrt{4{,}11}\\approx 2{,}03$).",
+        "D": "Sai: tính sai phương sai từ các giá trị đại diện (độ lệch chuẩn đúng là $2{,}03$)."
+      }
     },
     {
       "id": "toan-mc-35",
@@ -1023,7 +1227,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình hộp: $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, còn thiếu vectơ cạnh bên $\\overrightarrow{AA'}$.",
+        "B": "Sai: tổng ba vectơ xuất phát từ $A$ phải ra đường chéo $\\overrightarrow{AC'}$, không phải $\\overrightarrow{A'C}$.",
+        "C": "Sai: vectơ thứ hai trong quy tắc hình hộp phải là cạnh $\\overrightarrow{AD}$, không phải đường chéo đáy $\\overrightarrow{AC}$.",
+        "D": "Đúng: theo quy tắc hình hộp, $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$."
+      }
     },
     {
       "id": "toan-mc-36",
@@ -1052,7 +1262,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec a+\\vec b=(1+2;\\,-2+1;\\,3-1)=(3;-1;2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(-1;-3;4)$ là tọa độ của hiệu $\\vec{a}-\\vec{b}=(1-2;-2-1;3-(-1))$, không phải tổng $\\vec{a}+\\vec{b}$.",
+        "B": "Đúng: $\\vec{a}+\\vec{b}=(1+2;-2+1;3-1)=(3;-1;2)$.",
+        "C": "Sai: sai cao độ: $3+(-1)=2$, không phải $4$ (nhầm $3-(-1)=4$).",
+        "D": "Sai: $(2;-2;-3)$ là tích từng thành phần $(1\\cdot 2; -2\\cdot 1; 3\\cdot(-1))$, không phải phép cộng vectơ."
+      }
     },
     {
       "id": "toan-mc-37",
@@ -1081,7 +1297,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec a=x\\vec i+y\\vec j+z\\vec k\\Leftrightarrow\\vec a=(x;y;z)$. Vậy $\\vec a=(2;-3;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: sai dấu tung độ; hệ số của $\\vec{j}$ là $-3$, không phải $+3$.",
+        "B": "Sai: hoán đổi nhầm vị trí hoành độ ($2$) và tung độ ($-3$).",
+        "C": "Sai: thiếu cao độ của $\\vec{k}$; hệ số của $\\vec{k}$ là $1$, không phải $0$.",
+        "D": "Đúng: từ $\\vec{a}=2\\vec{i}-3\\vec{j}+1\\vec{k}$ suy ra tọa độ $\\vec{a}=(2;-3;1)$."
+      }
     },
     {
       "id": "toan-mc-38",
@@ -1110,7 +1332,13 @@ window.TOAN_DATA = {
       "explanation": "$M\\left(\\dfrac{1+3}{2};\\dfrac{3-1}{2};\\dfrac{-2+4}{2}\\right)=(2;1;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: trung điểm $M=\\left(\\dfrac{1+3}{2};\\dfrac{3-1}{2};\\dfrac{-2+4}{2}\\right)=(2;1;1)$.",
+        "B": "Sai: $(4;2;2)$ là tổng tọa độ $A+B$, quên chia cho $2$.",
+        "C": "Sai: $(1;-2;3)$ là $\\dfrac{B-A}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$).",
+        "D": "Sai: $(2;-1;3)$ sai tung độ và cao độ do tính nhầm $\\dfrac{3-1}{2}$ và $\\dfrac{-2+4}{2}$."
+      }
     },
     {
       "id": "toan-mc-39",
@@ -1139,7 +1367,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(-1;3)$ ta có $f'(x)<0$ nên hàm số nghịch biến trên $(-1;3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-1)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "B": "Sai: trên $(3;+\\infty)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "C": "Đúng: trên khoảng $(-1;3)$, $f'(x)<0$ nên hàm số nghịch biến.",
+        "D": "Sai: trên $(3;+\\infty)$ thì $f'(x)>0$ (đồng biến), nên hàm số không nghịch biến trên toàn $(-1;+\\infty)$."
+      }
     },
     {
       "id": "toan-mc-40",
@@ -1168,7 +1402,13 @@ window.TOAN_DATA = {
       "explanation": "$y'$ đổi dấu từ $+$ sang $-$ khi qua $x=0$ nên hàm số đạt cực đại tại $x=0$ (giá trị cực đại bằng $1$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $y'$ đổi dấu từ $+$ sang $-$ khi qua $x=0$ nên hàm số đạt cực đại tại $x=0$.",
+        "B": "Sai: $x=-2$ là điểm cực tiểu (nơi $y'$ đổi dấu từ $-$ sang $+$), không phải điểm cực đại.",
+        "C": "Sai: $1$ là giá trị cực đại $y_{\\text{CĐ}}=f(0)=1$, không phải hoành độ điểm cực đại $x=0$.",
+        "D": "Sai: $x=-3$ không phải điểm đổi dấu từ $+$ sang $-$ của $y'$ (đây là đầu mút/giá trị cực tiểu khác)."
+      }
     },
     {
       "id": "toan-mc-41",
@@ -1197,7 +1437,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[-1;1]$, điểm thấp nhất của đồ thị là $(0;-2)$. Vậy $\\min\\limits_{[-1;1]}f(x)=f(0)=-2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $0$ là hoành độ điểm đạt cực tiểu (hoặc giá trị hàm tại điểm khác), không phải tung độ nhỏ nhất $-2$.",
+        "B": "Đúng: trên đoạn $[-1;1]$, điểm thấp nhất của đồ thị là $(0;-2)$ nên $\\min_{[-1;1]}f(x)=-2$.",
+        "C": "Sai: $2$ là giá trị lớn nhất trên đoạn (hoặc giá trị dương), không phải giá trị nhỏ nhất.",
+        "D": "Sai: $-1$ là đầu mút trái của đoạn $[-1;1]$, không phải giá trị nhỏ nhất của $f(x)$ trên đoạn."
+      }
     },
     {
       "id": "toan-mc-42",
@@ -1226,7 +1472,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to 2^{+}}y=+\\infty$ nên $x=2$ là tiệm cận đứng; $\\lim\\limits_{x\\to\\pm\\infty}y=3$ nên $y=3$ là tiệm cận ngang.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: sai dấu tiệm cận đứng; nghiệm mẫu $x-2=0$ là $x=2$, không phải $x=-2$.",
+        "B": "Sai: đảo ngược hai giá trị $2$ và $3$ giữa tiệm cận đứng ($x=2$) và tiệm cận ngang ($y=3$).",
+        "C": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{1}{-2}$ thay vì tỉ số hệ số của $x$ là $\\dfrac{3}{1}=3$.",
+        "D": "Đúng: $x-2=0\\Leftrightarrow x=2$ (tử $3(2)+1=7\\ne 0$) cho tiệm cận đứng $x=2$; $\\lim_{x\\to\\pm\\infty}y=3$ cho tiệm cận ngang $y=3$."
+      }
     },
     {
       "id": "toan-mc-43",
@@ -1255,7 +1507,13 @@ window.TOAN_DATA = {
       "explanation": "Đồ thị có tiệm cận đứng $x=1$ (loại $y=\\dfrac{2x-1}{x+1}$) và tiệm cận ngang $y=2$ (loại $y=\\dfrac{x+1}{x-1}$). Đồ thị cắt trục $Oy$ tại điểm $(0;1)$: hàm số $y=\\dfrac{2x+1}{x-1}$ có $y(0)=-1$ (loại), hàm số $y=\\dfrac{2x-1}{x-1}$ có $y(0)=1$ và cắt $Ox$ tại $x=\\dfrac12$: khớp đồ thị.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: có $y(0)=-1$, không đi qua giao điểm $(0;1)$ với trục tung trên đồ thị.",
+        "B": "Đúng: có tiệm cận đứng $x=1$, tiệm cận ngang $y=2$, qua $(0;1)$ và cắt $Ox$ tại $(\\tfrac{1}{2};0)$.",
+        "C": "Sai: có tiệm cận ngang $y=1$, trái với đường tiệm cận ngang $y=2$ trên đồ thị.",
+        "D": "Sai: có tiệm cận đứng $x=-1$, trái với đường tiệm cận đứng $x=1$ trên đồ thị."
+      }
     },
     {
       "id": "toan-mc-44",
@@ -1284,7 +1542,13 @@ window.TOAN_DATA = {
       "explanation": "Nhóm cuối $[10;12)$ có tần số bằng $0$ nên không có học sinh nào thuộc nhóm này. Nhóm đầu tiên chứa dữ liệu là $[2;4)$, nhóm cuối cùng chứa dữ liệu là $[8;10)$. Vậy $R=10-2=8$ (km).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: nhóm $[10;12)$ có tần số $0$ nên dữ liệu chỉ nằm từ nhóm $[2;4)$ đến $[8;10)$, suy ra $R=10-2=8$ km.",
+        "B": "Sai: lấy nhầm đầu mút phải là $12$ của nhóm $[10;12)$ có tần số $0$ ($12-2=10$).",
+        "C": "Sai: $12$ là đầu mút phải lớn nhất của bảng (nhóm rỗng), chưa trừ đi đầu mút nhỏ nhất $2$.",
+        "D": "Sai: $2$ là độ rộng mỗi nhóm (hoặc đầu mút nhỏ nhất), không phải khoảng biến thiên."
+      }
     },
     {
       "id": "toan-mc-45",
@@ -1313,7 +1577,13 @@ window.TOAN_DATA = {
       "explanation": "$n=4+10+16+12+3=45$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $10$ chỉ là tần số của nhóm thứ hai, không phải tổng tần số.",
+        "B": "Sai: $5$ là số nhóm của bảng số liệu, không phải cỡ mẫu.",
+        "C": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=4+10+16+12+3=45$.",
+        "D": "Sai: cộng nhầm thiếu $5$ đơn vị (tổng đúng $4+10+16+12+3=45$)."
+      }
     },
     {
       "id": "toan-mc-46",
@@ -1342,7 +1612,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $3;\\,5;\\,7;\\,9;\\,11$. $\\overline{x}=\\dfrac{3\\cdot3+7\\cdot5+12\\cdot7+10\\cdot9+8\\cdot11}{40}=7{,}65$.\n$s^2=\\dfrac{3\\cdot3^2+7\\cdot5^2+12\\cdot7^2+10\\cdot9^2+8\\cdot11^2}{40}-7{,}65^2=5{,}6775$; $s\\approx2{,}38$ (giờ).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $5{,}68$ là phương sai $s^2=5{,}6775$ (làm tròn), chưa lấy căn bậc hai để ra độ lệch chuẩn $s$.",
+        "B": "Sai: tính sai phương sai từ các giá trị đại diện (độ lệch chuẩn đúng là $\\sqrt{5{,}6775}\\approx 2{,}38$).",
+        "C": "Sai: làm tròn hoặc tính nhầm giá trị trung bình $\\overline{x}=7{,}65$ dẫn tới $s$ sai.",
+        "D": "Đúng: $\\overline{x}=7{,}65$ và $s^2=5{,}6775$ nên độ lệch chuẩn $s=\\sqrt{5{,}6775}\\approx 2{,}38$ giờ."
+      }
     },
     {
       "id": "toan-mc-47",
@@ -1371,7 +1647,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình hộp (hình hộp có ba cạnh chung đỉnh $B$ là $BA$, $BC$, $BB'$): $\\overrightarrow{BA}+\\overrightarrow{BC}+\\overrightarrow{BB'}=\\overrightarrow{BD'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{BD}=\\overrightarrow{BA}+\\overrightarrow{BC}$ (quy tắc hình bình hành), còn thiếu cạnh bên $\\overrightarrow{BB'}$.",
+        "B": "Sai: tổng ba vectơ xuất phát từ đỉnh $B$ phải có điểm đầu là $B$, không phải $\\overrightarrow{B'D}$.",
+        "C": "Sai: $\\overrightarrow{BC'}=\\overrightarrow{BC}+\\overrightarrow{BB'}$, còn thiếu vectơ $\\overrightarrow{BA}$.",
+        "D": "Đúng: theo quy tắc hình hộp tại đỉnh $B$, $\\overrightarrow{BA}+\\overrightarrow{BC}+\\overrightarrow{BB'}=\\overrightarrow{BD'}$."
+      }
     },
     {
       "id": "toan-mc-48",
@@ -1400,7 +1682,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec a-\\vec b=(3-1;\\,0+4;\\,-2-2)=(2;4;-4)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $\\vec{a}-\\vec{b}=(3-1;0-(-4);-2-2)=(2;4;-4)$.",
+        "B": "Sai: $(4;-4;0)$ là tọa độ của tổng $\\vec{a}+\\vec{b}$, không phải hiệu $\\vec{a}-\\vec{b}$.",
+        "C": "Sai: sai dấu tung độ: $0-(-4)=+4$, không phải $-4$.",
+        "D": "Sai: $(-2;-4;4)$ là tọa độ của hiệu ngược lại $\\vec{b}-\\vec{a}$, không phải $\\vec{a}-\\vec{b}$."
+      }
     },
     {
       "id": "toan-mc-49",
@@ -1429,7 +1717,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec a=-1\\cdot\\vec i+0\\cdot\\vec j+4\\vec k$ nên $\\vec a=(-1;0;4)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: đặt nhầm hệ số $4$ của $\\vec{k}$ vào vị trí tung độ $y$ thay vì cao độ $z$.",
+        "B": "Đúng: $\\vec{a}=-1\\cdot\\vec{i}+0\\cdot\\vec{j}+4\\vec{k}$ nên tọa độ là $(-1;0;4)$.",
+        "C": "Sai: dịch nhầm hệ số $-1$ của $\\vec{i}$ sang vị trí $y$ và gán $x=0$.",
+        "D": "Sai: ngược dấu cả hoành độ và cao độ so với $-\\vec{i}+4\\vec{k}$."
+      }
     },
     {
       "id": "toan-mc-50",
@@ -1458,7 +1752,13 @@ window.TOAN_DATA = {
       "explanation": "$G\\left(\\dfrac{1+4-2}{3};\\dfrac{2-1+5}{3};\\dfrac{-3+0+6}{3}\\right)=(1;2;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(3;6;3)$ là tổng tọa độ $A+B+C$, quên chia cho $3$.",
+        "B": "Sai: tính nhầm hoành độ $\\dfrac{1+4-2}{3}=1$ thành $2$ và tung độ $\\dfrac{2-1+5}{3}=2$ thành $1$.",
+        "C": "Sai: sai dấu tung độ: $\\dfrac{2-1+5}{3}=2$, không phải $-2$.",
+        "D": "Đúng: trọng tâm $G=\\left(\\dfrac{1+4-2}{3};\\dfrac{2-1+5}{3};\\dfrac{-3+0+6}{3}\\right)=(1;2;1)$."
+      }
     },
     {
       "id": "toan-mc-51",
@@ -1487,7 +1787,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(-4;0)$ ta có $f'(x)<0$ nên hàm số nghịch biến trên $(-4;0)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-4)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "B": "Sai: trên $(0;+\\infty)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "C": "Đúng: trên khoảng $(-4;0)$, $f'(x)<0$ nên hàm số nghịch biến.",
+        "D": "Sai: trên $(0;+\\infty)$ thì $f'(x)>0$ (đồng biến), nên không nghịch biến trên toàn $(-4;+\\infty)$."
+      }
     },
     {
       "id": "toan-mc-52",
@@ -1516,7 +1822,13 @@ window.TOAN_DATA = {
       "explanation": "Hàm số đạt cực đại tại $x=2$, giá trị cực đại $y_{\\text{CĐ}}=3$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: hàm số đạt cực đại tại $x=2$ với giá trị cực đại $y_{\\text{CĐ}}=3$.",
+        "B": "Sai: $2$ là điểm cực đại $x_{\\text{CĐ}}=2$ (hoành độ), không phải giá trị cực đại $y_{\\text{CĐ}}$.",
+        "C": "Sai: $-1$ là giá trị cực tiểu $y_{\\text{CT}}$ (hoặc điểm cực tiểu), không phải giá trị cực đại.",
+        "D": "Sai: $-2$ là điểm cực tiểu $x_{\\text{CT}}$ (hoặc giá trị khác trên bảng), không phải giá trị cực đại $3$."
+      }
     },
     {
       "id": "toan-mc-53",
@@ -1545,7 +1857,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[0;2]$, điểm cao nhất của đồ thị là $(2;3)$. Vậy $\\max\\limits_{[0;2]}f(x)=3$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $1$ chưa phải tung độ lớn nhất vì tại $x=2$ đồ thị đạt giá trị $3>1$.",
+        "B": "Sai: $-1$ là giá trị nhỏ nhất (hoặc giá trị âm) trên đoạn $[0;2]$, không phải giá trị lớn nhất.",
+        "C": "Sai: $2$ là hoành độ đầu mút phải của đoạn $[0;2]$, không phải giá trị tung độ $f(2)=3$.",
+        "D": "Đúng: trên đoạn $[0;2]$, điểm cao nhất của đồ thị là $(2;3)$ nên $\\max_{[0;2]}f(x)=3$."
+      }
     },
     {
       "id": "toan-mc-54",
@@ -1574,7 +1892,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to 4^+}y=+\\infty$ nên tiệm cận đứng là $x=4$; $\\lim\\limits_{x\\to\\pm\\infty}y=3$ nên tiệm cận ngang là $y=3$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: sai dấu tiệm cận đứng; nghiệm của mẫu $x-4=0$ là $x=4$, không phải $x=-4$.",
+        "B": "Đúng: $x-4=0\\Leftrightarrow x=4$ (tử $3(4)+2=14\\ne 0$) cho tiệm cận đứng $x=4$; $\\lim_{x\\to\\pm\\infty}y=3$ cho tiệm cận ngang $y=3$.",
+        "C": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{2}{-4}=-\\dfrac{1}{2}$ thay vì tỉ số hệ số của $x$ là $3$.",
+        "D": "Sai: đảo ngược hai đường tiệm cận ($x=4$ là tiệm cận đứng và $y=3$ là tiệm cận ngang)."
+      }
     },
     {
       "id": "toan-mc-55",
@@ -1603,7 +1927,13 @@ window.TOAN_DATA = {
       "explanation": "Đồ thị là của hàm bậc ba có hệ số $a<0$, đi qua $(0;1)$, đạt cực tiểu tại $(-1;-1)$ và cực đại tại $(1;3)$: $y=-x^3+3x+1$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: hàm bậc ba có $a=-1<0$ (nhánh cuối đi xuống), qua $(0;1)$, cực tiểu $(-1;-1)$ và cực đại $(1;3)$.",
+        "B": "Sai: hệ số $a=1>0$ nên nhánh cuối phải đi lên, trái với đồ thị đi xuống.",
+        "C": "Sai: $y'=-3x^2+6x=0\\Leftrightarrow x=0$ hoặc $x=2$, không khớp vị trí cực trị tại $x=\\pm 1$.",
+        "D": "Sai: hàm trùng phương bậc bốn có hai nhánh cuối cùng hướng xuống (hoặc tính đối xứng chẵn qua $Oy$), trái với đồ thị bậc ba."
+      }
     },
     {
       "id": "toan-mc-56",
@@ -1632,7 +1962,13 @@ window.TOAN_DATA = {
       "explanation": "Nhóm $[0;5)$ có tần số $0$; nhóm đầu tiên có tần số khác $0$ là $[5;10)$. Vậy $R=25-5=20$ (phút).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: nhóm $[0;5)$ có tần số $0$ nên dữ liệu bắt đầu từ nhóm $[5;10)$ đến hết nhóm $25$, suy ra $R=25-5=20$.",
+        "B": "Sai: tính nhầm từ đầu mút $0$ của nhóm rỗng $[0;5)$ ($25-0=25$).",
+        "C": "Sai: tính sai hiệu hai đầu mút (khoảng biến thiên đúng là $25-5=20$).",
+        "D": "Sai: $12$ là tần số lớn nhất của một nhóm, không phải khoảng biến thiên."
+      }
     },
     {
       "id": "toan-mc-57",
@@ -1661,7 +1997,13 @@ window.TOAN_DATA = {
       "explanation": "$n=0+6+12+9+3=30$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $5$ là độ rộng của mỗi khoảng ghép (hoặc số nhóm), không phải cỡ mẫu.",
+        "B": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=0+6+12+9+3=30$.",
+        "C": "Sai: $25$ là đầu mút phải lớn nhất của bảng (giá trị biến lượng), không phải cỡ mẫu.",
+        "D": "Sai: $12$ chỉ là tần số của nhóm $[10;15)$, không phải tổng tần số."
+      }
     },
     {
       "id": "toan-mc-58",
@@ -1690,7 +2032,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $7{,}5;\\,12{,}5;\\,17{,}5;\\,22{,}5$. $\\overline{x}=\\dfrac{6\\cdot7{,}5+12\\cdot12{,}5+9\\cdot17{,}5+3\\cdot22{,}5}{30}=14$.\n$s^2=\\dfrac{6\\cdot7{,}5^2+12\\cdot12{,}5^2+9\\cdot17{,}5^2+3\\cdot22{,}5^2}{30}-14^2=216{,}25-196=20{,}25$; $s=4{,}5$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $20{,}25$ là phương sai $s^2$, chưa lấy căn bậc hai để ra độ lệch chuẩn $s=\\sqrt{20{,}25}=4{,}5$.",
+        "B": "Sai: $14$ là số trung bình $\\overline{x}$, không phải độ lệch chuẩn $s$.",
+        "C": "Đúng: $\\overline{x}=14$ và $s^2=20{,}25$ nên độ lệch chuẩn $s=\\sqrt{20{,}25}=4{,}5$.",
+        "D": "Sai: tính sai phương sai hoặc nhầm độ lệch chuẩn (kết quả đúng là $\\sqrt{20{,}25}=4{,}5$)."
+      }
     },
     {
       "id": "toan-mc-59",
@@ -1719,7 +2067,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình hộp tại đỉnh $C'$: $\\overrightarrow{C'B'}+\\overrightarrow{C'D'}+\\overrightarrow{C'C}=\\overrightarrow{C'A}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{C'A'}=\\overrightarrow{C'B'}+\\overrightarrow{C'D'}$, còn thiếu cạnh bên $\\overrightarrow{C'C}$.",
+        "B": "Sai: vectơ tổng xuất phát từ đỉnh $C'$ phải có điểm đầu là $C'$, tức $\\overrightarrow{C'A}$, không phải $\\overrightarrow{CA'}$.",
+        "C": "Đúng: theo quy tắc hình hộp tại đỉnh $C'$, $\\overrightarrow{C'B'}+\\overrightarrow{C'D'}+\\overrightarrow{C'C}=\\overrightarrow{C'A}$.",
+        "D": "Sai: $\\overrightarrow{AC'}$ ngược hướng với tổng $\\overrightarrow{C'A}$ ($\\overrightarrow{AC'}=-\\overrightarrow{C'A}$)."
+      }
     },
     {
       "id": "toan-mc-60",
@@ -1748,7 +2102,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec{a}+\\vec{b}=(1+3;\\,4-1;\\,-2+5)=(4;3;3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(-2;5;-7)$ là tọa độ của hiệu $\\vec{a}-\\vec{b}=(1-3;4-(-1);-2-5)$, không phải tổng.",
+        "B": "Sai: sai cao độ: $-2+5=3$, không phải $-3$.",
+        "C": "Sai: sai tung độ: $4+(-1)=3$, không phải $5$.",
+        "D": "Đúng: $\\vec{a}+\\vec{b}=(1+3;4-1;-2+5)=(4;3;3)$."
+      }
     },
     {
       "id": "toan-mc-61",
@@ -1777,7 +2137,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec{a}=2\\vec{i}-\\vec{j}+5\\vec{k}\\Rightarrow\\vec{a}=(2;-1;5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: đảo ngược nhầm thứ tự tung độ ($-1$) và cao độ ($5$).",
+        "B": "Đúng: từ $\\vec{a}=2\\vec{i}-1\\vec{j}+5\\vec{k}$ suy ra tọa độ $\\vec{a}=(2;-1;5)$.",
+        "C": "Sai: đảo ngược nhầm thứ tự hoành độ ($2$) và tung độ ($-1$).",
+        "D": "Sai: sai dấu tung độ; hệ số của $\\vec{j}$ là $-1$, không phải $+1$."
+      }
     },
     {
       "id": "toan-mc-62",
@@ -1806,7 +2172,13 @@ window.TOAN_DATA = {
       "explanation": "$G\\left(\\dfrac{3-1+4}{3};\\dfrac{0+2+1}{3};\\dfrac{-1+4+0}{3}\\right)=(2;1;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(6;3;3)$ là tổng tọa độ $A+B+C$, quên chia cho $3$.",
+        "B": "Sai: sai dấu cao độ: $\\dfrac{-1+4+0}{3}=1$, không phải $-1$.",
+        "C": "Sai: hoán đổi nhầm hoành độ $x_G=2$ và tung độ $y_G=1$.",
+        "D": "Đúng: trọng tâm $G=\\left(\\dfrac{3-1+4}{3};\\dfrac{0+2+1}{3};\\dfrac{-1+4+0}{3}\\right)=(2;1;1)$."
+      }
     },
     {
       "id": "toan-mc-63",
@@ -1835,7 +2207,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(1;3)$ ta có $f'(x)>0$ nên hàm số đồng biến trên $(1;3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;1)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "B": "Sai: trên $(3;+\\infty)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "C": "Sai: trên $(-\\infty;1)$ thì $f'(x)<0$ (nghịch biến) nên không đồng biến trên cả $(-\\infty;3)$.",
+        "D": "Đúng: trên khoảng $(1;3)$, $f'(x)>0$ nên hàm số đồng biến."
+      }
     },
     {
       "id": "toan-mc-64",
@@ -1864,7 +2242,13 @@ window.TOAN_DATA = {
       "explanation": "Hàm số đạt cực tiểu tại $x=0$, giá trị cực tiểu $y_{\\text{CT}}=1$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $2$ là điểm cực đại $x_{\\text{CĐ}}$ (hoặc giá trị cực đại $y_{\\text{CĐ}}$), không phải giá trị cực tiểu $y_{\\text{CT}}=1$.",
+        "B": "Đúng: hàm số đạt cực tiểu tại $x=0$ với giá trị cực tiểu $y_{\\text{CT}}=1$.",
+        "C": "Sai: $0$ là điểm cực tiểu $x_{\\text{CT}}=0$ (hoành độ), không phải giá trị cực tiểu $y_{\\text{CT}}$.",
+        "D": "Sai: $-1$ không phải giá trị cực tiểu trên bảng biến thiên (giá trị cực tiểu là $1$)."
+      }
     },
     {
       "id": "toan-mc-65",
@@ -1893,7 +2277,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[-1;2]$, điểm cao nhất của đồ thị là $(0;2)$. Vậy $\\max\\limits_{[-1;2]}f(x)=2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $-2$ là giá trị cực tiểu (hoặc giá trị âm nhỏ nhất), không phải giá trị lớn nhất.",
+        "B": "Sai: $0$ là hoành độ điểm đạt cực đại, còn tung độ lớn nhất là $f(0)=2$.",
+        "C": "Đúng: trên đoạn $[-1;2]$, điểm cao nhất của đồ thị là $(0;2)$ nên $\\max_{[-1;2]}f(x)=2$.",
+        "D": "Sai: $3$ vượt quá tung độ cao nhất trên đoạn $[-1;2]$ (điểm cao nhất là $(0;2)$)."
+      }
     },
     {
       "id": "toan-mc-66",
@@ -1922,7 +2312,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to -3^+}y=-\\infty$ nên tiệm cận đứng là $x=-3$; $\\lim\\limits_{x\\to\\pm\\infty}y=-2$ nên tiệm cận ngang là $y=-2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: sai dấu tiệm cận đứng; nghiệm của mẫu $x+3=0$ là $x=-3$, không phải $x=3$.",
+        "B": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{1}{3}$ thay vì tỉ số hệ số của $x$ là $-2$.",
+        "C": "Sai: đảo ngược hai đường tiệm cận ($x=-3$ là tiệm cận đứng và $y=-2$ là tiệm cận ngang).",
+        "D": "Đúng: $x+3=0\\Leftrightarrow x=-3$ (tử khác $0$) là tiệm cận đứng; $\\lim_{x\\to\\pm\\infty}y=-2$ là tiệm cận ngang."
+      }
     },
     {
       "id": "toan-mc-67",
@@ -1951,7 +2347,13 @@ window.TOAN_DATA = {
       "explanation": "Đồ thị là của hàm bậc ba có hệ số $a<0$, đạt cực tiểu tại $(0;-2)$ và cực đại tại $(2;2)$: $y=-x^3+3x^2-2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: hàm bậc ba có $a=-1<0$ (nhánh cuối đi xuống), cực tiểu $(0;-2)$ và cực đại $(2;2)$.",
+        "B": "Sai: hệ số $a=1>0$ nên nhánh cuối phải đi lên, trái với đồ thị đi xuống.",
+        "C": "Sai: $y'=-3x^2-6x=0\\Leftrightarrow x=0$ hoặc $x=-2$, cực trị thứ hai nằm ở $x=-2$ chứ không phải $x=2$.",
+        "D": "Sai: $a=1>0$ (nhánh cuối đi lên) và cực đại tại $x=-2$, trái với đồ thị."
+      }
     },
     {
       "id": "toan-mc-68",
@@ -1980,7 +2382,13 @@ window.TOAN_DATA = {
       "explanation": "Nhóm $[3;4)$ có tần số $0$; nhóm đầu tiên có tần số khác $0$ là $[4;5)$. Vậy $R=9-4=5$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tính nhầm từ đầu mút $3$ của nhóm rỗng $[3;4)$ có tần số $0$ ($9-3=6$).",
+        "B": "Sai: $4$ là đầu mút trái của nhóm đầu tiên có tần số khác $0$, không phải khoảng biến thiên $9-4=5$.",
+        "C": "Đúng: nhóm $[3;4)$ có tần số $0$ nên dữ liệu từ nhóm $[4;5)$ đến đầu mút $9$, suy ra $R=9-4=5$.",
+        "D": "Sai: $12$ là tần số lớn nhất của một nhóm, không phải khoảng biến thiên."
+      }
     },
     {
       "id": "toan-mc-69",
@@ -2009,7 +2417,13 @@ window.TOAN_DATA = {
       "explanation": "$n=0+3+8+12+10+7=40$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $6$ là số nhóm của bảng số liệu, không phải tổng tần số.",
+        "B": "Sai: $12$ chỉ là tần số lớn nhất của một nhóm, không phải cỡ mẫu.",
+        "C": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=0+3+8+12+10+7=40$.",
+        "D": "Sai: cộng thiếu tần số $3$ của nhóm $[4;5)$ ($40-3=37$)."
+      }
     },
     {
       "id": "toan-mc-70",
@@ -2038,7 +2452,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $4{,}5;\\,5{,}5;\\,6{,}5;\\,7{,}5;\\,8{,}5$. $\\overline{x}=\\dfrac{270}{40}=6{,}75$.\n$s^2=\\dfrac{3\\cdot4{,}5^2+8\\cdot5{,}5^2+12\\cdot6{,}5^2+10\\cdot7{,}5^2+7\\cdot8{,}5^2}{40}-6{,}75^2=46{,}95-45{,}5625=1{,}3875$; $s\\approx1{,}18$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $\\overline{x}=6{,}75$ và phương sai $s^2=1{,}3875$ nên độ lệch chuẩn $s=\\sqrt{1{,}3875}\\approx 1{,}18$.",
+        "B": "Sai: $1{,}39$ là phương sai $s^2=1{,}3875$ (làm tròn), chưa lấy căn bậc hai.",
+        "C": "Sai: $6{,}75$ là số trung bình $\\overline{x}$, không phải độ lệch chuẩn $s$.",
+        "D": "Sai: tính sai phương sai hoặc nhầm làm tròn (độ lệch chuẩn đúng là $1{,}18$)."
+      }
     },
     {
       "id": "toan-mc-71",
@@ -2067,7 +2487,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc ba điểm: $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CC'}=\\overrightarrow{AC'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}$, còn thiếu thành phần cạnh bên $\\overrightarrow{CC'}$.",
+        "B": "Đúng: áp dụng quy tắc ba điểm liên tiếp: $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CC'}=\\overrightarrow{AC}+\\overrightarrow{CC'}=\\overrightarrow{AC'}$.",
+        "C": "Sai: điểm đầu của tổng vectơ là $A$ và điểm cuối là $C'$, tức $\\overrightarrow{AC'}$, không phải $\\overrightarrow{A'C}$.",
+        "D": "Sai: đường chéo xuất phát từ $A$ đến $C'$ là $\\overrightarrow{AC'}$, không phải $\\overrightarrow{BD'}$."
+      }
     },
     {
       "id": "toan-mc-72",
@@ -2096,7 +2522,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec{a}-\\vec{b}=(5-2;\\,0-3;\\,-2+1)=(3;-3;-1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(7;3;-3)$ là tọa độ của tổng $\\vec{a}+\\vec{b}=(5+2;0+3;-2-1)$, không phải hiệu $\\vec{a}-\\vec{b}$.",
+        "B": "Sai: sai dấu tung độ: $0-3=-3$, không phải $+3$.",
+        "C": "Sai: $(-3;3;1)$ là tọa độ của hiệu ngược lại $\\vec{b}-\\vec{a}$, không phải $\\vec{a}-\\vec{b}$.",
+        "D": "Đúng: $\\vec{a}-\\vec{b}=(5-2;0-3;-2-(-1))=(3;-3;-1)$."
+      }
     },
     {
       "id": "toan-mc-73",
@@ -2125,7 +2557,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec{a}=-3\\vec{j}+2\\vec{k}\\Rightarrow\\vec{a}=(0;-3;2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: đặt nhầm hệ số của $\\vec{j},\\vec{k}$ vào $x,y$; thực chất thiếu $\\vec{i}$ nên hoành độ $x=0$.",
+        "B": "Đúng: $\\vec{a}=0\\vec{i}-3\\vec{j}+2\\vec{k}$ nên tọa độ của $\\vec{a}$ là $(0;-3;2)$.",
+        "C": "Sai: đặt nhầm hệ số $-3$ của $\\vec{j}$ vào hoành độ $x$ thay vì tung độ $y$.",
+        "D": "Sai: ngược dấu cả tung độ và cao độ so với $-3\\vec{j}+2\\vec{k}$."
+      }
     },
     {
       "id": "toan-mc-74",
@@ -2154,7 +2592,13 @@ window.TOAN_DATA = {
       "explanation": "$I\\left(\\dfrac{1+5}{2};\\dfrac{-4+2}{2};\\dfrac{6-2}{2}\\right)=(3;-1;2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: trung điểm $I=\\left(\\dfrac{1+5}{2};\\dfrac{-4+2}{2};\\dfrac{6-2}{2}\\right)=(3;-1;2)$.",
+        "B": "Sai: $(6;-2;4)$ là tổng tọa độ $A+B$, quên chia cho $2$.",
+        "C": "Sai: $(2;3;-4)$ là $\\dfrac{B-A}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$).",
+        "D": "Sai: $(-2;-3;4)$ là $\\dfrac{A-B}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$)."
+      }
     },
     {
       "id": "toan-mc-75",
@@ -2183,7 +2627,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(-2;1)$ ta có $f'(x)<0$ nên hàm số nghịch biến trên $(-2;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-2)$, $f'(x)>0$ (đồng biến) nên không nghịch biến trên toàn $(-\\infty;1)$.",
+        "B": "Đúng: trên khoảng $(-2;1)$, $f'(x)<0$ nên hàm số nghịch biến.",
+        "C": "Sai: trên $(1;+\\infty)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "D": "Sai: trên $(1;+\\infty)$ thì $f'(x)>0$ (đồng biến) nên không nghịch biến trên toàn $(-2;+\\infty)$."
+      }
     },
     {
       "id": "toan-mc-76",
@@ -2212,7 +2662,13 @@ window.TOAN_DATA = {
       "explanation": "Đạo hàm đổi dấu từ $-$ sang $+$ khi đi qua $x=2$ nên điểm cực tiểu của hàm số là $x=2$ (giá trị cực tiểu bằng $-2$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $-2$ là giá trị cực tiểu $y_{\\text{CT}}=f(2)=-2$, không phải điểm cực tiểu $x_{\\text{CT}}=2$.",
+        "B": "Sai: $3$ là giá trị cực đại $y_{\\text{CĐ}}$ (hoặc hoành độ/tung độ khác), không phải điểm cực tiểu $x=2$.",
+        "C": "Sai: $x=-1$ là điểm cực đại (nơi $y'$ đổi dấu từ $+$ sang $-$), không phải điểm cực tiểu.",
+        "D": "Đúng: $y'$ đổi dấu từ $-$ sang $+$ khi qua $x=2$ nên điểm cực tiểu của hàm số là $x=2$."
+      }
     },
     {
       "id": "toan-mc-77",
@@ -2241,7 +2697,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[-1;3]$, điểm cao nhất của đường gấp khúc là $(0;2)$ và điểm thấp nhất là $(2;-3)$. Do đó $M=2$, $m=-3$ và $M-m=2-(-3)=5$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $1$ là $M+m=2+(-3)=-1$ lấy trị tuyệt đối (hoặc tính nhầm $2-1$), không phải $M-m=5$.",
+        "B": "Sai: $-1=M+m=2+(-3)$ là tổng $M+m$, không phải hiệu $M-m$.",
+        "C": "Đúng: trên $[-1;3]$ có $M=2$ tại $(0;2)$ và $m=-3$ tại $(2;-3)$ nên $M-m=2-(-3)=5$.",
+        "D": "Sai: $3$ chỉ là $|m|=|-3|$, bỏ sót giá trị $M=2$ khi tính $M-m$."
+      }
     },
     {
       "id": "toan-mc-78",
@@ -2270,7 +2732,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to 2^+}y=+\\infty$ nên tiệm cận đứng là $x=2$; $\\lim\\limits_{x\\to\\pm\\infty}y=4$ nên tiệm cận ngang là $y=4$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $x-2=0\\Leftrightarrow x=2$ (tử $4(2)-1=7\\ne 0$) là tiệm cận đứng; $\\lim_{x\\to\\pm\\infty}y=4$ là tiệm cận ngang.",
+        "B": "Sai: sai dấu tiệm cận đứng; nghiệm mẫu $x-2=0$ là $x=2$, không phải $x=-2$.",
+        "C": "Sai: đảo ngược hai đường tiệm cận ($x=2$ là tiệm cận đứng và $y=4$ là tiệm cận ngang).",
+        "D": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{-1}{-2}=\\dfrac{1}{2}$ thay vì tỉ số hệ số của $x$ là $4$."
+      }
     },
     {
       "id": "toan-mc-79",
@@ -2299,7 +2767,13 @@ window.TOAN_DATA = {
       "explanation": "Đồ thị là của hàm bậc ba có hệ số $a>0$ (nhánh phải đi lên), cắt trục tung tại điểm $(0;1)$, đạt cực đại tại $(-1;3)$ và cực tiểu tại $(1;-1)$: $y=x^3-3x+1$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $a=1>0$ (nhánh phải đi lên), qua $(0;1)$, cực đại $(-1;3)$ và cực tiểu $(1;-1)$.",
+        "B": "Sai: hệ số $a=-1<0$ nên nhánh phải đi xuống, trái với đồ thị đi lên.",
+        "C": "Sai: $y'=3x^2+3>0$ với mọi $x\\in\\mathbb{R}$ nên hàm số luôn đồng biến, không có hai cực trị.",
+        "D": "Sai: cắt trục tung tại $(0;-1)$ vì hệ số tự do $d=-1$, không khớp điểm $(0;1)$ trên đồ thị."
+      }
     },
     {
       "id": "toan-mc-80",
@@ -2328,7 +2802,13 @@ window.TOAN_DATA = {
       "explanation": "Nhóm cuối $[65;70)$ có tần số $0$; nhóm cuối cùng có tần số khác $0$ là $[60;65)$. Vậy $R=65-40=25$ (kg).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tính nhầm đến đầu mút $70$ của nhóm rỗng $[65;70)$ có tần số $0$ ($70-40=30$).",
+        "B": "Sai: $5$ là độ rộng của mỗi khoảng ghép, không phải khoảng biến thiên toàn mẫu.",
+        "C": "Sai: lấy sai hiệu hai đầu mút (khoảng biến thiên đúng là $65-40=25$ kg).",
+        "D": "Đúng: nhóm $[65;70)$ có tần số $0$ nên dữ liệu kết thúc ở nhóm $[60;65)$, suy ra $R=65-40=25$ kg."
+      }
     },
     {
       "id": "toan-mc-81",
@@ -2357,7 +2837,13 @@ window.TOAN_DATA = {
       "explanation": "$n=4+10+14+8+4+0=40$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $6$ là tổng số nhóm trong bảng, không phải cỡ mẫu.",
+        "B": "Sai: $5$ là số nhóm có tần số khác $0$, không phải tổng tần số.",
+        "C": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=4+10+14+8+4+0=40$.",
+        "D": "Sai: cộng thiếu một nhóm có tần số $4$ ($40-4=36$)."
+      }
     },
     {
       "id": "toan-mc-82",
@@ -2386,7 +2872,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $42{,}5;\\,47{,}5;\\,52{,}5;\\,57{,}5;\\,62{,}5$ (nhóm cuối có tần số $0$ không ảnh hưởng). $\\overline{x}=\\dfrac{2090}{40}=52{,}25$.\n$s^2=\\dfrac{4\\cdot42{,}5^2+10\\cdot47{,}5^2+14\\cdot52{,}5^2+8\\cdot57{,}5^2+4\\cdot62{,}5^2}{40}-52{,}25^2=2761{,}25-2730{,}0625=31{,}1875\\approx31{,}19$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $\\overline{x}=52{,}25$ và phương sai $s^2=2761{,}25-52{,}25^2=31{,}1875\\approx 31{,}19$.",
+        "B": "Sai: $5{,}58=\\sqrt{31{,}1875}$ là độ lệch chuẩn $s$, đề bài hỏi phương sai $s^2$.",
+        "C": "Sai: $52{,}25$ là số trung bình $\\overline{x}$, không phải phương sai $s^2$.",
+        "D": "Sai: chia tổng bình phương độ lệch cho $n-1=39$ ($31{,}1875\\cdot\\frac{40}{39}\\approx 31{,}99$) thay vì chia cho $n=40$."
+      }
     },
     {
       "id": "toan-mc-83",
@@ -2415,7 +2907,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình hộp: $\\overrightarrow{DA}+\\overrightarrow{DC}+\\overrightarrow{DD'}=\\overrightarrow{DB'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{DB}=\\overrightarrow{DA}+\\overrightarrow{DC}$, còn thiếu thành phần cạnh bên $\\overrightarrow{DD'}$.",
+        "B": "Sai: tổng ba vectơ xuất phát từ $D$ phải có điểm đầu là $D$, không phải $\\overrightarrow{BD'}$.",
+        "C": "Đúng: theo quy tắc hình hộp tại đỉnh $D$, $\\overrightarrow{DA}+\\overrightarrow{DC}+\\overrightarrow{DD'}=\\overrightarrow{DB'}$.",
+        "D": "Sai: $\\overrightarrow{D'B}$ nối từ $D'$ đến $B$, không phải đường chéo $\\overrightarrow{DB'}$ xuất phát từ $D$."
+      }
     },
     {
       "id": "toan-mc-84",
@@ -2444,7 +2942,13 @@ window.TOAN_DATA = {
       "explanation": "$2\\vec{a}=(4;-2;6)$, $3\\vec{c}=(0;3;3)$. $\\vec{u}=(4-1-0;\\,-2-0-3;\\,6+2-3)=(3;-5;5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tính nhầm hoành độ và cao độ khi trừ $\\vec{b}=(1;0;-2)$ (nhầm $4+1=5$ và $6-2-3=1$).",
+        "B": "Đúng: $2\\vec{a}=(4;-2;6)$, $3\\vec{c}=(0;3;3)$ nên $\\vec{u}=(4-1-0;-2-0-3;6-(-2)-3)=(3;-5;5)$.",
+        "C": "Sai: tính nhầm thành $2\\vec{a}-\\vec{b}+3\\vec{c}=(3;1;11)$ (cộng $3\\vec{c}$ thay vì trừ $3\\vec{c}$).",
+        "D": "Sai: thiếu thành phần $-3\\vec{c}$ ở tung độ ($-2-0=-2$ thay vì $-2-3=-5$)."
+      }
     },
     {
       "id": "toan-mc-85",
@@ -2473,7 +2977,13 @@ window.TOAN_DATA = {
       "explanation": "$\\vec{a}=4\\vec{i}+0\\vec{j}-\\vec{k}\\Rightarrow\\vec{a}=(4;0;-1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: đặt nhầm hệ số $-1$ của $\\vec{k}$ vào vị trí tung độ $y$ thay vì cao độ $z$.",
+        "B": "Đúng: $\\vec{a}=4\\vec{i}+0\\vec{j}-1\\vec{k}$ nên tọa độ là $(4;0;-1)$.",
+        "C": "Sai: dịch nhầm hệ số $4$ của $\\vec{i}$ sang vị trí $y$ và gán $x=0$.",
+        "D": "Sai: ngược dấu cả hoành độ và cao độ so với $4\\vec{i}-\\vec{k}$."
+      }
     },
     {
       "id": "toan-mc-86",
@@ -2502,7 +3012,13 @@ window.TOAN_DATA = {
       "explanation": "$G\\left(\\dfrac{2-1+5}{3};\\dfrac{1+4-2}{3};\\dfrac{-3+2+4}{3}\\right)=(2;1;1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(6;3;3)$ là tổng tọa độ $A+B+C$, quên chia cho $3$.",
+        "B": "Sai: chia cho $2$ thay vì chia cho $3$ khi tính tọa độ trọng tâm tam giác.",
+        "C": "Sai: sai dấu tung độ: $\\dfrac{1+4-2}{3}=1$, không phải $-1$.",
+        "D": "Đúng: trọng tâm $G=\\left(\\dfrac{2-1+5}{3};\\dfrac{1+4-2}{3};\\dfrac{-3+2+4}{3}\\right)=(2;1;1)$."
+      }
     },
     {
       "id": "toan-mc-87",
@@ -2531,7 +3047,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(-3;2)$ ta có $f'(x)>0$ nên hàm số đồng biến trên $(-3;2)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-3)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "B": "Đúng: trên khoảng $(-3;2)$, $f'(x)>0$ nên hàm số đồng biến.",
+        "C": "Sai: trên $(2;+\\infty)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "D": "Sai: trên $(2;+\\infty)$ thì $f'(x)<0$ (nghịch biến) nên không đồng biến trên toàn $(-3;+\\infty)$."
+      }
     },
     {
       "id": "toan-mc-88",
@@ -2560,7 +3082,13 @@ window.TOAN_DATA = {
       "explanation": "$y'$ đổi dấu từ âm sang dương khi qua $x=1$ nên điểm cực tiểu của hàm số là $x=1$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $y'$ đổi dấu từ âm sang dương khi qua $x=1$ nên điểm cực tiểu là $x=1$.",
+        "B": "Sai: $x=-1$ là điểm cực đại (nơi $y'$ đổi dấu từ dương sang âm), không phải điểm cực tiểu.",
+        "C": "Sai: $x=0$ không phải điểm cực trị (chỉ là một giá trị trung gian hoặc giá trị cực tiểu $y_{\\text{CT}}$).",
+        "D": "Sai: $4$ là giá trị cực đại $y_{\\text{CĐ}}$ (hoặc giá trị khác), không phải điểm cực tiểu $x=1$."
+      }
     },
     {
       "id": "toan-mc-89",
@@ -2589,7 +3117,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[0;3]$, điểm cao nhất của đồ thị là $(2;5)$. Vậy $\\max\\limits_{[0;3]}f(x)=5$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $1$ chưa phải tung độ lớn nhất vì tại $x=2$ hàm số đạt giá trị $5>1$.",
+        "B": "Sai: $3$ là đầu mút phải của đoạn $[0;3]$ (hoặc giá trị tại biên), nhỏ hơn $f(2)=5$.",
+        "C": "Đúng: trên đoạn $[0;3]$, điểm cao nhất của đồ thị là $(2;5)$ nên $\\max_{[0;3]}f(x)=5$.",
+        "D": "Sai: $2$ là hoành độ điểm đạt cực đại, còn giá trị lớn nhất là tung độ $f(2)=5$."
+      }
     },
     {
       "id": "toan-mc-90",
@@ -2618,7 +3152,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{-6}{2x+3}=0$ nên tiệm cận ngang là $y=0$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $\\lim_{x\\to\\pm\\infty}\\dfrac{-6}{2x+3}=0$ (bậc tử nhỏ hơn bậc mẫu) nên tiệm cận ngang là $y=0$.",
+        "B": "Sai: $-6$ là hệ số tử số, không phải giới hạn khi $x\\to\\pm\\infty$.",
+        "C": "Sai: $\\dfrac{-6}{2}=-3$ là sai vì tử là hằng số $-6$ (bậc $0$), không chứa $x$.",
+        "D": "Sai: $x=-\\dfrac{3}{2}$ là tiệm cận đứng (nghiệm mẫu $2x+3=0$), không phải tiệm cận ngang."
+      }
     },
     {
       "id": "toan-mc-91",
@@ -2647,7 +3187,13 @@ window.TOAN_DATA = {
       "explanation": "Nhánh bên phải đi lên nên $a>0$; đồ thị cắt $Oy$ tại điểm có tung độ âm; hai điểm cực trị có hoành độ $x=-2$ và $x=0$. Hàm $y=x^3+3x^2-2$ có $y'=3x^2+6x=0\\Leftrightarrow x=0$ hoặc $x=-2$, $y(0)=-2<0$: phù hợp.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hệ số $a=-1<0$ nên nhánh phải đi xuống, trái với đồ thị đi lên.",
+        "B": "Đúng: $a=1>0$ (nhánh phải đi lên), $y(0)=-2<0$, và $y'=3x^2+6x=0$ cho cực trị tại $x=-2$ và $x=0$.",
+        "C": "Sai: $y'=3x^2-6x=0\\Leftrightarrow x=0$ hoặc $x=2$, cực trị nằm bên phải trục tung ($x=2$) thay vì $x=-2$.",
+        "D": "Sai: $y'=3x^2+3>0$ với mọi $x\\in\\mathbb{R}$ nên hàm số luôn đồng biến, không có cực trị."
+      }
     },
     {
       "id": "toan-mc-92",
@@ -2676,7 +3222,13 @@ window.TOAN_DATA = {
       "explanation": "Nhóm đầu tiên có tần số khác $0$ là $[30;40)$, nhóm cuối cùng có tần số khác $0$ là $[50;60)$. Vậy $R=60-30=30$ (cm).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tính sai hiệu đầu mút (khoảng biến thiên đúng là $60-30=30$ cm).",
+        "B": "Sai: $40$ là cỡ mẫu $n$, không phải khoảng biến thiên $R$.",
+        "C": "Sai: $26$ là tần số của nhóm $[50;60)$, không phải khoảng biến thiên.",
+        "D": "Đúng: dữ liệu có tần số khác $0$ từ nhóm $[30;40)$ đến $[50;60)$ nên $R=60-30=30$ cm."
+      }
     },
     {
       "id": "toan-mc-93",
@@ -2705,7 +3257,13 @@ window.TOAN_DATA = {
       "explanation": "$n=0+14+0+26+0=40$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $2$ là số nhóm có tần số khác $0$, không phải cỡ mẫu.",
+        "B": "Sai: $26$ chỉ là tần số của nhóm $[50;60)$, bỏ sót tần số $14$ của nhóm $[30;40)$.",
+        "C": "Sai: $5$ là tổng số nhóm trong bảng, không phải tổng tần số.",
+        "D": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=0+14+0+26+0=40$."
+      }
     },
     {
       "id": "toan-mc-94",
@@ -2734,7 +3292,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $35;\\,55$. $\\overline{x}=\\dfrac{14\\cdot35+26\\cdot55}{40}=48$.\n$s^2=\\dfrac{14\\cdot35^2+26\\cdot55^2}{40}-48^2=2395-2304=91$; $s=\\sqrt{91}\\approx9{,}54$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $91$ là phương sai $s^2$, chưa lấy căn bậc hai để ra độ lệch chuẩn $s=\\sqrt{91}\\approx 9{,}54$.",
+        "B": "Sai: $48$ là số trung bình $\\overline{x}$, không phải độ lệch chuẩn $s$.",
+        "C": "Đúng: $\\overline{x}=48$ và $s^2=91$ nên độ lệch chuẩn $s=\\sqrt{91}\\approx 9{,}54$.",
+        "D": "Sai: tính sai phương sai hoặc làm tròn sai (độ lệch chuẩn đúng là $\\sqrt{91}\\approx 9{,}54$)."
+      }
     },
     {
       "id": "toan-mc-95",
@@ -2763,7 +3327,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình hộp tại đỉnh $D'$: $\\overrightarrow{D'A'}+\\overrightarrow{D'C'}+\\overrightarrow{D'D}=\\overrightarrow{D'B}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{D'B'}=\\overrightarrow{D'A'}+\\overrightarrow{D'C'}$, còn thiếu cạnh bên $\\overrightarrow{D'D}$.",
+        "B": "Sai: tổng ba vectơ xuất phát từ đỉnh $D'$ phải có điểm đầu là $D'$, tức $\\overrightarrow{D'B}$, không phải $\\overrightarrow{DB'}$.",
+        "C": "Đúng: theo quy tắc hình hộp tại đỉnh $D'$, $\\overrightarrow{D'A'}+\\overrightarrow{D'C'}+\\overrightarrow{D'D}=\\overrightarrow{D'B}$.",
+        "D": "Sai: $\\overrightarrow{BD'}$ ngược hướng với tổng $\\overrightarrow{D'B}$ ($\\overrightarrow{BD'}=-\\overrightarrow{D'B}$)."
+      }
     },
     {
       "id": "toan-mc-96",
@@ -2792,7 +3362,13 @@ window.TOAN_DATA = {
       "explanation": "$2\\vec{a}=(-4;6;2)$, $-\\vec{b}=(-4;1;-2)$, $3\\vec{c}=(3;0;-9)$. Vậy $\\vec{u}=(-5;7;-9)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tính nhầm thành $2\\vec{a}+\\vec{b}+3\\vec{c}$ (cộng $\\vec{b}$ thay vì trừ $\\vec{b}$ ở hoành/cao độ).",
+        "B": "Đúng: $2\\vec{a}-\\vec{b}+3\\vec{c}=(-4-4+3;6-(-1)+0;2-2-9)=(-5;7;-9)$.",
+        "C": "Sai: tính sai hoành độ ($-4-4-3=-11$) và sai dấu cao độ ($+9$ thay vì $-9$).",
+        "D": "Sai: sai dấu cao độ: $2-2-9=-9$, không phải $+9$."
+      }
     },
     {
       "id": "toan-mc-97",
@@ -2821,7 +3397,13 @@ window.TOAN_DATA = {
       "explanation": "$\\overrightarrow{AO}=(0-x_A;0-y_A;0-z_A)=(3;-2;5)\\Rightarrow A(-3;2;-5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(3;-2;5)$ là tọa độ của $\\overrightarrow{OA}$, còn ở đây đề cho $\\overrightarrow{AO}=-\\overrightarrow{OA}$.",
+        "B": "Sai: chỉ đổi dấu hoành độ và cao độ, quên đổi dấu tung độ ($y_A=-(-2)=2$).",
+        "C": "Sai: chỉ đổi dấu tung độ, quên đổi dấu hoành độ và cao độ.",
+        "D": "Đúng: $\\overrightarrow{AO}=(-x_A;-y_A;-z_A)=(3;-2;5)$ nên $A(-3;2;-5)$."
+      }
     },
     {
       "id": "toan-mc-98",
@@ -2850,7 +3432,13 @@ window.TOAN_DATA = {
       "explanation": "$I\\left(\\dfrac{2-4}{2};\\dfrac{-5+1}{2};\\dfrac{7+3}{2}\\right)=(-1;-2;5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: trung điểm $I=\\left(\\dfrac{2-4}{2};\\dfrac{-5+1}{2};\\dfrac{7+3}{2}\\right)=(-1;-2;5)$.",
+        "B": "Sai: $(-2;-4;10)$ là tổng tọa độ $A+B$, quên chia cho $2$.",
+        "C": "Sai: $(3;-3;2)$ là $\\dfrac{A-B}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$).",
+        "D": "Sai: $(-3;3;-2)$ là $\\dfrac{B-A}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$)."
+      }
     },
     {
       "id": "toan-mc-99",
@@ -2879,7 +3467,13 @@ window.TOAN_DATA = {
       "explanation": "Trên khoảng $(-1;4)$ ta có $f'(x)<0$ nên hàm số nghịch biến trên $(-1;4)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-1)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "B": "Sai: trên $(4;+\\infty)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "C": "Sai: trên $(4;+\\infty)$ thì $f'(x)>0$ (đồng biến) nên không nghịch biến trên toàn $(-1;+\\infty)$.",
+        "D": "Đúng: trên khoảng $(-1;4)$, $f'(x)<0$ nên hàm số nghịch biến."
+      }
     },
     {
       "id": "toan-mc-100",
@@ -2908,7 +3502,13 @@ window.TOAN_DATA = {
       "explanation": "Hàm số đạt cực tiểu tại $x=0$, giá trị cực tiểu $y_{\\text{CT}}=-2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $0$ là điểm cực tiểu $x_{\\text{CT}}=0$ (hoành độ), không phải giá trị cực tiểu $y_{\\text{CT}}$.",
+        "B": "Sai: $7$ là giá trị cực đại $y_{\\text{CĐ}}$ (hoặc giá trị dương khác), không phải giá trị cực tiểu.",
+        "C": "Sai: $3$ là giá trị tại một điểm khác trên bảng biến thiên, không phải giá trị cực tiểu $y_{\\text{CT}}=-2$.",
+        "D": "Đúng: hàm số đạt cực tiểu tại $x=0$ với giá trị cực tiểu $y_{\\text{CT}}=f(0)=-2$."
+      }
     },
     {
       "id": "toan-mc-101",
@@ -2937,7 +3537,13 @@ window.TOAN_DATA = {
       "explanation": "Trên đoạn $[-1;1]$, điểm cao nhất của đồ thị là $(0;1)$. Vậy $\\max\\limits_{[-1;1]}f(x)=1$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $0$ là hoành độ điểm đạt cực đại, còn tung độ lớn nhất là $f(0)=1$.",
+        "B": "Sai: $2$ vượt quá tung độ cao nhất trên đoạn $[-1;1]$ (điểm cao nhất là $(0;1)$).",
+        "C": "Đúng: trên đoạn $[-1;1]$, điểm cao nhất của đồ thị là $(0;1)$ nên $\\max_{[-1;1]}f(x)=1$.",
+        "D": "Sai: $-1$ là đầu mút trái của đoạn $[-1;1]$ (hoặc giá trị nhỏ hơn $1$), không phải giá trị lớn nhất."
+      }
     },
     {
       "id": "toan-mc-102",
@@ -2966,7 +3572,13 @@ window.TOAN_DATA = {
       "explanation": "$\\lim\\limits_{x\\to-\\infty}y=1$, $\\lim\\limits_{x\\to+\\infty}y=3$ nên có hai tiệm cận ngang $y=1$, $y=3$; $\\lim\\limits_{x\\to-1^-}y=-\\infty$ nên có tiệm cận đứng $x=-1$. Tổng cộng $3$ đường tiệm cận.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: có $2$ tiệm cận ngang là $y=1$, $y=3$ và $1$ tiệm cận đứng là $x=-1$, tổng cộng $3$ đường.",
+        "B": "Sai: bỏ sót một đường tiệm cận (hai giới hạn ở $\\pm\\infty$ khác nhau nên cho $2$ tiệm cận ngang cộng $1$ tiệm cận đứng).",
+        "C": "Sai: chỉ đếm tiệm cận đứng mà bỏ sót hai tiệm cận ngang $y=1$ và $y=3$.",
+        "D": "Sai: đếm thừa đường tiệm cận (bảng biến thiên chỉ có $2$ tiệm cận ngang và $1$ tiệm cận đứng)."
+      }
     },
     {
       "id": "toan-mc-103",
@@ -2995,7 +3607,13 @@ window.TOAN_DATA = {
       "explanation": "Nhánh bên phải đi xuống nên $a<0$; đồ thị đi qua $(0;2)$, đạt cực tiểu tại $(-2;-2)$ và cực đại tại $(0;2)$. Hàm $y=-x^3-3x^2+2$ có $y'=-3x^2-6x=0\\Leftrightarrow x=0$ hoặc $x=-2$, $y(-2)=-2$: phù hợp.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hệ số $a=1>0$ nên nhánh phải đi lên, trái với đồ thị đi xuống.",
+        "B": "Sai: $y'=-3x^2+6x=0\\Leftrightarrow x=0$ hoặc $x=2$, cực trị thứ hai nằm ở $x=2$ thay vì $x=-2$.",
+        "C": "Đúng: $a=-1<0$ (nhánh phải đi xuống), qua $(0;2)$ và $y'=-3x^2-6x=0$ cho cực trị tại $(0;2)$ và $(-2;-2)$.",
+        "D": "Sai: $y'=-3x^2-3<0$ với mọi $x\\in\\mathbb{R}$ nên hàm số luôn nghịch biến, không có hai cực trị."
+      }
     },
     {
       "id": "toan-mc-104",
@@ -3024,7 +3642,13 @@ window.TOAN_DATA = {
       "explanation": "Nhóm đầu tiên $[8;10)$ có tần số $4\\ne0$, nhóm cuối cùng có tần số khác $0$ là $[14;16)$. Vậy $R=16-8=8$ (giờ).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $10$ là hiệu sai đầu mút hoặc đầu mút trên của nhóm đầu $[8;10)$.",
+        "B": "Sai: tính sai hiệu hai đầu mút (khoảng biến thiên đúng là $16-8=8$ giờ).",
+        "C": "Đúng: dữ liệu có tần số khác $0$ từ nhóm $[8;10)$ đến $[14;16)$ nên $R=16-8=8$ giờ.",
+        "D": "Sai: $24$ là tần số của nhóm $[14;16)$, không phải khoảng biến thiên."
+      }
     },
     {
       "id": "toan-mc-105",
@@ -3053,7 +3677,13 @@ window.TOAN_DATA = {
       "explanation": "$n=4+12+0+24+0=40$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $5$ là tổng số nhóm trong bảng số liệu, không phải cỡ mẫu.",
+        "B": "Sai: $24$ chỉ là tần số của nhóm $[14;16)$, bỏ sót tần số của các nhóm trước.",
+        "C": "Sai: $3$ là số nhóm có tần số khác $0$, không phải tổng tần số.",
+        "D": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=4+12+0+24+0=40$."
+      }
     },
     {
       "id": "toan-mc-106",
@@ -3082,7 +3712,13 @@ window.TOAN_DATA = {
       "explanation": "Giá trị đại diện: $9;\\,11;\\,15$. $\\overline{x}=\\dfrac{4\\cdot9+12\\cdot11+24\\cdot15}{40}=13{,}2$.\n$s^2=\\dfrac{4\\cdot9^2+12\\cdot11^2+24\\cdot15^2}{40}-13{,}2^2=179{,}4-174{,}24=5{,}16$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $2{,}27=\\sqrt{5{,}16}$ là độ lệch chuẩn $s$, đề bài hỏi phương sai $s^2$.",
+        "B": "Đúng: $\\overline{x}=13{,}2$ nên phương sai $s^2=179{,}4-13{,}2^2=5{,}16$.",
+        "C": "Sai: $13{,}20$ là số trung bình $\\overline{x}$, không phải phương sai $s^2$.",
+        "D": "Sai: tính sai phương sai từ các giá trị đại diện (phương sai đúng là $5{,}16$)."
+      }
     },
     {
       "id": "toan-mc-107",
@@ -3111,7 +3747,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình bình hành $A'B'C'D'$: $\\overrightarrow{A'B'}+\\overrightarrow{A'D'}=\\overrightarrow{A'C'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{A'C}$ là đường chéo hình hộp (cần cộng thêm $\\overrightarrow{A'A}$), không phải đường chéo mặt đáy $A'B'C'D'$.",
+        "B": "Đúng: $A'B'C'D'$ là hình bình hành nên theo quy tắc hình bình hành, $\\overrightarrow{A'B'}+\\overrightarrow{A'D'}=\\overrightarrow{A'C'}$.",
+        "C": "Sai: điểm đầu của tổng hai vectơ là $A'$, không phải $A$, và thiếu thành phần cạnh bên.",
+        "D": "Sai: $\\overrightarrow{B'D'}=\\overrightarrow{A'D'}-\\overrightarrow{A'B'}$ (hiệu hai vectơ), không phải tổng."
+      }
     },
     {
       "id": "toan-mc-108",
@@ -3140,7 +3782,13 @@ window.TOAN_DATA = {
       "explanation": "$3\\vec{a}=(18;-6;9)$, $2\\vec{b}=(2;8;-4)$, $-\\vec{c}=(-2;1;0)$. Vậy $\\vec{u}=(18;3;5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $3\\vec{a}=(18;-6;9)$, $2\\vec{b}=(2;8;-4)$, $-\\vec{c}=(-2;1;0)$ nên $\\vec{u}=(18;3;5)$.",
+        "B": "Sai: tính nhầm thành $3\\vec{a}-2\\vec{b}$ hoặc sai dấu khi cộng trừ các tọa độ.",
+        "C": "Sai: tính nhầm thành $3\\vec{a}+2\\vec{b}+\\vec{c}=(22;1;5)$ (cộng $\\vec{c}$ thay vì trừ $\\vec{c}$).",
+        "D": "Sai: sai tung độ: $-6+8-(-1)=3$, không phải $1$ (nhầm $-(-1)$ thành $-1$)."
+      }
     },
     {
       "id": "toan-mc-109",
@@ -3169,7 +3817,13 @@ window.TOAN_DATA = {
       "explanation": "$\\overrightarrow{BO}=(-x_B;-y_B;-z_B)=(-4;1;-6)\\Rightarrow B(4;-1;6)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $\\overrightarrow{BO}=(-x_B;-y_B;-z_B)=(-4;1;-6)$ suy ra $B(4;-1;6)$.",
+        "B": "Sai: $(-4;1;-6)$ là tọa độ của $\\overrightarrow{OB}$, còn đề bài cho $\\overrightarrow{BO}=-\\overrightarrow{OB}$.",
+        "C": "Sai: chỉ đổi dấu hoành độ và cao độ, quên đổi dấu tung độ ($y_B=-1$).",
+        "D": "Sai: chỉ đổi dấu tung độ, quên đổi dấu hoành độ ($x_B=4$) và cao độ ($z_B=6$)."
+      }
     },
     {
       "id": "toan-mc-110",
@@ -3198,7 +3852,13 @@ window.TOAN_DATA = {
       "explanation": "$G\\left(\\dfrac{4+1-2}{3};\\dfrac{-2+5+0}{3};\\dfrac{3+0+6}{3}\\right)=(1;1;3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(3;3;9)$ là tổng tọa độ $A+B+C$, quên chia cho $3$.",
+        "B": "Đúng: trọng tâm $G=\\left(\\dfrac{4+1-2}{3};\\dfrac{-2+5+0}{3};\\dfrac{3+0+6}{3}\\right)=(1;1;3)$.",
+        "C": "Sai: sai dấu tung độ: $\\dfrac{-2+5+0}{3}=1$, không phải $-1$.",
+        "D": "Sai: tính sai hoành độ: $\\dfrac{4+1-2}{3}=1$, không phải $2$."
+      }
     },
     {
       "id": "toan-mc-111",
@@ -3227,7 +3887,13 @@ window.TOAN_DATA = {
       "explanation": "Dựa vào bảng xét dấu đạo hàm, ta có $f'(x) > 0$ với mọi $x \\in (-2; 1)$, nên hàm số đồng biến trên khoảng $(-2; 1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(-\\infty;-2)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "B": "Sai: trên $(1;+\\infty)$, $f'(x)<0$ nên hàm số nghịch biến, không đồng biến.",
+        "C": "Sai: trên $(-\\infty;-2)$ thì $f'(x)<0$ (nghịch biến) nên không đồng biến trên toàn $(-\\infty;1)$.",
+        "D": "Đúng: trên khoảng $(-2;1)$, $f'(x)>0$ nên hàm số đồng biến."
+      }
     },
     {
       "id": "toan-mc-112",
@@ -3256,7 +3922,13 @@ window.TOAN_DATA = {
       "explanation": "Từ bảng biến thiên, đạo hàm $y'$ đổi dấu từ âm sang dương qua $x = 2$, nên hàm số đạt cực tiểu tại $x = 2$ và giá trị cực tiểu của hàm số là $y_{\\text{CT}} = 0$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $4$ là giá trị cực đại $y_{\\text{CĐ}}$ (hoặc giá trị khác trên bảng), không phải giá trị cực tiểu $y_{\\text{CT}}=0$.",
+        "B": "Sai: $2$ là điểm cực tiểu $x_{\\text{CT}}=2$ (hoành độ), không phải giá trị cực tiểu $y_{\\text{CT}}$.",
+        "C": "Đúng: $y'$ đổi dấu từ âm sang dương qua $x=2$ nên giá trị cực tiểu là $y_{\\text{CT}}=f(2)=0$.",
+        "D": "Sai: $1$ không phải giá trị cực tiểu trên bảng biến thiên (giá trị cực tiểu là $0$)."
+      }
     },
     {
       "id": "toan-mc-113",
@@ -3285,7 +3957,13 @@ window.TOAN_DATA = {
       "explanation": "Quan sát đồ thị trên đoạn $[0; 3]$, điểm cao nhất của đồ thị là $(2; 3)$, do đó giá trị lớn nhất của hàm số trên $[0; 3]$ bằng $3$ (đạt tại $x = 2$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: trên đoạn $[0;3]$, điểm cao nhất của đồ thị là $(2;3)$ nên $\\max_{[0;3]}f(x)=3$.",
+        "B": "Sai: $-1$ là giá trị nhỏ nhất (hoặc giá trị âm) trên đoạn $[0;3]$, không phải giá trị lớn nhất.",
+        "C": "Sai: $2$ là hoành độ điểm đạt cực đại, còn giá trị lớn nhất là tung độ $f(2)=3$.",
+        "D": "Sai: $0$ là đầu mút trái của đoạn $[0;3]$ (hoặc giá trị thấp hơn $3$), không phải giá trị lớn nhất."
+      }
     },
     {
       "id": "toan-mc-114",
@@ -3314,7 +3992,13 @@ window.TOAN_DATA = {
       "explanation": "Ta có $\\lim_{x \\to 1^+} y = +\\infty$ và $\\lim_{x \\to 1^-} y = -\\infty$ nên tiệm cận đứng là $x = 1$. Ngoài ra $\\lim_{x \\to \\pm\\infty} \\frac{2x+3}{x-1} = 2$ nên tiệm cận ngang là $y = 2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $x-1=0\\Leftrightarrow x=1$ (tử $2(1)+3=5\\ne 0$) là tiệm cận đứng; $\\lim_{x\\to\\pm\\infty}y=2$ là tiệm cận ngang.",
+        "B": "Sai: sai dấu tiệm cận đứng; nghiệm của mẫu $x-1=0$ là $x=1$, không phải $x=-1$.",
+        "C": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{3}{-1}=-3$ thay vì tỉ số hệ số của $x$ là $2$.",
+        "D": "Sai: đảo ngược hai đường tiệm cận ($x=1$ là tiệm cận đứng và $y=2$ là tiệm cận ngang)."
+      }
     },
     {
       "id": "toan-mc-115",
@@ -3343,7 +4027,13 @@ window.TOAN_DATA = {
       "explanation": "Nhánh phải của đồ thị đi lên ($\\lim_{x \\to +\\infty} y = +\\infty$) nên hệ số $a > 0$, loại A và D. Đồ thị đi qua điểm cực đại $(-1; 3)$, giao trục tung tại $(0; 1)$ và qua điểm cực tiểu $(1; -1)$. Thay vào $y = x^3 - 3x + 1$: $y(-1) = 3$, $y(0) = 1$, $y(1) = -1$, thỏa mãn.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hệ số $a=-1<0$ nên nhánh phải đi xuống, trái với đồ thị đi lên.",
+        "B": "Đúng: $a=1>0$ (nhánh phải đi lên), qua $(0;1)$, cực đại $(-1;3)$ và cực tiểu $(1;-1)$.",
+        "C": "Sai: $y'=3x^2+3>0$ với mọi $x\\in\\mathbb{R}$ nên hàm số luôn đồng biến, không có hai cực trị.",
+        "D": "Sai: $a=-1<0$ (nhánh phải đi xuống) và $y'=-3x^2-3<0$ nên không có cực trị."
+      }
     },
     {
       "id": "toan-mc-116",
@@ -3372,7 +4062,13 @@ window.TOAN_DATA = {
       "explanation": "Khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối và đầu mút trái của nhóm đầu: $R = 35 - 10 = 25$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $35$ là đầu mút phải lớn nhất của bảng số liệu, chưa trừ đi đầu mút trái $10$.",
+        "B": "Sai: $10$ là đầu mút trái nhỏ nhất, không phải khoảng biến thiên $R=35-10$.",
+        "C": "Sai: tính sai hiệu hai đầu mút (khoảng biến thiên đúng là $35-10=25$).",
+        "D": "Đúng: khoảng biến thiên bằng hiệu giữa đầu mút phải nhóm cuối và đầu mút trái nhóm đầu: $R=35-10=25$."
+      }
     },
     {
       "id": "toan-mc-117",
@@ -3401,7 +4097,13 @@ window.TOAN_DATA = {
       "explanation": "Cỡ mẫu $n = 4 + 7 + 10 + 6 + 3 = 30$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=4+7+10+6+3=30$.",
+        "B": "Sai: $35$ là đầu mút phải lớn nhất của bảng (giá trị biến lượng), không phải tổng tần số.",
+        "C": "Sai: $5$ là số nhóm (hoặc độ rộng mỗi nhóm), không phải cỡ mẫu.",
+        "D": "Sai: $10$ chỉ là tần số lớn nhất của một nhóm, không phải tổng tần số."
+      }
     },
     {
       "id": "toan-mc-118",
@@ -3430,7 +4132,13 @@ window.TOAN_DATA = {
       "explanation": "Các giá trị đại diện lần lượt là $12,5; 17,5; 22,5; 27,5; 32,5$. Số trung bình $\\bar{x} = \\frac{4 \\cdot 12,5 + 7 \\cdot 17,5 + 10 \\cdot 22,5 + 6 \\cdot 27,5 + 3 \\cdot 32,5}{30} = \\frac{660}{30} = 22$. Phương sai $s^2 = \\frac{4(12,5-22)^2 + 7(17,5-22)^2 + 10(22,5-22)^2 + 6(27,5-22)^2 + 3(32,5-22)^2}{30} = \\frac{1017,5}{30} \\approx 33,9167$. Độ lệch chuẩn $s = \\sqrt{s^2} \\approx 5,82$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $33{,}92$ là phương sai $s^2\\approx 33{,}9167$, chưa lấy căn bậc hai để ra độ lệch chuẩn $s$.",
+        "B": "Sai: $22{,}00$ là số trung bình $\\overline{x}=22$, không phải độ lệch chuẩn $s$.",
+        "C": "Đúng: $\\overline{x}=22$ và $s^2=\\dfrac{1017{,}5}{30}\\approx 33{,}9167$ nên độ lệch chuẩn $s=\\sqrt{s^2}\\approx 5{,}82$.",
+        "D": "Sai: tính sai phương sai hoặc giá trị đại diện (độ lệch chuẩn đúng là $5{,}82$)."
+      }
     },
     {
       "id": "toan-mc-119",
@@ -3459,7 +4167,13 @@ window.TOAN_DATA = {
       "explanation": "Theo quy tắc hình hộp, với hình hộp $ABCD.A'B'C'D'$ ta luôn có $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, còn thiếu thành phần cạnh bên $\\overrightarrow{AA'}$.",
+        "B": "Đúng: theo quy tắc hình hộp tại đỉnh $A$, $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$.",
+        "C": "Sai: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$ (đường chéo đáy), không thể bằng đường chéo hình hộp $\\overrightarrow{AC'}$.",
+        "D": "Sai: $\\overrightarrow{AB}+\\overrightarrow{AA'}=\\overrightarrow{AB'}$ (đường chéo mặt bên $ABB'A'$), không phải $\\overrightarrow{AC}$."
+      }
     },
     {
       "id": "toan-mc-120",
@@ -3488,7 +4202,13 @@ window.TOAN_DATA = {
       "explanation": "Ta có $\\vec{a} = -2\\vec{i} + 0\\vec{j} + 5\\vec{k}$, suy ra tọa độ của vectơ $\\vec{a}$ là $(-2; 0; 5)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: đặt nhầm hệ số $5$ của $\\vec{k}$ vào vị trí tung độ $y$ thay vì cao độ $z$.",
+        "B": "Đúng: $\\vec{a}=-2\\vec{i}+0\\vec{j}+5\\vec{k}$ nên tọa độ của $\\vec{a}$ là $(-2;0;5)$.",
+        "C": "Sai: dịch nhầm hệ số $-2$ của $\\vec{i}$ sang vị trí $y$ và gán $x=0$.",
+        "D": "Sai: sai dấu hoành độ; hệ số của $\\vec{i}$ là $-2$, không phải $+2$."
+      }
     },
     {
       "id": "toan-mc-121",
@@ -3517,7 +4237,13 @@ window.TOAN_DATA = {
       "explanation": "Tọa độ trọng tâm $G$ của tam giác $ABC$ là $G\\left(\\frac{1+3+2}{3}; \\frac{2-1+5}{3}; \\frac{3+0-6}{3}\\right) = (2; 2; -1)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(6;6;-3)$ là tổng tọa độ $A+B+C$, quên chia cho $3$.",
+        "B": "Sai: chia cho $2$ ở hoành độ và tung độ thay vì chia cho $3$.",
+        "C": "Sai: sai dấu cao độ: $\\dfrac{3+0-6}{3}=-1$, không phải $+1$.",
+        "D": "Đúng: trọng tâm $G=\\left(\\dfrac{1+3+2}{3};\\dfrac{2-1+5}{3};\\dfrac{3+0-6}{3}\\right)=(2;2;-1)$."
+      }
     },
     {
       "id": "toan-mc-122",
@@ -3546,7 +4272,13 @@ window.TOAN_DATA = {
       "explanation": "Dựa vào bảng xét dấu đạo hàm, trên khoảng $(-1; 3)$ ta có $f'(x) < 0$ nên hàm số nghịch biến trên khoảng $(-1; 3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: trên $(3;+\\infty)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "B": "Đúng: trên khoảng $(-1;3)$, $f'(x)<0$ nên hàm số nghịch biến.",
+        "C": "Sai: trên $(-\\infty;-1)$, $f'(x)>0$ nên hàm số đồng biến, không nghịch biến.",
+        "D": "Sai: trên $(-\\infty;-1)$ thì $f'(x)>0$ (đồng biến) nên không nghịch biến trên toàn $(-\\infty;3)$."
+      }
     },
     {
       "id": "toan-mc-123",
@@ -3575,7 +4307,13 @@ window.TOAN_DATA = {
       "explanation": "Dựa vào bảng biến thiên, $y'$ đổi dấu từ $+$ sang $-$ khi đi qua $x = 1$ nên điểm cực đại của hàm số là $x = 1$ (giá trị cực đại bằng $2$).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $y'$ đổi dấu từ $+$ sang $-$ khi qua $x=1$ nên điểm cực đại của hàm số là $x=1$.",
+        "B": "Sai: $x=-1$ là điểm cực tiểu (nơi $y'$ đổi dấu từ $-$ sang $+$), không phải điểm cực đại.",
+        "C": "Sai: $2$ là giá trị cực đại $y_{\\text{CĐ}}=f(1)=2$ (tung độ), không phải điểm cực đại $x=1$.",
+        "D": "Sai: $-2$ là giá trị cực tiểu $y_{\\text{CT}}$, không phải điểm cực đại $x=1$."
+      }
     },
     {
       "id": "toan-mc-124",
@@ -3604,7 +4342,13 @@ window.TOAN_DATA = {
       "explanation": "Quan sát đồ thị trên đoạn $[1; 3]$, điểm thấp nhất của đồ thị là $(2; -2)$, ứng với $y = -2$ tại $x = 2$. Do đó $\\min_{[1; 3]} f(x) = -2$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $0$ không phải tung độ thấp nhất vì tại $x=2$ đồ thị xuống tới $-2<0$.",
+        "B": "Sai: $2$ là hoành độ điểm đạt cực tiểu (hoặc giá trị lớn nhất), không phải giá trị nhỏ nhất $-2$.",
+        "C": "Đúng: trên đoạn $[1;3]$, điểm thấp nhất của đồ thị là $(2;-2)$ nên $\\min_{[1;3]}f(x)=-2$.",
+        "D": "Sai: $-1$ lớn hơn $-2$, chưa phải giá trị nhỏ nhất đạt được tại $(2;-2)$."
+      }
     },
     {
       "id": "toan-mc-125",
@@ -3633,7 +4377,13 @@ window.TOAN_DATA = {
       "explanation": "Đồ thị hàm phân thức $y = \\dfrac{x-2}{2x+1}$ có $2x+1=0 \\Leftrightarrow x=-\\dfrac{1}{2}$ (làm mẫu bằng $0$ và tử khác $0$) nên TCĐ là $x = -\\dfrac{1}{2}$; $\\lim_{x\\to\\pm\\infty} \\dfrac{x-2}{2x+1} = \\dfrac{1}{2}$ nên TCN là $y = \\dfrac{1}{2}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: $2x+1=0\\Leftrightarrow x=-\\dfrac{1}{2}$ (tử khác $0$) là tiệm cận đứng; $\\lim_{x\\to\\pm\\infty}y=\\dfrac{1}{2}$ là tiệm cận ngang.",
+        "B": "Sai: sai dấu cả tiệm cận đứng (phải là $-\\tfrac{1}{2}$) và tiệm cận ngang (phải là $+\\tfrac{1}{2}$).",
+        "C": "Sai: nhầm tiệm cận ngang thành tỉ số hệ số tự do $\\dfrac{-2}{1}=-2$ thay vì tỉ số hệ số của $x$ là $\\dfrac{1}{2}$.",
+        "D": "Sai: $x=2$ là nghiệm của tử số $x-2=0$, không phải nghiệm của mẫu số $2x+1=0$."
+      }
     },
     {
       "id": "toan-mc-126",
@@ -3662,7 +4412,13 @@ window.TOAN_DATA = {
       "explanation": "Nhánh bên phải đi xuống ($\\lim_{x\\to+\\infty} y = -\\infty$) nên hệ số $a < 0$, loại A và C. Đồ thị có cực tiểu tại $(0; -2)$ và cực đại tại $(2; 2)$. Thử hàm $y = -x^3 + 3x^2 - 2$: $y' = -3x^2 + 6x = 0 \\Leftrightarrow x=0$ hoặc $x=2$, với $y(0) = -2$ và $y(2) = -8 + 12 - 2 = 2$. Chọn D.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hệ số $a=1>0$ nên nhánh phải đi lên, trái với đồ thị đi xuống.",
+        "B": "Sai: $y'=-3x^2-6x=0\\Leftrightarrow x=0$ hoặc $x=-2$, cực trị thứ hai nằm ở $x=-2$ thay vì $x=2$.",
+        "C": "Sai: hệ số $a=1>0$ (nhánh phải đi lên) và cực trị tại $x=-2, 0$, không khớp đồ thị.",
+        "D": "Đúng: $a=-1<0$ (nhánh phải đi xuống), $y'=-3x^2+6x=0$ cho cực tiểu $(0;-2)$ và cực đại $(2;2)$."
+      }
     },
     {
       "id": "toan-mc-127",
@@ -3691,7 +4447,13 @@ window.TOAN_DATA = {
       "explanation": "Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 175 - 150 = 25$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: thiếu $5$ đơn vị do lấy sai đầu mút; hiệu đúng là $175-150=25$.",
+        "B": "Đúng: khoảng biến thiên bằng hiệu giữa đầu mút lớn nhất và nhỏ nhất: $R=175-150=25$.",
+        "C": "Sai: $175$ là đầu mút phải lớn nhất của bảng số liệu, chưa trừ đi đầu mút trái $150$.",
+        "D": "Sai: $18$ là tần số lớn nhất của một nhóm, không phải khoảng biến thiên."
+      }
     },
     {
       "id": "toan-mc-128",
@@ -3720,7 +4482,13 @@ window.TOAN_DATA = {
       "explanation": "Cỡ mẫu là $n = 5 + 12 + 18 + 10 + 5 = 50$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: cỡ mẫu bằng tổng tần số các nhóm: $n=5+12+18+10+5=50$.",
+        "B": "Sai: $5$ là số nhóm (hoặc tần số nhóm đầu/cuối), không phải tổng tần số.",
+        "C": "Sai: $18$ chỉ là tần số lớn nhất của một nhóm, không phải cỡ mẫu.",
+        "D": "Sai: cộng thiếu một nhóm có tần số $5$ ($50-5=45$)."
+      }
     },
     {
       "id": "toan-mc-129",
@@ -3749,7 +4517,13 @@ window.TOAN_DATA = {
       "explanation": "Các giá trị đại diện là $152,5; 157,5; 162,5; 167,5; 172,5$. Số trung bình $\\bar{x} = \\dfrac{5\\cdot 152,5 + 12\\cdot 157,5 + 18\\cdot 162,5 + 10\\cdot 167,5 + 5\\cdot 172,5}{50} = \\dfrac{8115}{50} = 162,3$. Phương sai $s^2 = \\dfrac{5(-9,8)^2 + 12(-4,8)^2 + 18(0,2)^2 + 10(5,2)^2 + 5(10,2)^2}{50} = \\dfrac{1548}{50} = 30,96$. Độ lệch chuẩn $s = \\sqrt{30,96} \\approx 5,56$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $30{,}96$ là phương sai $s^2$, chưa lấy căn bậc hai để ra độ lệch chuẩn $s$.",
+        "B": "Đúng: $\\overline{x}=162{,}3$ và $s^2=30{,}96$ nên độ lệch chuẩn $s=\\sqrt{30{,}96}\\approx 5{,}56$.",
+        "C": "Sai: $162{,}30$ là số trung bình $\\overline{x}$, không phải độ lệch chuẩn $s$.",
+        "D": "Sai: tính sai phương sai hoặc giá trị đại diện (độ lệch chuẩn đúng là $\\sqrt{30{,}96}\\approx 5{,}56$)."
+      }
     },
     {
       "id": "toan-mc-130",
@@ -3778,7 +4552,13 @@ window.TOAN_DATA = {
       "explanation": "Trong hình hộp $ABCD.A'B'C'D'$, ta có $\\overrightarrow{B'C'} = \\overrightarrow{AD}$ và $\\overrightarrow{DD'} = \\overrightarrow{AA'}$. Theo quy tắc hình hộp: $\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'} = \\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$, còn thiếu thành phần cạnh bên $\\overrightarrow{DD'}=\\overrightarrow{AA'}$.",
+        "B": "Sai: điểm đầu của tổng ba vectơ sau khi quy về gốc $A$ là $A$, không phải $B$.",
+        "C": "Sai: tổng ba vectơ xuất phát từ $A$ phải ra đường chéo $\\overrightarrow{AC'}$, không phải $\\overrightarrow{A'C}$.",
+        "D": "Đúng: thay $\\overrightarrow{B'C'}=\\overrightarrow{AD}$ và $\\overrightarrow{DD'}=\\overrightarrow{AA'}$, theo quy tắc hình hộp được $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$."
+      }
     },
     {
       "id": "toan-mc-131",
@@ -3807,7 +4587,13 @@ window.TOAN_DATA = {
       "explanation": "Ta có $\\vec{a} - \\vec{b} = (2 - 1; 0 - (-3); -1 - 2) = (1; 3; -3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(3;-3;1)$ là tọa độ của tổng $\\vec{a}+\\vec{b}=(2+1;0-3;-1+2)$, không phải hiệu $\\vec{a}-\\vec{b}$.",
+        "B": "Sai: sai dấu tung độ: $0-(-3)=+3$, không phải $-3$.",
+        "C": "Đúng: $\\vec{a}-\\vec{b}=(2-1;0-(-3);-1-2)=(1;3;-3)$.",
+        "D": "Sai: $(-1;3;3)$ là tọa độ của hiệu ngược lại $\\vec{b}-\\vec{a}$, không phải $\\vec{a}-\\vec{b}$."
+      }
     },
     {
       "id": "toan-mc-132",
@@ -3836,7 +4622,13 @@ window.TOAN_DATA = {
       "explanation": "Vì $\\vec{a} = 1\\vec{i} + (-4)\\vec{j} + 3\\vec{k}$ nên $\\vec{a} = (1; -4; 3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hoán đổi nhầm vị trí hoành độ ($1$) và tung độ ($-4$).",
+        "B": "Sai: sai dấu tung độ; hệ số của $\\vec{j}$ là $-4$, không phải $+4$.",
+        "C": "Sai: sai dấu cao độ; hệ số của $\\vec{k}$ là $+3$, không phải $-3$.",
+        "D": "Đúng: từ $\\vec{a}=1\\vec{i}-4\\vec{j}+3\\vec{k}$ suy ra tọa độ $\\vec{a}=(1;-4;3)$."
+      }
     },
     {
       "id": "toan-mc-133",
@@ -3865,7 +4657,13 @@ window.TOAN_DATA = {
       "explanation": "Trung điểm $I$ của đoạn $AB$ có tọa độ $\\left(\\dfrac{3+(-1)}{2}; \\dfrac{-2+4}{2}; \\dfrac{5+1}{2}\\right) = (1; 1; 3)$.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: $(2;2;6)$ là tổng tọa độ $A+B$, quên chia cho $2$.",
+        "B": "Sai: $(-2;3;-2)$ là $\\dfrac{B-A}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$).",
+        "C": "Đúng: trung điểm $I=\\left(\\dfrac{3-1}{2};\\dfrac{-2+4}{2};\\dfrac{5+1}{2}\\right)=(1;1;3)$.",
+        "D": "Sai: $(2;-3;2)$ là $\\dfrac{A-B}{2}$ (lấy hiệu chia $2$ thay vì tổng chia $2$)."
+      }
     }
   ],
   "tf": [
@@ -4080,7 +4878,7 @@ window.TOAN_DATA = {
         "• a) Đúng",
         "• b) Sai: phía nam nên $y=-2$; tàu ngầm ở $(5;-2;-0{,}3)$.",
         "• c) Đúng: $(5+3;-2-4;-0{,}3-1{,}2)=(8;-6;-1{,}5)$.",
-        "• d) Đúng: $d=\\sqrt{x^2+y^2+z^2}=\\sqrt{8^2+(-6)^2+(-1{,}5)^2}=\\sqrt{64+36+2{,}25}=\\sqrt{102{,}25}\\approx10{,}11>10$.",
+        "• d) Đúng: $d=\\sqrt{x^2+y^2+z^2}=\\sqrt{8^2+(-6)^2+(-1{,}5)^2}=\\sqrt{64+36+2{,}25}=\\sqrt{102{,}25}\\approx10{,}11>10$."
       ],
       "isCalc": false,
       "steps": []
@@ -6825,6 +7623,7 @@ window.TOAN_DATA = {
     }
   ]
 };
+
 window.TOAN_DIAGRAMS = {
   "toan-mc-1": "<div class=\"figures\"><div class=\"fig-table\"><table class=\"bbt\"><tr class=\"hang-x\"><th><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.4306em;\"></span><span class=\"mord mathnormal\">x</span></span></span></span></span></th><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">−</span><span class=\"mord\">∞</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">0</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">2</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">+</span><span class=\"mord\">∞</span></span></span></span></span></td></tr><tr class=\"hang-dau\"><th><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f'(x)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 1.0019em; vertical-align: -0.25em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right: 0.1076em;\">f</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height: 0.7519em;\"><span class=\"\" style=\"top: -3.063em; margin-right: 0.05em;\"><span class=\"pstrut\" style=\"height: 2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mclose\">)</span></span></span></span></span></th><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo></mrow><annotation encoding=\"application/x-tex\">+</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">+</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">0</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo></mrow><annotation encoding=\"application/x-tex\">-</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">−</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">0</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo></mrow><annotation encoding=\"application/x-tex\">+</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">+</span></span></span></span></span></td><td class=\"\"></td></tr></table></div></div>",
   "toan-mc-2": "<div class=\"figures\"><div class=\"fig-table\"><table class=\"bbt\"><tr class=\"hang-x\"><th><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.4306em;\"></span><span class=\"mord mathnormal\">x</span></span></span></span></span></th><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">−</span><span class=\"mord\">∞</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.7278em; vertical-align: -0.0833em;\"></span><span class=\"mord\">−</span><span class=\"mord\">1</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">1</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">3</span></span></span></span></span></td><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">+</span><span class=\"mord\">∞</span></span></span></span></span></td></tr><tr class=\"hang-dau\"><th><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f'(x)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 1.0019em; vertical-align: -0.25em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right: 0.1076em;\">f</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height: 0.7519em;\"><span class=\"\" style=\"top: -3.063em; margin-right: 0.05em;\"><span class=\"pstrut\" style=\"height: 2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mclose\">)</span></span></span></span></span></th><td class=\"\"></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo></mrow><annotation encoding=\"application/x-tex\">-</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">−</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">0</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo></mrow><annotation encoding=\"application/x-tex\">+</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">+</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">0</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo></mrow><annotation encoding=\"application/x-tex\">+</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">+</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6444em;\"></span><span class=\"mord\">0</span></span></span></span></span></td><td class=\"\"><span><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo></mrow><annotation encoding=\"application/x-tex\">-</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height: 0.6667em; vertical-align: -0.0833em;\"></span><span class=\"mord\">−</span></span></span></span></span></td><td class=\"\"></td></tr></table></div></div>",

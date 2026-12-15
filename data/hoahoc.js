@@ -1,4 +1,4 @@
-// Auto-generated from verified 12TN HKI Chemistry bank
+// Auto-updated with per-option explanations
 window.HOAHOC_DATA = {
   "mc": [
     {
@@ -28,7 +28,13 @@ window.HOAHOC_DATA = {
       "explanation": "Xà phòng là hỗn hợp muối sodium (Na⁺) hoặc potassium (K⁺) của các acid béo (như palmitic acid, stearic acid, oleic acid,...), thường có thêm một số chất phụ gia.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: muối của acid vô cơ (như NaCl, Na₂SO₄) không có phần đuôi hydrocarbon dài ưa dầu nên không có khả năng nhũ hóa và giặt rửa.",
+        "B": "Sai: quá chung chung; nếu là muối của acid ngắn mạch (như CH₃COONa) hay acid vô cơ thì không phải xà phòng vì thiếu gốc hydrocarbon mạch dài.",
+        "C": "Sai: thiếu thông tin kim loại kiềm; muối của acid béo với Ca²⁺ hoặc Mg²⁺ không tan trong nước nên không dùng làm xà phòng được.",
+        "D": "Đúng: xà phòng có thành phần chính là muối sodium (Na⁺) hoặc potassium (K⁺) của các acid béo (như palmitic acid, stearic acid, oleic acid)."
+      }
     },
     {
       "id": "chem-mc-2",
@@ -57,7 +63,13 @@ window.HOAHOC_DATA = {
       "explanation": "Mùi tanh của cá chủ yếu do các amine (như trimethylamine) có tính base gây ra. Giấm ăn chứa acetic acid (CH₃COOH) phản ứng trung hòa với amine tạo muối ammonium dễ tan trong nước, giúp rửa trôi mùi tanh. Nước tro bếp và nước vôi có tính kiềm nên không khử được amine.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: dung dịch nước muối (NaCl) trung tính, không phản ứng hóa học với các amine gây mùi tanh.",
+        "B": "Sai: nước tro bếp có tính kiềm (chứa K₂CO₃) nên không trung hòa được các amine vốn cũng có tính base.",
+        "C": "Đúng: giấm ăn chứa acetic acid (CH₃COOH) có tính acid, phản ứng với các amine (tính base) tạo muối ammonium tan trong nước để rửa trôi mùi tanh.",
+        "D": "Sai: nước vôi (Ca(OH)₂) là dung dịch kiềm, không phản ứng khử được các amine có tính base."
+      }
     },
     {
       "id": "chem-mc-3",
@@ -86,7 +98,13 @@ window.HOAHOC_DATA = {
       "explanation": "X là pentapeptide gồm 3 Gly, 1 Ala, 1 Val. Vì chỉ có 1 gốc Ala nên các đoạn Gly–Gly–Ala và Ala–Gly bắt buộc ghép chung tại gốc Ala thành mạch 4 gốc: Gly–Gly–Ala–Gly (đã dùng đủ 3 Gly và 1 Ala). Do không thu được Val–Gly nên Val không thể đứng trước Gly ở đầu N, mà phải gắn ở đầu C: Gly–Gly–Ala–Gly–Val. Vậy amino acid đầu N là Gly và đầu C là Val.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: vì chỉ có 1 gốc Ala và thủy phân tạo Gly–Gly–Ala nên Ala phải đứng sau hai gốc Gly, không thể đứng ở đầu N.",
+        "B": "Sai: vì không thu được Val–Gly nên Val không thể đứng trước Gly ở đầu N, mà phải nằm ở đầu C; do đó đầu C không phải Gly.",
+        "C": "Đúng: ghép Gly–Gly–Ala với Ala–Gly tại gốc Ala duy nhất được Gly–Gly–Ala–Gly; do không có Val–Gly nên Val gắn ở đầu C tạo Gly–Gly–Ala–Gly–Val (đầu N là Gly, đầu C là Val).",
+        "D": "Sai: Ala đứng giữa mạch (trong đoạn Gly–Gly–Ala–Gly), không phải amino acid đầu N."
+      }
     },
     {
       "id": "chem-mc-4",
@@ -115,7 +133,13 @@ window.HOAHOC_DATA = {
       "explanation": "Amino acid là hợp chất hữu cơ tạp chức, phân tử chứa đồng thời nhóm amino (NH₂) và nhóm carboxyl (COOH).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: amino acid ngoài C và N còn bắt buộc chứa H và O (trong nhóm NH₂ và COOH).",
+        "B": "Đúng: amino acid là hợp chất hữu cơ tạp chức, phân tử chứa đồng thời nhóm amino (NH₂) và nhóm carboxyl (COOH).",
+        "C": "Sai: hợp chất chỉ chứa nhóm amino là amine, chưa phải amino acid.",
+        "D": "Sai: hợp chất chỉ chứa nhóm carboxyl (mà không có nhóm amino) là carboxylic acid."
+      }
     },
     {
       "id": "chem-mc-5",
@@ -144,7 +168,13 @@ window.HOAHOC_DATA = {
       "explanation": "CH₃CH(NH₂)COOH (2-aminopropanoic acid) có tên thông thường (tên bán hệ thống/quen dùng) là alanine (kí hiệu Ala).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: glycine có công thức là H₂NCH₂COOH (2 nguyên tử C), không có nhánh CH₃.",
+        "B": "Đúng: H₂NCH(CH₃)COOH (2-aminopropanoic acid) có tên thông thường là alanine (Ala).",
+        "C": "Sai: lysine có 6 nguyên tử C và 2 nhóm NH₂, công thức là H₂N[CH₂]₄CH(NH₂)COOH.",
+        "D": "Sai: valine có 5 nguyên tử C với nhánh isopropyl, công thức là (CH₃)₂CHCH(NH₂)COOH."
+      }
     },
     {
       "id": "chem-mc-6",
@@ -173,7 +203,13 @@ window.HOAHOC_DATA = {
       "explanation": "Albumin (có trong lòng trắng trứng, máu) thuộc loại protein hình cầu. Triglyceride là chất béo (lipid), còn saccharose và cellulose thuộc loại carbohydrate.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: triglyceride là chất béo (lipid), tức triester của glycerol với acid béo, không phải protein.",
+        "B": "Đúng: albumin (có trong lòng trắng trứng, huyết thanh) là protein hình cầu tan được trong nước.",
+        "C": "Sai: saccharose (C₁₂H₂₂O₁₁) là disaccharide thuộc loại carbohydrate.",
+        "D": "Sai: cellulose ((C₆H₁₀O₅)ₙ) là polysaccharide thuộc loại carbohydrate."
+      }
     },
     {
       "id": "chem-mc-7",
@@ -211,7 +247,13 @@ window.HOAHOC_DATA = {
           "text": "$m_{\\text{glycinin}} = 180{,}0 \\times 40\\% = 72{,}0\\text{ g}$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 14,4 g là kết quả khi lấy nhầm 36 × 40% = 14,4 (nhầm 36% thành 36 g thay vì tính 36% của 500 g).",
+        "B": "Đúng: khối lượng protein là 500 × 36% = 180,0 g; khối lượng glycinin là 180,0 × 40% = 72,0 g.",
+        "C": "Sai: 180,0 g mới là khối lượng protein tổng số (500 × 36%), chưa nhân với tỉ lệ 40% của glycinin.",
+        "D": "Sai: 36,0 g chỉ trùng với con số phần trăm protein (36%), không phải khối lượng glycinin tính được."
+      }
     },
     {
       "id": "chem-mc-8",
@@ -240,7 +282,13 @@ window.HOAHOC_DATA = {
       "explanation": "Saccharose không có nhóm CHO tự do và không mở vòng chuyển sang dạng aldehyde trong nước bromine, nên không phản ứng với Br₂/H₂O. Glucose có phản ứng tráng bạc; fructose tạo phức xanh lam với Cu(OH)₂/OH⁻; saccharose thủy phân trong môi trường acid đun nóng thành glucose và fructose.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai (phản ứng có xảy ra): glucose có nhóm CHO (ở dạng mạch hở) nên khử được AgNO₃/NH₃ tạo kết tủa bạc trắng sáng.",
+        "B": "Đúng (phản ứng không xảy ra): saccharose không có nhóm CHO tự do và không mở vòng thành dạng aldehyde nên không phản ứng với Br₂/H₂O.",
+        "C": "Sai (phản ứng có xảy ra): fructose có nhiều nhóm OH liền kề nên hòa tan Cu(OH)₂/OH⁻ ở nhiệt độ thường tạo dung dịch xanh lam.",
+        "D": "Sai (phản ứng có xảy ra): saccharose bị thủy phân trong môi trường acid đun nóng tạo thành glucose và fructose."
+      }
     },
     {
       "id": "chem-mc-9",
@@ -282,7 +330,14 @@ window.HOAHOC_DATA = {
           "text": "$n = \\dfrac{264160}{104} = 2540$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: nếu n = 3500 thì phân tử khối trung bình sẽ là 3500 × 104 = 364000, không khớp 264160.",
+        "B": "Sai: nếu n = 3450 thì phân tử khối trung bình sẽ là 3450 × 104 = 358800, không khớp 264160.",
+        "C": "Sai: nếu n = 3000 thì phân tử khối trung bình sẽ là 3000 × 104 = 312000, không khớp 264160.",
+        "D": "Sai: nếu n = 3400 thì phân tử khối trung bình sẽ là 3400 × 104 = 353600, không khớp 264160.",
+        "E": "Đúng: mắt xích C₈H₈ có M = 104 g/mol, suy ra số mắt xích trung bình n = 264160 / 104 = 2540."
+      }
     },
     {
       "id": "chem-mc-10",
@@ -311,7 +366,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ethylamine có tính base nên tác dụng với acid (HCl tạo C₂H₅NH₃Cl) và tạo kết tủa hydroxide với dung dịch muối FeCl₃ (tạo Fe(OH)₃↓ nâu đỏ) và CuSO₄ (tạo kết tủa Cu(OH)₂ và tan tạo phức xanh lam khi amine dư). Ethylamine không phản ứng với base mạnh NaOH.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: ethylamine có tính base nên phản ứng với acid HCl tạo muối ethylammonium chloride (C₂H₅NH₃Cl).",
+        "B": "Đúng: ethylamine có tính base nên không phản ứng với dung dịch base mạnh NaOH.",
+        "C": "Sai: dung dịch ethylamine (tạo OH⁻) tác dụng với FeCl₃ tạo kết tủa nâu đỏ Fe(OH)₃.",
+        "D": "Sai: dung dịch ethylamine tác dụng với CuSO₄ tạo kết tủa xanh lam Cu(OH)₂, sau đó tan tạo phức xanh lam thẫm khi amine dư."
+      }
     },
     {
       "id": "chem-mc-11",
@@ -340,7 +401,13 @@ window.HOAHOC_DATA = {
       "explanation": "Saccharose là disaccharide tạo thành từ 1 đơn vị α-glucose và 1 đơn vị β-fructose liên kết với nhau qua nguyên tử oxygen giữa C₁ của α-glucose và C₂ của β-fructose; có vị ngọt hơn glucose (đường nho) nhưng kém ngọt hơn fructose (đường mật ong).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: fructose là monosaccharide (chỉ gồm 1 đơn vị C₆H₁₂O₆) và có vị ngọt hơn cả saccharose (là đường mật ong).",
+        "B": "Sai: glucose là monosaccharide (đường nho), không phải disaccharide gồm 2 gốc đường.",
+        "C": "Đúng: saccharose là disaccharide cấu tạo từ 1 gốc α-glucose và 1 gốc β-fructose, ngọt hơn glucose nhưng kém ngọt hơn fructose.",
+        "D": "Sai: maltose là disaccharide nhưng được cấu tạo từ 2 gốc α-glucose, không chứa gốc fructose."
+      }
     },
     {
       "id": "chem-mc-12",
@@ -369,7 +436,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ala–Val–Gly là tripeptide (có 2 liên kết peptide, tức ≥ 2 liên kết peptide) nên cho phản ứng màu biuret với Cu(OH)₂ trong môi trường kiềm tạo dung dịch màu tím đặc trưng; còn Gly–Ala là dipeptide (chỉ có 1 liên kết peptide) không có phản ứng này.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: dung dịch NaCl trung tính, không tạo hiện tượng khác biệt với cả hai peptide.",
+        "B": "Đúng: Ala–Val–Gly là tripeptide (có 2 liên kết peptide) nên phản ứng màu biuret với Cu(OH)₂/OH⁻ cho màu tím, còn Gly–Ala là dipeptide (1 liên kết peptide) không có phản ứng này.",
+        "C": "Sai: dung dịch NaOH chỉ thủy phân cả hai peptide khi đun nóng, không tạo màu đặc trưng để phân biệt nhanh.",
+        "D": "Sai: dung dịch HCl phản ứng với nhóm NH₂ hoặc thủy phân cả hai peptide, không tạo dấu hiệu nhận biết khác nhau."
+      }
     },
     {
       "id": "chem-mc-13",
@@ -398,7 +471,13 @@ window.HOAHOC_DATA = {
       "explanation": "Trùng hợp ethylene (CH₂=CH₂) thu được polyethylene (PE): (CH₂CH₂)ₙ.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: polypropylene (PP) được điều chế bằng cách trùng hợp propylene (CH₂=CHCH₃).",
+        "B": "Sai: polystyrene (PS) được điều chế bằng cách trùng hợp styrene (C₆H₅CH=CH₂).",
+        "C": "Đúng: trùng hợp ethylene (CH₂=CH₂) thu được polyethylene (PE).",
+        "D": "Sai: poly(vinyl chloride) (PVC) được điều chế bằng cách trùng hợp vinyl chloride (CH₂=CHCl)."
+      }
     },
     {
       "id": "chem-mc-14",
@@ -427,7 +506,13 @@ window.HOAHOC_DATA = {
       "explanation": "CH₃NHC₂H₅ là amine bậc hai gồm hai gốc hydrocarbon là methyl (CH₃) và ethyl (C₂H₅). Gọi theo tên gốc - chức sắp xếp theo thứ tự chữ cái (ethyl trước methyl) là ethylmethylamine.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: CH₃NHC₂H₅ là amine bậc hai có gốc ethyl (C₂H₅) và methyl (CH₃), gọi theo thứ tự chữ cái là ethylmethylamine.",
+        "B": "Sai: ethylamine có công thức là C₂H₅NH₂ (amine bậc một, chỉ có một gốc ethyl).",
+        "C": "Sai: methylamine có công thức là CH₃NH₂ (amine bậc một, chỉ có một gốc methyl).",
+        "D": "Sai: trimethylamine có công thức là (CH₃)₃N (amine bậc ba với ba gốc methyl)."
+      }
     },
     {
       "id": "chem-mc-15",
@@ -456,7 +541,13 @@ window.HOAHOC_DATA = {
       "explanation": "Nước quả bồ kết (cũng như nước quả bồ hòn) chứa chất saponin có khả năng tạo bọt và nhũ hóa vết bẩn dầu mỡ, là chất giặt rửa tự nhiên.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: nước quả bồ kết chứa saponin có khả năng tạo bọt và làm sạch dầu mỡ, là chất giặt rửa tự nhiên.",
+        "B": "Sai: nước quả cam chứa citric acid và đường, không chứa chất hoạt động bề mặt tự nhiên để giặt rửa.",
+        "C": "Sai: nước quả chanh chứa citric acid (tẩy cặn vô cơ/gỉ nhẹ), không phải chất giặt rửa tự nhiên chứa saponin.",
+        "D": "Sai: nước quả dâu chứa đường và acid hữu cơ nhẹ, không có tác dụng giặt rửa."
+      }
     },
     {
       "id": "chem-mc-16",
@@ -485,7 +576,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ở điều kiện thường, methylamine, ethylamine, dimethylamine là các chất khí có mùi khai, tan tốt trong nước; còn aniline (C₆H₅NH₂) là chất lỏng không màu (dễ bị oxi hóa hóa nâu khi để ngoài không khí).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: aniline (C₆H₅NH₂) có phân tử khối lớn hơn và có vòng thơm nên ở điều kiện thường tồn tại ở trạng thái lỏng.",
+        "B": "Sai: ethylamine (C₂H₅NH₂) có nhiệt độ sôi khoảng 17 °C nên ở điều kiện thường (25 °C) là chất khí.",
+        "C": "Sai: dimethylamine ((CH₃)₂NH) có nhiệt độ sôi khoảng 7 °C nên ở điều kiện thường là chất khí.",
+        "D": "Sai: methylamine (CH₃NH₂) có nhiệt độ sôi khoảng −6 °C nên ở điều kiện thường là chất khí."
+      }
     },
     {
       "id": "chem-mc-17",
@@ -514,7 +611,13 @@ window.HOAHOC_DATA = {
       "explanation": "Khi đun nóng, các phân tử protein tan trong nước thịt cua, tôm, tép bị biến tính và kết tụ lại thành mảng rắn gọi là sự đông tụ protein bởi nhiệt độ.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: nấu canh chỉ đun nóng nước chứ không thêm acid hay kiềm mạnh làm thay đổi pH đột ngột.",
+        "B": "Sai: thủy phân protein làm đứt liên kết peptide thành các đoạn nhỏ dễ tan hơn, trái ngược với hiện tượng đóng mảng rắn.",
+        "C": "Đúng: khi đun nóng, protein hòa tan trong nước thịt cua, tôm, tép bị biến tính và kết tụ lại thành mảng rắn (sự đông tụ protein bởi nhiệt độ).",
+        "D": "Sai: mảng đóng rắn là thịt cua (protein đông tụ), không phải muối carbonate vô cơ từ vỏ."
+      }
     },
     {
       "id": "chem-mc-18",
@@ -543,7 +646,13 @@ window.HOAHOC_DATA = {
       "explanation": "Theo định nghĩa trong chương trình Hóa học 12, keo dán là vật liệu polymer có khả năng kết dính bề mặt của hai vật liệu rắn với nhau mà không làm biến đổi bản chất các vật liệu được kết dính. (Phương án B mô tả vật liệu composite).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: keo dán là vật liệu polymer có khả năng kết dính hai mảnh vật liệu rắn với nhau mà không làm biến đổi bản chất của chúng.",
+        "B": "Sai: vật liệu gồm vật liệu cốt và vật liệu nền (chất kết dính) là định nghĩa của vật liệu composite, không phải keo dán.",
+        "C": "Sai: cơ chế bám dính của keo dán không chỉ giới hạn ở liên kết hydrogen (còn có lực Van der Waals, bám dính cơ học...).",
+        "D": "Sai: nhiều loại keo dán (như keo dán hồ tinh bột, keo dán cao su trong dung môi) kết dính khi dung môi bay hơi, không cần chất đóng rắn."
+      }
     },
     {
       "id": "chem-mc-19",
@@ -581,7 +690,13 @@ window.HOAHOC_DATA = {
           "text": "$\\%m_{\\text{N}} = \\dfrac{14}{89} \\times 100\\% \\approx 15{,}73\\%$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 15,05% là kết quả khi chia 14 cho 93 (tính nhầm phân tử khối alanine thành 93 thay vì 89).",
+        "B": "Đúng: alanine (C₃H₇NO₂) có M = 89 g/mol, nên %m(N) = (14 / 89) × 100% ≈ 15,73%.",
+        "C": "Sai: 17,98% là kết quả khi lấy nhầm nguyên tử khối 16 (của oxygen) chia cho 89 thay vì 14 của nitrogen.",
+        "D": "Sai: 18,67% là phần trăm khối lượng của N trong glycine (C₂H₅NO₂, M = 75 g/mol: 14 / 75 × 100%), không phải alanine."
+      }
     },
     {
       "id": "chem-mc-20",
@@ -610,7 +725,13 @@ window.HOAHOC_DATA = {
       "explanation": "Dùng dung dịch iodine (I₂) nhận biết được hồ tinh bột do xuất hiện màu xanh tím đặc trưng. Hai dung dịch còn lại cho tham gia phản ứng tráng bạc (thuốc thử Tollens): glucose tạo kết tủa bạc trắng sáng, còn ethyl alcohol không phản ứng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: dung dịch iodine chỉ nhận biết được hồ tinh bột (hóa xanh tím), không phân biệt được glucose với ethyl alcohol.",
+        "B": "Đúng: dùng dung dịch I₂ nhận ra hồ tinh bột (màu xanh tím); sau đó dùng phản ứng tráng bạc (AgNO₃/NH₃) nhận ra glucose (tạo kết tủa Ag), còn lại là ethyl alcohol.",
+        "C": "Sai: Na tác dụng với nước có trong cả ba dung dịch đều giải phóng khí H₂ nên không phân biệt được.",
+        "D": "Sai: dung dịch acid không tạo hiện tượng đặc trưng tức thì để phân biệt cả ba dung dịch này."
+      }
     },
     {
       "id": "chem-mc-21",
@@ -639,7 +760,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ở điều kiện thường, methylamine (CH₃NH₂) là chất khí; còn aniline, methyl acetate và ethanol đều là chất lỏng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: methylamine (CH₃NH₂) ở điều kiện thường là chất khí có mùi khai.",
+        "B": "Sai: aniline (C₆H₅NH₂) ở điều kiện thường là chất lỏng sánh, ít tan trong nước.",
+        "C": "Sai: methyl acetate (CH₃COOCH₃) là ester tồn tại ở trạng thái lỏng trong điều kiện thường.",
+        "D": "Sai: ethanol (C₂H₅OH) ở điều kiện thường là chất lỏng không màu."
+      }
     },
     {
       "id": "chem-mc-22",
@@ -668,7 +795,13 @@ window.HOAHOC_DATA = {
       "explanation": "Quá trình chuyển hóa glucose thành ethanol và khí CO₂ dưới tác dụng của enzyme (men rượu) được gọi là phản ứng lên men rượu.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: phản ứng thủy phân cần có chất tham gia là H₂O, còn ở đây glucose tự phân giải dưới xúc tác enzyme.",
+        "B": "Đúng: quá trình chuyển hóa glucose thành ethanol và khí CO₂ nhờ enzyme (men rượu) là phản ứng lên men rượu.",
+        "C": "Sai: trùng ngưng là phản ứng tổng hợp polymer từ các monomer kèm giải phóng phân tử nhỏ (như H₂O).",
+        "D": "Sai: ester hóa là phản ứng giữa carboxylic acid và alcohol tạo thành ester và nước."
+      }
     },
     {
       "id": "chem-mc-23",
@@ -697,7 +830,13 @@ window.HOAHOC_DATA = {
       "explanation": "Túi nilon làm từ nhựa khó phân hủy (thường là PE), do đó khuyến khích sử dụng túi nilon sẽ làm tăng rác thải nhựa thay vì giảm thiểu.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: mang theo túi đựng cá nhân giúp giảm số lượng túi nhựa dùng một lần thải ra môi trường.",
+        "B": "Đúng: túi nilon (thường làm từ PE) rất khó phân hủy sinh học, nên khuyến khích dùng túi nilon sẽ làm tăng rác thải nhựa.",
+        "C": "Sai: vật liệu phân hủy sinh học giúp thay thế nhựa truyền thống và dễ phân hủy trong tự nhiên, làm giảm rác thải nhựa.",
+        "D": "Sai: tái chế và tái sử dụng giúp kéo dài vòng đời sản phẩm nhựa, hạn chế rác thải ra môi trường."
+      }
     },
     {
       "id": "chem-mc-24",
@@ -726,7 +865,13 @@ window.HOAHOC_DATA = {
       "explanation": "Thủy phân cellulose ((C₆H₁₀O₅)ₙ) thành các phân tử monomer glucose (C₆H₁₂O₆) làm đứt gãy hoàn toàn các liên kết trong mạch polymer, thuộc loại phản ứng cắt mạch (giảm mạch) polymer.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: thủy phân cellulose ((C₆H₁₀O₅)ₙ) thành các phân tử glucose (C₆H₁₂O₆) làm đứt các liên kết trong mạch, thuộc loại phản ứng cắt mạch polymer.",
+        "B": "Sai: phản ứng giữ nguyên mạch chỉ biến đổi nhóm thế bên ngoài (như thủy phân nhóm ester ở nhánh) chứ không bẻ gãy mạch chính của cellulose.",
+        "C": "Sai: trùng ngưng là phản ứng tổng hợp polymer từ monomer, ngược lại với quá trình thủy phân cellulose.",
+        "D": "Sai: phản ứng tăng mạch làm nối dài hoặc khâu mạng các mạch polymer với nhau, không phải cắt nhỏ thành glucose."
+      }
     },
     {
       "id": "chem-mc-25",
@@ -755,7 +900,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ở nhiệt độ thường, glucose hòa tan kết tủa Cu(OH)₂ tạo dung dịch phức chất màu xanh lam, chứng tỏ trong phân tử có nhiều nhóm OH liền kề (tính chất polyalcohol). Không dùng Na với dung dịch vì Na tác dụng trực tiếp với nước.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: nước bromine dùng để chứng minh glucose có nhóm aldehyde (CHO) bị oxi hóa thành gluconic acid, không chứng minh nhiều nhóm OH.",
+        "B": "Sai: nếu cho Na vào dung dịch glucose thì Na sẽ phản ứng mạnh với nước trước, không dùng để chứng minh số lượng nhóm OH trong dung dịch.",
+        "C": "Đúng: ở nhiệt độ thường, glucose hòa tan Cu(OH)₂ tạo dung dịch phức xanh lam, chứng tỏ phân tử có nhiều nhóm OH liền kề.",
+        "D": "Sai: phản ứng tráng bạc với AgNO₃/NH₃ chứng minh phân tử glucose có nhóm CHO, không chứng minh nhiều nhóm OH."
+      }
     },
     {
       "id": "chem-mc-26",
@@ -784,7 +935,13 @@ window.HOAHOC_DATA = {
       "explanation": "Phản ứng xà phòng hóa ethyl acetate: CH₃COOC₂H₅ + KOH —(t°)→ CH₃COOK + C₂H₅OH.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: gốc acid của CH₃COOC₂H₅ là CH₃COO (tạo muối CH₃COOK, không phải HCOOK) và gốc alcohol là C₂H₅ (tạo C₂H₅OH, không phải C₃H₇OH).",
+        "B": "Sai: trong môi trường kiềm KOH dư, acid sinh ra bị trung hòa hoàn toàn thành muối CH₃COOK chứ không tồn tại ở dạng CH₃COOH.",
+        "C": "Sai: bị đổi ngược gốc acid và gốc alcohol; CH₃COOC₂H₅ thủy phân không tạo C₂H₅COOK và CH₃OH.",
+        "D": "Đúng: xà phòng hóa CH₃COOC₂H₅ bằng KOH thu được muối potassium acetate (CH₃COOK) và ethanol (C₂H₅OH)."
+      }
     },
     {
       "id": "chem-mc-27",
@@ -813,7 +970,13 @@ window.HOAHOC_DATA = {
       "explanation": "Khi lưu hóa cao su, các nguyên tử lưu huỳnh tạo cầu nối disulfide (SS) liên kết các mạch cao su thẳng thành mạng không gian có kích thước mạch lớn hơn (tăng mạch polymer). Phản ứng B giữ nguyên mạch; C và D là phản ứng cắt mạch polymer.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: lưu hóa cao su tạo các cầu nối disulfide (S–S trong mạch mạng) liên kết nhiều mạch polymer lại thành mạng không gian, làm tăng chiều dài/kích thước mạch polymer.",
+        "B": "Sai: thủy phân poly(vinyl acetate) thành poly(vinyl alcohol) chỉ biến đổi nhóm nhánh ester thành nhóm OH, giữ nguyên mạch chính.",
+        "C": "Sai: thủy phân tơ capron trong acid làm đứt các liên kết amide trên mạch chính, thuộc loại phản ứng cắt mạch polymer.",
+        "D": "Sai: nhiệt phân polystyrene ở 300 °C làm bẻ gãy mạch thành các đoạn ngắn hoặc monomer styrene (phản ứng cắt mạch)."
+      }
     },
     {
       "id": "chem-mc-28",
@@ -842,7 +1005,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ở phân tử khối tương đương (60, 74, 46): CH₃COOCH₃ (2) không tạo được liên kết hydrogen liên phân tử nên nhiệt độ sôi thấp nhất (~57 °C); C₂H₅OH (3) có liên kết hydrogen nên cao hơn (~78 °C); CH₃COOH (1) tạo liên kết hydrogen bền hơn hẳn (dạng dimer) nên nhiệt độ sôi cao nhất (~118 °C). Thứ tự tăng dần: (2), (3), (1).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: C₂H₅OH (3) có liên kết hydrogen liên phân tử nên sôi cao hơn ester CH₃COOCH₃ (2), không thể đứng trước (2).",
+        "B": "Sai: sắp xếp ngược; CH₃COOH (1) có liên kết hydrogen bền nhất nên có nhiệt độ sôi cao nhất, không thể thấp nhất.",
+        "C": "Sai: C₂H₅OH (3) sôi ở ~78 °C cao hơn CH₃COOCH₃ (2) sôi ở ~57 °C nên (3) phải đứng sau (2).",
+        "D": "Đúng: CH₃COOCH₃ (2) không có liên kết hydrogen liên phân tử (nhiệt độ sôi thấp nhất) < C₂H₅OH (3) có liên kết hydrogen < CH₃COOH (1) tạo liên kết hydrogen dạng dimer bền hơn (cao nhất)."
+      }
     },
     {
       "id": "chem-mc-29",
@@ -871,7 +1040,13 @@ window.HOAHOC_DATA = {
       "explanation": "Ester no, đơn chức, mạch hở có 1 liên kết đôi C=O (độ bất bão hòa k = 1) và 2 nguyên tử O, nên công thức phân tử chung là CₙH₂ₙO₂ (với n ≥ 2, nhỏ nhất là HCOOCH₃).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: ester phải có ít nhất 2 nguyên tử oxygen trong nhóm chức COO, công thức CₙH₂ₙO chỉ có 1 O (ứng với aldehyde hoặc ketone).",
+        "B": "Đúng: ester no, đơn chức, mạch hở có 1 liên kết đôi C=O và 2 nguyên tử O nên công thức chung là CₙH₂ₙO₂ (n ≥ 2).",
+        "C": "Sai: ester đơn chức chỉ có 2 nguyên tử O (không phải 3 O) và số H phải là 2n.",
+        "D": "Sai: công thức CₙH₂ₙO₄ có 4 nguyên tử O, không phải ester đơn chức."
+      }
     },
     {
       "id": "chem-mc-30",
@@ -900,7 +1075,13 @@ window.HOAHOC_DATA = {
       "explanation": "Các phát biểu đúng là (1), (2), (4) → có 3 phát biểu đúng.\n- (3) sai vì chất béo không tan trong nước.\n- (5) sai vì phản ứng thủy phân ester trong môi trường acid thông thường là phản ứng thuận nghịch (chỉ một số ester đặc biệt như vinyl ester, phenyl ester thủy phân một chiều).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: có 3 phát biểu đúng là (1), (2), (4). Phát biểu (3) sai vì chất béo không tan trong nước; (5) sai vì thủy phân ester thông thường trong acid là phản ứng thuận nghịch.",
+        "B": "Sai: cả (3) và (5) đều sai nên không thể có đủ 5 phát biểu đúng.",
+        "C": "Sai: thiếu một phát biểu đúng trong nhóm (1), (2), (4).",
+        "D": "Sai: trong (3) và (5) không có phát biểu nào đúng nên tổng số phát biểu đúng không thể là 4."
+      }
     },
     {
       "id": "chem-mc-31",
@@ -929,7 +1110,13 @@ window.HOAHOC_DATA = {
       "explanation": "Định nghĩa phản ứng trùng ngưng: quá trình kết hợp nhiều phân tử nhỏ (monomer) thành phân tử lớn (polymer) đồng thời giải phóng những phân tử nhỏ khác (thường là H₂O).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: phản ứng thế là sự thay thế một nguyên tử hay nhóm nguyên tử trong phân tử bằng nguyên tử hay nhóm khác, không phải quá trình tạo polymer từ monomer.",
+        "B": "Đúng: phản ứng trùng ngưng là quá trình kết hợp nhiều monomer tạo polymer đồng thời giải phóng phân tử nhỏ (thường là H₂O).",
+        "C": "Sai: phản ứng trùng hợp kết hợp nhiều monomer (có liên kết bội hoặc vòng kém bền) tạo polymer nhưng không giải phóng phân tử nhỏ.",
+        "D": "Sai: phản ứng tách là quá trình tách một phân tử nhỏ ra khỏi một phân tử lớn tạo liên kết bội, không phải tổng hợp polymer."
+      }
     },
     {
       "id": "chem-mc-32",
@@ -958,7 +1145,13 @@ window.HOAHOC_DATA = {
       "explanation": "Tính điện di của amino acid là khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường.\n- B sai: ở pH thấp (môi trường acid), amino acid chủ yếu ở dạng cation, di chuyển về cực âm.\n- C sai: dạng tồn tại chủ yếu phụ thuộc vào cả bản chất amino acid (điểm đẳng điện pI) và pH dung dịch.\n- D sai: ở pH cao (môi trường kiềm), amino acid chủ yếu ở dạng anion, di chuyển về cực dương.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: tính điện di là khả năng di chuyển khác nhau của các ion amino acid trong điện trường tùy thuộc vào pH của môi trường.",
+        "B": "Sai: ở pH thấp (môi trường acid), nhóm NH₂ nhận H⁺ tạo cation (tích điện dương) nên di chuyển về điện cực âm, không phải anion.",
+        "C": "Sai: dạng tồn tại chủ yếu của amino acid phụ thuộc vào cả pH dung dịch lẫn bản chất (điểm đẳng điện pI) của chính amino acid đó.",
+        "D": "Sai: ở pH cao (môi trường kiềm), nhóm COOH nhường H⁺ tạo anion (tích điện âm) nên di chuyển về điện cực dương, không phải cation."
+      }
     },
     {
       "id": "chem-mc-33",
@@ -987,7 +1180,13 @@ window.HOAHOC_DATA = {
       "explanation": "Phản ứng xà phòng hóa methyl acetate: CH₃COOCH₃ + NaOH —(t°)→ CH₃COONa + CH₃OH.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: xà phòng hóa CH₃COOCH₃ bằng dung dịch NaOH tạo muối sodium acetate (CH₃COONa) và methanol (CH₃OH).",
+        "B": "Sai: gốc acid của CH₃COOCH₃ là CH₃COO (2 C), không thể tạo muối C₂H₅COONa (3 C).",
+        "C": "Sai: trong môi trường NaOH dư, sản phẩm acid bị trung hòa thành muối CH₃COONa, không tồn tại dưới dạng CH₃COOH tự do.",
+        "D": "Sai: thủy phân CH₃COOCH₃ không tạo muối formate (HCOONa) hay propanol (C₃H₇OH)."
+      }
     },
     {
       "id": "chem-mc-34",
@@ -1016,7 +1215,13 @@ window.HOAHOC_DATA = {
       "explanation": "Chỉ glucose (có nhóm aldehyde CHO) làm mất màu nước bromine (bị oxi hóa thành gluconic acid); còn fructose không có nhóm CHO và không chuyển hóa thành glucose trong môi trường acid nhẹ của nước bromine nên không làm mất màu nước bromine. Các phản ứng B, C, D đều xảy ra với cả hai chất.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng (nhận xét sai): chỉ glucose có nhóm CHO làm mất màu nước bromine; fructose không có nhóm CHO và không chuyển hóa thành glucose trong môi trường acid nhẹ của nước Br₂ nên không phản ứng.",
+        "B": "Sai (nhận xét đúng): trong môi trường kiềm của thuốc thử Tollens, fructose chuyển hóa thuận nghịch thành glucose nên cả hai đều tráng bạc.",
+        "C": "Sai (nhận xét đúng): cả glucose và fructose đều có nhiều nhóm OH liền kề nên hòa tan Cu(OH)₂ ở nhiệt độ thường tạo phức xanh lam.",
+        "D": "Sai (nhận xét đúng): khi đun nóng trong môi trường kiềm, cả hai đều khử Cu(OH)₂ tạo kết tủa đỏ gạch Cu₂O."
+      }
     },
     {
       "id": "chem-mc-35",
@@ -1045,7 +1250,13 @@ window.HOAHOC_DATA = {
       "explanation": "Lipid là nhóm hợp chất hữu cơ có trong tế bào sống, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ không phân cực (như ether, chloroform, benzene,...). Lipid gồm chất béo, sáp, steroid, phospholipid... nên A, B, C đều quá hẹp hoặc chỉ đúng cho chất béo.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: chất béo chỉ là một nhóm thuộc lipid; lipid còn bao gồm sáp, steroid, phospholipid...",
+        "B": "Sai: dầu mỡ động, thực vật chỉ là chất béo (triglyceride), chưa bao quát hết các loại lipid khác.",
+        "C": "Sai: định nghĩa đó chỉ đúng cho chất béo (triester của glycerol với acid béo), không đúng cho mọi lipid (ví dụ steroid không chứa glycerol).",
+        "D": "Đúng: lipid là những hợp chất hữu cơ có trong tế bào sống, không tan trong nước nhưng tan trong các dung môi hữu cơ không phân cực."
+      }
     },
     {
       "id": "chem-mc-36",
@@ -1083,7 +1294,13 @@ window.HOAHOC_DATA = {
           "text": "$n_{\\text{glu pư}} = 0{,}15\\text{ mol} \\Rightarrow m_{\\text{pư}} = 27\\text{ g} \\Rightarrow m = \\dfrac{27}{0{,}8} = 33{,}75\\text{ g}$."
         }
       ],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: n(CaCO₃) = n(CO₂) = 0,3 mol ⇒ n(glucose pư) = 0,15 mol ⇒ m(pư) = 27 g; với H = 80%, khối lượng ban đầu m = 27 / 0,8 = 33,75 g.",
+        "B": "Sai: 28,5 g không khớp với M = 180 của glucose và hiệu suất 80% (tương ứng sai số khi tính nhầm M = 190 g/mol mà chưa chia hiệu suất: 0,15 × 190 = 28,5).",
+        "C": "Sai: 45,0 g tương ứng với tính sai số mol glucose (0,25 mol × 180 = 45,0 g) hoặc chia nhầm hiệu suất 60% thay vì 80%.",
+        "D": "Sai: 27 g chỉ là khối lượng glucose thực tế đã phản ứng (0,15 × 180), quên chia cho hiệu suất 80% để tìm lượng ban đầu."
+      }
     },
     {
       "id": "chem-mc-37",
@@ -1112,7 +1329,13 @@ window.HOAHOC_DATA = {
       "explanation": "Vinyl acetate có gốc acid là acetate (CH₃COO) và gốc hydrocarbon là vinyl (CH=CH₂), công thức là CH₃COOCH=CH₂.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: vinyl acetate gồm gốc acid acetate (CH₃COO) liên kết với gốc vinyl (CH=CH₂), có công thức CH₃COOCH=CH₂.",
+        "B": "Sai: C₂H₅COOCH₃ là methyl propionate, không chứa gốc vinyl hay gốc acetate.",
+        "C": "Sai: HCOOC₂H₅ là ethyl formate, là ester no.",
+        "D": "Sai: CH₃COOCH₃ là methyl acetate, gốc alcohol là methyl (CH₃) chứ không phải vinyl."
+      }
     },
     {
       "id": "chem-mc-38",
@@ -1141,7 +1364,13 @@ window.HOAHOC_DATA = {
       "explanation": "Các ion Ca²⁺, Mg²⁺ trong nước cứng kết hợp với anion gốc acid béo (RCOO⁻) tạo muối kết tủa (RCOO)₂Ca, (RCOO)₂Mg không tan bám lên sợi vải (không phải CaCO₃, MgCO₃), làm hao phí xà phòng, giảm tác dụng giặt rửa và ảnh hưởng chất lượng sợi vải.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: xà phòng có khả năng phân hủy sinh học tốt, lý do không dùng với nước cứng là do tạo kết tủa làm mất tác dụng giặt rửa.",
+        "B": "Sai: kết tủa tạo thành là muối của acid béo với Ca²⁺ và Mg²⁺ như (C₁₇H₃₅COO)₂Ca, (C₁₇H₃₅COO)₂Mg, không phải CaCO₃ hay MgCO₃.",
+        "C": "Đúng: ion Ca²⁺ và Mg²⁺ trong nước cứng tạo kết tủa với gốc acid béo của xà phòng, làm giảm bọt, giảm tác dụng giặt rửa và bám lên sợi vải.",
+        "D": "Sai: nước cứng không làm xà phòng trở nên ăn mòn da tay mà chủ yếu làm mất khả năng tạo bọt và đóng cặn trên vải."
+      }
     },
     {
       "id": "chem-mc-39",
@@ -1170,7 +1399,13 @@ window.HOAHOC_DATA = {
       "explanation": "Amine bậc một có dạng RNH₂ (1 nguyên tử H của NH₃ bị thay thế bởi gốc hydrocarbon). CH₃NH₂ là amine bậc một; CH₃NHCH₃ và CH₃CH₂NHCH₃ là amine bậc hai; (CH₃)₃N là amine bậc ba.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: CH₃NHCH₃ có 2 gốc hydrocarbon gắn vào N nên là amine bậc hai.",
+        "B": "Đúng: CH₃NH₂ chỉ có 1 nguyên tử H của NH₃ bị thay thế bởi gốc CH₃ nên là amine bậc một.",
+        "C": "Sai: (CH₃)₃N có 3 gốc methyl gắn vào N nên là amine bậc ba.",
+        "D": "Sai: CH₃CH₂NHCH₃ có 2 gốc hydrocarbon gắn vào N nên là amine bậc hai."
+      }
     },
     {
       "id": "chem-mc-40",
@@ -1199,7 +1434,13 @@ window.HOAHOC_DATA = {
       "explanation": "Triolein có công thức (C₁₇H₃₃COO)₃C₃H₅ là triester của glycerol với oleic acid (một acid béo), nên là chất béo.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: cellulose là polysaccharide thuộc loại carbohydrate, không phải chất béo.",
+        "B": "Đúng: triolein ((C₁₇H₃₃COO)₃C₃H₅) là triester của glycerol với oleic acid (acid béo) nên là chất béo.",
+        "C": "Sai: methyl acetate (CH₃COOCH₃) là ester đơn chức của methanol và acetic acid, không phải chất béo.",
+        "D": "Sai: glycerol (C₃H₅(OH)₃) là alcohol đa chức, chỉ là một thành phần tạo nên chất béo chứ bản thân nó không phải chất béo."
+      }
     },
     {
       "id": "chem-mc-41",
@@ -1228,7 +1469,13 @@ window.HOAHOC_DATA = {
       "explanation": "Phương trình: (C₁₅H₃₁COO)₃C₃H₅ + 3NaOH —(t°)→ 3C₁₅H₃₁COONa + C₃H₅(OH)₃. Muối X là sodium palmitate (C₁₅H₃₁COONa).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: C₁₇H₃₃COONa là muối sodium oleate (tạo ra từ triolein), không phải từ tripalmitin.",
+        "B": "Sai: HCOONa là muối formate (1 C), không tương ứng với gốc palmitate (C₁₅H₃₁COO) của tripalmitin.",
+        "C": "Đúng: thủy phân (C₁₅H₃₁COO)₃C₃H₅ trong NaOH thu được glycerol và 3 phân tử muối sodium palmitate (C₁₅H₃₁COONa).",
+        "D": "Sai: CH₃COONa là muối acetate (2 C), không phải muối của palmitic acid."
+      }
     },
     {
       "id": "chem-mc-42",
@@ -1257,7 +1504,13 @@ window.HOAHOC_DATA = {
       "explanation": "CH₃CONHCH₃ chứa nhóm chức amide (CONH) nên thuộc loại amide (N-methylacetamide), không phải amine. Các chất còn lại đều là amine.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: (CH₃)₃N (trimethylamine) là amine bậc ba.",
+        "B": "Đúng: CH₃CONHCH₃ chứa nhóm chức amide (CONH) nên thuộc loại amide (N-methylacetamide), không phải amine.",
+        "C": "Sai: C₆H₅NH₂ (aniline) là amine thơm bậc một.",
+        "D": "Sai: (CH₃)₂NH (dimethylamine) là amine bậc hai."
+      }
     },
     {
       "id": "chem-mc-43",
@@ -1286,7 +1539,13 @@ window.HOAHOC_DATA = {
       "explanation": "CH₃NHCH₃ có hai gốc methyl (CH₃) gắn vào nguyên tử N, tên gọi theo danh pháp gốc - chức là dimethylamine.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: ethylamine có công thức là C₂H₅NH₂ (chứa một gốc C₂H₅, là amine bậc một).",
+        "B": "Đúng: CH₃NHCH₃ có hai gốc methyl gắn vào nguyên tử N nên tên gọi là dimethylamine.",
+        "C": "Sai: trimethylamine có ba gốc methyl gắn vào N, công thức là (CH₃)₃N.",
+        "D": "Sai: methylamine chỉ có một gốc methyl, công thức là CH₃NH₂."
+      }
     },
     {
       "id": "chem-mc-44",
@@ -1315,7 +1574,13 @@ window.HOAHOC_DATA = {
       "explanation": "Theo SGK Hóa học 12 (CT GDPT 2018), carbohydrate là những hợp chất hữu cơ tạp chức, thường có công thức chung là Cₙ(H₂O)ₘ (ví dụ glucose C₆H₁₂O₆ có nhiều nhóm OH và nhóm CHO).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: hợp chất chứa nhóm hydroxy và carboxyl là hydroxy acid (như lactic acid), không phải carbohydrate.",
+        "B": "Sai: hợp chất chứa nhóm amino và carboxyl là amino acid, không phải carbohydrate.",
+        "C": "Sai: định nghĩa carbohydrate theo chương trình Hóa 12 là hợp chất tạp chức (chứa nhiều nhóm OH cùng nhóm carbonyl CHO hoặc C=O ở dạng mạch hở, hoặc dạng vòng hemiacetal/acetal), không chỉ là polyalcohol đơn thuần.",
+        "D": "Đúng: carbohydrate là hợp chất hữu cơ tạp chức, thường có công thức chung là Cₙ(H₂O)ₘ."
+      }
     },
     {
       "id": "chem-mc-45",
@@ -1344,7 +1609,13 @@ window.HOAHOC_DATA = {
       "explanation": "Glucose là monosaccharide (đơn vị đường đơn giản nhất) nên không thể tham gia phản ứng thủy phân.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai (có tính chất này): glucose lên men nhờ enzyme tạo ethyl alcohol (C₂H₅OH) và khí CO₂.",
+        "B": "Đúng (không có tính chất này): glucose là monosaccharide (đơn vị đường nhỏ nhất) nên không tham gia phản ứng thủy phân.",
+        "C": "Sai (có tính chất này): ở dạng mạch hở, glucose có nhóm aldehyde (CHO) nên tham gia phản ứng tráng bạc và làm mất màu nước Br₂.",
+        "D": "Sai (có tính chất này): glucose có 5 nhóm OH (nhiều nhóm OH liền kề) nên hòa tan Cu(OH)₂ tạo phức xanh lam."
+      }
     },
     {
       "id": "chem-mc-46",
@@ -1373,7 +1644,13 @@ window.HOAHOC_DATA = {
       "explanation": "Polymer có mắt xích —CH₂—CH(Cl)— được tạo thành từ phản ứng trùng hợp vinyl chloride (CH₂=CHCl), có tên gọi là poly(vinyl chloride) (viết tắt là PVC).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tinh bột có mắt xích là C₆H₁₀O₅, không chứa nguyên tử Cl.",
+        "B": "Sai: polyacrylonitrile có nhóm thế CN ở mắt xích, không phải nguyên tử Cl.",
+        "C": "Sai: cao su buna-N là sản phẩm đồng trùng hợp buta-1,3-diene và acrylonitrile, không chứa Cl.",
+        "D": "Đúng: polymer có mắt xích CH₂CH(Cl) được trùng hợp từ vinyl chloride (CH₂=CHCl), gọi là poly(vinyl chloride) (PVC)."
+      }
     },
     {
       "id": "chem-mc-47",
@@ -1402,7 +1679,13 @@ window.HOAHOC_DATA = {
       "explanation": "Acid béo là carboxylic acid đơn chức, thường có mạch carbon dài (thường từ 12 đến 24 nguyên tử C), không phân nhánh và số nguyên tử C là số chẵn. Palmitic acid (C₁₅H₃₁COOH, 16 C) là acid béo no; formic, propionic, acetic là các carboxylic acid mạch ngắn.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: palmitic acid (C₁₅H₃₁COOH) là carboxylic acid đơn chức, mạch carbon dài không phân nhánh (16 C), thuộc loại acid béo.",
+        "B": "Sai: formic acid (HCOOH) chỉ có 1 nguyên tử C, quá ngắn để xếp vào nhóm acid béo.",
+        "C": "Sai: propionic acid (C₂H₅COOH) chỉ có 3 nguyên tử C, là acid mạch ngắn thông thường.",
+        "D": "Sai: acetic acid (CH₃COOH) chỉ có 2 nguyên tử C, không phải acid béo."
+      }
     },
     {
       "id": "chem-mc-48",
@@ -1431,7 +1714,13 @@ window.HOAHOC_DATA = {
       "explanation": "Amine bậc ba có dạng R₁R₂R₃N (cả 3 nguyên tử H của NH₃ bị thay thế bởi gốc hydrocarbon). C₂H₅N(CH₃)₂ là amine bậc ba; các chất B, C, D đều là amine bậc một.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: C₂H₅N(CH₃)₂ có cả 3 nguyên tử H của NH₃ được thay thế bởi 3 gốc hydrocarbon (1 ethyl, 2 methyl) nên là amine bậc ba.",
+        "B": "Sai: C₂H₅NH₂ chỉ có 1 gốc hydrocarbon gắn vào N nên là amine bậc một.",
+        "C": "Sai: CH₃NH₂ chỉ có 1 gốc hydrocarbon gắn vào N nên là amine bậc một.",
+        "D": "Sai: C₆H₅NH₂ chỉ có 1 gốc phenyl gắn vào N nên là amine bậc một."
+      }
     },
     {
       "id": "chem-mc-49",
@@ -1460,7 +1749,13 @@ window.HOAHOC_DATA = {
       "explanation": "Methyl acetate (CH₃COOCH₃) được điều chế từ phản ứng ester hóa giữa acetic acid (CH₃COOH) và methyl alcohol / methanol (CH₃OH).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: CH₃COOH (acetic acid) phản ứng ester hóa với CH₃OH (methanol) tạo methyl acetate (CH₃COOCH₃).",
+        "B": "Sai: HCOOH phản ứng với CH₃OH tạo methyl formate (HCOOCH₃), không phải methyl acetate.",
+        "C": "Sai: CH₃COOH phản ứng với C₂H₅OH tạo ethyl acetate (CH₃COOC₂H₅), không phải methyl acetate.",
+        "D": "Sai: HCOOH phản ứng với C₂H₅OH tạo ethyl formate (HCOOC₂H₅)."
+      }
     },
     {
       "id": "chem-mc-50",
@@ -1489,7 +1784,13 @@ window.HOAHOC_DATA = {
       "explanation": "Nhóm phenyl (C₆H₅) hút electron làm giảm mật độ electron trên nguyên tử N nên aniline (C₆H₅NH₂) có tính base yếu hơn NH₃; nhóm methyl (CH₃) đẩy electron làm tăng mật độ electron trên nguyên tử N nên methylamine (CH₃NH₂) có tính base mạnh hơn NH₃. Chiều tăng dần: C₆H₅NH₂ < NH₃ < CH₃NH₂.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: sắp xếp theo chiều tính base giảm dần vì CH₃NH₂ mạnh hơn NH₃ và NH₃ mạnh hơn C₆H₅NH₂.",
+        "B": "Sai: aniline (C₆H₅NH₂) có tính base yếu nhất (yếu hơn cả NH₃) nên không thể đứng cuối dãy tăng dần.",
+        "C": "Đúng: nhóm C₆H₅ hút electron làm giảm tính base của N (yếu hơn NH₃), còn nhóm CH₃ đẩy electron làm tăng tính base của N (mạnh hơn NH₃), nên thứ tự tăng dần là C₆H₅NH₂, NH₃, CH₃NH₂.",
+        "D": "Sai: CH₃NH₂ có tính base mạnh nhất trong ba chất nên không thể đứng đầu dãy tăng dần."
+      }
     },
     {
       "id": "chem-mc-51",
@@ -1518,7 +1819,13 @@ window.HOAHOC_DATA = {
       "explanation": "Peptide được tạo thành từ các đơn vị α-amino acid nối với nhau qua liên kết peptide (CONH). Tripeptide gồm 3 gốc α-amino acid nên có 3 − 1 = 2 liên kết peptide.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: 3 gốc α-amino acid nối với nhau chỉ tạo 2 liên kết peptide, không phải 3 liên kết peptide.",
+        "B": "Sai: peptide cấu tạo từ các gốc α-amino acid, không phải β-amino acid.",
+        "C": "Đúng: tripeptide được tạo thành từ 3 gốc α-amino acid liên kết với nhau bằng 2 liên kết peptide (CONH).",
+        "D": "Sai: hợp chất có 2 gốc α-amino acid là dipeptide (chỉ có 1 liên kết peptide)."
+      }
     },
     {
       "id": "chem-mc-52",
@@ -1547,7 +1854,13 @@ window.HOAHOC_DATA = {
       "explanation": "Xà phòng được điều chế bằng cách đun nóng chất béo (mỡ động vật, dầu thực vật) với dung dịch kiềm (NaOH, KOH) hoặc từ nguồn hydrocarbon của dầu mỏ (oxi hóa alkane mạch dài thành acid béo tổng hợp rồi trung hòa bằng kiềm). Nước bồ hòn, bồ kết là chất giặt rửa tự nhiên (không phải nguyên liệu làm xà phòng); glycerol là sản phẩm phụ, củ cải đường chứa đường saccharose.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: nước bồ hòn, bồ kết tự nó đã là chất giặt rửa tự nhiên (chứa saponin), không dùng làm nguyên liệu nấu xà phòng.",
+        "B": "Sai: glycerol là sản phẩm phụ của quá trình xà phòng hóa chất béo, không dùng làm nguyên liệu điều chế xà phòng.",
+        "C": "Đúng: xà phòng được điều chế từ chất béo (mỡ động vật, dầu thực vật) tác dụng với kiềm, hoặc tổng hợp acid béo từ hydrocarbon dầu mỏ rồi trung hòa bằng kiềm.",
+        "D": "Sai: củ cải đường chứa đường saccharose, không phải nguyên liệu để điều chế xà phòng."
+      }
     },
     {
       "id": "chem-mc-53",
@@ -1576,7 +1889,13 @@ window.HOAHOC_DATA = {
       "explanation": "Tơ nitron (polyacrylonitrile / tơ olon) là tơ tổng hợp, có tính dai, bền với nhiệt, giữ nhiệt tốt và bền với acid/base nên được dùng dệt vải may quần áo ấm hoặc bện sợi 'len' đan áo rét. Tơ tằm và bông là tơ thiên nhiên; tơ nylon-6,6 kém bền với dung dịch acid và kiềm.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tơ nylon-6,6 kém bền với dung dịch acid và kiềm do có nhóm amide (CONH) dễ bị thủy phân.",
+        "B": "Sai: tơ tằm là tơ thiên nhiên (protein), không phải polymer tổng hợp và cũng dễ bị thủy phân trong acid, kiềm.",
+        "C": "Sai: bông là tơ thiên nhiên (cellulose), không phải vật liệu polymer tổng hợp.",
+        "D": "Đúng: tơ nitron (polyacrylonitrile) là tơ tổng hợp, dai, bền với nhiệt và bền trong môi trường acid/base, giữ nhiệt tốt nên dùng dệt vải may áo ấm, bện sợi len."
+      }
     },
     {
       "id": "chem-mc-54",
@@ -1605,7 +1924,13 @@ window.HOAHOC_DATA = {
       "explanation": "Trong danh sách trên:\n- Các protein dạng hình sợi không tan trong nước (3 chất): keratin, collagen, myosin.\n- Các protein dạng hình cầu tan được trong nước tạo dung dịch keo (2 chất): hemoglobin, albumin.\nVậy có 3 protein không tan trong nước.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: có tới 3 protein hình sợi không tan trong nước (keratin, collagen, myosin), không phải chỉ 1.",
+        "B": "Sai: hemoglobin và albumin đều là protein hình cầu tan được trong nước tạo dung dịch keo, nên không thể có 4 chất không tan.",
+        "C": "Đúng: 3 protein dạng hình sợi không tan trong nước là keratin, collagen và myosin (còn hemoglobin và albumin là protein hình cầu tan được).",
+        "D": "Sai: có 2 protein tan được trong nước (hemoglobin, albumin), còn số protein không tan là 3."
+      }
     },
     {
       "id": "chem-mc-55",
@@ -1634,7 +1959,13 @@ window.HOAHOC_DATA = {
       "explanation": "Các polymer thiên nhiên có nguồn gốc từ tự nhiên gồm 3 chất: tơ tằm (từ kén tằm), cellulose (từ thực vật) và tơ sen (kéo từ cuống sen tự nhiên, thành phần chính là cellulose). Các chất còn lại (cao su buna, cao su chloroprene, tơ nylon, teflon) đều là polymer tổng hợp.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Đúng: có 3 polymer thiên nhiên là tơ tằm, cellulose và tơ sen (kéo từ cuống sen tự nhiên); các chất còn lại đều là polymer tổng hợp.",
+        "B": "Sai: ngoài cellulose còn có tơ tằm và tơ sen cũng là polymer thiên nhiên.",
+        "C": "Sai: bỏ sót tơ sen (hoặc tơ tằm/cellulose); cả 3 chất tơ tằm, cellulose, tơ sen đều có nguồn gốc tự nhiên.",
+        "D": "Sai: cao su buna, cao su chloroprene, tơ nylon và teflon đều là polymer tổng hợp do con người điều chế, nên không thể có 4 polymer thiên nhiên."
+      }
     },
     {
       "id": "chem-mc-56",
@@ -1663,7 +1994,13 @@ window.HOAHOC_DATA = {
       "explanation": "Các polymer có nhóm chức ester hoặc amide bị thủy phân trong cả dung dịch acid và dung dịch kiềm gồm 3 chất:\n1. poly(methyl methacrylate) (có nhóm ester COOCH₃)\n2. poly(vinyl acetate) (có nhóm ester OCOCH₃)\n3. tơ nylon-6,6 (có nhóm amide CONH)\nCòn polyethylene, polybutadiene và polystyrene chỉ có mạch hydrocarbon nên không bị thủy phân.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: cả ba polymer có nhóm ester hoặc amide là poly(methyl methacrylate), poly(vinyl acetate) và tơ nylon-6,6 đều bị thủy phân.",
+        "B": "Sai: thiếu 1 chất trong 3 chất poly(methyl methacrylate), poly(vinyl acetate) và tơ nylon-6,6.",
+        "C": "Đúng: 3 polymer bị thủy phân trong cả môi trường acid và kiềm gồm poly(methyl methacrylate) (nhóm ester), poly(vinyl acetate) (nhóm ester) và tơ nylon-6,6 (nhóm amide).",
+        "D": "Sai: polyethylene, polybutadiene và polystyrene chỉ gồm mạch hydrocarbon nên không bị thủy phân, do đó không thể có 4 chất."
+      }
     },
     {
       "id": "chem-mc-57",
@@ -1692,7 +2029,13 @@ window.HOAHOC_DATA = {
       "explanation": "PVC (poly(vinyl chloride)) được điều chế bằng phản ứng trùng hợp vinyl chloride (CH₂=CHCl).\n- A sai: tơ tằm là tơ thiên nhiên.\n- C sai: tơ visco là tơ bán tổng hợp (tơ nhân tạo).\n- D sai: amylose có cấu trúc mạch không phân nhánh (amylopectin mới phân nhánh).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: tơ tằm lấy trực tiếp từ kén tằm trong tự nhiên nên thuộc loại tơ thiên nhiên, không phải tơ nhân tạo.",
+        "B": "Đúng: PVC (poly(vinyl chloride)) được điều chế bằng phản ứng trùng hợp vinyl chloride (CH₂=CHCl).",
+        "C": "Sai: tơ visco được chế biến hóa học từ cellulose tự nhiên nên thuộc loại tơ bán tổng hợp (tơ nhân tạo), không phải tơ tổng hợp.",
+        "D": "Sai: amylose có cấu trúc mạch không phân nhánh (amylopectin mới có cấu trúc mạch phân nhánh)."
+      }
     },
     {
       "id": "chem-mc-58",
@@ -1721,7 +2064,13 @@ window.HOAHOC_DATA = {
       "explanation": "H₂NCH₂COOH (2-aminoethanoic acid / aminoacetic acid) có tên gọi quen dùng là glycine (kí hiệu Gly).",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: alanine có công thức là H₂NCH(CH₃)COOH (3 nguyên tử C).",
+        "B": "Sai: lysine có công thức là H₂N[CH₂]₄CH(NH₂)COOH (6 nguyên tử C, 2 nhóm NH₂).",
+        "C": "Đúng: H₂NCH₂COOH (2-aminoethanoic acid) có tên thông thường là glycine (Gly).",
+        "D": "Sai: valine có công thức là (CH₃)₂CHCH(NH₂)COOH (5 nguyên tử C)."
+      }
     },
     {
       "id": "chem-mc-59",
@@ -1750,7 +2099,13 @@ window.HOAHOC_DATA = {
       "explanation": "Acetic acid (CH₃COOH) tác dụng với ethyl alcohol (C₂H₅OH) tạo ester ethyl acetate có công thức CH₃COOC₂H₅.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai: HCOOCH₃ (methyl formate) tạo từ formic acid (HCOOH) và methanol (CH₃OH).",
+        "B": "Đúng: acetic acid (CH₃COOH) tác dụng với ethyl alcohol (C₂H₅OH) tạo ester ethyl acetate có công thức CH₃COOC₂H₅.",
+        "C": "Sai: HCOOC₂H₅ (ethyl formate) tạo từ formic acid (HCOOH) và ethyl alcohol (C₂H₅OH).",
+        "D": "Sai: CH₃COOCH₃ (methyl acetate) tạo từ acetic acid (CH₃COOH) và methanol (CH₃OH)."
+      }
     },
     {
       "id": "chem-mc-60",
@@ -1779,7 +2134,13 @@ window.HOAHOC_DATA = {
       "explanation": "Phát biểu B sai vì tơ nitron (polyacrylonitrile) được điều chế bằng phản ứng trùng hợp acrylonitrile (CH₂=CHCN), không phải trùng ngưng. Các phát biểu A, C, D đều đúng.",
       "isCalc": false,
       "steps": [],
-      "explanations": []
+      "explanations": [],
+      "optionExplanations": {
+        "A": "Sai (phát biểu đúng): tơ nylon-6,6 được điều chế bằng phản ứng trùng ngưng hexamethylenediamine với adipic acid.",
+        "B": "Đúng (phát biểu sai): tơ nitron (polyacrylonitrile) được điều chế bằng phản ứng trùng hợp acrylonitrile (CH₂=CHCN), không phải phản ứng trùng ngưng.",
+        "C": "Sai (phát biểu đúng): tơ tằm có nguồn gốc từ kén tằm tự nhiên nên thuộc loại tơ thiên nhiên.",
+        "D": "Sai (phát biểu đúng): khi lưu hóa cao su tạo cầu nối disulfide nối các mạch polymer thành mạng không gian."
+      }
     }
   ],
   "tf": [
