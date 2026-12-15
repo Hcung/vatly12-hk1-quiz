@@ -2822,10 +2822,14 @@ body.auth-locked {
   cursor: pointer;
   min-height: 36px;
   transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
-.subject-pill:hover {
-  border-color: var(--primary);
+@media (hover: hover) and (pointer: fine) {
+  .subject-pill:hover {
+    border-color: var(--primary);
+  }
 }
 
 .subject-pill.active {
@@ -2846,9 +2850,9 @@ body.auth-locked {
   }
 
   .subject-pill {
-    padding: 5px 10px;
-    font-size: 0.78rem;
-    min-height: 32px;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    min-height: 40px;
   }
 }
 
@@ -2863,6 +2867,9 @@ body.auth-locked {
   background: var(--surface-alt);
   color: var(--text);
   overflow: hidden;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
 }
 
 .eng-passage-card summary {
@@ -2906,6 +2913,8 @@ body.auth-locked {
   color: var(--text);
   max-height: 360px;
   overflow-y: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -2925,8 +2934,74 @@ body.auth-locked {
   }
 }
 
+/* Touch-friendly tap behavior across iOS Safari & Android Chrome */
+button,
+summary,
+.mc-option,
+.tf-btn,
+.mode-tab,
+.subject-pill,
+.q-num-btn {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.eng-passage-card summary {
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+
+/* Side-by-side stem + compact Math table/graph on desktop (like LMS) */
+.q-prompt-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+.q-diagram {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .q-prompt-row:has(#q-diagram:not(.hidden) .bbt),
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-svg),
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-img) {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .q-prompt-row:has(#q-diagram:not(.hidden) .bbt) #q-stem,
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-svg) #q-stem,
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-img) #q-stem {
+    flex: 1 1 0%;
+    min-width: 200px;
+  }
+
+  .q-prompt-row:has(#q-diagram:not(.hidden) .bbt) #q-diagram,
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-svg) #q-diagram,
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-img) #q-diagram {
+    flex: 0 1 auto;
+    max-width: 58%;
+    width: auto;
+    margin: 0;
+  }
+}
+
 /* Math Figures, Variation Tables (.bbt / .bang), SVGs, PNGs */
-#q-diagram .fig-table,
+#q-diagram .fig-table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 #q-diagram .fig-svg,
 #q-diagram .fig-img {
   display: flex;
@@ -2934,12 +3009,15 @@ body.auth-locked {
   align-items: center;
   justify-content: center;
   width: 100%;
+  max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
 
 #q-diagram .fig-img img {
   max-width: 100%;
+  max-height: 260px;
+  width: auto;
   height: auto;
   display: block;
   border-radius: var(--radius-sm);
@@ -2952,10 +3030,13 @@ body.auth-locked {
 #q-diagram .fig-svg {
   background: #ffffff;
   color: #0f172a;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #94a3b8;
   border-radius: var(--radius-sm);
-  padding: 8px 10px;
   max-width: 100%;
+}
+
+#q-diagram .fig-svg {
+  padding: 8px 10px;
 }
 
 #q-diagram .bbt,
@@ -2963,11 +3044,63 @@ body.auth-locked {
   border-collapse: collapse;
   margin: 0 auto;
   font-size: 0.92rem;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
+/* Clean LMS-style variation table (.bbt): no internal vertical borders between signs/values */
 #q-diagram .bbt th,
-#q-diagram .bbt td,
+#q-diagram .bbt td {
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid #94a3b8;
+  padding: 5px 10px;
+  text-align: center;
+  vertical-align: middle;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+#q-diagram .bbt tr:last-child th,
+#q-diagram .bbt tr:last-child td {
+  border-bottom: none;
+}
+
+#q-diagram .bbt th {
+  background: #f8fafc;
+  font-weight: 600;
+  border-right: 1px solid #94a3b8;
+  min-width: 42px;
+}
+
+#q-diagram .bbt tr.hang-bt td {
+  height: 76px;
+  padding: 6px 8px;
+}
+
+#q-diagram .bbt td.o-tren {
+  vertical-align: top;
+  padding-top: 6px;
+}
+
+#q-diagram .bbt td.o-duoi {
+  vertical-align: bottom;
+  padding-bottom: 6px;
+}
+
+#q-diagram .bbt td.mui-ten {
+  vertical-align: middle;
+  font-size: 1.45rem;
+  line-height: 1;
+  padding: 6px 4px;
+  color: #1e293b;
+}
+
+#q-diagram .bbt td.vach-kep {
+  border-left: 3px double #475569;
+}
+
+/* Data tables (.bang) keep full grid borders */
 #q-diagram .bang th,
 #q-diagram .bang td {
   border: 1px solid #94a3b8;
@@ -2978,13 +3111,13 @@ body.auth-locked {
   white-space: nowrap;
 }
 
-#q-diagram .bbt th,
 #q-diagram .bang th {
   background: #f1f5f9;
   font-weight: 600;
 }
 
 #q-diagram .fig-svg svg {
+  width: 320px;
   max-width: 100%;
   height: auto;
   display: block;
@@ -2995,4 +3128,35 @@ body.auth-locked {
 [data-theme="dark"] #q-diagram .fig-svg,
 [data-theme="dark"] #q-diagram .fig-img img {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 640px) {
+  #q-diagram .bbt,
+  #q-diagram .bang {
+    font-size: 0.78rem;
+  }
+
+  #q-diagram .bbt th,
+  #q-diagram .bbt td {
+    padding: 4px 6px;
+  }
+
+  #q-diagram .bbt th {
+    min-width: 34px;
+  }
+
+  #q-diagram .bbt tr.hang-bt td {
+    height: 64px;
+    padding: 5px 5px;
+  }
+
+  #q-diagram .bbt td.mui-ten {
+    font-size: 1.25rem;
+    padding: 4px 3px;
+  }
+
+  #q-diagram .bang th,
+  #q-diagram .bang td {
+    padding: 5px 7px;
+  }
 }

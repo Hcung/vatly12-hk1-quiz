@@ -20,7 +20,7 @@
   <link rel="icon" href="data:,">
 
   <!-- App Styles & Scripts -->
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=23">
   <script src="data/toan.js?v=1"></script>
   <script src="data/tienganh.js?v=1"></script>
   <script src="data/diagrams.js?v=17"></script>
@@ -233,13 +233,15 @@
         <span id="q-calc-tag" class="q-calc-tag hidden">Bài tập công thức</span>
       </div>
 
-      <!-- Question Stem -->
-      <div id="q-stem" class="q-stem">
-        Đang tải câu hỏi...
-      </div>
+      <!-- Question Stem + Diagram Row (side-by-side on desktop for compact Math tables/graphs) -->
+      <div class="q-prompt-row">
+        <div id="q-stem" class="q-stem">
+          Đang tải câu hỏi...
+        </div>
 
-      <!-- Question Diagram / Graph (SVG) -->
-      <div id="q-diagram" class="q-diagram hidden"></div>
+        <!-- Question Diagram / Graph (SVG / Table) -->
+        <div id="q-diagram" class="q-diagram hidden"></div>
+      </div>
 
       <!-- Interactive Answer Area (MC / TF / SA) -->
       <div id="q-body" class="q-body"></div>
