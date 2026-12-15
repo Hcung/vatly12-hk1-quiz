@@ -98,7 +98,7 @@
       } else {
         localStorage.removeItem(AUTH_SESSION_KEY);
       }
-    } catch {}
+    } catch { }
   }
 
   function getWebGLGpu() {
@@ -178,7 +178,7 @@
         const he = await navigator.userAgentData.getHighEntropyValues(['model', 'platformVersion']);
         if (he.model) deviceModel = he.model;
         if (platform === 'Android' && he.platformVersion) os = `Android ${he.platformVersion}`;
-      } catch {}
+      } catch { }
     }
 
     const screenStr = `${window.screen.width}x${window.screen.height} (@${window.devicePixelRatio || 1}x)`;
@@ -241,7 +241,7 @@
             return fbDetectResult;
           }
         }
-      } catch {}
+      } catch { }
     }
 
     fbDetectResult = {
@@ -298,7 +298,7 @@
           clientPublicIp = data.ip;
         }
       }
-    } catch {} finally {
+    } catch { } finally {
       clearTimeout(timer);
     }
   }
@@ -391,408 +391,485 @@
     return document.getElementById(id);
   }
 
+  const INVALID_NAME_MESSAGE =
+    'Vui lòng nhập tên thật đầy đủ từ 4 ký tự trở lên (ví dụ: Cường, Khoa, Nguyễn Văn Khoa).';
+
+  const DUMMY_NAME_TOKENS = new Set([
+    'abc', 'abcd', 'abcde', 'abcdef', 'bcd',
+    'qwe', 'qwer', 'qwerty', 'asd', 'asdf', 'zxc', 'zxcv',
+    'test', 'tester', 'admin', 'user', 'guest', 'demo', 'fake',
+    'null', 'none', 'name', 'ten', 'khach',
+    'hehe', 'hihi', 'haha', 'aaaa', 'bbbb', 'xxxx',
+  ]);
+
+  const VIETNAMESE_VOWEL_RE =
+    /[aeiouyàáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹ]/i;
+  const REPEATED_CHAR_RE = /(.)\1{2,}/iu;
+  const CONSONANT_CLUSTER_RE = /[bcdfghjklmnpqrstvwxz]{4,}/i;
+
+  function stripVietnameseDiacritics(str) {
+    return str
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D');
+  }
+
+  function validateDisplayName(rawName) {
+    const name = String(rawName || '').trim().replace(/\s+/g, ' ');
+    if (name.length < 4) {
+      return { valid: false, name };
+    }
+    if (!/^[\p{L}\s]+$/u.test(name)) {
+      return { valid: false, name };
+    }
+
+    const lowerFull = name.toLowerCase();
+    const asciiFull = stripVietnameseDiacritics(lowerFull);
+    if (DUMMY_NAME_TOKENS.has(lowerFull) || DUMMY_NAME_TOKENS.has(asciiFull)) {
+      return { valid: false, name };
+    }
+
+    const words = name.split(' ');
+    for (const word of words) {
+      if (!word) continue;
+      if (REPEATED_CHAR_RE.test(word)) {
+        return { valid: false, name };
+      }
+      if (!VIETNAMESE_VOWEL_RE.test(word)) {
+        return { valid: false, name };
+      }
+      if (CONSONANT_CLUSTER_RE.test(word)) {
+        return { valid: false, name };
+      }
+      const lowerWord = word.toLowerCase();
+      const asciiWord = stripVietnameseDiacritics(lowerWord);
+      if (DUMMY_NAME_TOKENS.has(lowerWord) || DUMMY_NAME_TOKENS.has(asciiWord)) {
+        return { valid: false, name };
+      }
+    }
+
+    return { valid: true, name };
+  }
+
   function showGateModal(mode, message, retryAfterSec = 0, note = '') {
-    const overlay = $('quiz-auth-overlay');
-    const form = $('quiz-auth-form');
-    const lockBox = $('quiz-lock-box');
-    const lockMsg = $('quiz-lock-message');
-    const errEl = $('quiz-auth-error');
-    if (!overlay) return;
+      const overlay = $('quiz-auth-overlay');
+      const form = $('quiz-auth-form');
+      const lockBox = $('quiz-lock-box');
+      const lockMsg = $('quiz-lock-message');
+      const errEl = $('quiz-auth-error');
+      if (!overlay) return;
 
-    overlay.classList.remove('hidden');
-    document.body.classList.add('auth-locked');
+      overlay.classList.remove('hidden');
+      document.body.classList.add('auth-locked');
 
-    if (countdownTimer) {
-      clearInterval(countdownTimer);
-      countdownTimer = null;
-    }
-
-    if (mode === 'login') {
-      form.classList.remove('hidden');
-      lockBox.classList.add('hidden');
-      if (errEl) {
-        errEl.textContent = message || '';
-        errEl.classList.toggle('hidden', !message);
-      }
-    } else {
-      form.classList.add('hidden');
-      lockBox.classList.remove('hidden');
-      let remaining = Number(retryAfterSec) || 0;
-      const customNote = String(note || '').trim();
-      const updateLockText = () => {
-        if (!lockMsg) return;
-        lockMsg.style.whiteSpace = 'pre-line';
-        if (mode === 'timeout' && remaining > 0) {
-          const base = `Bạn đang bị tạm khóa bởi quản trị viên. Vui lòng thử lại sau ${remaining} giây.`;
-          lockMsg.textContent = customNote ? `${base}\n📩 Thông báo: ${customNote}` : base;
-        } else {
-          const base = message || 'Phiên truy cập của bạn đã bị khóa.';
-          lockMsg.textContent =
-            customNote && !base.includes(customNote) ? `${base}\n📩 Thông báo: ${customNote}` : base;
-        }
-      };
-      updateLockText();
-      if (mode === 'timeout' && remaining > 0) {
-        countdownTimer = setInterval(() => {
-          remaining--;
-          if (remaining <= 0) {
-            clearInterval(countdownTimer);
-            countdownTimer = null;
-            showGateModal('login', '');
-          } else {
-            updateLockText();
-          }
-        }, 1000);
-      }
-    }
-  }
-
-  function hideGateModal() {
-    const overlay = $('quiz-auth-overlay');
-    if (overlay) overlay.classList.add('hidden');
-    document.body.classList.remove('auth-locked');
-  }
-
-  function updateHeaderUserBadge(session) {
-    const badge = $('quiz-user-badge');
-    const nameEl = $('quiz-user-name');
-    if (!badge || !nameEl) return;
-    if (session && session.displayName) {
-      nameEl.textContent = session.displayName;
-      badge.classList.remove('hidden');
-    } else {
-      badge.classList.add('hidden');
-    }
-  }
-
-  function updateAnnouncement(text) {
-    const banner = $('quiz-announcement-banner');
-    const msg = $('quiz-announcement-text');
-    if (!banner || !msg) return;
-    if (text && text.trim()) {
-      msg.textContent = text.trim();
-      banner.classList.remove('hidden');
-    } else {
-      banner.classList.add('hidden');
-    }
-  }
-
-  async function sendHeartbeat(action = '') {
-    const session = loadSession();
-    if (!session || !session.sessionId) return;
-    const progress = readQuizProgress();
-    const eventsToSend = pendingEvents.splice(0, 20);
-    try {
-      const data = await apiPost('/api/quiz/heartbeat', {
-        sessionId: session.sessionId,
-        subject: getActiveSubject(),
-        subjectName: (window.SUBJECT_META && window.SUBJECT_META[getActiveSubject()]?.name) || getActiveSubject(),
-        currentMode: progress?.currentMode || 'mc',
-        currentQuestion: progress?.currentQuestion || 1,
-        stats: progress?.stats || {},
-        events: eventsToSend,
-        clientPublicIp,
-        fbStatus: fbDetectResult.status,
-        fbDetail: fbDetectResult.detail,
-        action,
-      });
-
-      if (!data.ok) {
-        stopHeartbeat();
-        if (data.status === 'kicked') {
-          saveSession(null);
-          updateHeaderUserBadge(null);
-          showGateModal('login', data.error || 'Bạn đã bị quản trị viên đăng xuất.');
-        } else if (data.status === 'banned') {
-          showGateModal('banned', data.error, 0, data.note || '');
-        } else if (data.status === 'timeout') {
-          showGateModal('timeout', data.error, data.retryAfterSec, data.note || '');
-        }
-        return;
+      if (countdownTimer) {
+        clearInterval(countdownTimer);
+        countdownTimer = null;
       }
 
-      if (typeof data.announcement === 'string') {
-        updateAnnouncement(data.announcement);
-      }
-    } catch {
-      // Ignore transient network hiccups
-    }
-  }
-
-  function startHeartbeat() {
-    stopHeartbeat();
-    heartbeatTimer = setInterval(() => sendHeartbeat(''), HEARTBEAT_MS);
-  }
-
-  function stopHeartbeat() {
-    if (heartbeatTimer) {
-      clearInterval(heartbeatTimer);
-      heartbeatTimer = null;
-    }
-  }
-
-  function scheduleProgressSync(action = '') {
-    if (syncDebounceTimer) clearTimeout(syncDebounceTimer);
-    syncDebounceTimer = setTimeout(() => {
-      sendHeartbeat(action);
-    }, 1000);
-  }
-
-  async function handleLoginSubmit(e) {
-    e.preventDefault();
-    const nameInput = $('quiz-display-name');
-    const submitBtn = $('quiz-login-submit');
-    const errEl = $('quiz-auth-error');
-
-    const displayName = nameInput ? nameInput.value.trim() : '';
-    if (!displayName) {
-      if (errEl) {
-        errEl.textContent = 'Vui lòng nhập biệt danh.';
-        errEl.classList.remove('hidden');
-      }
-      return;
-    }
-
-    if (submitBtn) submitBtn.disabled = true;
-    try {
-      const info = await detectDeviceInfo();
-      const existing = loadSession();
-      const data = await apiPost('/api/quiz/login', {
-        displayName,
-        accessKey: '',
-        subject: selectedLoginSubject,
-        sessionId: existing?.sessionId || '',
-        ...info,
-        clientPublicIp,
-        fbStatus: fbDetectResult.status,
-        fbDetail: fbDetectResult.detail,
-      });
-
-      if (!data.ok) {
-        if (data.status === 'banned') {
-          showGateModal('banned', data.error, 0, data.note || '');
-        } else if (data.status === 'timeout') {
-          showGateModal('timeout', data.error, data.retryAfterSec, data.note || '');
-        } else {
-          if (errEl) {
-            errEl.textContent = data.error || 'Đăng nhập thất bại.';
-            errEl.classList.remove('hidden');
-          }
-        }
-        return;
-      }
-
-      const canonicalSessionId =
-        typeof data.sessionId === 'string' ? data.sessionId.trim() : '';
-      if (!canonicalSessionId) {
+      if (mode === 'login') {
+        form.classList.remove('hidden');
+        lockBox.classList.add('hidden');
         if (errEl) {
-          errEl.textContent = 'Máy chủ không trả về mã phiên hợp lệ.';
-          errEl.classList.remove('hidden');
+          errEl.textContent = message || '';
+          errEl.classList.toggle('hidden', !message);
         }
-        return;
+      } else {
+        form.classList.add('hidden');
+        lockBox.classList.remove('hidden');
+        let remaining = Number(retryAfterSec) || 0;
+        const customNote = String(note || '').trim();
+        const updateLockText = () => {
+          if (!lockMsg) return;
+          lockMsg.style.whiteSpace = 'pre-line';
+          if (mode === 'timeout' && remaining > 0) {
+            lockMsg.textContent = `Bạn đang bị tạm khóa bởi quản trị viên. Vui lòng thử lại sau ${remaining} giây.`;
+            const base = `Bạn đang bị tạm khóa bởi quản trị viên. Vui lòng thử lại sau ${remaining} giây.`;
+            lockMsg.textContent = customNote ? `${base}\n📩 Thông báo: ${customNote}` : base;
+          } else {
+            lockMsg.textContent = message || 'Phiên truy cập của bạn đã bị khóa.';
+            const base = message || 'Phiên truy cập của bạn đã bị khóa.';
+            lockMsg.textContent =
+              customNote && !base.includes(customNote) ? `${base}\n📩 Thông báo: ${customNote}` : base;
+          }
+        };
+        updateLockText();
+        if (mode === 'timeout' && remaining > 0) {
+          countdownTimer = setInterval(() => {
+            remaining--;
+            if (remaining <= 0) {
+              clearInterval(countdownTimer);
+              countdownTimer = null;
+              showGateModal('login', '');
+            } else {
+              updateLockText();
+            }
+          }, 1000);
+        }
       }
-
-      const session = {
-        sessionId: canonicalSessionId,
-        displayName: data.displayName,
-        accessKey: data.accessKey,
-      };
-      saveSession(session);
-      if (typeof window.setActiveSubject === 'function') {
-        window.setActiveSubject(selectedLoginSubject);
-      }
-      if (selectedLoginSubject !== getActiveSubject()) {
-        const url = new URL(window.location.href);
-        url.searchParams.set('subject', selectedLoginSubject);
-        window.location.href = url.toString();
-        return;
-      }
-      updateHeaderUserBadge(session);
-      updateAnnouncement(data.announcement || '');
-      hideGateModal();
-      startHeartbeat();
-      sendHeartbeat('login_sync');
-    } catch {
-      if (errEl) {
-        errEl.textContent = 'Không kết nối được tới máy chủ quản lý.';
-        errEl.classList.remove('hidden');
-      }
-    } finally {
-      if (submitBtn) submitBtn.disabled = false;
     }
-  }
 
-  async function handleLogout() {
-    const session = loadSession();
-    stopHeartbeat();
-    if (session?.sessionId) {
+    function hideGateModal() {
+      const overlay = $('quiz-auth-overlay');
+      if (overlay) overlay.classList.add('hidden');
+      document.body.classList.remove('auth-locked');
+    }
+
+    function updateHeaderUserBadge(session) {
+      const badge = $('quiz-user-badge');
+      const nameEl = $('quiz-user-name');
+      if (!badge || !nameEl) return;
+      if (session && session.displayName) {
+        nameEl.textContent = session.displayName;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function updateAnnouncement(text) {
+      const banner = $('quiz-announcement-banner');
+      const msg = $('quiz-announcement-text');
+      if (!banner || !msg) return;
+      if (text && text.trim()) {
+        msg.textContent = text.trim();
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    async function sendHeartbeat(action = '') {
+      const session = loadSession();
+      if (!session || !session.sessionId) return;
+      const progress = readQuizProgress();
+      const eventsToSend = pendingEvents.splice(0, 20);
       try {
-        await apiPost('/api/quiz/logout', { sessionId: session.sessionId });
-      } catch {}
-    }
-    saveSession(null);
-    updateHeaderUserBadge(null);
-    showGateModal('login', '');
-  }
-
-  async function init() {
-    await Promise.all([detectFacebookApp(), fetchPublicIp()]);
-
-    try {
-      const cfg = await apiGet('/api/quiz/config');
-      if (cfg && cfg.ok) {
-        updateAnnouncement(cfg.announcement || '');
-      }
-    } catch {}
-
-    const form = $('quiz-auth-form');
-    if (form) form.addEventListener('submit', handleLoginSubmit);
-
-    // Subject selector inside login modal
-    const subjectGrid = $('quiz-subject-grid');
-    if (subjectGrid) {
-      const btns = Array.from(subjectGrid.querySelectorAll('.quiz-subject-btn[data-subject]'));
-      const syncBtns = () => {
-        for (const b of btns) {
-          b.classList.toggle('active', b.getAttribute('data-subject') === selectedLoginSubject);
-        }
-      };
-      syncBtns();
-      subjectGrid.addEventListener('click', (e) => {
-        const btn = e.target.closest('.quiz-subject-btn[data-subject]');
-        if (!btn) return;
-        selectedLoginSubject = btn.getAttribute('data-subject') || 'vatly';
-        syncBtns();
-      });
-    }
-
-    // Subject switcher in toolbar + 1-tap pill bar
-    const switchSubjectTo = (nextSub) => {
-      if (!nextSub) return;
-      if (typeof window.setActiveSubject === 'function') {
-        window.setActiveSubject(nextSub);
-      }
-      const url = new URL(window.location.href);
-      url.searchParams.set('subject', nextSub);
-      window.location.href = url.toString();
-    };
-
-    const subjectSwitcher = $('subject-switcher');
-    if (subjectSwitcher) {
-      subjectSwitcher.value = getActiveSubject();
-      subjectSwitcher.addEventListener('change', () => switchSubjectTo(subjectSwitcher.value));
-    }
-
-    const subjectPillBar = $('subject-pill-bar');
-    if (subjectPillBar) {
-      const pills = Array.from(subjectPillBar.querySelectorAll('.subject-pill[data-subject]'));
-      const cur = getActiveSubject();
-      for (const p of pills) {
-        p.classList.toggle('active', p.getAttribute('data-subject') === cur);
-      }
-      subjectPillBar.addEventListener('click', (e) => {
-        const btn = e.target.closest('.subject-pill[data-subject]');
-        if (!btn) return;
-        const nextSub = btn.getAttribute('data-subject');
-        if (nextSub && nextSub !== getActiveSubject()) {
-          switchSubjectTo(nextSub);
-        }
-      });
-    }
-
-    const logoutBtn = $('quiz-logout-btn');
-    if (logoutBtn) logoutBtn.addEventListener('click', handleLogout);
-
-    const retryLoginBtn = $('quiz-retry-login-btn');
-    if (retryLoginBtn) {
-      retryLoginBtn.addEventListener('click', () => {
-        showGateModal('login', '');
-      });
-    }
-
-    // Sync progress & record user actions whenever user interacts with quiz
-    document.addEventListener('click', (e) => {
-      const target = e.target;
-      if (!target || !target.closest) return;
-      const qBadge = document.getElementById('q-badge')?.textContent?.trim() || '';
-      if (target.closest('#submit-exam-btn')) {
-        queueEvent('submit_exam', 'Nộp bài thi thử');
-        scheduleProgressSync('submit_exam');
-      } else if (target.closest('#check-btn')) {
-        queueEvent('answer_check', `Kiểm tra đáp án (${qBadge})`);
-        scheduleProgressSync('');
-      } else if (target.closest('.mc-option')) {
-        const key = target.closest('.mc-option')?.querySelector('.mc-key')?.textContent?.trim() || '';
-        queueEvent('select_option', `Chọn đáp án ${key} (${qBadge})`);
-        scheduleProgressSync('');
-      } else if (target.closest('.tf-btn')) {
-        const val = target.closest('.tf-btn')?.textContent?.trim() || '';
-        queueEvent('select_tf', `Chọn ${val} (${qBadge})`);
-        scheduleProgressSync('');
-      } else if (target.closest('.sa-done-btn')) {
-        queueEvent('sa_done', `Đánh dấu TLN (${qBadge})`);
-        scheduleProgressSync('');
-      } else if (target.closest('#retry-wrong-btn')) {
-        queueEvent('retry_wrong', 'Bấm làm lại câu sai');
-        scheduleProgressSync('');
-      } else if (target.closest('#reset-btn')) {
-        queueEvent('reset_all', 'Bấm làm lại tất cả');
-        scheduleProgressSync('');
-      } else if (target.closest('#clear-cache-btn')) {
-        queueEvent('clear_cache', 'Xóa cache làm bài');
-        scheduleProgressSync('');
-      } else if (target.closest('#shuffle-btn')) {
-        queueEvent('shuffle_questions', 'Xáo trộn câu hỏi');
-        scheduleProgressSync('');
-      } else if (target.closest('#new-exam-btn, #quick-exam-btn')) {
-        queueEvent('new_exam', 'Tạo đề thi thử mới');
-        scheduleProgressSync('');
-      } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-num-btn, #calc-only-toggle, #shuffle-options-toggle')) {
-        scheduleProgressSync('');
-      }
-    });
-
-    const existing = loadSession();
-    if (existing && existing.sessionId) {
-      try {
-        const initProgress = readQuizProgress();
-        const res = await apiPost('/api/quiz/heartbeat', {
-          sessionId: existing.sessionId,
+        const data = await apiPost('/api/quiz/heartbeat', {
+          sessionId: session.sessionId,
           subject: getActiveSubject(),
           subjectName: (window.SUBJECT_META && window.SUBJECT_META[getActiveSubject()]?.name) || getActiveSubject(),
-          currentMode: initProgress?.currentMode || 'mc',
-          currentQuestion: initProgress?.currentQuestion || 1,
-          stats: initProgress?.stats || {},
-          events: pendingEvents.splice(0, 20),
+          currentMode: progress?.currentMode || 'mc',
+          currentQuestion: progress?.currentQuestion || 1,
+          stats: progress?.stats || {},
+          events: eventsToSend,
+          clientPublicIp,
+          fbStatus: fbDetectResult.status,
+          fbDetail: fbDetectResult.detail,
+          action,
+        });
+
+        if (!data.ok) {
+          stopHeartbeat();
+          if (data.status === 'kicked') {
+            saveSession(null);
+            updateHeaderUserBadge(null);
+            showGateModal('login', data.error || 'Bạn đã bị quản trị viên đăng xuất.');
+          } else if (data.status === 'banned') {
+            showGateModal('banned', data.error);
+            showGateModal('banned', data.error, 0, data.note || '');
+          } else if (data.status === 'timeout') {
+            showGateModal('timeout', data.error, data.retryAfterSec);
+            showGateModal('timeout', data.error, data.retryAfterSec, data.note || '');
+          }
+          return;
+        }
+
+        if (typeof data.announcement === 'string') {
+          updateAnnouncement(data.announcement);
+        }
+      } catch {
+        // Ignore transient network hiccups
+      }
+    }
+
+    function startHeartbeat() {
+      stopHeartbeat();
+      heartbeatTimer = setInterval(() => sendHeartbeat(''), HEARTBEAT_MS);
+    }
+
+    function stopHeartbeat() {
+      if (heartbeatTimer) {
+        clearInterval(heartbeatTimer);
+        heartbeatTimer = null;
+      }
+    }
+
+    function scheduleProgressSync(action = '') {
+      if (syncDebounceTimer) clearTimeout(syncDebounceTimer);
+      syncDebounceTimer = setTimeout(() => {
+        sendHeartbeat(action);
+      }, 1000);
+    }
+
+    async function handleLoginSubmit(e) {
+      e.preventDefault();
+      const nameInput = $('quiz-display-name');
+      const submitBtn = $('quiz-login-submit');
+      const errEl = $('quiz-auth-error');
+
+      const nameCheck = validateDisplayName(nameInput ? nameInput.value : '');
+      if (!nameCheck.valid) {
+        if (errEl) {
+          errEl.textContent = INVALID_NAME_MESSAGE;
+          errEl.classList.remove('hidden');
+        }
+        if (nameInput) nameInput.focus();
+        return;
+      }
+      const displayName = nameCheck.name;
+
+      if (submitBtn) submitBtn.disabled = true;
+      try {
+        const info = await detectDeviceInfo();
+        const existing = loadSession();
+        const data = await apiPost('/api/quiz/login', {
+          displayName,
+          accessKey: '',
+          subject: selectedLoginSubject,
+          sessionId: existing?.sessionId || '',
+          ...info,
           clientPublicIp,
           fbStatus: fbDetectResult.status,
           fbDetail: fbDetectResult.detail,
         });
-        if (res && res.ok) {
-          updateHeaderUserBadge(existing);
-          updateAnnouncement(res.announcement || '');
-          hideGateModal();
-          startHeartbeat();
+
+        if (!data.ok) {
+          if (data.status === 'banned') {
+            showGateModal('banned', data.error);
+            showGateModal('banned', data.error, 0, data.note || '');
+          } else if (data.status === 'timeout') {
+            showGateModal('timeout', data.error, data.retryAfterSec);
+            showGateModal('timeout', data.error, data.retryAfterSec, data.note || '');
+          } else {
+            if (errEl) {
+              errEl.textContent = data.error || 'Đăng nhập thất bại.';
+              errEl.classList.remove('hidden');
+            }
+          }
           return;
         }
-        if (res && res.status === 'banned') {
-          showGateModal('banned', res.error, 0, res.note || '');
+
+        const canonicalSessionId =
+          typeof data.sessionId === 'string' ? data.sessionId.trim() : '';
+        if (!canonicalSessionId) {
+          if (errEl) {
+            errEl.textContent = 'Máy chủ không trả về mã phiên hợp lệ.';
+            errEl.classList.remove('hidden');
+          }
           return;
         }
-        if (res && res.status === 'timeout') {
-          showGateModal('timeout', res.error, res.retryAfterSec, res.note || '');
+
+        const session = {
+          sessionId: canonicalSessionId,
+          displayName: data.displayName,
+          accessKey: data.accessKey,
+        };
+        saveSession(session);
+        if (typeof window.setActiveSubject === 'function') {
+          window.setActiveSubject(selectedLoginSubject);
+        }
+        if (selectedLoginSubject !== getActiveSubject()) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('subject', selectedLoginSubject);
+          window.location.href = url.toString();
           return;
         }
-      } catch {}
-      saveSession(null);
+        updateHeaderUserBadge(session);
+        updateAnnouncement(data.announcement || '');
+        hideGateModal();
+        startHeartbeat();
+        sendHeartbeat('login_sync');
+      } catch {
+        if (errEl) {
+          errEl.textContent = 'Không kết nối được tới máy chủ quản lý.';
+          errEl.classList.remove('hidden');
+        }
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
     }
 
-    showGateModal('login', '');
-  }
+    async function handleLogout() {
+      const session = loadSession();
+      stopHeartbeat();
+      if (session?.sessionId) {
+        try {
+          await apiPost('/api/quiz/logout', { sessionId: session.sessionId });
+        } catch { }
+      }
+      saveSession(null);
+      updateHeaderUserBadge(null);
+      showGateModal('login', '');
+    }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-})();
+    async function init() {
+      await Promise.all([detectFacebookApp(), fetchPublicIp()]);
+
+      try {
+        const cfg = await apiGet('/api/quiz/config');
+        if (cfg && cfg.ok) {
+          updateAnnouncement(cfg.announcement || '');
+        }
+      } catch { }
+
+      const form = $('quiz-auth-form');
+      if (form) form.addEventListener('submit', handleLoginSubmit);
+
+      // Subject selector inside login modal
+      const subjectGrid = $('quiz-subject-grid');
+      if (subjectGrid) {
+        const btns = Array.from(subjectGrid.querySelectorAll('.quiz-subject-btn[data-subject]'));
+        const syncBtns = () => {
+          for (const b of btns) {
+            b.classList.toggle('active', b.getAttribute('data-subject') === selectedLoginSubject);
+          }
+        };
+        syncBtns();
+        subjectGrid.addEventListener('click', (e) => {
+          const btn = e.target.closest('.quiz-subject-btn[data-subject]');
+          if (!btn) return;
+          selectedLoginSubject = btn.getAttribute('data-subject') || 'vatly';
+          syncBtns();
+        });
+      }
+
+      // Subject switcher in toolbar + 1-tap pill bar
+      const switchSubjectTo = (nextSub) => {
+        if (!nextSub) return;
+        if (typeof window.setActiveSubject === 'function') {
+          window.setActiveSubject(nextSub);
+        }
+        const url = new URL(window.location.href);
+        url.searchParams.set('subject', nextSub);
+        window.location.href = url.toString();
+      };
+
+      const subjectSwitcher = $('subject-switcher');
+      if (subjectSwitcher) {
+        subjectSwitcher.value = getActiveSubject();
+        subjectSwitcher.addEventListener('change', () => switchSubjectTo(subjectSwitcher.value));
+      }
+
+      const subjectPillBar = $('subject-pill-bar');
+      if (subjectPillBar) {
+        const pills = Array.from(subjectPillBar.querySelectorAll('.subject-pill[data-subject]'));
+        const cur = getActiveSubject();
+        for (const p of pills) {
+          p.classList.toggle('active', p.getAttribute('data-subject') === cur);
+        }
+        subjectPillBar.addEventListener('click', (e) => {
+          const btn = e.target.closest('.subject-pill[data-subject]');
+          if (!btn) return;
+          const nextSub = btn.getAttribute('data-subject');
+          if (nextSub && nextSub !== getActiveSubject()) {
+            switchSubjectTo(nextSub);
+          }
+        });
+      }
+
+      const logoutBtn = $('quiz-logout-btn');
+      if (logoutBtn) logoutBtn.addEventListener('click', handleLogout);
+
+      const retryLoginBtn = $('quiz-retry-login-btn');
+      if (retryLoginBtn) {
+        retryLoginBtn.addEventListener('click', () => {
+          showGateModal('login', '');
+        });
+      }
+
+      // Sync progress & record user actions whenever user interacts with quiz
+      document.addEventListener('click', (e) => {
+        const target = e.target;
+        if (!target || !target.closest) return;
+        const qBadge = document.getElementById('q-badge')?.textContent?.trim() || '';
+        if (target.closest('#submit-exam-btn')) {
+          queueEvent('submit_exam', 'Nộp bài thi thử');
+          scheduleProgressSync('submit_exam');
+        } else if (target.closest('#check-btn')) {
+          queueEvent('answer_check', `Kiểm tra đáp án (${qBadge})`);
+          scheduleProgressSync('');
+        } else if (target.closest('.mc-option')) {
+          const key = target.closest('.mc-option')?.querySelector('.mc-key')?.textContent?.trim() || '';
+          queueEvent('select_option', `Chọn đáp án ${key} (${qBadge})`);
+          scheduleProgressSync('');
+        } else if (target.closest('.tf-btn')) {
+          const val = target.closest('.tf-btn')?.textContent?.trim() || '';
+          queueEvent('select_tf', `Chọn ${val} (${qBadge})`);
+          scheduleProgressSync('');
+        } else if (target.closest('.sa-done-btn')) {
+          queueEvent('sa_done', `Đánh dấu TLN (${qBadge})`);
+          scheduleProgressSync('');
+        } else if (target.closest('#retry-wrong-btn')) {
+          queueEvent('retry_wrong', 'Bấm làm lại câu sai');
+          scheduleProgressSync('');
+        } else if (target.closest('#reset-btn')) {
+          queueEvent('reset_all', 'Bấm làm lại tất cả');
+          scheduleProgressSync('');
+        } else if (target.closest('#clear-cache-btn')) {
+          queueEvent('clear_cache', 'Xóa cache làm bài');
+          scheduleProgressSync('');
+        } else if (target.closest('#shuffle-btn')) {
+          queueEvent('shuffle_questions', 'Xáo trộn câu hỏi');
+          scheduleProgressSync('');
+        } else if (target.closest('#new-exam-btn, #quick-exam-btn')) {
+          queueEvent('new_exam', 'Tạo đề thi thử mới');
+          scheduleProgressSync('');
+        } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-num-btn, #calc-only-toggle, #shuffle-options-toggle')) {
+          scheduleProgressSync('');
+        }
+      });
+
+      const existing = loadSession();
+      if (existing && existing.sessionId) {
+        if (!validateDisplayName(existing.displayName).valid) {
+          saveSession(null);
+          updateHeaderUserBadge(null);
+          showGateModal('login', INVALID_NAME_MESSAGE);
+          return;
+        }
+        try {
+          const initProgress = readQuizProgress();
+          const res = await apiPost('/api/quiz/heartbeat', {
+            sessionId: existing.sessionId,
+            subject: getActiveSubject(),
+            subjectName: (window.SUBJECT_META && window.SUBJECT_META[getActiveSubject()]?.name) || getActiveSubject(),
+            currentMode: initProgress?.currentMode || 'mc',
+            currentQuestion: initProgress?.currentQuestion || 1,
+            stats: initProgress?.stats || {},
+            events: pendingEvents.splice(0, 20),
+            clientPublicIp,
+            fbStatus: fbDetectResult.status,
+            fbDetail: fbDetectResult.detail,
+          });
+          if (res && res.ok) {
+            updateHeaderUserBadge(existing);
+            updateAnnouncement(res.announcement || '');
+            hideGateModal();
+            startHeartbeat();
+            return;
+          }
+          if (res && res.status === 'banned') {
+            showGateModal('banned', res.error);
+            showGateModal('banned', res.error, 0, res.note || '');
+            return;
+          }
+          if (res && res.status === 'timeout') {
+            showGateModal('timeout', res.error, res.retryAfterSec);
+            showGateModal('timeout', res.error, res.retryAfterSec, res.note || '');
+            return;
+          }
+        } catch { }
+        saveSession(null);
+      }
+
+      showGateModal('login', '');
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  }) ();
