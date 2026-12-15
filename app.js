@@ -358,18 +358,26 @@
       return { availMc, availTf, availSa };
     }
 
-    function generateRandomExam(targetMode = 'exam') {
-      const mode = targetMode === 'timed' ? 'timed' : 'exam';
-      const { availMc, availTf, availSa } = getExamPoolCounts();
+    function getExamTargetCounts() {
       const totalMc = getRawList('mc').length;
       const totalTf = getRawList('tf').length;
       const totalSa = getRawList('sa').length;
-      const targetMc = Math.min(18, totalMc);
-      const targetTf = Math.min(4, totalTf);
-      const targetSa = Math.min(6, totalSa);
+      const tfTarget = ACTIVE_SUBJECT === 'lichsu' ? 6 : 4;
+      return {
+        targetMc: Math.min(18, totalMc),
+        targetTf: Math.min(tfTarget, totalTf),
+        targetSa: Math.min(6, totalSa)
+      };
+    }
+
+    function generateRandomExam(targetMode = 'exam') {
+      const mode = targetMode === 'timed' ? 'timed' : 'exam';
+      const { availMc, availTf, availSa } = getExamPoolCounts();
+      const { targetMc, targetTf, targetSa } = getExamTargetCounts();
+      const minTf = ACTIVE_SUBJECT === 'lichsu' ? Math.min(4, targetTf) : targetTf;
       const baseDefault = mode === 'timed' ? createDefaultTimedExamState() : createDefaultExamState();
 
-      if (availMc.length < targetMc || availTf.length < targetTf || availSa.length < targetSa || (targetMc + targetTf + targetSa) === 0) {
+      if (availMc.length < targetMc || availTf.length < minTf || availSa.length < targetSa || (targetMc + targetTf + targetSa) === 0) {
         state[mode] = {
           ...baseDefault,
           exhausted: true
@@ -385,7 +393,8 @@
         _examType: 'mc',
         _examSection: 'Phần I: Trắc nghiệm (0.25đ/câu)'
       }));
-      const pickedTf = fisherYatesShuffle(availTf).slice(0, targetTf).map((q) => ({
+      const pickedTfCount = Math.min(targetTf, availTf.length);
+      const pickedTf = fisherYatesShuffle(availTf).slice(0, pickedTfCount).map((q) => ({
         ...q,
         _examType: 'tf',
         _examSection: 'Phần II: Đúng / Sai (1.0đ/câu)'
@@ -457,6 +466,9 @@
       const mode = targetMode === 'timed' ? 'timed' : 'exam';
       const items = getRawList(mode);
       const answers = state[mode].answers || {};
+      let mcTotal = 0;
+      let tfTotal = 0;
+      let saTotal = 0;
       let mcCorrect = 0;
       let tfScore = 0;
       let tfFull = 0;
@@ -466,9 +478,11 @@
       for (const q of items) {
         const ans = answers[q.id];
         if (q._examType === 'mc') {
+          mcTotal++;
           if (ans && ans.selected) answeredCount++;
           if (ans && ans.checked && ans.isCorrect) mcCorrect++;
         } else if (q._examType === 'tf') {
+          tfTotal++;
           const sels = ans && ans.selections ? Object.keys(ans.selections).length : 0;
           if (sels > 0) answeredCount++;
           if (ans && ans.checked) {
@@ -476,6 +490,7 @@
             if (ans.correctCount === 4) tfFull++;
           }
         } else if (q._examType === 'sa') {
+          saTotal++;
           if (ans && ((ans.note && ans.note.trim()) || ans.done)) answeredCount++;
           if (ans && (ans.checked ? ans.isCorrect : (ans.done && gradeSaValue(q, ans.note)))) saCorrect++;
         }
@@ -483,15 +498,26 @@
 
       const mcScore = mcCorrect * 0.25;
       const saScore = saCorrect * 0.25;
+      const mcMax = Math.round(mcTotal * 0.25 * 100) / 100;
+      const tfMax = Math.round(tfTotal * 1.0 * 100) / 100;
+      const saMax = Math.round(saTotal * 0.25 * 100) / 100;
+      const maxTotal = Math.round((mcMax + tfMax + saMax) * 100) / 100 || 10;
       const total = Math.round((mcScore + tfScore + saScore) * 100) / 100;
       return {
         total,
+        maxTotal,
+        mcTotal,
+        tfTotal,
+        saTotal,
         mcCorrect,
         mcScore: Math.round(mcScore * 100) / 100,
+        mcMax,
         tfScore: Math.round(tfScore * 100) / 100,
+        tfMax,
         tfFull,
         saCorrect,
         saScore: Math.round(saScore * 100) / 100,
+        saMax,
         answeredCount,
         totalQuestions: items.length
       };
@@ -737,7 +763,8 @@
       const mcLen = getRawList('mc').length;
       const tfLen = getRawList('tf').length;
       const saLen = getRawList('sa').length;
-      const examLen = Math.min(18, mcLen) + Math.min(4, tfLen) + Math.min(6, saLen);
+      const { targetMc, targetTf, targetSa } = getExamTargetCounts();
+      const examLen = targetMc + targetTf + targetSa;
       if (dom.badgeMc) dom.badgeMc.textContent = String(mcLen);
       if (dom.badgeTf) dom.badgeTf.textContent = String(tfLen);
       if (dom.badgeSa) dom.badgeSa.textContent = String(saLen);
@@ -996,12 +1023,12 @@
         if (mode === 'timed') {
           if (dom.scorePill) {
             dom.scorePill.textContent = showScoreNow
-              ? `Điểm: ${sc.total.toFixed(2)} / 10.00 (${sc.answeredCount}/${sc.totalQuestions} câu)`
+              ? `Điểm: ${sc.total.toFixed(2)} / ${sc.maxTotal.toFixed(2)} (${sc.answeredCount}/${sc.totalQuestions} câu)`
               : `Đã làm ${sc.answeredCount} / ${sc.totalQuestions} câu`;
           }
           if (dom.progressBarFill) {
             const pct = showScoreNow
-              ? Math.min(100, Math.max(0, (sc.total / 10) * 100))
+              ? Math.min(100, Math.max(0, (sc.total / (sc.maxTotal || 10)) * 100))
               : (sc.totalQuestions > 0 ? Math.round((sc.answeredCount / sc.totalQuestions) * 100) : 0);
             dom.progressBarFill.style.width = `${pct}%`;
           }
@@ -1009,7 +1036,7 @@
         }
         if (dom.scorePill) {
           dom.scorePill.textContent = showScoreNow
-            ? `${sc.total.toFixed(2)} / 10.00 đ`
+            ? `${sc.total.toFixed(2)} / ${sc.maxTotal.toFixed(2)} đ`
             : `Đã làm ${sc.answeredCount} / ${sc.totalQuestions} câu`;
         }
         if (dom.progressBarFill) {
@@ -1917,13 +1944,13 @@
       dom.examSummaryPanel.className = 'feedback-box info exam-summary-panel';
       dom.examSummaryPanel.innerHTML = `
         <div class="exam-summary-header" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-          <div style="font-weight:700;font-size:1.05rem;">Tổng điểm: ${sc.total.toFixed(2)} / 10.00 điểm</div>
+          <div style="font-weight:700;font-size:1.05rem;">Tổng điểm: ${sc.total.toFixed(2)} / ${sc.maxTotal.toFixed(2)} điểm</div>
           <div class="exam-summary-time" style="font-weight:600;font-size:0.92rem;">⏱ Thời gian đã làm: ${formatCountdown(elapsedSec)} / ${formatCountdown(totalSec)}</div>
         </div>
         <div class="exam-summary-grid">
-          <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/18 câu (${sc.mcScore.toFixed(2)} / 4.50 đ)</strong></div>
-          <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/4 trọn vẹn (${sc.tfScore.toFixed(2)} / 4.00 đ)</strong></div>
-          <div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/6 câu (${sc.saScore.toFixed(2)} / 1.50 đ)</strong></div>
+          <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/${sc.mcTotal} câu (${sc.mcScore.toFixed(2)} / ${sc.mcMax.toFixed(2)} đ)</strong></div>
+          <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/${sc.tfTotal} trọn vẹn (${sc.tfScore.toFixed(2)} / ${sc.tfMax.toFixed(2)} đ)</strong></div>
+          ${sc.saTotal > 0 ? `<div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/${sc.saTotal} câu (${sc.saScore.toFixed(2)} / ${sc.saMax.toFixed(2)} đ)</strong></div>` : ''}
         </div>
       `;
 
@@ -2033,11 +2060,11 @@
         const sc = computeExamScore();
         dom.completionBanner.className = 'feedback-box info';
         dom.completionBanner.innerHTML = `
-          <div style="font-weight:700;font-size:1.05rem;margin-bottom:4px;">Tổng điểm: ${sc.total.toFixed(2)} / 10.00 điểm</div>
+          <div style="font-weight:700;font-size:1.05rem;margin-bottom:4px;">Tổng điểm: ${sc.total.toFixed(2)} / ${sc.maxTotal.toFixed(2)} điểm</div>
           <div class="exam-summary-grid">
-            <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/18 câu (${sc.mcScore.toFixed(2)} / 4.50 đ)</strong></div>
-            <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/4 trọn vẹn (${sc.tfScore.toFixed(2)} / 4.00 đ)</strong></div>
-            <div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/6 câu (${sc.saScore.toFixed(2)} / 1.50 đ)</strong></div>
+            <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/${sc.mcTotal} câu (${sc.mcScore.toFixed(2)} / ${sc.mcMax.toFixed(2)} đ)</strong></div>
+            <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/${sc.tfTotal} trọn vẹn (${sc.tfScore.toFixed(2)} / ${sc.tfMax.toFixed(2)} đ)</strong></div>
+            ${sc.saTotal > 0 ? `<div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/${sc.saTotal} câu (${sc.saScore.toFixed(2)} / ${sc.saMax.toFixed(2)} đ)</strong></div>` : ''}
           </div>
         `;
         const reviewWrap = document.createElement('div');
