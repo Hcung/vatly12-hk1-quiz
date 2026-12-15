@@ -4041,7 +4041,7 @@ window.TOAN_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: $\\sqrt{4+4+1}=3$.",
+        "• a) Đúng: $|\\vec a|=\\sqrt{x^2+y^2+z^2}=\\sqrt{2^2+(-2)^2+1^2}=\\sqrt{4+4+1}=3$.",
         "• b) Sai: $\\vec a-\\vec b=(1;-4;-1)$.",
         "• c) Đúng: $2-4+2=0$.",
         "• d) Sai: $\\vec a+\\vec b=(3;0;3)$, $\\vec a\\cdot(\\vec a+\\vec b)=6+0+3=9$, $|\\vec a+\\vec b|=3\\sqrt2$; $\\cos=\\dfrac{9}{3\\cdot3\\sqrt2}=\\dfrac{\\sqrt2}2$, góc bằng $45^\\circ$."
@@ -4080,7 +4080,7 @@ window.TOAN_DATA = {
         "• a) Đúng",
         "• b) Sai: phía nam nên $y=-2$; tàu ngầm ở $(5;-2;-0{,}3)$.",
         "• c) Đúng: $(5+3;-2-4;-0{,}3-1{,}2)=(8;-6;-1{,}5)$.",
-        "• d) Đúng: $\\sqrt{64+36+2{,}25}=\\sqrt{102{,}25}\\approx10{,}11>10$."
+        "• d) Đúng: $d=\\sqrt{x^2+y^2+z^2}=\\sqrt{8^2+(-6)^2+(-1{,}5)^2}=\\sqrt{64+36+2{,}25}=\\sqrt{102{,}25}\\approx10{,}11>10$.",
       ],
       "isCalc": false,
       "steps": []
@@ -4402,7 +4402,7 @@ window.TOAN_DATA = {
       ],
       "explanations": [
         "• a) Đúng: $\\vec a+2\\vec b=(2+2;1+0;-2+2)=(4;1;0)$.",
-        "• b) Sai: $|\\vec b|=\\sqrt{1+0+1}=\\sqrt2$.",
+        "• b) Sai: $|\\vec b|=\\sqrt{x^2+y^2+z^2}=\\sqrt{1^2+0^2+1^2}=\\sqrt{1+0+1}=\\sqrt2$.",
         "• c) Đúng: $\\vec u=k\\vec a\\Rightarrow 2=k\\cdot1\\Rightarrow k=2$, $m=4$, $n=-4$, $m+n=0$.",
         "• d) Sai: $\\vec a\\cdot\\vec b=0$, $|\\vec a|^2=9$, $|\\vec b|^2=2$. $(\\vec a+m\\vec b)\\cdot(\\vec a-\\vec b)=9-2m=0\\Leftrightarrow m=\\dfrac92$."
       ],
@@ -4512,7 +4512,7 @@ window.TOAN_DATA = {
         "• a) Đúng: $D'(0;2;2)$.",
         "• b) Đúng: $C(2;2;0)$ nên $\\overrightarrow{AC}=(2;2;0)$.",
         "• c) Sai: $M(2;1;2)$, $N(1;2;0)$; $\\overrightarrow{AM}\\cdot\\overrightarrow{AN}=2+2+0=4$.",
-        "• d) Đúng: $\\overrightarrow{MN}=(-1;1;-2)$ nên $MN=\\sqrt{1+1+4}=\\sqrt{6}$."
+        "• d) Đúng: $\\overrightarrow{MN}=(-1;1;-2)$ nên $MN=\\sqrt{x^2+y^2+z^2}=\\sqrt{(-1)^2+1^2+(-2)^2}=\\sqrt{1+1+4}=\\sqrt{6}$."
       ],
       "isCalc": false,
       "steps": []
@@ -4546,7 +4546,7 @@ window.TOAN_DATA = {
       ],
       "explanations": [
         "• a) Đúng: $\\vec{a}-\\vec{b}=(1;-4;-1)$.",
-        "• b) Sai: $|\\vec{b}|=\\sqrt{1+4+4}=3$.",
+        "• b) Sai: $|\\vec{b}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{1^2+2^2+2^2}=\\sqrt{1+4+4}=3$.",
         "• c) Đúng: $\\vec{c}=-2\\vec{a}$ nên cùng phương.",
         "• d) Sai: $\\vec{a}\\cdot\\vec{b}=2-4+2=0$ nên $|\\vec{u}|^2=|\\vec{a}|^2+m^2|\\vec{b}|^2=9+9m^2=9\\Leftrightarrow m=0$: chỉ có một giá trị."
       ],
@@ -4690,7 +4690,7 @@ window.TOAN_DATA = {
       ],
       "explanations": [
         "• a) Đúng: $3\\vec{a}=(3;0;-3)$.",
-        "• b) Đúng: $|\\vec{b}|=\\sqrt{4+1+4}=3$.",
+        "• b) Đúng: $|\\vec{b}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{2^2+1^2+2^2}=\\sqrt{4+1+4}=3$.",
         "• c) Đúng: $\\vec{c}=-3\\vec{a}$ nên cùng phương.",
         "• d) Sai: $\\vec{a}+\\vec{b}=(3;1;1)$; $\\cos=\\dfrac{3+0-1}{\\sqrt{2}\\cdot\\sqrt{11}}=\\dfrac{2}{\\sqrt{22}}\\approx 0{,}426$ nên góc xấp xỉ $64{,}8^\\circ$, không phải $45^\\circ$."
       ],
@@ -4833,7 +4833,7 @@ window.TOAN_DATA = {
         }
       ],
       "explanations": [
-        "• a) Đúng: $|\\vec{a}|=\\sqrt{1+4+4}=3$.",
+        "• a) Đúng: $|\\vec{a}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{1^2+2^2+(-2)^2}=\\sqrt{1+4+4}=3$.",
         "• b) Sai: $\\vec{a}+\\vec{b}=(3;1;-2)$.",
         "• c) Đúng: $\\vec{a}\\cdot\\vec{b}=2-2+0=0$.",
         "• d) Đúng: $\\vec{a}+m\\vec{b}=(1+2m;\\,2-m;\\,-2)$; $|\\vec{a}+m\\vec{b}|^2=(1+2m)^2+(2-m)^2+4=5m^2+9$. $5m^2+9=49\\Leftrightarrow m^2=8\\Leftrightarrow m=\\pm2\\sqrt{2}$: có đúng hai giá trị."
@@ -4944,7 +4944,7 @@ window.TOAN_DATA = {
         "• a) Đúng: $C'(4;4;4)$.",
         "• b) Sai: $M(4;4;2)$ nên $\\overrightarrow{AM}=(4;4;2)$.",
         "• c) Đúng: $N(0;2;4)$, $\\overrightarrow{AN}=(0;2;4)$; $\\overrightarrow{AM}\\cdot\\overrightarrow{AN}=0+8+8=16$.",
-        "• d) Đúng: $\\overrightarrow{MN}=(-4;-2;2)$, $MN=\\sqrt{16+4+4}=\\sqrt{24}=2\\sqrt6$."
+        "• d) Đúng: $\\overrightarrow{MN}=(-4;-2;2)$ nên $MN=\\sqrt{x^2+y^2+z^2}=\\sqrt{(-4)^2+(-2)^2+2^2}=\\sqrt{16+4+4}=\\sqrt{24}=2\\sqrt6$."
       ],
       "isCalc": false,
       "steps": []
@@ -4978,9 +4978,9 @@ window.TOAN_DATA = {
       ],
       "explanations": [
         "• a) Đúng: $\\vec{a}+\\vec{b}=(3+4;0+1;-4+3)=(7;1;-1)$.",
-        "• b) Đúng: $|\\vec{a}|=\\sqrt{9+0+16}=5$.",
+        "• b) Đúng: $|\\vec{a}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{3^2+0^2+(-4)^2}=\\sqrt{9+0+16}=5$.",
         "• c) Sai: $\\vec{c}=-2\\vec{a}$ nên $\\vec{a}$ và $\\vec{c}$ ngược hướng.",
-        "• d) Đúng: $|\\vec{a}+\\vec{b}|=\\sqrt{49+1+1}=\\sqrt{51}$."
+        "• d) Đúng: $\\vec{a}+\\vec{b}=(7;1;-1)$ nên $|\\vec{a}+\\vec{b}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{7^2+1^2+(-1)^2}=\\sqrt{49+1+1}=\\sqrt{51}$."
       ],
       "isCalc": false,
       "steps": []
@@ -5122,7 +5122,7 @@ window.TOAN_DATA = {
       ],
       "explanations": [
         "• a) Đúng: $\\vec{a}-\\vec{b}=(1-2;2-1;-2-2)=(-1;1;-4)$.",
-        "• b) Đúng: $|\\vec{b}|=\\sqrt{4+1+4}=3$.",
+        "• b) Đúng: $|\\vec{b}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{2^2+1^2+2^2}=\\sqrt{4+1+4}=3$.",
         "• c) Đúng: $\\vec{c}=3\\vec{a}$ nên $\\vec{a}$ và $\\vec{c}$ cùng hướng.",
         "• d) Sai: $2\\vec{a}-\\vec{b}=(0;3;-6)$, $|2\\vec{a}-\\vec{b}|=\\sqrt{45}=3\\sqrt5\\ne5$."
       ],
@@ -5552,11 +5552,11 @@ window.TOAN_DATA = {
       "steps": [
         {
           "label": "Lời giải chi tiết",
-          "text": "$A'(0;0;2)$, $C'(4;3;2)$ nên $M(2;1{,}5;2)$. $|\\overrightarrow{AM}|=\\sqrt{4+2{,}25+4}=\\sqrt{10{,}25}\\approx3{,}2$."
+          "text": "$A'(0;0;2)$, $C'(4;3;2)$ nên $M(2;1{,}5;2)$. $\\overrightarrow{AM}=(2;1{,}5;2)$ nên $|\\overrightarrow{AM}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{2^2+1{,}5^2+2^2}=\\sqrt{4+2{,}25+4}=\\sqrt{10{,}25}\\approx3{,}2$."
         }
       ],
       "answer": "3,2",
-      "solution": "$A'(0;0;2)$, $C'(4;3;2)$ nên $M(2;1{,}5;2)$. $|\\overrightarrow{AM}|=\\sqrt{4+2{,}25+4}=\\sqrt{10{,}25}\\approx3{,}2$.",
+      "solution": "$A'(0;0;2)$, $C'(4;3;2)$ nên $M(2;1{,}5;2)$. $\\overrightarrow{AM}=(2;1{,}5;2)$ nên $|\\overrightarrow{AM}|=\\sqrt{x^2+y^2+z^2}=\\sqrt{2^2+1{,}5^2+2^2}=\\sqrt{4+2{,}25+4}=\\sqrt{10{,}25}\\approx3{,}2$.",
       "explanations": []
     },
     {
