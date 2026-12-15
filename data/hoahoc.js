@@ -246,7 +246,7 @@ window.HOAHOC_DATA = {
       "id": "chem-mc-9",
       "num": "Câu 9",
       "part": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-      "stem": "Một mẫu polystyrene (PS) được dùng làm hộp xốp bảo quản thực phẩm có chứa hỗn hợp gồm nhiều đoạn mạch PS có số mắt xích khác nhau và có phân tử khối trung bình là 264160. Số mắt xích trung bình của mẫu PS đó là",
+      "stem": "Một mẫu polystyrene (PS) được dùng làm hộp xốp bảo quản thực phẩm có chứa hỗn hợp gồm nhiều đoạn mạch PS có số mắt xích khác nhau và có phân tử khối trung bình là 264160. Số mắt xích trung bình của mẫu PS đó là\n(Cho nguyên tử khối: H = 1, C = 12).",
       "options": [
         {
           "key": "A",
@@ -549,7 +549,7 @@ window.HOAHOC_DATA = {
       "id": "chem-mc-19",
       "num": "Câu 19",
       "part": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-      "stem": "Phần trăm khối lượng của nguyên tố nitrogen trong alanine là",
+      "stem": "Phần trăm khối lượng của nguyên tố nitrogen trong alanine là\n(Cho nguyên tử khối: H = 1, C = 12, N = 14, O = 16).",
       "options": [
         {
           "key": "A",
@@ -1051,7 +1051,7 @@ window.HOAHOC_DATA = {
       "id": "chem-mc-36",
       "num": "Câu 36",
       "part": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-      "stem": "Lên men m gam glucose để tạo thành ethyl alcohol (hiệu suất phản ứng bằng 80%). Hấp thụ hoàn toàn lượng khí CO₂ sinh ra vào dung dịch Ca(OH)₂ dư, thu được 30 gam kết tủa. Giá trị của m là",
+      "stem": "Lên men m gam glucose để tạo thành ethyl alcohol (hiệu suất phản ứng bằng 80%). Hấp thụ hoàn toàn lượng khí CO₂ sinh ra vào dung dịch Ca(OH)₂ dư, thu được 30 gam kết tủa. Giá trị của m là\n(Cho nguyên tử khối: H = 1, C = 12, O = 16, Ca = 40).",
       "options": [
         {
           "key": "A",
@@ -2470,7 +2470,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 1",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Peptide (T) có công thức sau: Ala- Gly-Ala-Val-Gly. Khối lượng mol phân tử của peptide (T) là bao nhiêu?",
-      "given": "• Peptide (T): Ala–Gly–Ala–Val–Gly (5 gốc α-amino acid, 4 liên kết peptide).\n• $M_{\\text{Gly}} = 75$, $M_{\\text{Ala}} = 89$, $M_{\\text{Val}} = 117$.",
+      "given": "• Peptide (T): Ala–Gly–Ala–Val–Gly (5 gốc α-amino acid, 4 liên kết peptide).\n• $M_{\\text{Gly}} = 75$, $M_{\\text{Ala}} = 89$, $M_{\\text{Val}} = 117$.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16$ ({\\text{Gly}} = 75,\\ M_{\\text{Ala}} = 89,\\ M_{\\text{Val}} = 117$).",
       "steps": [
         {
           "label": "Bước 1 — Xác định số gốc amino acid và số phân tử H₂O tách ra",
@@ -2512,7 +2512,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 3",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 8,7 gam một amine no, đơn chức, mạch hở X tác dụng vừa đủ với dung dịch HCl thu được 12,35 gam muối. X có bao nhiêu đồng phân bậc III.",
-      "given": "• $m_{\\text{amine X}} = 8{,}7\\text{ g}$ (amine no, đơn chức, mạch hở).\n• Tác dụng vừa đủ với $HCl$ thu được $12{,}35\\text{ g}$ muối.",
+      "given": "• $m_{\\text{amine X}} = 8{,}7\\text{ g}$ (amine no, đơn chức, mạch hở).\n• Tác dụng vừa đủ với $HCl$ thu được $12{,}35\\text{ g}$ muối.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ Cl = 35{,}5$ ({\\text{HCl}} = 36{,}5$).",
       "steps": [
         {
           "label": "Bước 1 — Bảo toàn khối lượng tìm số mol HCl (bằng số mol X)",
@@ -2562,7 +2562,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 5",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Để phản ứng hết với m gam glycine cần vừa đủ 200 mL dung dịch KOH 1 M. Giá trị của m là bao nhiêu?",
-      "given": "• Glycine: $H_2N-CH_2-COOH$ ($M = 75\\text{ g/mol}$).\n• $V_{KOH} = 200\\text{ mL} = 0{,}2\\text{ L}$, $C_M = 1\\text{ M}$.",
+      "given": "• Glycine: $H_2N-CH_2-COOH$ ($M = 75\\text{ g/mol}$).\n• $V_{KOH} = 200\\text{ mL} = 0{,}2\\text{ L}$, $C_M = 1\\text{ M}$.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16$.",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol KOH và số mol glycine",
@@ -2604,7 +2604,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 7",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho m gam glucose tác dụng hết với lượng dư dung dịch AgNO3 trong NH3, thu được 27 gam Ag. Giá trị của m là bao nhiêu?",
-      "given": "• $m$ gam glucose ($C_6H_{12}O_6$, $M = 180$) tác dụng hết với lượng dư $AgNO_3/NH_3$.\n• Thu được $27\\text{ g}$ Ag ($M = 108$).",
+      "given": "• $m$ gam glucose ($C_6H_{12}O_6$, $M = 180$) tác dụng hết với lượng dư $AgNO_3/NH_3$.\n• Thu được $27\\text{ g}$ Ag ($M = 108$).\n• Nguyên tử khối:  = 1,\\ C = 12,\\ O = 16,\\ Ag = 108$.",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol Ag và số mol glucose",
@@ -2646,7 +2646,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 9",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 7,5 gam glycine tác dụng vừa đủ với dung dịch KOH thu được m gam muối. Tính giá trị của m.",
-      "given": "• $m_{\\text{Gly}} = 7{,}5\\text{ g}$ ($M = 75$) tác dụng vừa đủ với dung dịch $KOH$.\n• Yêu cầu: Tính khối lượng muối thu được.",
+      "given": "• $m_{\\text{Gly}} = 7{,}5\\text{ g}$ ($M = 75$) tác dụng vừa đủ với dung dịch $KOH$.\n• Yêu cầu: Tính khối lượng muối thu được.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16,\\ K = 39$.",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol glycine",
@@ -2667,7 +2667,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 10",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 18 gam glucose tác dụng hết với lượng dư dung dịch AgNO3 trong NH3, thu được m gam Ag. Giá trị của m là bao nhiêu?",
-      "given": "• $m_{\\text{glucose}} = 18\\text{ g}$ ($M = 180$) tác dụng hết với lượng dư $AgNO_3/NH_3$.",
+      "given": "• $m_{\\text{glucose}} = 18\\text{ g}$ ($M = 180$) tác dụng hết với lượng dư $AgNO_3/NH_3$.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ O = 16,\\ Ag = 108$.",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol glucose và số mol Ag",
@@ -2709,7 +2709,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 12",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cellulose trinitrate được điều chế từ phản ứng giữa nitric acid với cellulose (hiệu suất phản ứng 60% tính theo cellulose). Nếu dùng 2 tấn cellulose thì khối lượng cellulose trinitrate thu được là bao nhiêu kg?",
-      "given": "• Khối lượng cellulose: $2\\text{ tấn} = 2000\\text{ kg}$. Hiệu suất $H = 60\\%$.\n• Phương trình: $[C_6H_7O_2(OH)_3]_n + 3nHNO_3 \\rightarrow [C_6H_7O_2(ONO_2)_3]_n + 3nH_2O$.",
+      "given": "• Khối lượng cellulose: $2\\text{ tấn} = 2000\\text{ kg}$. Hiệu suất $H = 60\\%$.\n• Phương trình: $[C_6H_7O_2(OH)_3]_n + 3nHNO_3 \\rightarrow [C_6H_7O_2(ONO_2)_3]_n + 3nH_2O$.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16$ ({\\text{mắt xích }\\text{C}_6\\text{H}_{10}\\text{O}_5} = 162$, {\\text{trinitrate}} = 297$).",
       "steps": [
         {
           "label": "Bước 1 — Xác định khối lượng mol mắt xích",
@@ -2730,7 +2730,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 13",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Thủy phân m gam saccharose với hiệu suất 75%, thu được hỗn hợp X. Cho toàn bộ X vào lượng dư dung dịch AgNO3 trong NH3, đun nóng, sau khi các phản ứng xảy ra hoàn toàn, thu được 3,24 gam Ag. Tính giá trị m.",
-      "given": "• Thủy phân $m$ gam saccharose ($M = 342$) với $H = 75\\%$ thu hỗn hợp X.\n• X phản ứng hoàn toàn với $AgNO_3/NH_3$ dư thu được $3{,}24\\text{ g}$ Ag.",
+      "given": "• Thủy phân $m$ gam saccharose ($M = 342$) với $H = 75\\%$ thu hỗn hợp X.\n• X phản ứng hoàn toàn với $AgNO_3/NH_3$ dư thu được $3{,}24\\text{ g}$ Ag.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ O = 16,\\ Ag = 108$.",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol Ag và số mol saccharose đã thủy phân",
@@ -2772,7 +2772,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 15",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 15 gam glycine tác dụng vừa đủ với dung dịch HCl thu được m gam muối. Tính giá trị của m.",
-      "given": "• $m_{\\text{Gly}} = 15\\text{ g}$ ($M = 75$) tác dụng vừa đủ với dung dịch $HCl$.",
+      "given": "• $m_{\\text{Gly}} = 15\\text{ g}$ ($M = 75$) tác dụng vừa đủ với dung dịch $HCl$.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16,\\ Cl = 35{,}5$ ({\\text{HCl}} = 36{,}5$).",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol glycine",
@@ -2793,7 +2793,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 16",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Để phản ứng hết với m gam alanine cần vừa đủ 100 mL dung dịch NaOH 1 M. Giá trị của m là bao nhiêu?",
-      "given": "• Alanine ($M = 89$) tác dụng vừa đủ với $100\\text{ mL}$ dung dịch $NaOH\\ 1\\text{ M}$.",
+      "given": "• Alanine ($M = 89$) tác dụng vừa đủ với $100\\text{ mL}$ dung dịch $NaOH\\ 1\\text{ M}$.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16$.",
       "steps": [
         {
           "label": "Bước 1 — Tính số mol NaOH và số mol alanine",
@@ -2814,7 +2814,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 17",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 8,9 gam alanine tác dụng với HCl thu được muối X. Lấy toàn bộ muối X tác dụng với 200mL dung dịch NaOH 2M thu được dung dịch Y, cô cạn dung dịch thu được m gam chất rắn. Tính khối lượng chất rắn.",
-      "given": "• $8{,}9\\text{ g}$ alanine ($0{,}1\\text{ mol}$) + $HCl$ vừa đủ → muối X ($0{,}1\\text{ mol}$ $ClH_3N-CH(CH_3)-COOH$).\n• Cho X tác dụng với $200\\text{ mL}$ $NaOH\\ 2\\text{ M}$ ($0{,}4\\text{ mol}$) rồi cô cạn.",
+      "given": "• $8{,}9\\text{ g}$ alanine ($0{,}1\\text{ mol}$) + $HCl$ vừa đủ → muối X ($0{,}1\\text{ mol}$ $ClH_3N-CH(CH_3)-COOH$).\n• Cho X tác dụng với $200\\text{ mL}$ $NaOH\\ 2\\text{ M}$ ($0{,}4\\text{ mol}$) rồi cô cạn.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ O = 16,\\ Na = 23,\\ Cl = 35{,}5$.",
       "steps": [
         {
           "label": "Bước 1 — Xác định thành phần chất rắn sau phản ứng",
@@ -2835,7 +2835,7 @@ window.HOAHOC_DATA = {
       "num": "Câu 18",
       "part": "Phần 3: Trả lời ngắn",
       "stem": "Cho 4,5 gam một amine no, đơn chức, mạch hở X tác dụng vừa đủ với dung dịch HCl thu được 8,15 gam muối. Tính phân tử khối của amine X.",
-      "given": "• $4{,}5\\text{ g}$ amine no, đơn chức, mạch hở X + $HCl$ vừa đủ → $8{,}15\\text{ g}$ muối.",
+      "given": "• $4{,}5\\text{ g}$ amine no, đơn chức, mạch hở X + $HCl$ vừa đủ → $8{,}15\\text{ g}$ muối.\n• Nguyên tử khối:  = 1,\\ C = 12,\\ N = 14,\\ Cl = 35{,}5$ ({\\text{HCl}} = 36{,}5$).",
       "steps": [
         {
           "label": "Bước 1 — Bảo toàn khối lượng tìm số mol HCl (bằng số mol X)",
