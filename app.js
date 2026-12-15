@@ -137,7 +137,7 @@
       currentIndex: 0,
       partFilter: 'all',
       calcOnly: false,
-      shuffleOptions: false,
+      shuffleOptions: true,
       instantReveal: false,
       optionOrders: {},
       order: null,
@@ -370,6 +370,41 @@
       };
     }
 
+    function shuffleDifferentFromPractice(picked, practiceMode) {
+      if (!Array.isArray(picked) || picked.length <= 1) return picked;
+      const rawList = getRawList(practiceMode);
+      const practiceOrder = Array.isArray(state[practiceMode]?.order) && state[practiceMode].order.length
+        ? state[practiceMode].order
+        : rawList.map((q) => q.id);
+      const origPos = new Map();
+      rawList.forEach((q, i) => origPos.set(q.id, i));
+      const curPos = new Map();
+      practiceOrder.forEach((id, i) => curPos.set(id, i));
+
+      let best = fisherYatesShuffle(picked);
+      let bestScore = Infinity;
+
+      for (let attempt = 0; attempt < 24; attempt++) {
+        const cand = fisherYatesShuffle(picked);
+        let penalty = 0;
+        for (let i = 0; i < cand.length; i++) {
+          const id = cand[i].id;
+          if (origPos.get(id) === i || curPos.get(id) === i) penalty += 10;
+          if (i > 0) {
+            const prevOrig = origPos.get(cand[i - 1].id);
+            const currOrig = origPos.get(id);
+            if (prevOrig !== undefined && currOrig === prevOrig + 1) penalty += 3;
+          }
+        }
+        if (penalty === 0) return cand;
+        if (penalty < bestScore) {
+          bestScore = penalty;
+          best = cand;
+        }
+      }
+      return best;
+    }
+
     function generateRandomExam(targetMode = 'exam') {
       const mode = targetMode === 'timed' ? 'timed' : 'exam';
       const { availMc, availTf, availSa } = getExamPoolCounts();
@@ -388,18 +423,27 @@
         saveState(state);
         return false;
       }
-      const pickedMc = fisherYatesShuffle(availMc).slice(0, targetMc).map((q) => ({
+      const pickedMc = shuffleDifferentFromPractice(
+        fisherYatesShuffle(availMc).slice(0, targetMc),
+        'mc'
+      ).map((q) => ({
         ...q,
         _examType: 'mc',
         _examSection: 'Phần I: Trắc nghiệm (0.25đ/câu)'
       }));
       const pickedTfCount = Math.min(targetTf, availTf.length);
-      const pickedTf = fisherYatesShuffle(availTf).slice(0, pickedTfCount).map((q) => ({
+      const pickedTf = shuffleDifferentFromPractice(
+        fisherYatesShuffle(availTf).slice(0, pickedTfCount),
+        'tf'
+      ).map((q) => ({
         ...q,
         _examType: 'tf',
         _examSection: 'Phần II: Đúng / Sai (1.0đ/câu)'
       }));
-      const pickedSa = fisherYatesShuffle(availSa).slice(0, targetSa).map((q) => ({
+      const pickedSa = shuffleDifferentFromPractice(
+        fisherYatesShuffle(availSa).slice(0, targetSa),
+        'sa'
+      ).map((q) => ({
         ...q,
         _examType: 'sa',
         _examSection: 'Phần III: Trả lời ngắn (0.25đ/câu)'
