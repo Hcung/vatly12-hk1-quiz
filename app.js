@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const ACTIVE_SUBJECT = (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'vatly';
+  const ACTIVE_SUBJECT = (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'toan';
   const STORAGE_KEY = ACTIVE_SUBJECT === 'vatly'
     ? 'vatly12_hk1_quiz_state_v1'
     : `hcung_hk1_quiz_state_${ACTIVE_SUBJECT}`;
@@ -1273,7 +1273,7 @@
         dom.qBadge.textContent = `Câu ${modeState.currentIndex + 1} / ${filtered.length}`;
       }
       if (dom.qPart) {
-        dom.qPart.textContent = mode === 'exam' ? (q._examSection || q.part || 'Đề thi thử') : (q.part || 'Vật lí 12');
+        dom.qPart.textContent = mode === 'exam' ? (q._examSection || q.part || 'Đề thi thử') : (q.part || window.SUBJECT_META?.[ACTIVE_SUBJECT]?.name || 'Toán 12');
       }
       if (dom.qCalcTag) {
         dom.qCalcTag.classList.toggle('hidden', !isCalcQuestion(qType, q));
@@ -1286,6 +1286,7 @@
         if (diagramHtml) {
           dom.qDiagram.innerHTML = diagramHtml;
           dom.qDiagram.classList.remove('hidden');
+          renderMath(dom.qDiagram);
         } else {
           dom.qDiagram.innerHTML = '';
           dom.qDiagram.classList.add('hidden');

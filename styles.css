@@ -1133,12 +1133,12 @@ textarea {
 
 .step-num {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   color: var(--primary);
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.35rem;
 }
 
 .step-title {
@@ -1149,10 +1149,10 @@ textarea {
 }
 
 .step-math {
-  font-size: 0.95rem;
+  font-size: 1.08rem;
   color: var(--text);
-  line-height: 1.7;
-  padding-block: 2px;
+  line-height: 1.8;
+  padding-block: 3px;
   overflow-x: auto;
   overflow-y: hidden;
   min-width: 0;
@@ -1166,16 +1166,23 @@ textarea {
   color: var(--text-muted);
 }
 
+.ref-note {
+  font-size: 0.85em;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-left: 0.25rem;
+}
+
 /* ==========================================================================
    Feedback Box & Card Footer
    ========================================================================== */
 
 .feedback-box {
-  padding: 0.85rem 1rem;
+  padding: 0.95rem 1.1rem;
   border-radius: var(--radius-md);
-  font-size: 0.92rem;
+  font-size: 1.04rem;
   font-weight: 500;
-  line-height: 1.55;
+  line-height: 1.65;
   border: 1px solid transparent;
   min-width: 0;
   overflow-wrap: break-word;
@@ -1319,6 +1326,8 @@ textarea {
 .q-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-content: start;
+  grid-auto-rows: max-content;
   gap: 0.55rem;
   flex: 1;
   min-height: 0;
@@ -1380,7 +1389,8 @@ textarea {
    ========================================================================== */
 
 .katex {
-  font-size: 1.04em;
+  font-size: 1.08em;
+  white-space: nowrap;
 }
 
 .katex-display {
@@ -1412,6 +1422,16 @@ body.nav-open {
 }
 
 @media (max-width: 900px) {
+  input,
+  select,
+  textarea,
+  .select-control,
+  .sa-input,
+  .sa-scratchpad,
+  .quiz-input {
+    font-size: 16px;
+  }
+
   .workspace {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1709,11 +1729,75 @@ body.nav-open {
     touch-action: manipulation;
   }
 
+  .steps-body {
+    padding: 0 0.6rem 0.75rem;
+  }
+
+  .step-card {
+    padding: 0.6rem 0.7rem;
+  }
+
+  .katex {
+    font-size: 1em;
+    white-space: normal;
+  }
+
+  .katex .base {
+    white-space: nowrap;
+  }
+
+  .katex-display > .katex {
+    white-space: nowrap;
+  }
+
   .step-math {
-    padding-block: 6px;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    padding-block: 4px;
     overflow-x: auto;
-    overflow-y: visible;
+    overflow-y: hidden;
+    overflow-wrap: anywhere;
     -webkit-overflow-scrolling: touch;
+  }
+
+  .q-diagram:has(table) {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .geo-data-table,
+  .q-diagram table,
+  .q-stem table {
+    font-size: 0.76rem;
+    line-height: 1.35;
+  }
+
+  .geo-data-table th,
+  .geo-data-table td,
+  .q-diagram table th,
+  .q-diagram table td {
+    padding: 0.35rem 0.35rem;
+  }
+
+  .geo-data-table caption {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-align: left;
+    padding-bottom: 0.4rem;
+    color: var(--text);
+    position: sticky;
+    left: 0;
+    max-width: calc(100vw - 4.75rem);
+  }
+
+  .subject-bar-wrap {
+    padding: 6px 0;
+  }
+
+  .toolbar {
+    padding-top: 0.45rem;
+    padding-bottom: 0.45rem;
+    gap: 0.42rem;
   }
 
   .q-footer {
@@ -1884,6 +1968,37 @@ body.nav-open {
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+.q-diagram:has(.geo-data-table) {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.geo-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.geo-data-table th,
+.geo-data-table td {
+  border: 1px solid var(--border);
+  padding: 0.45rem 0.65rem;
+  text-align: center;
+}
+
+.geo-data-table th {
+  background: var(--surface-alt);
+  font-weight: 600;
+}
+
+.geo-data-table td:first-child,
+.geo-data-table th:first-child {
+  text-align: left;
 }
 
 .diagram-grid {
@@ -2323,17 +2438,22 @@ body.nav-open {
   .exam-controls {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
   }
   .exam-pool-info {
     grid-column: 1 / -1;
     text-align: center;
   }
+  .exam-controls .checkbox-pill {
+    width: 100%;
+    min-height: 44px;
+    justify-content: flex-start;
+  }
   .exam-controls .btn-sm {
     width: 100%;
-    padding: 0 6px;
-    font-size: 0.78rem;
+    padding: 0 8px;
+    font-size: 0.8rem;
   }
 }
 
@@ -2657,6 +2777,10 @@ body.auth-locked {
 }
 
 @media (max-width: 480px) {
+  .quiz-auth-card {
+    padding: 18px 16px;
+  }
+
   .quiz-subject-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2726,4 +2850,149 @@ body.auth-locked {
     font-size: 0.78rem;
     min-height: 32px;
   }
+}
+
+/* ==========================================================================
+   Math Variation Tables (.bbt, .bang), Figures & English Reading Passages
+   ========================================================================== */
+
+/* English Reading Passage Card */
+.eng-passage-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-alt);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.eng-passage-card summary {
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--primary);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.eng-passage-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.eng-passage-card summary::after {
+  content: '▾';
+  font-size: 0.85rem;
+  transition: transform 0.15s ease;
+}
+
+.eng-passage-card:not([open]) summary {
+  border-bottom: none;
+}
+
+.eng-passage-card:not([open]) summary::after {
+  transform: rotate(-90deg);
+}
+
+.eng-passage-body {
+  padding: 14px 16px;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--text);
+  max-height: 360px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.eng-passage-body p {
+  margin: 0 0 0.75em;
+}
+
+.eng-passage-body p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .eng-passage-body {
+    padding: 12px;
+    font-size: 0.9rem;
+    max-height: 280px;
+  }
+}
+
+/* Math Figures, Variation Tables (.bbt / .bang), SVGs, PNGs */
+#q-diagram .fig-table,
+#q-diagram .fig-svg,
+#q-diagram .fig-img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#q-diagram .fig-img img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+}
+
+/* Keep Math variation tables & dark-stroke SVGs on crisp light card in Dark mode */
+#q-diagram .bbt,
+#q-diagram .bang,
+#q-diagram .fig-svg {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  max-width: 100%;
+}
+
+#q-diagram .bbt,
+#q-diagram .bang {
+  border-collapse: collapse;
+  margin: 0 auto;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+#q-diagram .bbt th,
+#q-diagram .bbt td,
+#q-diagram .bang th,
+#q-diagram .bang td {
+  border: 1px solid #94a3b8;
+  padding: 6px 12px;
+  text-align: center;
+  vertical-align: middle;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+#q-diagram .bbt th,
+#q-diagram .bang th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+#q-diagram .fig-svg svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+[data-theme="dark"] #q-diagram .bbt,
+[data-theme="dark"] #q-diagram .bang,
+[data-theme="dark"] #q-diagram .fig-svg,
+[data-theme="dark"] #q-diagram .fig-img img {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }

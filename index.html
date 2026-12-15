@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <title>ÔN TẬP HỌC KỲ 1 - Hcung</title>
-  <meta name="description" content="ÔN TẬP HỌC KỲ 1 - Hcung: Hệ thống ôn tập đa môn học (Vật lí, Tiếng Anh, Hóa học, Sinh học, Lịch sử, Địa lí) chuẩn công thức KaTeX.">
+  <meta name="description" content="ÔN TẬP HỌC KỲ 1 - Hcung: Hệ thống ôn tập đa môn học (Toán học, Tiếng Anh, Hóa học, Sinh học, Lịch sử, Địa lí) chuẩn công thức KaTeX.">
 
   <!-- Inter font (with clean system fallback) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,13 +20,16 @@
   <link rel="icon" href="data:,">
 
   <!-- App Styles & Scripts -->
-  <link rel="stylesheet" href="styles.css?v=17">
-  <script src="data/questions.js?v=17"></script>
+  <link rel="stylesheet" href="styles.css?v=21">
+  <script src="data/toan.js?v=1"></script>
+  <script src="data/tienganh.js?v=1"></script>
   <script src="data/diagrams.js?v=17"></script>
-  <script src="data/lichsu.js?v=1"></script>
+  <script src="data/lichsu.js?v=2"></script>
   <script src="data/sinhhoc.js?v=1"></script>
-  <script src="data/subjects.js?v=3"></script>
-  <script src="app.js?v=18" defer></script>
+  <script src="data/dialy.js?v=1"></script>
+  <script src="data/hoahoc.js?v=1"></script>
+  <script src="data/subjects.js?v=6"></script>
+  <script src="app.js?v=19" defer></script>
   <script src="auth.js?v=2" defer></script>
 </head>
 <body>
@@ -34,7 +37,7 @@
   <header class="app-header">
     <div class="container header-inner">
       <div class="brand">
-        <div class="brand-icon" aria-hidden="true">⚛</div>
+        <div class="brand-icon" aria-hidden="true">📐</div>
         <div class="brand-text">
           <h1 class="app-title">ÔN TẬP HỌC KỲ 1 - Hcung</h1>
           <p class="app-subtitle">Ôn tập đa môn học · Chuẩn công thức</p>
@@ -117,7 +120,7 @@
   <!-- Quick 1-Tap Subject Switcher Bar -->
   <nav id="subject-pill-bar" class="subject-bar-wrap" aria-label="Chuyển nhanh môn học">
     <div class="container subject-pill-bar">
-      <button type="button" class="subject-pill" data-subject="vatly">⚛ Vật lí</button>
+      <button type="button" class="subject-pill" data-subject="toan">📐 Toán học</button>
       <button type="button" class="subject-pill" data-subject="tienganh">🇬🇧 Tiếng Anh</button>
       <button type="button" class="subject-pill" data-subject="hoahoc">⚗️ Hóa học</button>
       <button type="button" class="subject-pill" data-subject="sinhhoc">🧬 Sinh học</button>
@@ -133,7 +136,7 @@
         <div class="filter-group">
           <label for="subject-switcher" class="sr-only">Chọn môn học</label>
           <select id="subject-switcher" class="select-control" aria-label="Chọn môn học">
-            <option value="vatly">⚛ Vật lí</option>
+            <option value="toan">📐 Toán học</option>
             <option value="tienganh">🇬🇧 Tiếng Anh</option>
             <option value="hoahoc">⚗️ Hóa học</option>
             <option value="sinhhoc">🧬 Sinh học</option>
@@ -253,7 +256,7 @@
           >
             <span class="steps-toggle-title">
               <span class="steps-icon" aria-hidden="true">ƒx</span>
-              <span>Hướng dẫn công thức &amp; các bước giải</span>
+              <span>Hướng dẫn công thức &amp; các bước giải <span class="ref-note">(Tham khảo)</span></span>
             </span>
             <span class="steps-chevron" aria-hidden="true">▾</span>
           </button>
@@ -338,7 +341,7 @@
         <div class="quiz-field">
           <label>Chọn môn học</label>
           <div id="quiz-subject-grid" class="quiz-subject-grid" role="radiogroup" aria-label="Chọn môn học">
-            <button type="button" class="quiz-subject-btn active" data-subject="vatly"><span>⚛</span><span>Vật lí</span></button>
+            <button type="button" class="quiz-subject-btn active" data-subject="toan"><span>📐</span><span>Toán học</span></button>
             <button type="button" class="quiz-subject-btn" data-subject="tienganh"><span>🇬🇧</span><span>Tiếng Anh</span></button>
             <button type="button" class="quiz-subject-btn" data-subject="hoahoc"><span>⚗️</span><span>Hóa học</span></button>
             <button type="button" class="quiz-subject-btn" data-subject="sinhhoc"><span>🧬</span><span>Sinh học</span></button>

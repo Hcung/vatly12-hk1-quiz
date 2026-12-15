@@ -4,7 +4,7 @@
   const SUBJECT_KEY = 'hcung_active_subject_v1';
 
   const SUBJECT_META = {
-    vatly: { id: 'vatly', name: 'Vật lí', icon: '⚛', subtitle: 'Vật lí 12 — Ôn tập HK1' },
+    toan: { id: 'toan', name: 'Toán học', icon: '📐', subtitle: 'Toán 12 — Ôn tập HK1' },
     tienganh: { id: 'tienganh', name: 'Tiếng Anh', icon: '🇬🇧', subtitle: 'Tiếng Anh 12 — Ôn tập HK1' },
     hoahoc: { id: 'hoahoc', name: 'Hóa học', icon: '⚗️', subtitle: 'Hóa học 12 — Ôn tập HK1' },
     sinhhoc: { id: 'sinhhoc', name: 'Sinh học', icon: '🧬', subtitle: 'Sinh học 12 — Ôn tập HK1' },
@@ -13,175 +13,6 @@
   };
 
   const EXTRA_SUBJECTS = {
-    tienganh: {
-      mc: [
-        {
-          id: 'eng-mc-1',
-          num: 'Câu 1 (Grammar)',
-          part: 'Phần 1: Ngữ pháp & Từ vựng',
-          stem: 'While I ______ for the bus yesterday morning, it suddenly started to rain.',
-          options: [
-            { key: 'A', text: 'waited' },
-            { key: 'B', text: 'was waiting' },
-            { key: 'C', text: 'am waiting' },
-            { key: 'D', text: 'had waited' },
-          ],
-          answer: 'B',
-          explanation: 'Hành động đang diễn ra (was waiting) thì có hành động khác xen vào (started) ở quá khứ dùng thì Quá khứ tiếp diễn.',
-          isCalc: false,
-          steps: [],
-          explanations: [],
-        },
-        {
-          id: 'eng-mc-2',
-          num: 'Câu 2 (Grammar)',
-          part: 'Phần 1: Ngữ pháp & Từ vựng',
-          stem: 'She has worked as a software engineer in Hanoi ______ 2021.',
-          options: [
-            { key: 'A', text: 'for' },
-            { key: 'B', text: 'in' },
-            { key: 'C', text: 'since' },
-            { key: 'D', text: 'from' },
-          ],
-          answer: 'C',
-          explanation: 'Thì Hiện tại hoàn thành đi với mốc thời gian dùng "since + năm".',
-          isCalc: false,
-          steps: [],
-          explanations: [],
-        },
-        {
-          id: 'eng-mc-3',
-          num: 'Câu 3 (Vocabulary)',
-          part: 'Phần 1: Ngữ pháp & Từ vựng',
-          stem: 'To reduce carbon ______, many cities are encouraging people to use public transport.',
-          options: [
-            { key: 'A', text: 'footprint' },
-            { key: 'B', text: 'handprint' },
-            { key: 'C', text: 'blueprint' },
-            { key: 'D', text: 'newsprint' },
-          ],
-          answer: 'A',
-          explanation: 'Cụm từ chuẩn: "carbon footprint" (dấu chân carbon / lượng khí thải carbon).',
-          isCalc: false,
-          steps: [],
-          explanations: [],
-        },
-        {
-          id: 'eng-mc-4',
-          num: 'Câu 4 (Phrasal Verb)',
-          part: 'Phần 1: Ngữ pháp & Từ vựng',
-          stem: 'Don’t forget to ______ the lights before you leave the classroom.',
-          options: [
-            { key: 'A', text: 'turn on' },
-            { key: 'B', text: 'turn off' },
-            { key: 'C', text: 'look after' },
-            { key: 'D', text: 'put off' },
-          ],
-          answer: 'B',
-          explanation: '"turn off" nghĩa là tắt (đèn, thiết bị điện).',
-          isCalc: false,
-          steps: [],
-          explanations: [],
-        },
-        {
-          id: 'eng-mc-5',
-          num: 'Câu 5 (Article)',
-          part: 'Phần 1: Ngữ pháp & Từ vựng',
-          stem: '______ Mekong River is one of the longest rivers in Asia.',
-          options: [
-            { key: 'A', text: 'A' },
-            { key: 'B', text: 'An' },
-            { key: 'C', text: 'The' },
-            { key: 'D', text: 'Ø (no article)' },
-          ],
-          answer: 'C',
-          explanation: 'Trước tên các con sông, đại dương dùng mạo từ xác định "The".',
-          isCalc: false,
-          steps: [],
-          explanations: [],
-        },
-        {
-          id: 'eng-mc-6',
-          num: 'Câu 6 (Clause)',
-          part: 'Phần 1: Ngữ pháp & Từ vựng',
-          stem: 'Urbanisation brings many job opportunities; ______, it also causes traffic congestion.',
-          options: [
-            { key: 'A', text: 'therefore' },
-            { key: 'B', text: 'moreover' },
-            { key: 'C', text: 'however' },
-            { key: 'D', text: 'because' },
-          ],
-          answer: 'C',
-          explanation: 'Hai vế mang nghĩa tương phản nên dùng liên từ "however" (tuy nhiên).',
-          isCalc: false,
-          steps: [],
-          explanations: [],
-        },
-      ],
-      tf: [
-        {
-          id: 'eng-tf-1',
-          num: 'Câu 1 (Reading)',
-          part: 'Phần 2: Đọc hiểu Đúng / Sai',
-          stem: 'Read the statement about Green Living: "Using reusable bottles, sorting household waste, and saving electricity at home are practical ways for students to protect the environment." Decide whether each statement is True (Đúng) or False (Sai).',
-          statements: [
-            { key: 'a', text: 'Reusable bottles help reduce single-use plastic waste.', isTrue: true },
-            { key: 'b', text: 'Sorting waste makes recycling more difficult.', isTrue: false },
-            { key: 'c', text: 'Turning off unused devices saves electricity.', isTrue: true },
-            { key: 'd', text: 'Students cannot contribute to environmental protection.', isTrue: false },
-          ],
-          explanations: [
-            '• a) Đúng: chai tái sử dụng giảm rác thải nhựa dùng một lần.',
-            '• b) Sai: phân loại rác giúp tái chế dễ dàng hơn.',
-            '• c) Đúng: tắt thiết bị không dùng giúp tiết kiệm điện.',
-            '• d) Sai: học sinh hoàn toàn có thể đóng góp qua hành động hằng ngày.',
-          ],
-        },
-        {
-          id: 'eng-tf-2',
-          num: 'Câu 2 (Grammar)',
-          part: 'Phần 2: Đọc hiểu Đúng / Sai',
-          stem: 'Evaluate the following English grammar rules:',
-          statements: [
-            { key: 'a', text: '"Used to + V(bare)" expresses a past habit that no longer exists.', isTrue: true },
-            { key: 'b', text: 'The comparative form of "good" is "gooder".', isTrue: false },
-            { key: 'c', text: 'In "If I were you", "were" is used for unreal present conditions.', isTrue: true },
-            { key: 'd', text: '"Despite" is followed directly by a full clause (S + V).', isTrue: false },
-          ],
-          explanations: [
-            '• a) Đúng.',
-            '• b) Sai: so sánh hơn của "good" là "better".',
-            '• c) Đúng: câu điều kiện loại 2.',
-            '• d) Sai: sau "Despite" dùng danh từ hoặc V-ing.',
-          ],
-        },
-      ],
-      sa: [
-        {
-          id: 'eng-sa-1',
-          num: 'Câu 1 (Word Form)',
-          part: 'Phần 3: Điền từ ngắn',
-          stem: 'Complete the sentence with the correct noun form of "pollute": Air ______ is a major problem in big cities.',
-          given: 'Từ gốc: pollute (v) → danh từ chỉ sự ô nhiễm.',
-          steps: [],
-          answer: 'pollution',
-          solution: 'Danh từ của "pollute" là "pollution" (Air pollution).',
-          explanations: [],
-        },
-        {
-          id: 'eng-sa-2',
-          num: 'Câu 2 (Preposition)',
-          part: 'Phần 3: Điền từ ngắn',
-          stem: 'Fill in one preposition: Many young people are interested ______ learning about multicultural festivals.',
-          given: 'Cấu trúc: be interested + giới từ + V-ing.',
-          steps: [],
-          answer: 'in',
-          solution: 'Cụm cố định: interested in.',
-          explanations: [],
-        },
-      ],
-    },
-
     hoahoc: {
       mc: [
         {
@@ -877,31 +708,44 @@
 
   window.SUBJECT_META = SUBJECT_META;
   window.SUBJECT_DATA = {
-    vatly: window.QUIZ_DATA || { mc: [], tf: [], sa: [] },
+    toan: window.TOAN_DATA || { mc: [], tf: [], sa: [] },
+    tienganh: window.TIENGANH_DATA || { mc: [], tf: [], sa: [] },
     ...EXTRA_SUBJECTS,
     ...(window.LICHSU_DATA ? { lichsu: window.LICHSU_DATA } : {}),
     ...(window.SINHHOC_DATA ? { sinhhoc: window.SINHHOC_DATA } : {}),
+    ...(window.DIALY_DATA ? { dialy: window.DIALY_DATA } : {}),
+    ...(window.HOAHOC_DATA ? { hoahoc: window.HOAHOC_DATA } : {}),
   };
+
+  window.QUIZ_DIAGRAMS = Object.assign(
+    window.QUIZ_DIAGRAMS || {},
+    window.TOAN_DIAGRAMS || {},
+    window.TIENGANH_DIAGRAMS || {},
+    window.LICHSU_DIAGRAMS || {}
+  );
 
   function resolveInitialSubject() {
     try {
       const params = new URLSearchParams(window.location.search);
-      const fromUrl = params.get('subject');
+      const rawUrl = params.get('subject');
+      const fromUrl = rawUrl === 'vatly' ? 'toan' : rawUrl;
       if (fromUrl && SUBJECT_META[fromUrl]) {
         localStorage.setItem(SUBJECT_KEY, fromUrl);
         return fromUrl;
       }
-      const fromStorage = localStorage.getItem(SUBJECT_KEY);
+      const rawStorage = localStorage.getItem(SUBJECT_KEY);
+      const fromStorage = rawStorage === 'vatly' ? 'toan' : rawStorage;
       if (fromStorage && SUBJECT_META[fromStorage]) {
+        if (rawStorage === 'vatly') localStorage.setItem(SUBJECT_KEY, 'toan');
         return fromStorage;
       }
     } catch {}
-    return 'vatly';
+    return 'toan';
   }
 
   const activeSubject = resolveInitialSubject();
   window.ACTIVE_SUBJECT = activeSubject;
-  window.QUIZ_DATA = window.SUBJECT_DATA[activeSubject] || window.SUBJECT_DATA.vatly;
+  window.QUIZ_DATA = window.SUBJECT_DATA[activeSubject] || window.SUBJECT_DATA.toan;
   window.setActiveSubject = (subjectId) => {
     if (!SUBJECT_META[subjectId]) return;
     try {
