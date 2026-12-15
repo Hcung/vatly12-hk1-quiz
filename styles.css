@@ -1958,8 +1958,8 @@ body.nav-open {
 }
 
 .diagram-single .diagram-svg {
-  width: 100%;
-  max-width: 420px;
+  width: min(100%, 520px);
+  max-width: 100%;
   height: auto;
   display: block;
 }
@@ -2980,16 +2980,21 @@ summary,
   .q-prompt-row:has(#q-diagram:not(.hidden) .fig-svg) #q-stem,
   .q-prompt-row:has(#q-diagram:not(.hidden) .fig-img) #q-stem {
     flex: 1 1 0%;
-    min-width: 200px;
+    min-width: 220px;
   }
 
   .q-prompt-row:has(#q-diagram:not(.hidden) .bbt) #q-diagram,
   .q-prompt-row:has(#q-diagram:not(.hidden) .fig-svg) #q-diagram,
   .q-prompt-row:has(#q-diagram:not(.hidden) .fig-img) #q-diagram {
     flex: 0 1 auto;
-    max-width: 58%;
+    max-width: 64%;
     width: auto;
     margin: 0;
+  }
+
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-svg) #q-diagram,
+  .q-prompt-row:has(#q-diagram:not(.hidden) .fig-img) #q-diagram {
+    min-width: 340px;
   }
 }
 
@@ -3015,9 +3020,9 @@ summary,
 }
 
 #q-diagram .fig-img img {
+  width: min(100%, 480px);
   max-width: 100%;
-  max-height: 260px;
-  width: auto;
+  max-height: 360px;
   height: auto;
   display: block;
   border-radius: var(--radius-sm);
@@ -3043,7 +3048,7 @@ summary,
 #q-diagram .bang {
   border-collapse: collapse;
   margin: 0 auto;
-  font-size: 0.92rem;
+  font-size: 1rem;
   line-height: 1.35;
 }
 
@@ -3054,7 +3059,7 @@ summary,
   border-left: none;
   border-right: none;
   border-bottom: 1px solid #94a3b8;
-  padding: 5px 10px;
+  padding: 6px 12px;
   text-align: center;
   vertical-align: middle;
   color: #0f172a;
@@ -3141,7 +3146,7 @@ summary,
 
 /* LMS Graph SVG (.do-thi) styles — matches ON_TAP_HK1_TOAN_12_LMS_CO_THUAN_2026_2027.pdf */
 #q-diagram .do-thi {
-  width: 320px;
+  width: 440px;
   max-width: 100%;
   height: auto;
   display: block;
@@ -3177,7 +3182,7 @@ summary,
 }
 
 #q-diagram .fig-svg svg {
-  width: 320px;
+  width: 440px;
   max-width: 100%;
   height: auto;
   display: block;
@@ -3190,10 +3195,28 @@ summary,
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
+@media (max-width: 767px) {
+  #q-diagram .do-thi,
+  #q-diagram .fig-svg svg,
+  #q-diagram .diagram-single .diagram-svg,
+  #q-diagram .fig-img img {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    height: auto;
+  }
+}
+
 @media (max-width: 640px) {
+  #q-diagram:has(.bbt),
+  #q-diagram:has(.bang) {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
   #q-diagram .bbt,
   #q-diagram .bang {
-    font-size: 0.78rem;
+    font-size: 0.84rem;
   }
 
   #q-diagram .bbt th,
