@@ -931,6 +931,39 @@
       }
     }
 
+    function remapMcExplanation(text, origToDisplay) {
+      if (!text || !origToDisplay) return text || '';
+      const mapKeys = (seq) => seq.replace(/[A-D]/g, (ch) => origToDisplay[ch] || ch);
+      return text
+        .replace(
+          /(Đáp án(?:\s+đúng|\s+chính xác)?(?:\s+là)?\s*[:\-]?\s*)([A-D](?:\s*(?:,|và|hoặc|\/)\s*[A-D])*)(?=$|[\s.,;:)])/gi,
+          (_, p1, p2) => p1 + mapKeys(p2)
+        )
+        .replace(
+          /(Chọn(?:\s+đáp án|\s+phương án)?\s*[:\-]?\s*)([A-D])(?=$|[\s.,;:)])/gi,
+          (_, p1, p2) => p1 + (origToDisplay[p2] || p2)
+        )
+        .replace(
+          /((?:Phương án|Ý|Câu|Đáp án)\s+)([A-D](?:\s*(?:,|và|\/)\s*[A-D])*)(?=\s+(?:đúng|sai|là|không)\b|[:.])/gi,
+          (_, p1, p2) => p1 + mapKeys(p2)
+        )
+        .replace(
+          /(^|[.;:\n]\s*)([A-D])(\s*(?:\.\s+|\s+(?:đúng|sai)\b))/gm,
+          (_, p1, p2, p3) => p1 + (origToDisplay[p2] || p2) + p3
+        );
+    }
+
+    function getMcDisplayKey(mode, q, origKey) {
+      const modeState = state[mode];
+      if (!modeState || !modeState.shuffleOptions || !origKey) return origKey;
+      const map = modeState.optionOrders && modeState.optionOrders[q.id];
+      if (!map || typeof map !== 'object') return origKey;
+      for (const [disp, orig] of Object.entries(map)) {
+        if (orig === origKey) return disp;
+      }
+      return origKey;
+    }
+
     function remapTfExplanation(text, origToDisplay) {
       if (!text || !origToDisplay) return text || '';
       const mapLetters = (seq) => seq.replace(/[a-d]/g, (ch) => origToDisplay[ch] || ch);
@@ -1161,12 +1194,18 @@
       dom.qBody.appendChild(wrap);
 
       if (saved.checked) {
-        const correctDisplayKey =
-          displayEntries.find((e) => e.origKey === q.answer)?.displayKey || q.answer;
+        const origToDisplay = {};
+        displayEntries.forEach((e) => {
+          origToDisplay[e.origKey] = e.displayKey;
+        });
+        const correctDisplayKey = origToDisplay[q.answer] || q.answer;
         const statusTitle = saved.isCorrect
           ? 'Chính xác!'
           : `Chưa đúng. Đáp án đúng là ${correctDisplayKey}.`;
-        showFeedback(saved.isCorrect ? 'correct' : 'wrong', statusTitle, q.explanation || '');
+        const expText = modeState.shuffleOptions && rawOptions.length > 1
+          ? remapMcExplanation(q.explanation || '', origToDisplay)
+          : (q.explanation || '');
+        showFeedback(saved.isCorrect ? 'correct' : 'wrong', statusTitle, expText);
       }
     }
 
@@ -1907,15 +1946,17 @@
 
         if (q._examType === 'mc') {
           leftSpan.textContent = `Câu ${idx + 1} (TN)`;
+          const dispAns = getMcDisplayKey(mode, q, q.answer);
+          const dispSel = getMcDisplayKey(mode, q, ans.selected);
           if (!ans.selected) {
             itemBtn.classList.add('is-unanswered');
-            rightSpan.textContent = `— (ĐA: ${q.answer})`;
+            rightSpan.textContent = `— (ĐA: ${dispAns})`;
           } else if (ans.isCorrect) {
             itemBtn.classList.add('is-correct');
-            rightSpan.textContent = `✓ ${q.answer}`;
+            rightSpan.textContent = `✓ ${dispAns}`;
           } else {
             itemBtn.classList.add('is-wrong');
-            rightSpan.textContent = `✕ ${ans.selected} (ĐA: ${q.answer})`;
+            rightSpan.textContent = `✕ ${dispSel} (ĐA: ${dispAns})`;
           }
         } else if (q._examType === 'tf') {
           const hasAny = ans.selections && Object.keys(ans.selections).length > 0;
@@ -2016,14 +2057,16 @@
           const leftSpan = document.createElement('span');
           const rightSpan = document.createElement('strong');
           if (q._examType === 'mc') {
+            const dispAns = getMcDisplayKey('exam', q, q.answer);
+            const dispSel = getMcDisplayKey('exam', q, ans.selected);
             if (ans.isCorrect) {
               itemBtn.classList.add('is-right');
               leftSpan.textContent = `Câu ${idx + 1} (TN)`;
-              rightSpan.textContent = `✓ ${q.answer}`;
+              rightSpan.textContent = `✓ ${dispAns}`;
             } else {
               itemBtn.classList.add('is-wrong');
               leftSpan.textContent = `Câu ${idx + 1} (TN)`;
-              rightSpan.textContent = ans.selected ? `✕ ${ans.selected} (ĐA: ${q.answer})` : `— (ĐA: ${q.answer})`;
+              rightSpan.textContent = ans.selected ? `✕ ${dispSel} (ĐA: ${dispAns})` : `— (ĐA: ${dispAns})`;
             }
           } else if (q._examType === 'tf') {
             const cc = ans.correctCount || 0;
