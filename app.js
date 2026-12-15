@@ -5,7 +5,7 @@
   const STORAGE_KEY = ACTIVE_SUBJECT === 'vatly'
     ? 'vatly12_hk1_quiz_state_v1'
     : `hcung_hk1_quiz_state_${ACTIVE_SUBJECT}`;
-  const MODES = ['mc', 'tf', 'sa', 'exam'];
+  const MODES = ['mc', 'tf', 'sa', 'exam', 'timed'];
 
   const UNICODE_SUB_MAP = {
     '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
@@ -148,6 +148,26 @@
     };
   }
 
+  function createDefaultTimedExamState() {
+    return {
+      ...createDefaultExamState(),
+      durationSec: 20 * 60,
+      remainingSec: 20 * 60,
+      endTimestamp: null
+    };
+  }
+
+  function isExamLikeMode(mode) {
+    return mode === 'exam' || mode === 'timed';
+  }
+
+  function formatCountdown(sec) {
+    const s = Math.max(0, Math.floor(Number(sec) || 0));
+    const mm = String(Math.floor(s / 60)).padStart(2, '0');
+    const ss = String(s % 60).padStart(2, '0');
+    return `${mm}:${ss}`;
+  }
+
   function createDefaultState() {
     return {
       activeMode: 'mc',
@@ -155,6 +175,7 @@
       tf: createDefaultModeState(),
       sa: createDefaultModeState(),
       exam: createDefaultExamState(),
+      timed: createDefaultTimedExamState(),
       examCache: { usedMc: [], usedTf: [], usedSa: [] }
     };
   }
@@ -201,6 +222,27 @@
           exhausted: Boolean(parsed.exam.exhausted)
         };
       }
+      if (parsed.timed && typeof parsed.timed === 'object') {
+        const defaultTimed = createDefaultTimedExamState();
+        const durationSec = Number.isFinite(parsed.timed.durationSec) && parsed.timed.durationSec > 0
+          ? Math.floor(parsed.timed.durationSec)
+          : defaultTimed.durationSec;
+        const remainingSec = Number.isFinite(parsed.timed.remainingSec) && parsed.timed.remainingSec >= 0
+          ? Math.min(durationSec, Math.floor(parsed.timed.remainingSec))
+          : durationSec;
+        state.timed = {
+          ...defaultTimed,
+          currentIndex: Number.isInteger(parsed.timed.currentIndex) && parsed.timed.currentIndex >= 0 ? parsed.timed.currentIndex : 0,
+          instantReveal: Boolean(parsed.timed.instantReveal),
+          items: Array.isArray(parsed.timed.items) ? parsed.timed.items : [],
+          answers: parsed.timed.answers && typeof parsed.timed.answers === 'object' ? parsed.timed.answers : {},
+          submitted: Boolean(parsed.timed.submitted),
+          exhausted: Boolean(parsed.timed.exhausted),
+          durationSec,
+          remainingSec,
+          endTimestamp: Number.isFinite(parsed.timed.endTimestamp) ? parsed.timed.endTimestamp : null
+        };
+      }
       if (parsed.examCache && typeof parsed.examCache === 'object') {
         state.examCache = {
           usedMc: Array.isArray(parsed.examCache.usedMc) ? parsed.examCache.usedMc : [],
@@ -241,8 +283,12 @@
       badgeTf: document.getElementById('badge-tf'),
       badgeSa: document.getElementById('badge-sa'),
       badgeExam: document.getElementById('badge-exam'),
+      badgeTimed: document.getElementById('badge-timed'),
       examControls: document.getElementById('exam-controls'),
       examPoolInfo: document.getElementById('exam-pool-info'),
+      timedTimerPill: document.getElementById('timed-timer-pill'),
+      qTimedPill: document.getElementById('q-timed-pill'),
+      examSummaryPanel: document.getElementById('exam-summary-panel'),
       examInstantToggle: document.getElementById('exam-instant-toggle'),
       quickExamBtn: document.getElementById('quick-exam-btn'),
       newExamBtn: document.getElementById('new-exam-btn'),
@@ -296,8 +342,8 @@
     }
 
     function getRawList(mode) {
-      if (mode === 'exam') {
-        return Array.isArray(state.exam?.items) ? state.exam.items : [];
+      if (isExamLikeMode(mode)) {
+        return Array.isArray(state[mode]?.items) ? state[mode].items : [];
       }
       return Array.isArray(data[mode]) ? data[mode] : [];
     }
@@ -312,7 +358,8 @@
       return { availMc, availTf, availSa };
     }
 
-    function generateRandomExam() {
+    function generateRandomExam(targetMode = 'exam') {
+      const mode = targetMode === 'timed' ? 'timed' : 'exam';
       const { availMc, availTf, availSa } = getExamPoolCounts();
       const totalMc = getRawList('mc').length;
       const totalTf = getRawList('tf').length;
@@ -320,12 +367,16 @@
       const targetMc = Math.min(18, totalMc);
       const targetTf = Math.min(4, totalTf);
       const targetSa = Math.min(6, totalSa);
+      const baseDefault = mode === 'timed' ? createDefaultTimedExamState() : createDefaultExamState();
+
       if (availMc.length < targetMc || availTf.length < targetTf || availSa.length < targetSa || (targetMc + targetTf + targetSa) === 0) {
-        state.exam.exhausted = true;
-        state.exam.items = [];
-        state.exam.answers = {};
-        state.exam.submitted = false;
-        state.exam.currentIndex = 0;
+        state[mode] = {
+          ...baseDefault,
+          exhausted: true
+        };
+        if (mode === 'timed') {
+          stopTimedCountdown();
+        }
         saveState(state);
         return false;
       }
@@ -349,8 +400,8 @@
       state.examCache.usedTf.push(...pickedTf.map((q) => q.id));
       state.examCache.usedSa.push(...pickedSa.map((q) => q.id));
 
-      state.exam = {
-        ...createDefaultExamState(),
+      state[mode] = {
+        ...baseDefault,
         items: [...pickedMc, ...pickedTf, ...pickedSa],
         exhausted: false
       };
@@ -358,9 +409,21 @@
       return true;
     }
 
-    function clearExamCacheAndRegenerate() {
+    function ensureExamInitialized(targetMode = 'exam') {
+      if (!isExamLikeMode(targetMode)) return false;
+      const modeState = state[targetMode];
+      if (modeState.items.length === 0 && !modeState.exhausted) {
+        return generateRandomExam(targetMode);
+      }
+      return modeState.items.length > 0;
+    }
+
+    function clearExamCacheAndRegenerate(targetMode) {
+      const mode = isExamLikeMode(targetMode)
+        ? targetMode
+        : (isExamLikeMode(state.activeMode) ? state.activeMode : 'exam');
       state.examCache = { usedMc: [], usedTf: [], usedSa: [] };
-      generateRandomExam();
+      generateRandomExam(mode);
       renderCurrentView();
     }
 
@@ -390,9 +453,10 @@
       return 0;
     }
 
-    function computeExamScore() {
-      const items = getRawList('exam');
-      const answers = state.exam.answers || {};
+    function computeExamScore(targetMode = 'exam') {
+      const mode = targetMode === 'timed' ? 'timed' : 'exam';
+      const items = getRawList(mode);
+      const answers = state[mode].answers || {};
       let mcCorrect = 0;
       let tfScore = 0;
       let tfFull = 0;
@@ -433,11 +497,150 @@
       };
     }
 
-    function submitFullExam() {
-      if (state.exam.submitted) return;
-      const items = getRawList('exam');
+    let timedIntervalId = null;
+
+    function updateTimerPills() {
+      const isTimed = state.activeMode === 'timed';
+      const rem = Number.isFinite(state.timed?.remainingSec) ? state.timed.remainingSec : 1200;
+      const label = `⏱ ${formatCountdown(rem)}`;
+      const isWarning = rem <= 180 && rem > 60;
+      const isDanger = rem <= 60;
+      for (const pill of [dom.timedTimerPill, dom.qTimedPill]) {
+        if (!pill) continue;
+        pill.classList.toggle('hidden', !isTimed);
+        if (isTimed) {
+          pill.textContent = label;
+          pill.classList.toggle('is-warning', isWarning);
+          pill.classList.toggle('is-danger', isDanger);
+        } else {
+          pill.classList.remove('is-warning', 'is-danger');
+        }
+      }
+    }
+
+    function stopTimedCountdown() {
+      if (timedIntervalId !== null) {
+        window.clearInterval(timedIntervalId);
+        timedIntervalId = null;
+      }
+    }
+
+    function syncTimedCountdown() {
+      const shouldRun =
+        state.activeMode === 'timed' &&
+        !state.timed.submitted &&
+        state.timed.items.length > 0 &&
+        state.timed.remainingSec > 0;
+
+      updateTimerPills();
+
+      if (!shouldRun) {
+        stopTimedCountdown();
+        return;
+      }
+
+      if (timedIntervalId === null) {
+        timedIntervalId = window.setInterval(() => {
+          if (state.activeMode !== 'timed' || state.timed.submitted || state.timed.items.length === 0) {
+            stopTimedCountdown();
+            return;
+          }
+          state.timed.remainingSec = Math.max(0, (state.timed.remainingSec || 0) - 1);
+          saveState(state);
+          updateTimerPills();
+          if (state.timed.remainingSec <= 0) {
+            stopTimedCountdown();
+            submitFullExam('timed');
+          }
+        }, 1000);
+      }
+    }
+
+    function isExamQuestionAnswered(q, ans) {
+      if (!q || !ans) return false;
+      if (q._examType === 'mc') {
+        return Boolean(ans.selected);
+      }
+      if (q._examType === 'tf') {
+        if (ans.checked) return true;
+        const statements = Array.isArray(q.statements) ? q.statements : [];
+        if (statements.length === 0) return false;
+        const sels = ans.selections || {};
+        return statements.every((st) => typeof sels[st.key] === 'boolean');
+      }
+      if (q._examType === 'sa') {
+        return Boolean(ans.checked || ans.done || (ans.note && ans.note.trim().length > 0));
+      }
+      return false;
+    }
+
+    function areAllExamQuestionsAnswered(targetMode = 'timed') {
+      const items = getRawList(targetMode);
+      if (!items.length) return false;
+      const answers = state[targetMode].answers || {};
+      return items.every((q) => isExamQuestionAnswered(q, answers[q.id]));
+    }
+
+    function maybeAutoSubmitTimed() {
+      if (state.activeMode !== 'timed' || state.timed.submitted) return false;
+      if (areAllExamQuestionsAnswered('timed')) {
+        submitFullExam('timed');
+        return true;
+      }
+      return false;
+    }
+
+    function gradePendingTimedAnswers() {
+      const items = getRawList('timed');
+      const answers = state.timed.answers || {};
+      let changed = false;
+      for (const q of items) {
+        const saved = answers[q.id];
+        if (!saved || saved.checked) continue;
+        if (q._examType === 'mc' && saved.selected) {
+          answers[q.id] = {
+            selected: saved.selected,
+            checked: true,
+            isCorrect: saved.selected === q.answer
+          };
+          changed = true;
+        } else if (q._examType === 'tf') {
+          const statements = Array.isArray(q.statements) ? q.statements : [];
+          const sels = saved.selections || {};
+          if (statements.length > 0 && statements.every((st) => typeof sels[st.key] === 'boolean')) {
+            let correctCount = 0;
+            for (const st of statements) {
+              if (sels[st.key] === st.isTrue) correctCount++;
+            }
+            answers[q.id] = {
+              selections: { ...sels },
+              checked: true,
+              correctCount,
+              isCorrect: correctCount === statements.length
+            };
+            changed = true;
+          }
+        } else if (q._examType === 'sa' && (saved.done || (saved.note && saved.note.trim()))) {
+          const note = saved.note || '';
+          answers[q.id] = {
+            note,
+            done: true,
+            checked: true,
+            isCorrect: gradeSaValue(q, note)
+          };
+          changed = true;
+        }
+      }
+      if (changed) saveState(state);
+    }
+
+    function submitFullExam(targetMode = 'exam') {
+      const mode = targetMode === 'timed' ? 'timed' : 'exam';
+      const modeState = state[mode];
+      if (!modeState || modeState.submitted) return;
+      const items = getRawList(mode);
       if (!items.length) return;
-      const answers = state.exam.answers;
+      const answers = modeState.answers;
       for (const q of items) {
         const saved = answers[q.id] || {};
         if (q._examType === 'mc') {
@@ -470,8 +673,11 @@
           };
         }
       }
-      state.exam.submitted = true;
-      state.exam.lastScore = Number(computeExamScore().total.toFixed(2));
+      modeState.submitted = true;
+      modeState.lastScore = Number(computeExamScore(mode).total.toFixed(2));
+      if (mode === 'timed') {
+        stopTimedCountdown();
+      }
       saveState(state);
       renderCurrentView();
     }
@@ -512,8 +718,8 @@
     }
 
     function getFilteredList(mode) {
-      if (mode === 'exam') {
-        return getRawList('exam');
+      if (isExamLikeMode(mode)) {
+        return getRawList(mode);
       }
       const modeState = state[mode];
       return getOrderedList(mode).filter((q) => {
@@ -540,6 +746,7 @@
         tabSa.classList.toggle('hidden', saLen === 0);
       }
       if (dom.badgeExam) dom.badgeExam.textContent = String(examLen);
+      if (dom.badgeTimed) dom.badgeTimed.textContent = String(examLen);
       const subEl = document.querySelector('.app-subtitle');
       const meta = window.SUBJECT_META && window.SUBJECT_META[ACTIVE_SUBJECT];
       if (subEl && meta) {
@@ -596,7 +803,7 @@
     function syncToolbarControls() {
       const mode = state.activeMode;
       const modeState = state[mode];
-      const isExam = mode === 'exam';
+      const isExam = isExamLikeMode(mode);
       if (dom.partFilter && dom.partFilter.parentElement) {
         dom.partFilter.parentElement.classList.toggle('hidden', isExam);
       }
@@ -617,14 +824,15 @@
       if (dom.clearCacheBtn) dom.clearCacheBtn.classList.toggle('hidden', isExam);
       if (dom.examControls) dom.examControls.classList.toggle('hidden', !isExam);
       if (dom.examInstantToggle) {
-        dom.examInstantToggle.checked = Boolean(state.exam.instantReveal);
-        dom.examInstantToggle.disabled = Boolean(state.exam.submitted);
+        dom.examInstantToggle.checked = isExam ? Boolean(modeState.instantReveal) : false;
+        dom.examInstantToggle.disabled = isExam ? Boolean(modeState.submitted) : false;
       }
-      if (dom.submitExamBtn) dom.submitExamBtn.disabled = Boolean(state.exam.submitted);
+      if (dom.submitExamBtn) dom.submitExamBtn.disabled = isExam ? Boolean(modeState.submitted) : false;
       if (isExam && dom.examPoolInfo) {
         const { availMc, availTf, availSa } = getExamPoolCounts();
         dom.examPoolInfo.textContent = `Kho chưa dùng: ${availMc.length} TN · ${availTf.length} Đ/S · ${availSa.length} TLN`;
       }
+      updateTimerPills();
     }
 
     function ensureOptionOrder(mode, q, items) {
@@ -748,9 +956,24 @@
 
     function updateProgressAndScore(filtered) {
       const mode = state.activeMode;
-      if (mode === 'exam') {
-        const sc = computeExamScore();
-        const showScoreNow = state.exam.submitted || state.exam.instantReveal;
+      if (isExamLikeMode(mode)) {
+        const sc = computeExamScore(mode);
+        const modeState = state[mode];
+        const showScoreNow = modeState.submitted || modeState.instantReveal;
+        if (mode === 'timed') {
+          if (dom.scorePill) {
+            dom.scorePill.textContent = showScoreNow
+              ? `Điểm: ${sc.total.toFixed(2)} / 10.00 (${sc.answeredCount}/${sc.totalQuestions} câu)`
+              : `Đã làm ${sc.answeredCount} / ${sc.totalQuestions} câu`;
+          }
+          if (dom.progressBarFill) {
+            const pct = showScoreNow
+              ? Math.min(100, Math.max(0, (sc.total / 10) * 100))
+              : (sc.totalQuestions > 0 ? Math.round((sc.answeredCount / sc.totalQuestions) * 100) : 0);
+            dom.progressBarFill.style.width = `${pct}%`;
+          }
+          return;
+        }
         if (dom.scorePill) {
           dom.scorePill.textContent = showScoreNow
             ? `${sc.total.toFixed(2)} / 10.00 đ`
@@ -799,7 +1022,7 @@
       dom.qGrid.innerHTML = '';
       let lastSection = '';
       filtered.forEach((q, idx) => {
-        if (mode === 'exam' && q._examSection && q._examSection !== lastSection) {
+        if (isExamLikeMode(mode) && q._examSection && q._examSection !== lastSection) {
           lastSection = q._examSection;
           const lbl = document.createElement('div');
           lbl.className = 'q-grid-section-label';
@@ -818,8 +1041,8 @@
         }
 
         const ans = answers[q.id];
-        const qType = mode === 'exam' ? q._examType : mode;
-        const hideGrades = mode === 'exam' && !state.exam.submitted && !state.exam.instantReveal;
+        const qType = isExamLikeMode(mode) ? q._examType : mode;
+        const hideGrades = isExamLikeMode(mode) && !modeState.submitted && !modeState.instantReveal;
         if (ans) {
           if (hideGrades) {
             const hasAns =
@@ -858,7 +1081,7 @@
     }
 
     function gradeMcQuestion(q, selectedKey) {
-      const targetMode = state.activeMode === 'exam' ? 'exam' : 'mc';
+      const targetMode = isExamLikeMode(state.activeMode) ? state.activeMode : 'mc';
       const modeState = state[targetMode];
       const isCorrect = selectedKey === q.answer;
       modeState.answers[q.id] = {
@@ -867,11 +1090,12 @@
         isCorrect
       };
       saveState(state);
+      if (targetMode === 'timed' && maybeAutoSubmitTimed()) return;
       renderCurrentView();
     }
 
     function renderMcBody(q) {
-      const targetMode = state.activeMode === 'exam' ? 'exam' : 'mc';
+      const targetMode = isExamLikeMode(state.activeMode) ? state.activeMode : 'mc';
       const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || {};
       const wrap = document.createElement('div');
@@ -921,9 +1145,10 @@
 
         btn.addEventListener('click', () => {
           if (saved.checked) return;
-          if (targetMode === 'exam' && !state.exam.instantReveal && !state.exam.submitted) {
+          if (isExamLikeMode(targetMode) && !modeState.instantReveal && !modeState.submitted) {
             modeState.answers[q.id] = { selected: entry.origKey, checked: false };
             saveState(state);
+            if (targetMode === 'timed' && maybeAutoSubmitTimed()) return;
             renderCurrentView();
             return;
           }
@@ -946,7 +1171,7 @@
     }
 
     function gradeTfQuestion(q) {
-      const targetMode = state.activeMode === 'exam' ? 'exam' : 'tf';
+      const targetMode = isExamLikeMode(state.activeMode) ? state.activeMode : 'tf';
       const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || { selections: {} };
       const selections = saved.selections || {};
@@ -972,11 +1197,12 @@
         isCorrect: correctCount === statements.length
       };
       saveState(state);
+      if (targetMode === 'timed' && maybeAutoSubmitTimed()) return;
       renderCurrentView();
     }
 
     function renderTfBody(q) {
-      const targetMode = state.activeMode === 'exam' ? 'exam' : 'tf';
+      const targetMode = isExamLikeMode(state.activeMode) ? state.activeMode : 'tf';
       const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || { selections: {}, checked: false };
       const selections = saved.selections || {};
@@ -1084,6 +1310,14 @@
             current.selections = { ...(current.selections || {}), [st.origKey]: choice.value };
             modeState.answers[q.id] = current;
             saveState(state);
+            if (targetMode === 'timed' && !modeState.submitted) {
+              const allSelected = statements.length > 0 && statements.every((item) => typeof current.selections[item.key] === 'boolean');
+              if (modeState.instantReveal && allSelected) {
+                gradeTfQuestion(q);
+                return;
+              }
+              if (!modeState.instantReveal && maybeAutoSubmitTimed()) return;
+            }
             renderCurrentView();
           });
 
@@ -1121,7 +1355,7 @@
     }
 
     function renderSaBody(q) {
-      const targetMode = state.activeMode === 'exam' ? 'exam' : 'sa';
+      const targetMode = isExamLikeMode(state.activeMode) ? state.activeMode : 'sa';
       const modeState = state[targetMode];
       const saved = modeState.answers[q.id] || { note: '', done: false };
 
@@ -1155,7 +1389,7 @@
       input.value = typeof saved.note === 'string' ? saved.note : '';
       input.setAttribute('aria-label', 'Ghi chú kết quả tính được');
 
-      const isLocked = Boolean(saved.checked || (targetMode === 'exam' && state.exam.submitted));
+      const isLocked = Boolean(saved.checked || (isExamLikeMode(targetMode) && modeState.submitted));
       input.disabled = isLocked;
 
       input.addEventListener('input', (e) => {
@@ -1163,6 +1397,36 @@
         const prev = modeState.answers[q.id] || { note: '', done: false };
         modeState.answers[q.id] = { ...prev, note: e.target.value };
         saveState(state);
+        if (targetMode === 'timed') {
+          updateProgressAndScore(getFilteredList('timed'));
+        }
+      });
+
+      const commitTimedSaInput = () => {
+        if (isLocked || targetMode !== 'timed' || modeState.submitted) return;
+        const val = input.value;
+        if (!val.trim()) return;
+        if (modeState.instantReveal) {
+          modeState.answers[q.id] = {
+            note: val,
+            done: true,
+            checked: true,
+            isCorrect: gradeSaValue(q, val)
+          };
+          saveState(state);
+          if (maybeAutoSubmitTimed()) return;
+          renderCurrentView();
+        } else {
+          maybeAutoSubmitTimed();
+        }
+      };
+
+      input.addEventListener('change', commitTimedSaInput);
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          commitTimedSaInput();
+        }
       });
 
       const doneBtn = document.createElement('button');
@@ -1174,8 +1438,22 @@
       doneBtn.addEventListener('click', () => {
         if (isLocked) return;
         const prev = modeState.answers[q.id] || { note: input.value, done: false };
-        modeState.answers[q.id] = { ...prev, note: input.value, done: !prev.done };
+        if (targetMode === 'timed' && modeState.instantReveal && !modeState.submitted) {
+          modeState.answers[q.id] = {
+            note: input.value,
+            done: true,
+            checked: true,
+            isCorrect: gradeSaValue(q, input.value)
+          };
+          saveState(state);
+          if (maybeAutoSubmitTimed()) return;
+          renderCurrentView();
+          return;
+        }
+        const nextDone = !prev.done;
+        modeState.answers[q.id] = { ...prev, note: input.value, done: nextDone };
         saveState(state);
+        if (targetMode === 'timed' && nextDone && maybeAutoSubmitTimed()) return;
         renderCurrentView();
       });
 
@@ -1217,7 +1495,7 @@
       hintRow.appendChild(hintText);
       wrap.appendChild(hintRow);
 
-      const hideSaReveal = targetMode === 'exam' && !state.exam.instantReveal && !state.exam.submitted;
+      const hideSaReveal = isExamLikeMode(targetMode) && !modeState.instantReveal && !modeState.submitted;
       if (!hideSaReveal && (saved.checked || (saved.done && modeState.revealOnDone !== false)) && (q.answer || q.solution)) {
         const revBox = document.createElement('div');
         revBox.className = 'sa-answer-reveal';
@@ -1259,10 +1537,10 @@
 
       if (filtered.length === 0) {
         if (dom.qBadge) dom.qBadge.textContent = '0 / 0';
-        if (dom.qPart) dom.qPart.textContent = mode === 'exam' ? 'Hết câu hỏi chưa dùng' : 'Không có câu hỏi';
+        if (dom.qPart) dom.qPart.textContent = isExamLikeMode(mode) ? 'Hết câu hỏi chưa dùng' : 'Không có câu hỏi';
         if (dom.qCalcTag) dom.qCalcTag.classList.add('hidden');
         if (dom.qStem) {
-          if (mode === 'exam' && state.exam.exhausted) {
+          if (isExamLikeMode(mode) && modeState.exhausted) {
             const { availMc, availTf, availSa } = getExamPoolCounts();
             dom.qStem.innerHTML = '';
             const box = document.createElement('div');
@@ -1273,7 +1551,7 @@
             clrBtn.type = 'button';
             clrBtn.className = 'btn btn-primary btn-sm';
             clrBtn.textContent = 'Xoá cache đề random & Tạo đề mới';
-            clrBtn.addEventListener('click', clearExamCacheAndRegenerate);
+            clrBtn.addEventListener('click', () => clearExamCacheAndRegenerate(mode));
             box.appendChild(msg);
             box.appendChild(clrBtn);
             dom.qStem.appendChild(box);
@@ -1291,7 +1569,9 @@
         if (dom.prevBtn) dom.prevBtn.disabled = true;
         if (dom.nextBtn) dom.nextBtn.disabled = true;
         updateCompletionBanner(mode, filtered);
+        renderExamSummaryPanel(mode, filtered);
         renderGrid(filtered);
+        syncTimedCountdown();
         return;
       }
 
@@ -1303,13 +1583,15 @@
       }
 
       const q = filtered[modeState.currentIndex];
-      const qType = mode === 'exam' ? q._examType : mode;
+      const qType = isExamLikeMode(mode) ? q._examType : mode;
 
       if (dom.qBadge) {
         dom.qBadge.textContent = `Câu ${modeState.currentIndex + 1} / ${filtered.length}`;
       }
       if (dom.qPart) {
-        dom.qPart.textContent = mode === 'exam' ? (q._examSection || q.part || 'Đề thi thử') : (q.part || window.SUBJECT_META?.[ACTIVE_SUBJECT]?.name || 'Toán 12');
+        dom.qPart.textContent = isExamLikeMode(mode)
+          ? (q._examSection || q.part || (mode === 'timed' ? 'Thi thử 20p' : 'Đề thi thử'))
+          : (q.part || window.SUBJECT_META?.[ACTIVE_SUBJECT]?.name || 'Toán 12');
       }
       if (dom.qCalcTag) {
         dom.qCalcTag.classList.toggle('hidden', !isCalcQuestion(qType, q));
@@ -1340,7 +1622,7 @@
         }
       }
 
-      const hideSteps = mode === 'exam' && !state.exam.instantReveal && !state.exam.submitted;
+      const hideSteps = isExamLikeMode(mode) && !modeState.instantReveal && !modeState.submitted;
       if (hideSteps) {
         if (dom.formulaStepsBox) dom.formulaStepsBox.classList.add('hidden');
       } else {
@@ -1348,7 +1630,7 @@
       }
 
       if (dom.checkBtn) {
-        if (qType === 'sa' || (mode === 'exam' && !state.exam.instantReveal)) {
+        if (qType === 'sa' || (isExamLikeMode(mode) && !modeState.instantReveal)) {
           dom.checkBtn.classList.add('hidden');
         } else {
           dom.checkBtn.classList.remove('hidden');
@@ -1360,11 +1642,12 @@
       if (dom.retryOneBtn) {
         const saved = modeState.answers[q.id];
         const isDoneOrChecked = Boolean(saved && (saved.checked || saved.done));
-        const hideInSubmittedExam = mode === 'exam' && state.exam.submitted;
+        const hideInSubmittedExam = isExamLikeMode(mode) && modeState.submitted;
         dom.retryOneBtn.classList.toggle('hidden', !isDoneOrChecked || hideInSubmittedExam);
       }
 
       updateCompletionBanner(mode, filtered);
+      renderExamSummaryPanel(mode, filtered);
 
       if (dom.prevBtn) {
         dom.prevBtn.disabled = modeState.currentIndex <= 0;
@@ -1374,6 +1657,7 @@
       }
 
       renderGrid(filtered);
+      syncTimedCountdown();
       replayCardAnimation();
     }
 
@@ -1443,8 +1727,8 @@
         if (!MODES.includes(nextMode) || nextMode === state.activeMode) return;
         closeMobileNav();
         state.activeMode = nextMode;
-        if (nextMode === 'exam' && state.exam.items.length === 0 && !state.exam.exhausted) {
-          generateRandomExam();
+        if (isExamLikeMode(nextMode)) {
+          ensureExamInitialized(nextMode);
         }
         saveState(state);
         populatePartFilter(nextMode);
@@ -1456,9 +1740,7 @@
       dom.quickExamBtn.addEventListener('click', () => {
         closeMobileNav();
         state.activeMode = 'exam';
-        if (state.exam.items.length === 0 && !state.exam.exhausted) {
-          generateRandomExam();
-        }
+        ensureExamInitialized('exam');
         saveState(state);
         populatePartFilter('exam');
         renderCurrentView();
@@ -1466,34 +1748,42 @@
     }
     if (dom.examInstantToggle) {
       dom.examInstantToggle.addEventListener('change', (e) => {
-        if (state.exam.submitted) return;
-        state.exam.instantReveal = Boolean(e.target.checked);
+        const mode = isExamLikeMode(state.activeMode) ? state.activeMode : 'exam';
+        if (state[mode].submitted) return;
+        state[mode].instantReveal = Boolean(e.target.checked);
+        if (mode === 'timed' && state.timed.instantReveal) {
+          gradePendingTimedAnswers();
+          if (maybeAutoSubmitTimed()) return;
+        }
         saveState(state);
         renderCurrentView();
       });
     }
     if (dom.newExamBtn) {
       dom.newExamBtn.addEventListener('click', () => {
-        generateRandomExam();
+        const mode = isExamLikeMode(state.activeMode) ? state.activeMode : 'exam';
+        generateRandomExam(mode);
         renderCurrentView();
       });
     }
     if (dom.submitExamBtn) {
       dom.submitExamBtn.addEventListener('click', () => {
-        if (state.exam.submitted) return;
-        const sc = computeExamScore();
+        const mode = isExamLikeMode(state.activeMode) ? state.activeMode : 'exam';
+        if (state[mode].submitted) return;
+        const sc = computeExamScore(mode);
         if (sc.answeredCount < sc.totalQuestions) {
           if (!window.confirm(`Bạn đã làm ${sc.answeredCount}/${sc.totalQuestions} câu. Nộp bài và chấm điểm ngay?`)) {
             return;
           }
         }
-        submitFullExam();
+        submitFullExam(mode);
       });
     }
     if (dom.clearExamCacheBtn) {
       dom.clearExamCacheBtn.addEventListener('click', () => {
         if (!window.confirm('Xoá cache các câu đã tạo đề random để quay vòng lại toàn bộ bộ câu hỏi?')) return;
-        clearExamCacheAndRegenerate();
+        const mode = isExamLikeMode(state.activeMode) ? state.activeMode : 'exam';
+        clearExamCacheAndRegenerate(mode);
       });
     }
 
@@ -1573,8 +1863,126 @@
       renderCurrentView();
     }
 
+    function renderExamSummaryPanel(mode, filtered) {
+      if (!dom.examSummaryPanel) return;
+      if (mode !== 'timed' || !state.timed.submitted || filtered.length === 0) {
+        dom.examSummaryPanel.classList.add('hidden');
+        dom.examSummaryPanel.innerHTML = '';
+        return;
+      }
+
+      const sc = computeExamScore('timed');
+      const totalSec = state.timed.durationSec || 20 * 60;
+      const elapsedSec = Math.max(0, totalSec - (state.timed.remainingSec || 0));
+
+      dom.examSummaryPanel.className = 'feedback-box info exam-summary-panel';
+      dom.examSummaryPanel.innerHTML = `
+        <div class="exam-summary-header" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+          <div style="font-weight:700;font-size:1.05rem;">Tổng điểm: ${sc.total.toFixed(2)} / 10.00 điểm</div>
+          <div class="exam-summary-time" style="font-weight:600;font-size:0.92rem;">⏱ Thời gian đã làm: ${formatCountdown(elapsedSec)} / ${formatCountdown(totalSec)}</div>
+        </div>
+        <div class="exam-summary-grid">
+          <div class="exam-part-chip">Phần I: Trắc nghiệm<strong>${sc.mcCorrect}/18 câu (${sc.mcScore.toFixed(2)} / 4.50 đ)</strong></div>
+          <div class="exam-part-chip">Phần II: Đúng / Sai<strong>${sc.tfFull}/4 trọn vẹn (${sc.tfScore.toFixed(2)} / 4.00 đ)</strong></div>
+          <div class="exam-part-chip">Phần III: Trả lời ngắn<strong>${sc.saCorrect}/6 câu (${sc.saScore.toFixed(2)} / 1.50 đ)</strong></div>
+        </div>
+      `;
+
+      const reviewWrap = document.createElement('div');
+      reviewWrap.className = 'exam-review-wrap';
+      const reviewTitle = document.createElement('div');
+      reviewTitle.className = 'exam-review-title';
+      reviewTitle.textContent = 'Danh sách từng câu (bấm vào câu để xem lại đáp án & lời giải):';
+      reviewWrap.appendChild(reviewTitle);
+
+      const reviewList = document.createElement('div');
+      reviewList.className = 'exam-review-list';
+      filtered.forEach((q, idx) => {
+        const ans = state.timed.answers[q.id] || {};
+        const itemBtn = document.createElement('button');
+        itemBtn.type = 'button';
+        itemBtn.className = 'exam-review-item';
+        const leftSpan = document.createElement('span');
+        const rightSpan = document.createElement('strong');
+
+        if (q._examType === 'mc') {
+          leftSpan.textContent = `Câu ${idx + 1} (TN)`;
+          if (!ans.selected) {
+            itemBtn.classList.add('is-unanswered');
+            rightSpan.textContent = `— (ĐA: ${q.answer})`;
+          } else if (ans.isCorrect) {
+            itemBtn.classList.add('is-correct');
+            rightSpan.textContent = `✓ ${q.answer}`;
+          } else {
+            itemBtn.classList.add('is-wrong');
+            rightSpan.textContent = `✕ ${ans.selected} (ĐA: ${q.answer})`;
+          }
+        } else if (q._examType === 'tf') {
+          const hasAny = ans.selections && Object.keys(ans.selections).length > 0;
+          const cc = ans.correctCount || 0;
+          const pts = tfPointsForCount(cc);
+          leftSpan.textContent = `Câu ${idx + 1} (Đ/S)`;
+          if (!hasAny) {
+            itemBtn.classList.add('is-unanswered');
+            rightSpan.textContent = '— (0.00đ)';
+          } else if (cc === 4) {
+            itemBtn.classList.add('is-correct');
+            rightSpan.textContent = `4/4 (+${pts.toFixed(2)}đ)`;
+          } else {
+            itemBtn.classList.add('is-wrong');
+            rightSpan.textContent = `${cc}/4 (+${pts.toFixed(2)}đ)`;
+          }
+        } else {
+          const hasInput = Boolean((ans.note && ans.note.trim()) || ans.done);
+          leftSpan.textContent = `Câu ${idx + 1} (TLN)`;
+          if (!hasInput && !ans.isCorrect) {
+            itemBtn.classList.add('is-unanswered');
+            rightSpan.textContent = `— (ĐA: ${q.answer})`;
+          } else if (ans.isCorrect) {
+            itemBtn.classList.add('is-correct');
+            rightSpan.textContent = `✓ ${q.answer}`;
+          } else {
+            itemBtn.classList.add('is-wrong');
+            rightSpan.textContent = `✕ (ĐA: ${q.answer})`;
+          }
+        }
+
+        itemBtn.appendChild(leftSpan);
+        itemBtn.appendChild(rightSpan);
+        itemBtn.addEventListener('click', () => {
+          state.timed.currentIndex = idx;
+          saveState(state);
+          renderCurrentView();
+        });
+        reviewList.appendChild(itemBtn);
+      });
+
+      reviewWrap.appendChild(reviewList);
+      dom.examSummaryPanel.appendChild(reviewWrap);
+
+      const btnRow = document.createElement('div');
+      btnRow.style.display = 'flex';
+      btnRow.style.gap = '8px';
+      btnRow.style.flexWrap = 'wrap';
+      const nextExamBtn = document.createElement('button');
+      nextExamBtn.type = 'button';
+      nextExamBtn.className = 'btn btn-primary btn-sm';
+      nextExamBtn.textContent = 'Làm đề thi thử 20p mới';
+      nextExamBtn.addEventListener('click', () => {
+        generateRandomExam('timed');
+        renderCurrentView();
+      });
+      btnRow.appendChild(nextExamBtn);
+      dom.examSummaryPanel.appendChild(btnRow);
+    }
+
     function updateCompletionBanner(mode, filtered) {
       if (!dom.completionBanner) return;
+      if (mode === 'timed') {
+        dom.completionBanner.classList.add('hidden');
+        dom.completionBanner.innerHTML = '';
+        return;
+      }
       if (mode === 'exam') {
         if (!state.exam.submitted || filtered.length === 0) {
           dom.completionBanner.classList.add('hidden');
@@ -1791,7 +2199,7 @@
         const filtered = getFilteredList(mode);
         const q = filtered[state[mode].currentIndex];
         if (!q) return;
-        const qType = mode === 'exam' ? q._examType : mode;
+        const qType = isExamLikeMode(mode) ? q._examType : mode;
 
         if (qType === 'mc') {
           const saved = state[mode].answers[q.id];
@@ -1883,8 +2291,11 @@
     }
 
     // Initial render
-    if (state.activeMode === 'exam' && state.exam.items.length === 0 && !state.exam.exhausted) {
-      generateRandomExam();
+    if (isExamLikeMode(state.activeMode)) {
+      ensureExamInitialized(state.activeMode);
+    }
+    if (state.activeMode === 'timed' && state.timed.items.length > 0 && !state.timed.submitted && state.timed.remainingSec <= 0) {
+      submitFullExam('timed');
     }
     updateTabBadges();
     populatePartFilter(state.activeMode);
