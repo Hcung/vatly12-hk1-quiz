@@ -1772,6 +1772,26 @@
 
     function renderCurrentView() {
       const mode = state.activeMode;
+      const workspaceEl = document.querySelector('.workspace');
+      const toolbarWrapEl = document.querySelector('.toolbar-wrap');
+      const paperRoot = document.getElementById('paper-exam-root');
+
+      if (mode === 'exam' && window.PAPER_EXAM && paperRoot) {
+        syncModeTabs();
+        if (workspaceEl) workspaceEl.classList.add('hidden');
+        if (toolbarWrapEl) toolbarWrapEl.classList.add('hidden');
+        paperRoot.classList.remove('hidden');
+        const userNameEl = document.getElementById('quiz-user-name');
+        const studentName = (userNameEl && userNameEl.textContent.trim()) || 'Thí sinh tự do';
+        window.PAPER_EXAM.mount(paperRoot, ACTIVE_SUBJECT, studentName);
+        return;
+      }
+
+      if (workspaceEl) workspaceEl.classList.remove('hidden');
+      if (toolbarWrapEl) toolbarWrapEl.classList.remove('hidden');
+      if (paperRoot) paperRoot.classList.add('hidden');
+      if (window.PAPER_EXAM) window.PAPER_EXAM.unmount();
+
       const modeState = state[mode];
       const filtered = getFilteredList(mode);
 
@@ -1965,6 +1985,26 @@
       });
     }
 
+    let panelTransitionTimer = null;
+    function triggerPanelTransition(cls) {
+      const mainEl = document.querySelector('.workspace');
+      if (!mainEl) return;
+      if (panelTransitionTimer) {
+        window.clearTimeout(panelTransitionTimer);
+        panelTransitionTimer = null;
+      }
+      if (quizCard) {
+        quizCard.classList.remove('card-animate');
+      }
+      mainEl.classList.remove('tab-transitioning', 'exam-transitioning');
+      void mainEl.offsetWidth;
+      mainEl.classList.add(cls);
+      panelTransitionTimer = window.setTimeout(() => {
+        mainEl.classList.remove(cls);
+        panelTransitionTimer = null;
+      }, 240);
+    }
+
     // Mode switching
     for (const tab of dom.modeTabs) {
       tab.addEventListener('click', () => {
@@ -1978,6 +2018,7 @@
         saveState(state);
         populatePartFilter(nextMode);
         renderCurrentView();
+        triggerPanelTransition('tab-transitioning');
       });
     }
 
@@ -1989,6 +2030,7 @@
         saveState(state);
         populatePartFilter('exam');
         renderCurrentView();
+        triggerPanelTransition('tab-transitioning');
       });
     }
     if (dom.examInstantToggle) {
@@ -2009,6 +2051,7 @@
         const mode = isExamLikeMode(state.activeMode) ? state.activeMode : 'exam';
         generateRandomExam(mode);
         renderCurrentView();
+        triggerPanelTransition('exam-transitioning');
       });
     }
     if (dom.submitExamBtn) {

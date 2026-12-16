@@ -20,13 +20,15 @@
   <link rel="icon" href="data:,">
 
   <!-- App Styles & Scripts -->
-  <link rel="stylesheet" href="styles.css?v=30">
+  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="paper-exam.css?v=1">
   <script src="data/tienganh.js?v=2"></script>
   <script src="data/diagrams.js?v=17"></script>
   <script src="data/lichsu.js?v=3"></script>
   <script src="data/dialy.js?v=2"></script>
   <script src="data/subjects.js?v=7"></script>
-  <script src="app.js?v=29" defer></script>
+  <script src="paper-exam.js?v=1" defer></script>
+  <script src="app.js?v=30" defer></script>
   <script src="auth.js?v=8" defer></script>
 </head>
 <body>
@@ -84,7 +86,7 @@
           aria-selected="false"
           data-mode="exam"
         >
-          <span class="tab-label">Đề thi thử</span>
+          <span class="tab-label">Đề A4 thi thử</span>
           <span class="tab-badge" id="badge-exam">28</span>
         </button>
         <button
@@ -324,6 +326,8 @@
       </div>
     </aside>
   </main>
+
+  <section id="paper-exam-root" class="container hidden" aria-label="Đề thi thử dạng giấy 4 trang A4"></section>
 
   <!-- Mobile backdrop for nav drawer -->
   <div id="nav-backdrop" class="nav-backdrop hidden" aria-hidden="true"></div>

@@ -457,6 +457,8 @@
     return { valid: true, name };
   }
 
+  let modalCloseTimer = null;
+
   function showGateModal(mode, message, retryAfterSec = 0, note = '') {
       const overlay = $('quiz-auth-overlay');
       const form = $('quiz-auth-form');
@@ -465,7 +467,11 @@
       const errEl = $('quiz-auth-error');
       if (!overlay) return;
 
-      overlay.classList.remove('hidden');
+      if (modalCloseTimer) {
+        clearTimeout(modalCloseTimer);
+        modalCloseTimer = null;
+      }
+      overlay.classList.remove('is-closing', 'hidden');
       document.body.classList.add('auth-locked');
 
       if (countdownTimer) {
@@ -517,8 +523,20 @@
 
     function hideGateModal() {
       const overlay = $('quiz-auth-overlay');
-      if (overlay) overlay.classList.add('hidden');
-      document.body.classList.remove('auth-locked');
+      if (!overlay || overlay.classList.contains('hidden')) {
+        document.body.classList.remove('auth-locked');
+        return;
+      }
+      if (modalCloseTimer) {
+        clearTimeout(modalCloseTimer);
+      }
+      overlay.classList.add('is-closing');
+      modalCloseTimer = setTimeout(() => {
+        overlay.classList.add('hidden');
+        overlay.classList.remove('is-closing');
+        document.body.classList.remove('auth-locked');
+        modalCloseTimer = null;
+      }, 180);
     }
 
     function updateHeaderUserBadge(session) {
