@@ -343,9 +343,7 @@
 }
 
 .paper-passage-box .eng-passage-instruction {
-  margin: 0 0 6px;
-  font-style: italic;
-  color: #334155;
+  display: none;
 }
 
 .paper-passage-box p {
