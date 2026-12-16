@@ -341,6 +341,9 @@
     if (state.activeMode === 'sa' && (!Array.isArray(data.sa) || data.sa.length === 0)) {
       state.activeMode = 'mc';
     }
+    if (state.activeMode === 'tf' && (!Array.isArray(data.tf) || data.tf.length === 0)) {
+      state.activeMode = 'mc';
+    }
 
     function getRawList(mode) {
       if (isExamLikeMode(mode)) {
@@ -813,6 +816,10 @@
       const examLen = targetMc + targetTf + targetSa;
       if (dom.badgeMc) dom.badgeMc.textContent = String(mcLen);
       if (dom.badgeTf) dom.badgeTf.textContent = String(tfLen);
+      const tabTf = document.getElementById('tab-tf');
+      if (tabTf) {
+        tabTf.classList.toggle('hidden', tfLen === 0);
+      }
       if (dom.badgeSa) dom.badgeSa.textContent = String(saLen);
       const tabSa = document.getElementById('tab-sa');
       if (tabSa) {

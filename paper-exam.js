@@ -46,9 +46,48 @@
     return copy;
   }
 
+  function loadPrevIds(subject) {
+    try {
+      const raw = window.localStorage.getItem(`paper_exam_prev_ids_${subject}`);
+      const arr = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(arr) ? arr : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  function savePrevIds(subject, exam) {
+    try {
+      const ids = [
+        ...(exam.mc || []).map((q) => q.id),
+        ...(exam.tf || []).map((q) => q.id),
+        ...(exam.sa || []).map((q) => q.id),
+      ].filter(Boolean);
+      window.localStorage.setItem(`paper_exam_prev_ids_${subject}`, JSON.stringify(ids));
+    } catch {}
+  }
+
+  function pickWithMaxRepeat(items, targetCount, prevIds, maxRepeatRatio = 0.25) {
+    if (targetCount <= 0 || items.length === 0) return [];
+    const want = Math.min(targetCount, items.length);
+    const fresh = shuffleArray(items.filter((q) => !prevIds.has(q.id)));
+    const recent = shuffleArray(items.filter((q) => prevIds.has(q.id)));
+    const maxRepeat = Math.floor(want * maxRepeatRatio);
+    const allowRepeat = Math.min(recent.length, maxRepeat, Math.floor(Math.random() * (maxRepeat + 1)));
+    const needFresh = want - allowRepeat;
+    let picked = [];
+    if (fresh.length >= needFresh) {
+      picked = fresh.slice(0, needFresh).concat(recent.slice(0, allowRepeat));
+    } else {
+      picked = fresh.concat(recent.slice(0, want - fresh.length));
+    }
+    return shuffleArray(picked);
+  }
+
   function getBank(subject) {
     const banks = window.SUBJECT_BANKS || {};
     const diagramsMap = window.DIAGRAMS_BY_SUBJECT || {};
+    const globalDiagrams = window.QUIZ_DIAGRAMS || {};
     let data = banks[subject];
     if (!data) {
       if (subject === 'dialy') data = window.DIALY_DATA;
@@ -62,10 +101,10 @@
       else if (subject === 'tienganh') diagrams = window.TIENGANH_DIAGRAMS || {};
     }
     diagrams = diagrams || {};
-    const attach = (q) => ({
-      ...q,
-      passageHtml: typeof diagrams[q.id] === 'string' ? diagrams[q.id] : '',
-    });
+    const attach = (q) => {
+      const html = diagrams[q.id] || globalDiagrams[q.id] || '';
+      return { ...q, passageHtml: typeof html === 'string' ? html : '' };
+    };
     return {
       mc: Array.isArray(data?.mc) ? data.mc.map(attach) : [],
       tf: Array.isArray(data?.tf) ? data.tf.map(attach) : [],
@@ -73,7 +112,7 @@
     };
   }
 
-  function pickMcBlocksWithPassages(mcList, targetCount) {
+  function pickMcBlocksWithPassages(mcList, targetCount, prevIds) {
     if (targetCount <= 0 || mcList.length === 0) return [];
     const blockMap = new Map();
     const blocks = [];
@@ -92,18 +131,27 @@
       }
     }
 
-    const shuffled = shuffleArray(blocks);
+    const freshBlocks = shuffleArray(blocks.filter((b) => b.items.every((q) => !prevIds.has(q.id))));
+    const recentBlocks = shuffleArray(blocks.filter((b) => b.items.some((q) => prevIds.has(q.id))));
+    const maxRepeatItems = Math.floor(targetCount * 0.25);
+    const orderedBlocks = freshBlocks.concat(recentBlocks);
     const chosenBlocks = [];
     let total = 0;
-    for (const blk of shuffled) {
+    let repeatedCount = 0;
+    for (const blk of orderedBlocks) {
+      const blkRepeat = blk.items.filter((q) => prevIds.has(q.id)).length;
+      if (blkRepeat > 0 && repeatedCount + blkRepeat > maxRepeatItems && freshBlocks.length > 0) {
+        continue;
+      }
       if (total + blk.items.length <= targetCount) {
         chosenBlocks.push(blk);
         total += blk.items.length;
+        repeatedCount += blkRepeat;
         if (total === targetCount) break;
       }
     }
     if (total < targetCount) {
-      for (const blk of shuffled) {
+      for (const blk of orderedBlocks) {
         if (chosenBlocks.includes(blk)) continue;
         const need = targetCount - total;
         chosenBlocks.push({ passageHtml: blk.passageHtml, items: blk.items.slice(0, need) });
@@ -249,9 +297,15 @@
   function buildNewExam(subject) {
     const cfg = SUBJECT_CONFIG[subject] || SUBJECT_CONFIG.dialy;
     const bank = getBank(subject);
-    const mc = pickMcBlocksWithPassages(bank.mc, Math.min(cfg.counts.mc, bank.mc.length)).map(shuffleMcOptions);
-    const tf = shuffleArray(bank.tf).slice(0, Math.min(cfg.counts.tf, bank.tf.length)).map((q, i) => shuffleTfStatements({ ...q, number: i + 1 }));
-    const sa = shuffleArray(bank.sa).slice(0, Math.min(cfg.counts.sa, bank.sa.length)).map((q, i) => ({ ...q, number: i + 1 }));
+    const prevIds = loadPrevIds(subject);
+    const mc = pickMcBlocksWithPassages(bank.mc, Math.min(cfg.counts.mc, bank.mc.length), prevIds).map(shuffleMcOptions);
+    const tf = pickWithMaxRepeat(bank.tf, Math.min(cfg.counts.tf, bank.tf.length), prevIds, 0.25).map((q, i) =>
+      shuffleTfStatements({ ...q, number: i + 1 })
+    );
+    const sa = pickWithMaxRepeat(bank.sa, Math.min(cfg.counts.sa, bank.sa.length), prevIds, 0.25).map((q, i) => ({
+      ...q,
+      number: i + 1,
+    }));
 
     state.exam = {
       examId: `paper_${Date.now().toString(36).toUpperCase()}`,
@@ -263,6 +317,7 @@
       tf,
       sa,
     };
+    savePrevIds(subject, state.exam);
     state.answers = { mc: {}, tf: {}, sa: {} };
     state.submitted = false;
     state.result = null;
@@ -638,8 +693,10 @@
                   const expHtml = gr && !gr.correct && gr.explanation
                     ? `<div class="paper-inline-explain">${escapeHtml(gr.explanation)}</div>`
                     : '';
+                  const tfDataHtml = q.passageHtml ? `<div class="paper-diagram-wrap">${q.passageHtml}</div>` : '';
                   return `<div class="paper-tf-question">
                     <p class="paper-q-stem"><span class="paper-q-num">Câu ${q.number}:</span> ${escapeHtml(q.stem)}</p>
+                    ${tfDataHtml}
                     <table class="paper-tf-table">
                       <thead><tr><th>Nội dung phát biểu</th><th>Đúng</th><th>Sai</th></tr></thead>
                       <tbody>${rows}</tbody>
@@ -661,9 +718,10 @@
                   const expHtml = gr && !gr.correct && gr.explanation
                     ? `<div class="paper-inline-explain">${escapeHtml(gr.explanation)}</div>`
                     : '';
+                  const saDataHtml = q.passageHtml ? `<div class="paper-diagram-wrap">${q.passageHtml}</div>` : '';
                   return `<div class="paper-sa-question">
                     <p class="paper-q-stem"><span class="paper-q-num">Câu ${q.number}:</span> ${escapeHtml(q.stem)}</p>
-                    ${renderDataTable(q.table)}
+                    ${renderDataTable(q.table)}${saDataHtml}
                     <div class="paper-sa-box-wrap">
                       <span class="paper-sa-label">Đáp án:</span>
                       <input type="text" class="${inCls}" data-sa-qid="${escapeHtml(q.id)}" value="${escapeHtml(val)}" placeholder="Điền số..." ${state.submitted ? 'disabled' : ''} />
@@ -678,7 +736,13 @@
           })
           .join('');
 
-        const endMark = pIdx === 3 ? '<div class="paper-end-mark">------- HẾT -------</div>' : '';
+        const endMark = pIdx === 3
+          ? `<div class="paper-end-mark">------- HẾT -------</div>
+             ${!state.submitted ? `<div class="paper-bottom-submit-bar">
+               <span class="paper-bottom-submit-note">Bạn có thể nộp bài ngay bất cứ lúc nào (hệ thống sẽ chấm các câu đã làm).</span>
+               <button type="button" class="paper-btn paper-btn-primary" id="paper-bottom-submit-btn">Nộp bài ngay (${prog.done}/${prog.total})</button>
+             </div>` : ''}`
+          : '';
         return `<article class="a4-sheet" id="paper-a4-${pIdx + 1}">
           <div>
             ${bannerHtml}
@@ -722,6 +786,13 @@
     const submitBtn = state.root.querySelector('#paper-submit-btn');
     if (submitBtn) {
       submitBtn.addEventListener('click', gradeExam);
+    }
+    const bottomSubmitBtn = state.root.querySelector('#paper-bottom-submit-btn');
+    if (bottomSubmitBtn) {
+      bottomSubmitBtn.addEventListener('click', () => {
+        gradeExam();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
     }
     const toggleWrongBtn = state.root.querySelector('#paper-toggle-wrong-btn');
     if (toggleWrongBtn) {
@@ -779,10 +850,11 @@
   }
 
   function updateProgressLabel() {
-    const el = state.root && state.root.querySelector('#paper-prog-text');
-    if (!el) return;
     const p = countAnswered();
-    el.textContent = `${p.done} / ${p.total}`;
+    const el = state.root && state.root.querySelector('#paper-prog-text');
+    if (el) el.textContent = `${p.done} / ${p.total}`;
+    const bEl = state.root && state.root.querySelector('#paper-bottom-submit-btn');
+    if (bEl) bEl.textContent = `Nộp bài ngay (${p.done}/${p.total})`;
   }
 
   window.PAPER_EXAM = {

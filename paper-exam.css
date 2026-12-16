@@ -576,3 +576,67 @@
     width: 46px;
   }
 }
+
+/* Geo Data Table from QUIZ_DIAGRAMS inside A4 Paper */
+.paper-diagram-wrap {
+  margin: 6px 0 8px;
+  overflow-x: auto;
+}
+
+.paper-diagram-wrap .geo-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  color: #111827;
+}
+
+.paper-diagram-wrap .geo-data-table caption {
+  font-weight: 700;
+  text-align: left;
+  margin-bottom: 4px;
+  color: #0f172a;
+}
+
+.paper-diagram-wrap .geo-data-table th,
+.paper-diagram-wrap .geo-data-table td {
+  border: 1px solid #475569;
+  padding: 4px 6px;
+  text-align: center;
+}
+
+.paper-diagram-wrap .geo-data-table th {
+  background: #f1f5f9;
+  font-weight: 700;
+}
+
+.paper-diagram-wrap .geo-data-table tbody th[scope="row"] {
+  text-align: left;
+  background: #f8fafc;
+}
+
+.paper-diagram-wrap .geo-data-table tfoot td {
+  text-align: right;
+  font-style: italic;
+  font-size: 11.5px;
+  border: none;
+  padding-top: 3px;
+}
+
+.paper-bottom-submit-bar {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px dashed #94a3b8;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.paper-bottom-submit-note {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12.5px;
+  color: #334155;
+}
