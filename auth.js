@@ -2,7 +2,7 @@
   'use strict';
 
   function getActiveSubject() {
-    return (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'toan';
+    return (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'tienganh';
   }
 
   function getQuizStateKey() {

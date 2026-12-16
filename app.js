@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const ACTIVE_SUBJECT = (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'toan';
+  const ACTIVE_SUBJECT = (typeof window.ACTIVE_SUBJECT === 'string' && window.ACTIVE_SUBJECT) || 'tienganh';
   const STORAGE_KEY = ACTIVE_SUBJECT === 'vatly'
     ? 'vatly12_hk1_quiz_state_v1'
     : `hcung_hk1_quiz_state_${ACTIVE_SUBJECT}`;

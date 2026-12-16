@@ -4,10 +4,7 @@
   const SUBJECT_KEY = 'hcung_active_subject_v1';
 
   const SUBJECT_META = {
-    toan: { id: 'toan', name: 'Toán học', icon: '📐', subtitle: 'Toán 12 — Ôn tập HK1' },
     tienganh: { id: 'tienganh', name: 'Tiếng Anh', icon: '🇬🇧', subtitle: 'Tiếng Anh 12 — Ôn tập HK1' },
-    hoahoc: { id: 'hoahoc', name: 'Hóa học', icon: '⚗️', subtitle: 'Hóa học 12 — Ôn tập HK1' },
-    sinhhoc: { id: 'sinhhoc', name: 'Sinh học', icon: '🧬', subtitle: 'Sinh học 12 — Ôn tập HK1' },
     lichsu: { id: 'lichsu', name: 'Lịch sử', icon: '📜', subtitle: 'Lịch sử 12 — Ôn tập HK1' },
     dialy: { id: 'dialy', name: 'Địa lí', icon: '🌍', subtitle: 'Địa lí 12 — Ôn tập HK1' },
   };
@@ -727,25 +724,25 @@
   function resolveInitialSubject() {
     try {
       const params = new URLSearchParams(window.location.search);
-      const rawUrl = params.get('subject');
-      const fromUrl = rawUrl === 'vatly' ? 'toan' : rawUrl;
+      const fromUrl = params.get('subject');
       if (fromUrl && SUBJECT_META[fromUrl]) {
         localStorage.setItem(SUBJECT_KEY, fromUrl);
         return fromUrl;
       }
-      const rawStorage = localStorage.getItem(SUBJECT_KEY);
-      const fromStorage = rawStorage === 'vatly' ? 'toan' : rawStorage;
+      const fromStorage = localStorage.getItem(SUBJECT_KEY);
       if (fromStorage && SUBJECT_META[fromStorage]) {
-        if (rawStorage === 'vatly') localStorage.setItem(SUBJECT_KEY, 'toan');
         return fromStorage;
       }
+      if (fromStorage && !SUBJECT_META[fromStorage]) {
+        localStorage.setItem(SUBJECT_KEY, 'tienganh');
+      }
     } catch {}
-    return 'toan';
+    return 'tienganh';
   }
 
   const activeSubject = resolveInitialSubject();
   window.ACTIVE_SUBJECT = activeSubject;
-  window.QUIZ_DATA = window.SUBJECT_DATA[activeSubject] || window.SUBJECT_DATA.toan;
+  window.QUIZ_DATA = window.SUBJECT_DATA[activeSubject] || window.SUBJECT_DATA.tienganh;
   window.setActiveSubject = (subjectId) => {
     if (!SUBJECT_META[subjectId]) return;
     try {
