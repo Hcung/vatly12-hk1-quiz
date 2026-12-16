@@ -470,6 +470,16 @@
     function ensureExamInitialized(targetMode = 'exam') {
       if (!isExamLikeMode(targetMode)) return false;
       const modeState = state[targetMode];
+      const { targetMc, targetTf, targetSa } = getExamTargetCounts();
+      const expectedTotal = targetMc + targetTf + targetSa;
+      const hasNoAnswers = !modeState.answers || Object.keys(modeState.answers).length === 0;
+      if (ACTIVE_SUBJECT === 'tienganh' && modeState.items.length > 0 && modeState.items.length < expectedTotal && hasNoAnswers && !modeState.submitted) {
+        const { availMc } = getExamPoolCounts();
+        if (availMc.length < targetMc) {
+          state.examCache.usedMc = [];
+        }
+        return generateRandomExam(targetMode);
+      }
       if (modeState.items.length === 0 && !modeState.exhausted) {
         return generateRandomExam(targetMode);
       }
@@ -1814,11 +1824,12 @@
         if (dom.qStem) {
           if (isExamLikeMode(mode) && modeState.exhausted) {
             const { availMc, availTf, availSa } = getExamPoolCounts();
+            const { targetMc, targetTf, targetSa } = getExamTargetCounts();
             dom.qStem.innerHTML = '';
             const box = document.createElement('div');
             box.className = 'exam-exhausted-box';
             const msg = document.createElement('div');
-            msg.textContent = `Đã hết câu hỏi chưa dùng để tạo đề mới (còn ${availMc.length}/18 Trắc nghiệm, ${availTf.length}/4 Đúng/Sai, ${availSa.length}/6 Trả lời ngắn). Hãy xoá cache đề random để quay vòng lại toàn bộ bộ đề.`;
+            msg.textContent = `Đã hết câu hỏi chưa dùng để tạo đề mới (còn ${availMc.length}/${targetMc} Trắc nghiệm, ${availTf.length}/${targetTf} Đúng/Sai, ${availSa.length}/${targetSa} Trả lời ngắn). Hãy xoá cache đề random để quay vòng lại toàn bộ bộ đề.`;
             const clrBtn = document.createElement('button');
             clrBtn.type = 'button';
             clrBtn.className = 'btn btn-primary btn-sm';
