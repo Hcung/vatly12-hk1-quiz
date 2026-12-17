@@ -3389,15 +3389,20 @@ summary,
 #q-diagram .do-thi .nhan { font: italic 13px serif; fill: #17212b; }
 #q-diagram .do-thi .so { font: 11px sans-serif; fill: #44525f; }
 
-/* Data tables (.bang) keep full grid borders */
+/* Data tables (.bang) wrap prose cleanly without horizontal overflow */
+#q-diagram .bang {
+  width: 100%;
+}
+
 #q-diagram .bang th,
 #q-diagram .bang td {
   border: 1px solid #94a3b8;
-  padding: 6px 12px;
-  text-align: center;
+  padding: 6px 10px;
+  text-align: left;
   vertical-align: middle;
   color: #0f172a;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 #q-diagram .bang th {
@@ -3462,9 +3467,17 @@ summary,
     padding: 4px 3px;
   }
 
+  #q-diagram .bang {
+    width: 100%;
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+
   #q-diagram .bang th,
   #q-diagram .bang td {
-    padding: 5px 7px;
+    padding: 5px 6px;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }
 
