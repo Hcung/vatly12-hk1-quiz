@@ -514,6 +514,8 @@
   border-collapse: collapse;
   margin: 6px 0;
   font-size: 12.5px;
+  background: #ffffff;
+  color: #111827;
 }
 
 .paper-data-table th,
@@ -521,10 +523,13 @@
   border: 1px solid #475569;
   padding: 4px 6px;
   text-align: center;
+  background: #ffffff;
+  color: #111827;
 }
 
 .paper-data-table th {
   background: #f1f5f9;
+  color: #0f172a;
   font-weight: 700;
 }
 
@@ -705,6 +710,7 @@
   width: 100%;
   border-collapse: collapse;
   font-size: 12.5px;
+  background: #ffffff;
   color: #111827;
 }
 
@@ -720,16 +726,22 @@
   border: 1px solid #475569;
   padding: 4px 6px;
   text-align: center;
+  background: #ffffff;
+  color: #111827;
 }
 
 .paper-diagram-wrap .geo-data-table th {
   background: #f1f5f9;
+  color: #0f172a;
   font-weight: 700;
 }
 
-.paper-diagram-wrap .geo-data-table tbody th[scope="row"] {
+.paper-diagram-wrap .geo-data-table tbody th[scope="row"],
+.paper-diagram-wrap .geo-data-table tbody td:first-child {
   text-align: left;
   background: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
 }
 
 .paper-diagram-wrap .geo-data-table tfoot td {
@@ -738,6 +750,17 @@
   font-size: 11.5px;
   border: none;
   padding-top: 3px;
+  background: #ffffff;
+  color: #475569;
+}
+
+.paper-diagram-wrap .diagram-card {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.paper-diagram-wrap .diagram-caption {
+  color: #0f172a;
 }
 
 .paper-bottom-submit-bar {
