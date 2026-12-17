@@ -20,7 +20,7 @@
   <link rel="icon" href="data:,">
 
   <!-- App Styles & Scripts -->
-  <link rel="stylesheet" href="styles.css?v=34">
+  <link rel="stylesheet" href="styles.css?v=35">
   <link rel="stylesheet" href="paper-exam.css?v=6">
   <script src="data/tienganh.js?v=4"></script>
   <script src="data/diagrams.js?v=17"></script>
@@ -28,7 +28,7 @@
   <script src="data/dialy.js?v=2"></script>
   <script src="data/subjects.js?v=7"></script>
   <script src="paper-exam.js?v=4" defer></script>
-  <script src="app.js?v=34" defer></script>
+  <script src="app.js?v=35" defer></script>
   <script src="auth.js?v=9" defer></script>
 </head>
 <body>
@@ -160,6 +160,12 @@
           <input type="checkbox" id="calc-only-toggle">
           <span>Chỉ câu bài tập (có công thức)</span>
         </label>
+
+        <div class="eng-scope-group hidden" id="eng-scope-group" role="group" aria-label="Lọc dạng câu Tiếng Anh">
+          <button type="button" class="eng-scope-btn active" data-eng-scope="all">Tất cả (120)</button>
+          <button type="button" class="eng-scope-btn" data-eng-scope="passage">Chỉ đoạn văn / đoạn trích (105)</button>
+          <button type="button" class="eng-scope-btn" data-eng-scope="non_passage">Những câu còn lại (15)</button>
+        </div>
 
         <label class="checkbox-pill" id="shuffle-opts-wrap" for="shuffle-options-toggle">
           <input type="checkbox" id="shuffle-options-toggle">

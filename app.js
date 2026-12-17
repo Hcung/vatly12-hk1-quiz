@@ -124,6 +124,7 @@
     return {
       currentIndex: 0,
       partFilter: 'all',
+      engScope: 'all',
       calcOnly: false,
       shuffleOptions: false,
       optionOrders: {}, // { [q.id]: { displaySlot: origKey } }
@@ -136,6 +137,7 @@
     return {
       currentIndex: 0,
       partFilter: 'all',
+      engScope: 'all',
       calcOnly: false,
       shuffleOptions: true,
       instantReveal: false,
@@ -199,6 +201,7 @@
               ? parsed[mode].currentIndex
               : 0,
             partFilter: typeof parsed[mode].partFilter === 'string' ? parsed[mode].partFilter : 'all',
+            engScope: (parsed[mode].engScope === 'passage' || parsed[mode].engScope === 'non_passage') ? parsed[mode].engScope : 'all',
             calcOnly: Boolean(parsed[mode].calcOnly),
             shuffleOptions: Boolean(parsed[mode].shuffleOptions),
             optionOrders: parsed[mode].optionOrders && typeof parsed[mode].optionOrders === 'object'
@@ -297,6 +300,8 @@
       clearExamCacheBtn: document.getElementById('clear-exam-cache-btn'),
       timedBackPracticeBtn: document.getElementById('timed-back-practice-btn'),
       partFilter: document.getElementById('part-filter'),
+      engScopeGroup: document.getElementById('eng-scope-group'),
+      engScopeBtns: Array.from(document.querySelectorAll('.eng-scope-btn[data-eng-scope]')),
       calcOnlyToggle: document.getElementById('calc-only-toggle'),
       shuffleOptsWrap: document.getElementById('shuffle-opts-wrap'),
       shuffleOptionsToggle: document.getElementById('shuffle-options-toggle'),
@@ -854,6 +859,12 @@
       return ordered;
     }
 
+    function isEnglishPassageQuestion(q) {
+      if (!q || !q.id) return false;
+      const engDiagrams = window.TIENGANH_DIAGRAMS || window.QUIZ_DIAGRAMS || {};
+      return Boolean(engDiagrams[q.id]);
+    }
+
     function getFilteredList(mode) {
       if (isExamLikeMode(mode)) {
         return getRawList(mode);
@@ -862,6 +873,15 @@
       return getOrderedList(mode).filter((q) => {
         if (modeState.partFilter !== 'all' && q.part !== modeState.partFilter) {
           return false;
+        }
+        if (ACTIVE_SUBJECT === 'tienganh') {
+          const scope = modeState.engScope || 'all';
+          if (scope === 'passage' && !isEnglishPassageQuestion(q)) {
+            return false;
+          }
+          if (scope === 'non_passage' && isEnglishPassageQuestion(q)) {
+            return false;
+          }
         }
         if (modeState.calcOnly && !isCalcQuestion(mode, q)) {
           return false;
@@ -950,8 +970,18 @@
         dom.partFilter.parentElement.classList.toggle('hidden', isExam);
       }
       if (dom.calcOnlyToggle && dom.calcOnlyToggle.parentElement) {
-        dom.calcOnlyToggle.parentElement.classList.toggle('hidden', isExam);
+        dom.calcOnlyToggle.parentElement.classList.toggle('hidden', isExam || ACTIVE_SUBJECT === 'tienganh');
         dom.calcOnlyToggle.checked = Boolean(modeState.calcOnly);
+      }
+      if (dom.engScopeGroup) {
+        const showEngScope = !isExam && ACTIVE_SUBJECT === 'tienganh';
+        dom.engScopeGroup.classList.toggle('hidden', !showEngScope);
+        const curScope = modeState.engScope || 'all';
+        for (const btn of dom.engScopeBtns) {
+          const active = btn.dataset.engScope === curScope;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
       }
       if (dom.shuffleOptsWrap) {
         dom.shuffleOptsWrap.classList.toggle('hidden', mode === 'sa' || isExam);
@@ -2190,6 +2220,18 @@
       dom.partFilter.addEventListener('change', (e) => {
         const modeState = state[state.activeMode];
         modeState.partFilter = e.target.value;
+        modeState.currentIndex = 0;
+        saveState(state);
+        renderCurrentView();
+      });
+    }
+
+    // English passage / non-passage scope filter
+    for (const btn of dom.engScopeBtns) {
+      btn.addEventListener('click', () => {
+        const modeState = state[state.activeMode];
+        const nextScope = btn.dataset.engScope || 'all';
+        modeState.engScope = nextScope;
         modeState.currentIndex = 0;
         saveState(state);
         renderCurrentView();
