@@ -808,8 +808,15 @@
         if (!target || !target.closest) return;
         const qBadge = document.getElementById('q-badge')?.textContent?.trim() || '';
         if (target.closest('#submit-exam-btn')) {
-          queueEvent('submit_exam', 'Nộp bài thi thử');
+          const isTimed = document.getElementById('tab-timed')?.classList.contains('active');
+          queueEvent('submit_exam', isTimed ? 'Nộp bài Thi thử 20p' : 'Nộp bài Đề A4 thi thử');
           scheduleProgressSync('submit_exam');
+        } else if (target.closest('#paper-submit-btn, #paper-bottom-submit-btn')) {
+          queueEvent('submit_exam', 'Nộp bài Đề A4 thi thử');
+          scheduleProgressSync('submit_exam');
+        } else if (target.closest('#paper-new-btn')) {
+          queueEvent('new_exam', 'Tạo đề A4 thi thử mới');
+          scheduleProgressSync('');
         } else if (target.closest('#check-btn')) {
           queueEvent('answer_check', `Kiểm tra đáp án (${qBadge})`);
           scheduleProgressSync('');
@@ -837,9 +844,10 @@
           queueEvent('shuffle_questions', 'Xáo trộn câu hỏi');
           scheduleProgressSync('');
         } else if (target.closest('#new-exam-btn, #quick-exam-btn')) {
-          queueEvent('new_exam', 'Tạo đề thi thử mới');
+          const isTimed = document.getElementById('tab-timed')?.classList.contains('active');
+          queueEvent('new_exam', isTimed ? 'Tạo đề Thi thử 20p mới' : 'Tạo đề thi thử mới');
           scheduleProgressSync('');
-        } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-num-btn, #calc-only-toggle, #shuffle-options-toggle')) {
+        } else if (target.closest('.mode-tab, #next-btn, #prev-btn, .q-num-btn, #calc-only-toggle, #shuffle-options-toggle, #paper-back-practice-btn, #timed-back-practice-btn')) {
           scheduleProgressSync('');
         }
       });
