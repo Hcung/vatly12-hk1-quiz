@@ -1,4 +1,4 @@
-// Auto-updated with per-option explanations
+// Auto-updated with per-option explanations & English evidence quotes
 window.TIENGANH_DATA = {
   "mc": [
     {
@@ -25,7 +25,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Sau giới từ ghép 'because of' cần một danh từ hoặc cụm danh từ. Trong các phương án: 'urban' (tính từ), 'urbanise' (động từ), 'urbanisation' (danh từ: quá trình đô thị hóa), 'urbanised' (tính từ/V-ed). Do đó chọn C. urbanisation.",
+      "explanation": "Dẫn chứng: \"Life in our town is very different now because of (1) ______.\"\nSau giới từ ghép 'because of' cần một danh từ hoặc cụm danh từ. Trong các phương án: 'urban' (tính từ), 'urbanise' (động từ), 'urbanisation' (danh từ: quá trình đô thị hóa), 'urbanised' (tính từ/V-ed). Do đó chọn C. urbanisation.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -60,7 +60,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Cấu trúc 'This is the first time + S + have/has + V3/ed' (thì hiện tại hoàn thành) diễn tả trải nghiệm lần đầu tiên tính đến hiện tại. Chủ ngữ 'our town' số ít nên dùng 'has used'. Chọn B.",
+      "explanation": "Dẫn chứng: \"This is the first time our town (2) ______ electric buses for people in the area.\"\nCấu trúc 'This is the first time + S + have/has + V3/ed' (thì hiện tại hoàn thành) diễn tả trải nghiệm lần đầu tiên tính đến hiện tại. Chủ ngữ 'our town' số ít nên dùng 'has used'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -95,7 +95,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Sau chỗ trống là danh từ đếm được số nhiều 'new buses' trong câu khẳng định. 'every' đi với danh từ số ít; 'a lot' thiếu 'of'; 'any' thường dùng trong câu phủ định/nghi vấn; 'many' đi với danh từ đếm được số nhiều. Chọn D. many.",
+      "explanation": "Dẫn chứng: \"The city has also bought (3) ______ new buses, so taking the bus is easier and cheaper.\"\nSau chỗ trống là danh từ đếm được số nhiều 'new buses' trong câu khẳng định. 'every' đi với danh từ số ít; 'a lot' thiếu 'of'; 'any' thường dùng trong câu phủ định/nghi vấn; 'many' đi với danh từ đếm được số nhiều. Chọn D. many.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -130,7 +130,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Cụm từ 'expand its bus network to more parts of the town' nghĩa là mở rộng mạng lưới xe buýt tới nhiều khu vực hơn của thị trấn. Các từ khác không hợp nghĩa: 'raise' (tăng lên/nuôi), 'borrow' (mượn), 'seek' (tìm kiếm). Chọn A. expand.",
+      "explanation": "Dẫn chứng: \"Next year, the city plans to (4) ______ its bus network to more parts of the town.\"\nCụm từ 'expand its bus network to more parts of the town' nghĩa là mở rộng mạng lưới xe buýt tới nhiều khu vực hơn của thị trấn. Các từ khác không hợp nghĩa: 'raise' (tăng lên/nuôi), 'borrow' (mượn), 'seek' (tìm kiếm). Chọn A. expand.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -165,7 +165,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Ngữ cảnh: 'A new job centre will help young people (5) ______ jobs close to home' (Trung tâm việc làm mới sẽ giúp người trẻ tìm kiếm việc làm gần nhà). Cụm động từ 'look for' = tìm kiếm; 'cut down on' = cắt giảm; 'give back' = trả lại; 'take after' = giống ai. Chọn B.",
+      "explanation": "Dẫn chứng: \"A new job centre will help young people (5) ______ jobs close to home, and it will help families seek suitable accommodation.\"\nNgữ cảnh: 'A new job centre will help young people (5) ______ jobs close to home' (Trung tâm việc làm mới sẽ giúp người trẻ tìm kiếm việc làm gần nhà). Cụm động từ 'look for' = tìm kiếm; 'cut down on' = cắt giảm; 'give back' = trả lại; 'take after' = giống ai. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -200,7 +200,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Ngữ cảnh: 'during (6) ______, the streets near the city centre are still very busy' (vào giờ cao điểm, các con phố gần trung tâm thành phố vẫn rất đông đúc). 'rush hour' = giờ cao điểm. Chọn C.",
+      "explanation": "Dẫn chứng: \"However, during (6) ______, the streets near the city centre are still very busy, so these new services are really needed.\"\nNgữ cảnh: 'during (6) ______, the streets near the city centre are still very busy' (vào giờ cao điểm, các con phố gần trung tâm thành phố vẫn rất đông đúc). 'rush hour' = giờ cao điểm. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -235,7 +235,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Cần một mệnh đề chỉ nguyên nhân nối với 'more young people have come here'. 'despite' và 'because of' phải đi với cụm danh từ/V-ing (không đi trực tiếp với mệnh đề 'they want...'), loại C và D. 'although' (mặc dù) sai nghĩa tương phản. 'because they want to find good jobs' (vì họ muốn tìm việc làm tốt) đúng cả ngữ pháp và ngữ nghĩa. Chọn A.",
+      "explanation": "Dẫn chứng: \"In recent years, more young people have come here (7) ______.\"\nCần một mệnh đề chỉ nguyên nhân nối với 'more young people have come here'. 'despite' và 'because of' phải đi với cụm danh từ/V-ing (không đi trực tiếp với mệnh đề 'they want...'), loại C và D. 'although' (mặc dù) sai nghĩa tương phản. 'because they want to find good jobs' (vì họ muốn tìm việc làm tốt) đúng cả ngữ pháp và ngữ nghĩa. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -270,7 +270,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Mệnh đề trước: 'In the past, the buses were often slow' (Trước đây xe buýt thường chậm) -> kết quả là một số công nhân đi làm muộn ('so some workers were late for work'). Phương án B ngược quan hệ nhân-quả. Chọn D.",
+      "explanation": "Dẫn chứng: \"In the past, the buses were often slow, (8) ______.\"\nMệnh đề trước: 'In the past, the buses were often slow' (Trước đây xe buýt thường chậm) -> kết quả là một số công nhân đi làm muộn ('so some workers were late for work'). Phương án B ngược quan hệ nhân-quả. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -305,7 +305,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đứng đầu câu chỉ mục đích dùng động từ nguyên mẫu có 'to': 'To + V-bare' -> 'To improve public transport, the city has bought electric buses...' (Để cải thiện giao thông công cộng...). Chọn B.",
+      "explanation": "Dẫn chứng: \"(9) ______, the city has bought electric buses and started work on a new metro line.\"\nĐứng đầu câu chỉ mục đích dùng động từ nguyên mẫu có 'to': 'To + V-bare' -> 'To improve public transport, the city has bought electric buses...' (Để cải thiện giao thông công cộng...). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -340,7 +340,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Câu trước nói việc đi lại hằng ngày đã tốt hơn và câu sau nói nhiều người đi xe buýt thay cho xe máy. Câu chèn vào cần giải thích ưu điểm của xe buýt mới: 'The new buses are fast and usually arrive on time.' Chọn C.",
+      "explanation": "Dẫn chứng: \"(10) ______ More people now take the bus instead of riding their own motorbikes.\"\nCâu trước nói việc đi lại hằng ngày đã tốt hơn và câu sau nói nhiều người đi xe buýt thay cho xe máy. Câu chèn vào cần giải thích ưu điểm của xe buýt mới: 'The new buses are fast and usually arrive on time.' Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -375,7 +375,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Câu trước thừa nhận vẫn còn một số vấn đề dù thành phố đang thay đổi tích cực; câu sau nói mọi người hy vọng các kế hoạch mới ('the new plans') sẽ giúp thành phố đáng sống hơn. Câu D ('For this reason, careful planning is important for the city’s future.') liên kết trực tiếp tới 'the new plans'. Chọn D.",
+      "explanation": "Dẫn chứng: \"(11) ______ Everyone hopes the new plans will make the city a more pleasant place to live and work.\"\nCâu trước thừa nhận vẫn còn một số vấn đề dù thành phố đang thay đổi tích cực; câu sau nói mọi người hy vọng các kế hoạch mới ('the new plans') sẽ giúp thành phố đáng sống hơn. Câu D ('For this reason, careful planning is important for the city’s future.') liên kết trực tiếp tới 'the new plans'. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -410,7 +410,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Trước danh từ 'workers' cần một tính từ bổ nghĩa: 'enthusiastic workers' (những nhân viên nhiệt huyết). 'enthusiasm' (danh từ), 'enthusiastically' (trạng từ), 'enthusiast' (danh từ chỉ người). Chọn A.",
+      "explanation": "Dẫn chứng: \"Our company is opening a new centre near the metro station, and we need (12) ______ workers for our team.\"\nTrước danh từ 'workers' cần một tính từ bổ nghĩa: 'enthusiastic workers' (những nhân viên nhiệt huyết). 'enthusiasm' (danh từ), 'enthusiastically' (trạng từ), 'enthusiast' (danh từ chỉ người). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -445,7 +445,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Sau so sánh nhất 'the best job' dùng thì hiện tại hoàn thành với 'ever': 'This is the best job I have ever had.' Chọn C.",
+      "explanation": "Dẫn chứng: \"One of our workers says, “This is the best job I (13) ______.” The more you learn through our on-the-job training, (14) ______ you can do your work.\"\nSau so sánh nhất 'the best job' dùng thì hiện tại hoàn thành với 'ever': 'This is the best job I have ever had.' Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -480,7 +480,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Cấu trúc so sánh kép (càng... càng...): 'The + so sánh hơn + S + V, the + so sánh hơn + S + V'. Vế đầu là 'The more you learn...', nên vế sau là 'the better you can do your work'. Chọn B.",
+      "explanation": "Dẫn chứng: \"One of our workers says, “This is the best job I (13) ______.” The more you learn through our on-the-job training, (14) ______ you can do your work.\"\nCấu trúc so sánh kép (càng... càng...): 'The + so sánh hơn + S + V, the + so sánh hơn + S + V'. Vế đầu là 'The more you learn...', nên vế sau là 'the better you can do your work'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -515,7 +515,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Có dấu hiệu 'Since 2021' (kể từ năm 2021 đến nay) nên chia động từ ở thì hiện tại hoàn thành: 'we have provided'. Chọn D.",
+      "explanation": "Dẫn chứng: \"Since 2021, we (15) ______ free training for every new worker.\"\nCó dấu hiệu 'Since 2021' (kể từ năm 2021 đến nay) nên chia động từ ở thì hiện tại hoàn thành: 'we have provided'. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -550,7 +550,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Ngữ cảnh: 'Our staff can also get a (16) ______ when they do good work.' (Nhân viên có thể nhận tiền thưởng khi làm việc tốt). 'bonus' = tiền thưởng; 'regulation' = quy định; 'guarantee' = bảo đảm; 'vacancy' = vị trí trống. Chọn A.",
+      "explanation": "Dẫn chứng: \"Our staff can also get a (16) ______ when they do good work.\"\nNgữ cảnh: 'Our staff can also get a (16) ______ when they do good work.' (Nhân viên có thể nhận tiền thưởng khi làm việc tốt). 'bonus' = tiền thưởng; 'regulation' = quy định; 'guarantee' = bảo đảm; 'vacancy' = vị trí trống. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -585,7 +585,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Hai vế mang nghĩa tương phản: 'The job can be challenging' (công việc có thể đầy thử thách) và 'it is also rewarding' (nhưng cũng rất xứng đáng/bổ ích) -> dùng liên từ 'but'. Chọn B.",
+      "explanation": "Dẫn chứng: \"The job can be challenging, (17) ______ it is also rewarding.\"\nHai vế mang nghĩa tương phản: 'The job can be challenging' (công việc có thể đầy thử thách) và 'it is also rewarding' (nhưng cũng rất xứng đáng/bổ ích) -> dùng liên từ 'but'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -620,7 +620,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Trình tự hội thoại hợp lý: c (Minh hỏi Lan có đi xe buýt điện mới không) -> a (Lan trả lời Yes, I do và nhận xét sạch, rẻ) -> b (Minh phản hồi nghe hay đấy và muốn đi thử cuối tuần này). Chọn D.",
+      "explanation": "Dẫn chứng: \"c. Minh: “Do you take the new electric bus, Lan?”\"\nTrình tự hội thoại hợp lý: c (Minh hỏi Lan có đi xe buýt điện mới không) -> a (Lan trả lời Yes, I do và nhận xét sạch, rẻ) -> b (Minh phản hồi nghe hay đấy và muốn đi thử cuối tuần này). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -655,7 +655,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Trình tự hội thoại: c (Mary hỏi nghề của chị/em gái Tom) -> d (Tom trả lời cô ấy là y tá) -> e (Mary hỏi có hay làm ca đêm không) -> a (Tom trả lời có, thỉnh thoảng làm muộn giúp bệnh nhân) -> b (Mary nhận xét nghe thử thách nhưng chắc cô ấy thích). Chọn A.",
+      "explanation": "Dẫn chứng: \"c. Mary: “What does your sister do?”\"\nTrình tự hội thoại: c (Mary hỏi nghề của chị/em gái Tom) -> d (Tom trả lời cô ấy là y tá) -> e (Mary hỏi có hay làm ca đêm không) -> a (Tom trả lời có, thỉnh thoảng làm muộn giúp bệnh nhân) -> b (Mary nhận xét nghe thử thách nhưng chắc cô ấy thích). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -690,7 +690,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Bố cục thư: c (hỏi thăm và nêu mục đích viết thư kể về nơi mới) -> a (Chủ nhật trước đi thư viện mới cùng bạn) -> d (đọc sách và thích không gian yên tĩnh ở đó) -> b (thư viện gần nhà nên giờ học dễ hơn) -> e (lời kết mong Peter đến thăm). Chọn C.",
+      "explanation": "Dẫn chứng: \"c. How are you? I am writing to tell you about a new place in my town.\"\nBố cục thư: c (hỏi thăm và nêu mục đích viết thư kể về nơi mới) -> a (Chủ nhật trước đi thư viện mới cùng bạn) -> d (đọc sách và thích không gian yên tĩnh ở đó) -> b (thư viện gần nhà nên giờ học dễ hơn) -> e (lời kết mong Peter đến thăm). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -725,7 +725,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Trình tự đoạn văn: b (câu chủ đề: thị trấn đã thay đổi nhiều vì đô thị hóa) -> d (First, nhiều tòa nhà cao tầng xuất hiện) -> a ('These tall buildings' nhắc lại các tòa nhà ở câu d) -> e (However, chi phí sinh hoạt cũng cao hơn) -> c (Therefore, thị trấn nên xây thêm nhà ở giá phải chăng). Chọn B.",
+      "explanation": "Dẫn chứng: \"b. Our town has changed a lot because of urbanisation.\"\nTrình tự đoạn văn: b (câu chủ đề: thị trấn đã thay đổi nhiều vì đô thị hóa) -> d (First, nhiều tòa nhà cao tầng xuất hiện) -> a ('These tall buildings' nhắc lại các tòa nhà ở câu d) -> e (However, chi phí sinh hoạt cũng cao hơn) -> c (Therefore, thị trấn nên xây thêm nhà ở giá phải chăng). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -760,7 +760,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Trình tự đoạn văn: d (câu chủ đề: khi chọn việc, lương không phải yếu tố duy nhất) -> a (First, nghĩ về giờ làm và công việc hằng ngày) -> c (ví dụ về cha mẹ có con nhỏ thích giờ làm linh hoạt, minh họa trực tiếp cho giờ làm ở câu a) -> b (bạn cũng nên tìm hiểu đào tạo tại chỗ) -> e (In short, kết luận). Chọn D.",
+      "explanation": "Dẫn chứng: \"d. When you choose a job, the pay is not the only thing to think about.\"\nTrình tự đoạn văn: d (câu chủ đề: khi chọn việc, lương không phải yếu tố duy nhất) -> a (First, nghĩ về giờ làm và công việc hằng ngày) -> c (ví dụ về cha mẹ có con nhỏ thích giờ làm linh hoạt, minh họa trực tiếp cho giờ làm ở câu a) -> b (bạn cũng nên tìm hiểu đào tạo tại chỗ) -> e (In short, kết luận). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -795,7 +795,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Đoạn 1 viết: 'Some young people moved here to look for jobs. They now work in shops, offices and transport services...' Vậy 'They' thay thế cho 'young people who came to the town'. Chọn A.",
+      "explanation": "Dẫn chứng: \"They now work in shops, offices and transport services, and their families have started new lives here.\"\nĐoạn 1 viết: 'Some young people moved here to look for jobs. They now work in shops, offices and transport services...' Vậy 'They' thay thế cho 'young people who came to the town'. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -830,7 +830,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Đoạn 2 nêu rõ: 'Electric buses started running in 2021, and a metro line opened in 2024.' Chọn D.",
+      "explanation": "Dẫn chứng: \"Electric buses started running in 2021, and a metro line opened in 2024.\"\nĐoạn 2 nêu rõ: 'Electric buses started running in 2021, and a metro line opened in 2024.' Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -865,7 +865,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Trong ngữ cảnh 'The local government has expanded transport infrastructure', động từ 'expand' (mở rộng) gần nghĩa nhất với 'made bigger' (làm lớn hơn/mở rộng thêm). Chọn C.",
+      "explanation": "Dẫn chứng: \"The local government has expanded transport infrastructure.\"\nTrong ngữ cảnh 'The local government has expanded transport infrastructure', động từ 'expand' (mở rộng) gần nghĩa nhất với 'made bigger' (làm lớn hơn/mở rộng thêm). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -900,7 +900,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 2 có câu: 'Today, many residents choose public transport because it is more reliable than before.' -> B đúng. A sai vì nhiều gia đình không đủ tiền mua nhà gần trung tâm; C sai vì 10 năm trước có rất ít nhà cao tầng; D sai vì lãnh đạo thị trấn vẫn có kế hoạch cải thiện dịch vụ xe buýt.",
+      "explanation": "Dẫn chứng: \"Today, many residents choose public transport because it is more reliable than before.\"\nĐoạn 2 có câu: 'Today, many residents choose public transport because it is more reliable than before.' -> B đúng. A sai vì nhiều gia đình không đủ tiền mua nhà gần trung tâm; C sai vì 10 năm trước có rất ít nhà cao tầng; D sai vì lãnh đạo thị trấn vẫn có kế hoạch cải thiện dịch vụ xe buýt.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -935,7 +935,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Đoạn 2 trình bày về việc mở rộng hạ tầng giao thông (xe buýt điện, tuyến metro), thời gian đi làm giảm, quán cà phê/khu giải trí quanh nhà ga và người dân dùng giao thông công cộng nhiều hơn -> ý chính là giao thông và dịch vụ tốt hơn ở thị trấn. Chọn A.",
+      "explanation": "Dẫn chứng: \"Getting around the town has also changed.\"\nĐoạn 2 trình bày về việc mở rộng hạ tầng giao thông (xe buýt điện, tuyến metro), thời gian đi làm giảm, quán cà phê/khu giải trí quanh nhà ga và người dân dùng giao thông công cộng nhiều hơn -> ý chính là giao thông và dịch vụ tốt hơn ở thị trấn. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -970,7 +970,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Các thông tin A (đoạn 2), B (đoạn 3), C (đoạn 4) đều được đề cập trong bài. Bài đọc chỉ nhắc tới quán cà phê và nơi giải trí xuất hiện gần nhà ga, không nhắc đến bệnh viện mới ('a new hospital'). Chọn D.",
+      "explanation": "Dẫn chứng: \"Workers from nearby villages have come because of the new factories and shops.\"\nCác thông tin A (đoạn 2), B (đoạn 3), C (đoạn 4) đều được đề cập trong bài. Bài đọc chỉ nhắc tới quán cà phê và nơi giải trí xuất hiện gần nhà ga, không nhắc đến bệnh viện mới ('a new hospital'). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1005,7 +1005,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Câu gạch chân: 'Although journeys are quicker now, homes are still too expensive for some families.' (Mặc dù việc đi lại nhanh hơn nhưng nhà ở vẫn quá đắt với một số gia đình). Câu B diễn đạt lại chính xác ý này ('Journeys are easier now, but some families still find homes too costly'). Chọn B.",
+      "explanation": "Dẫn chứng: \"Although journeys are quicker now, homes are still too expensive for some families.\"\nCâu gạch chân: 'Although journeys are quicker now, homes are still too expensive for some families.' (Mặc dù việc đi lại nhanh hơn nhưng nhà ở vẫn quá đắt với một số gia đình). Câu B diễn đạt lại chính xác ý này ('Journeys are easier now, but some families still find homes too costly'). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1040,7 +1040,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Ngay trước vị trí [III] là câu: 'Some workers have moved to places farther away, and their journeys to work are now longer.' Cụm 'These longer journeys' nối trực tiếp với 'their journeys to work are now longer', rồi sau đó mới đến kế hoạch giải quyết của lãnh đạo thị trấn ở câu tiếp theo. Vậy vị trí phù hợp nhất là [III]. Chọn C.",
+      "explanation": "Dẫn chứng: \"[I] Life in the town is more expensive now, and many families cannot pay for homes near the city centre.\"\nNgay trước vị trí [III] là câu: 'Some workers have moved to places farther away, and their journeys to work are now longer.' Cụm 'These longer journeys' nối trực tiếp với 'their journeys to work are now longer', rồi sau đó mới đến kế hoạch giải quyết của lãnh đạo thị trấn ở câu tiếp theo. Vậy vị trí phù hợp nhất là [III]. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1075,7 +1075,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Đoạn 3 nêu lãnh đạo thị trấn lên kế hoạch đồng thời xây nhà giá phải chăng hơn và cải thiện dịch vụ xe buýt; đoạn 4 khẳng định dù đi lại nhanh hơn nhưng nhà vẫn đắt với một số gia đình -> có thể suy ra thị trấn cần cả dịch vụ tốt hơn và nhà rẻ hơn cùng lúc. Chọn D.",
+      "explanation": "Dẫn chứng: \"[III] The town’s leaders plan to build more affordable homes and improve bus services.\"\nĐoạn 3 nêu lãnh đạo thị trấn lên kế hoạch đồng thời xây nhà giá phải chăng hơn và cải thiện dịch vụ xe buýt; đoạn 4 khẳng định dù đi lại nhanh hơn nhưng nhà vẫn đắt với một số gia đình -> có thể suy ra thị trấn cần cả dịch vụ tốt hơn và nhà rẻ hơn cùng lúc. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1110,7 +1110,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 1-2 nói đô thị hóa tạo thêm việc làm và cải thiện giao thông; đoạn 3 nêu vấn đề giá nhà cao; đoạn 4 nêu mong muốn giữ gìn Khu Phố Cổ/lịch sử thị trấn. Vì vậy B tóm tắt đầy đủ và chính xác toàn bài. Chọn B.",
+      "explanation": "Dẫn chứng: \"Many older people also hope to keep the Old Quarter safe, because its small shops and traditional crafts are part of the town’s history.\"\nĐoạn 1-2 nói đô thị hóa tạo thêm việc làm và cải thiện giao thông; đoạn 3 nêu vấn đề giá nhà cao; đoạn 4 nêu mong muốn giữ gìn Khu Phố Cổ/lịch sử thị trấn. Vì vậy B tóm tắt đầy đủ và chính xác toàn bài. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1145,7 +1145,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Đoạn 2 viết: 'The company gives a bonus to drivers who do good work. They say this makes them feel happy.' Danh từ số nhiều duy nhất làm tiền ngữ ở câu trước là 'drivers'. Chọn A.",
+      "explanation": "Dẫn chứng: \"They say this makes them feel happy.\"\nĐoạn 2 viết: 'The company gives a bonus to drivers who do good work. They say this makes them feel happy.' Danh từ số nhiều duy nhất làm tiền ngữ ở câu trước là 'drivers'. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1180,7 +1180,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Đoạn 1 giới thiệu bước ngoặt tìm việc của học sinh sắp ra trường, các lựa chọn về giờ giấc (làm hành chính hay giờ linh hoạt) và lời khuyên suy nghĩ về điểm mạnh và sở thích trước khi nộp đơn. Chọn C.",
+      "explanation": "Dẫn chứng: \"For students who are about to leave school, finding a job is a big step.\"\nĐoạn 1 giới thiệu bước ngoặt tìm việc của học sinh sắp ra trường, các lựa chọn về giờ giấc (làm hành chính hay giờ linh hoạt) và lời khuyên suy nghĩ về điểm mạnh và sở thích trước khi nộp đơn. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1215,7 +1215,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "'challenging' (đầy thử thách, khó khăn) đồng nghĩa với 'difficult'. Chọn B.",
+      "explanation": "Dẫn chứng: \"His job is sometimes challenging because the streets are busy and he has to drive very carefully.\"\n'challenging' (đầy thử thách, khó khăn) đồng nghĩa với 'difficult'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1250,7 +1250,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "'flexible' (linh hoạt, có thể thay đổi) trái nghĩa với 'fixed' (cố định). Chọn D.",
+      "explanation": "Dẫn chứng: \"Because her working hours are flexible , she can go to classes during the day.\"\n'flexible' (linh hoạt, có thể thay đổi) trái nghĩa với 'fixed' (cố định). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1285,7 +1285,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Đoạn 3 có câu: 'At her store, new workers get on-the-job training, and they learn a lot from experienced workers.' Chọn C.",
+      "explanation": "Dẫn chứng: \"At her store, new workers get on-the-job training, and they learn a lot from experienced workers.\"\nĐoạn 3 có câu: 'At her store, new workers get on-the-job training, and they learn a lot from experienced workers.' Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1320,7 +1320,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 2 có câu: 'The company gives a bonus to drivers who do good work.' Chọn B.",
+      "explanation": "Dẫn chứng: \"The company gives a bonus to drivers who do good work.\"\nĐoạn 2 có câu: 'The company gives a bonus to drivers who do good work.' Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1355,7 +1355,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Câu gạch chân: 'A job can still be rewarding when the pay is not very high.' (Một công việc vẫn có thể đem lại sự hài lòng/bổ ích ngay cả khi lương không quá cao) tương đương nghĩa với phương án A. Chọn A.",
+      "explanation": "Dẫn chứng: \"A job can still be rewarding when the pay is not very high.\"\nCâu gạch chân: 'A job can still be rewarding when the pay is not very high.' (Một công việc vẫn có thể đem lại sự hài lòng/bổ ích ngay cả khi lương không quá cao) tương đương nghĩa với phương án A. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1390,7 +1390,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Tác giả nhấn mạnh ở đoạn 4 rằng điều kiện làm việc quan trọng ngang với tiền lương ('working conditions are as important as pay'). Do đó tác giả sẽ KHÔNG đồng ý với ý kiến chỉ chọn lương cao nhất mà bỏ qua điều kiện làm việc. Chọn C.",
+      "explanation": "Dẫn chứng: \"Hung and Mai both think that working conditions are as important as pay.\"\nTác giả nhấn mạnh ở đoạn 4 rằng điều kiện làm việc quan trọng ngang với tiền lương ('working conditions are as important as pay'). Do đó tác giả sẽ KHÔNG đồng ý với ý kiến chỉ chọn lương cao nhất mà bỏ qua điều kiện làm việc. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1425,7 +1425,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Sau tính từ 'urban' và trước động từ 'is changing' cần một danh từ làm chủ ngữ: 'urban development' (sự phát triển đô thị). Chọn A.",
+      "explanation": "Dẫn chứng: \"At the fair, you can learn how urban (1) ______ is changing the jobs people do.\"\nSau tính từ 'urban' và trước động từ 'is changing' cần một danh từ làm chủ ngữ: 'urban development' (sự phát triển đô thị). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1460,7 +1460,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Cấu trúc 'This is the second time + S + have/has + V3/ed' dùng thì hiện tại hoàn thành. Chủ ngữ 'our hall' số ít nên dùng 'has held'. Chọn C.",
+      "explanation": "Dẫn chứng: \"This is the second time our hall (2) ______ an event for local people and employers to meet, and last year more than 500 people came.\"\nCấu trúc 'This is the second time + S + have/has + V3/ed' dùng thì hiện tại hoàn thành. Chủ ngữ 'our hall' số ít nên dùng 'has held'. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1495,7 +1495,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Danh từ 'advice' (lời khuyên) là danh từ không đếm được. 'many', 'a few', 'every' chỉ đi với danh từ đếm được, còn 'a little' đi với danh từ không đếm được. Chọn A.",
+      "explanation": "Dẫn chứng: \"At the fair, you can get (3) ______ useful advice about jobs, homes and getting around the city.\"\nDanh từ 'advice' (lời khuyên) là danh từ không đếm được. 'many', 'a few', 'every' chỉ đi với danh từ đếm được, còn 'a little' đi với danh từ không đếm được. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1530,7 +1530,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Cụm từ cố định (collocation): 'earn a living' = kiếm sống. Chọn B.",
+      "explanation": "Dẫn chứng: \"One talk will show you how to (4) ______ a living in a new place and how to cut down on your daily spending.\"\nCụm từ cố định (collocation): 'earn a living' = kiếm sống. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1565,7 +1565,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Ngữ cảnh: 'help you (5) ______ the application form correctly' (giúp bạn điền mẫu đơn xin việc chính xác). 'fill in' = điền vào; 'carry out' = tiến hành; 'look after' = chăm sóc; 'put off' = trì hoãn. Chọn D.",
+      "explanation": "Dẫn chứng: \"Our staff will also hand out free city maps and help you (5) ______ the application form correctly.\"\nNgữ cảnh: 'help you (5) ______ the application form correctly' (giúp bạn điền mẫu đơn xin việc chính xác). 'fill in' = điền vào; 'carry out' = tiến hành; 'look after' = chăm sóc; 'put off' = trì hoãn. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1600,7 +1600,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Thành ngữ: 'follow in someone’s footsteps' = nối gót / theo nghề của ai đó. Chọn A.",
+      "explanation": "Dẫn chứng: \"The last talk is for young people who hope to (6) ______ in their parents’ footsteps and do the same job as them.\"\nThành ngữ: 'follow in someone’s footsteps' = nối gót / theo nghề của ai đó. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1635,7 +1635,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Cần mệnh đề chỉ nguyên nhân ('since' = bởi vì) theo trật tự chuẩn 'there are more jobs'. 'despite' không đi với mệnh đề; 'unless' sai nghĩa; D sai trật tự từ. Chọn A.",
+      "explanation": "Dẫn chứng: \"Many of them come to the city (7) ______.\"\nCần mệnh đề chỉ nguyên nhân ('since' = bởi vì) theo trật tự chuẩn 'there are more jobs'. 'despite' không đi với mệnh đề; 'unless' sai nghĩa; D sai trật tự từ. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1670,7 +1670,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Hai vế tương phản: kiếm được nhiều tiền hơn từ công việc, NHƯNG cuộc sống ở đó đắt đỏ hơn -> dùng liên từ 'but' kèm mệnh đề đầy đủ 'life there is more expensive'. A sai vì 'despite' + cụm danh từ; C thiếu động từ chia thì; B sai quan hệ nhân-quả. Chọn D.",
+      "explanation": "Dẫn chứng: \"They may get more money from work, (8) ______.\"\nHai vế tương phản: kiếm được nhiều tiền hơn từ công việc, NHƯNG cuộc sống ở đó đắt đỏ hơn -> dùng liên từ 'but' kèm mệnh đề đầy đủ 'life there is more expensive'. A sai vì 'despite' + cụm danh từ; C thiếu động từ chia thì; B sai quan hệ nhân-quả. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1705,7 +1705,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Chủ ngữ mệnh đề chính là 'the students' mang nghĩa bị động ('được giúp đỡ bởi công nhân địa phương'), nên dùng rút gọn mệnh đề phân từ quá khứ: 'Helped by local workers, the students compared...'. C tạo lỗi ghép câu không có liên từ (comma splice). Chọn B.",
+      "explanation": "Dẫn chứng: \"(9) ______, the students compared the jobs and asked about the working hours.\"\nChủ ngữ mệnh đề chính là 'the students' mang nghĩa bị động ('được giúp đỡ bởi công nhân địa phương'), nên dùng rút gọn mệnh đề phân từ quá khứ: 'Helped by local workers, the students compared...'. C tạo lỗi ghép câu không có liên từ (comma splice). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1740,7 +1740,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Hai câu trước nói học sinh ghi lại thời gian đi lại và tìm giá thuê phòng ở khu gần/xa; câu sau nói nhờ những ghi chép này họ có thể cân nhắc giữa đường đi ngắn hơn hay tiền thuê nhà thấp hơn. Do đó A ('They wrote both the rents and the travel times in one table') là chính xác nhất. Chọn A.",
+      "explanation": "Dẫn chứng: \"(10) ______.\"\nHai câu trước nói học sinh ghi lại thời gian đi lại và tìm giá thuê phòng ở khu gần/xa; câu sau nói nhờ những ghi chép này họ có thể cân nhắc giữa đường đi ngắn hơn hay tiền thuê nhà thấp hơn. Do đó A ('They wrote both the rents and the travel times in one table') là chính xác nhất. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1775,7 +1775,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Câu kết đoạn tóm gọn thông điệp cả bài: xem xét cả công việc lẫn chi phí sinh hoạt giúp mỗi học sinh tự đưa ra lựa chọn phù hợp cho bản thân. Các phương án A, C, D đều trái với nội dung đoạn văn. Chọn B.",
+      "explanation": "Dẫn chứng: \"(11) ______.\"\nCâu kết đoạn tóm gọn thông điệp cả bài: xem xét cả công việc lẫn chi phí sinh hoạt giúp mỗi học sinh tự đưa ra lựa chọn phù hợp cho bản thân. Các phương án A, C, D đều trái với nội dung đoạn văn. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1810,7 +1810,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Trước danh từ 'place' cần một tính từ bổ nghĩa: 'a convenient place' (một địa điểm thuận tiện). Chọn C.",
+      "explanation": "Dẫn chứng: \"Green Lane Community Shop is in a (12) ______ place next to the bus stop, and we need an enthusiastic assistant to serve customers, sort donations and decorate our window displays.\"\nTrước danh từ 'place' cần một tính từ bổ nghĩa: 'a convenient place' (một địa điểm thuận tiện). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1845,7 +1845,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Cụm 'the only one in the area that...' dùng thì hiện tại hoàn thành diễn tả thành tích tính đến hiện tại. Chủ ngữ quy chiếu là 'the only one' (số ít) nên dùng 'has ever won' (trạng từ 'ever' đứng giữa 'has' và 'won'). Chọn D.",
+      "explanation": "Dẫn chứng: \"Our shop is the only one in the area that (13) ______ a prize for helping the community.\"\nCụm 'the only one in the area that...' dùng thì hiện tại hoàn thành diễn tả thành tích tính đến hiện tại. Chủ ngữ quy chiếu là 'the only one' (số ít) nên dùng 'has ever won' (trạng từ 'ever' đứng giữa 'has' và 'won'). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1880,7 +1880,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Cấu trúc so sánh tăng tiến ('ngày càng...') với tính từ dài 'popular': 'more and more + adj' -> 'becoming more and more popular'. Chọn B.",
+      "explanation": "Dẫn chứng: \"Our shop is becoming (14) ______ popular, so we need one more person in our team.\"\nCấu trúc so sánh tăng tiến ('ngày càng...') với tính từ dài 'popular': 'more and more + adj' -> 'becoming more and more popular'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1915,7 +1915,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Cụm trạng ngữ 'Over the past two years' (trong hai năm qua đến nay) đi với thì hiện tại hoàn thành: 'we have provided'. Chọn A.",
+      "explanation": "Dẫn chứng: \"Over the past two years, we (15) ______ many local school leavers with their first work experience.\"\nCụm trạng ngữ 'Over the past two years' (trong hai năm qua đến nay) đi với thì hiện tại hoàn thành: 'we have provided'. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1950,7 +1950,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Vế sau giải thích: 'so you can choose shifts that fit around your classes' (để bạn chọn ca phù hợp với lịch học) -> giờ làm việc 'flexible' (linh hoạt). Chọn C.",
+      "explanation": "Dẫn chứng: \"Our working hours are (16) ______, so you can choose shifts that fit around your classes.\"\nVế sau giải thích: 'so you can choose shifts that fit around your classes' (để bạn chọn ca phù hợp với lịch học) -> giờ làm việc 'flexible' (linh hoạt). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -1985,7 +1985,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Câu trước: 'There is only one vacancy.' (Chỉ có một vị trí trống) -> Hệ quả: 'Therefore, please send us your application letter before Friday...' (Vì vậy, hãy gửi đơn trước thứ Sáu). Chọn D.",
+      "explanation": "Dẫn chứng: \"(17) ______, please send us your application letter before Friday so you do not miss this chance.\"\nCâu trước: 'There is only one vacancy.' (Chỉ có một vị trí trống) -> Hệ quả: 'Therefore, please send us your application letter before Friday...' (Vì vậy, hãy gửi đơn trước thứ Sáu). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2020,7 +2020,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Trình tự hội thoại: b (Hoa hỏi đường đi học có dễ hơn với tuyến xe buýt mới không) -> a (Tuấn trả lời có, không phải đổi chuyến nữa) -> c (Hoa đáp tuyệt vời, chắc tiết kiệm nhiều thời gian). Chọn B.",
+      "explanation": "Dẫn chứng: \"b. Hoa: Is your trip to school easier with the new bus route?\"\nTrình tự hội thoại: b (Hoa hỏi đường đi học có dễ hơn với tuyến xe buýt mới không) -> a (Tuấn trả lời có, không phải đổi chuyến nữa) -> c (Hoa đáp tuyệt vời, chắc tiết kiệm nhiều thời gian). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2055,7 +2055,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Trình tự hội thoại: b (Ben hỏi Hana đã xem giờ làm trong tin tuyển dụng chưa) -> e (Hana nói chưa và hỏi giờ thế nào) -> a (Ben trả lời làm từ 2 đến 6 giờ) -> d (Hana lo lắng vì 3 giờ mới tan học, định gọi điện cho cửa hàng) -> c (Ben đồng tình và gợi ý hỏi xin bắt đầu lúc 4 giờ). Chọn A.",
+      "explanation": "Dẫn chứng: \"b. Ben: Did you see the working hours in this job advertisement?\"\nTrình tự hội thoại: b (Ben hỏi Hana đã xem giờ làm trong tin tuyển dụng chưa) -> e (Hana nói chưa và hỏi giờ thế nào) -> a (Ben trả lời làm từ 2 đến 6 giờ) -> d (Hana lo lắng vì 3 giờ mới tan học, định gọi điện cho cửa hàng) -> c (Ben đồng tình và gợi ý hỏi xin bắt đầu lúc 4 giờ). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2090,7 +2090,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Bố cục thư: b (lời mời tham dự buổi sáng hướng nghiệp) -> d (First, có hai bài nói chuyện) -> a (After the talks, gặp nhà tuyển dụng hỏi chuyện) -> e (When we finish talking to them, ăn trưa và so sánh công việc) -> c (nhờ báo lại trước thứ Năm). Chọn C.",
+      "explanation": "Dẫn chứng: \"b. I’d like to invite you to the careers morning at my school next Saturday.\"\nBố cục thư: b (lời mời tham dự buổi sáng hướng nghiệp) -> d (First, có hai bài nói chuyện) -> a (After the talks, gặp nhà tuyển dụng hỏi chuyện) -> e (When we finish talking to them, ăn trưa và so sánh công việc) -> c (nhờ báo lại trước thứ Năm). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2125,7 +2125,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Trình tự đoạn văn: c (nêu vấn đề: công nhân ở khu chung cư mới hay muộn làm vì xe buýt kẹt ở ngã tư đông đúc) -> a (để tìm nguyên nhân, họ đếm số ô tô suốt một tuần) -> e ('The numbers' cho thấy hàng dài ô tô làm chậm xe buýt) -> d ('Using these numbers', thị trấn điều chỉnh đèn giao thông) -> b ('Since then', kết quả tích cực). Chọn D.",
+      "explanation": "Dẫn chứng: \"c. Workers from the new flats were often late for work because their bus got stuck at a busy crossing.\"\nTrình tự đoạn văn: c (nêu vấn đề: công nhân ở khu chung cư mới hay muộn làm vì xe buýt kẹt ở ngã tư đông đúc) -> a (để tìm nguyên nhân, họ đếm số ô tô suốt một tuần) -> e ('The numbers' cho thấy hàng dài ô tô làm chậm xe buýt) -> d ('Using these numbers', thị trấn điều chỉnh đèn giao thông) -> b ('Since then', kết quả tích cực). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2160,7 +2160,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Trình tự kể chuyện: d (khi Lan nhận việc đầu tiên, cô có 2 buổi đào tạo ngắn) -> b ('In those sessions', cô học dùng máy tính ở cửa hàng) -> e ('After learning to use it', xin thêm thời gian thực hành) -> a ('The extra practice helped', nhưng vẫn mắc vài lỗi) -> c ('So her supervisor...', giám sát viên kiểm tra cùng giúp cô tự tin hơn). Chọn B.",
+      "explanation": "Dẫn chứng: \"d. When Lan got her first job in a shop, she had two short training sessions.\"\nTrình tự kể chuyện: d (khi Lan nhận việc đầu tiên, cô có 2 buổi đào tạo ngắn) -> b ('In those sessions', cô học dùng máy tính ở cửa hàng) -> e ('After learning to use it', xin thêm thời gian thực hành) -> a ('The extra practice helped', nhưng vẫn mắc vài lỗi) -> c ('So her supervisor...', giám sát viên kiểm tra cùng giúp cô tự tin hơn). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2195,7 +2195,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Đoạn 4 viết: 'Crowded buses were still a problem, and some workers still had to change buses. They were asked to tell the centre about these problems...' 'They' thay thế cho 'some workers'. Chọn A.",
+      "explanation": "Dẫn chứng: \"Crowded buses were still a problem, and some workers still had to change buses.\"\nĐoạn 4 viết: 'Crowded buses were still a problem, and some workers still had to change buses. They were asked to tell the centre about these problems...' 'They' thay thế cho 'some workers'. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2230,7 +2230,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 2 viết: 'Others said the last bus left before their evening shifts ended.' Chọn B.",
+      "explanation": "Dẫn chứng: \"Others said the last bus left before their evening shifts ended.\"\nĐoạn 2 viết: 'Others said the last bus left before their evening shifts ended.' Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2265,7 +2265,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "'convenient' (thuận tiện, tiện lợi) trong ngữ cảnh hành trình xe buýt (ngược với việc xe đông đúc và phải đổi tuyến) gần nghĩa nhất với 'easy to use' (dễ sử dụng/thuận tiện sử dụng). Chọn D.",
+      "explanation": "Dẫn chứng: \"But the centre did not say that every journey was convenient .\"\n'convenient' (thuận tiện, tiện lợi) trong ngữ cảnh hành trình xe buýt (ngược với việc xe đông đúc và phải đổi tuyến) gần nghĩa nhất với 'easy to use' (dễ sử dụng/thuận tiện sử dụng). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2300,7 +2300,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Đoạn 3 nêu rõ trong đợt thử nghiệm, công ty xe buýt đã dời một trạm dừng lại gần khu nhà mới và bán vé tháng rẻ hơn dùng được cho cả ban ngày lẫn buổi tối -> C đúng. A, B, D đều sai với thông tin trong bài. Chọn C.",
+      "explanation": "Dẫn chứng: \"Some said the closest bus stop was a long way from home.\"\nĐoạn 3 nêu rõ trong đợt thử nghiệm, công ty xe buýt đã dời một trạm dừng lại gần khu nhà mới và bán vé tháng rẻ hơn dùng được cho cả ban ngày lẫn buổi tối -> C đúng. A, B, D đều sai với thông tin trong bài. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2335,7 +2335,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Đoạn 2 kể việc trung tâm cộng đồng khảo sát các vấn đề đi lại của người dân (trạm xa, chuyến cuối sớm), báo cho nhà tuyển dụng và hãng xe buýt, rồi tất cả đồng ý thử nghiệm tuyến xe buýt mới trong 3 tháng. Chọn A.",
+      "explanation": "Dẫn chứng: \"The centre told local employers and the bus company about these problems.\"\nĐoạn 2 kể việc trung tâm cộng đồng khảo sát các vấn đề đi lại của người dân (trạm xa, chuyến cuối sớm), báo cho nhà tuyển dụng và hãng xe buýt, rồi tất cả đồng ý thử nghiệm tuyến xe buýt mới trong 3 tháng. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2370,7 +2370,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Các ý A, B, C đều được nêu trong đoạn 3. Việc mở ga tàu hỏa mới ('Opening a new train station') không hề được nhắc đến (đoạn 2 cũng nói 'nothing big had to be built'). Chọn D.",
+      "explanation": "Dẫn chứng: \"[IV] Employers put the new timetable on the wall at work, so staff could plan their journeys before the trial started.\"\nCác ý A, B, C đều được nêu trong đoạn 3. Việc mở ga tàu hỏa mới ('Opening a new train station') không hề được nhắc đến (đoạn 2 cũng nói 'nothing big had to be built'). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2405,7 +2405,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Câu gạch chân: 'Better transport can give people more job choices without making them move home.' (Giao thông tốt hơn giúp mọi người có thêm lựa chọn việc làm mà không phải chuyển nhà) tương đương với câu C. Chọn C.",
+      "explanation": "Dẫn chứng: \"Better transport can give people more job choices without making them move home.\"\nCâu gạch chân: 'Better transport can give people more job choices without making them move home.' (Giao thông tốt hơn giúp mọi người có thêm lựa chọn việc làm mà không phải chuyển nhà) tương đương với câu C. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2440,7 +2440,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Câu ngay trước [III] giới thiệu 'a cheaper monthly ticket for local workers'. Cụm 'this ticket' trong câu cần chèn quy chiếu trực tiếp về tấm vé tháng đó, đồng thời câu ngay sau [III] ('Because of this, workers who finished late could go home with the same ticket') giải thích hệ quả của việc vé dùng được cả ban ngày và buổi tối. Vì vậy vị trí chính xác là [III]. Chọn C.",
+      "explanation": "Dẫn chứng: \"[I] First, the bus company moved one stop nearer to the new homes, and buses ran later in the evening for people on late shifts.\"\nCâu ngay trước [III] giới thiệu 'a cheaper monthly ticket for local workers'. Cụm 'this ticket' trong câu cần chèn quy chiếu trực tiếp về tấm vé tháng đó, đồng thời câu ngay sau [III] ('Because of this, workers who finished late could go home with the same ticket') giải thích hệ quả của việc vé dùng được cả ban ngày và buổi tối. Vì vậy vị trí chính xác là [III]. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2475,7 +2475,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Đoạn 1 nói: 'For shift workers, a bus that stops running early can mean they cannot take a good job.' -> Suy ra giờ chạy xe buýt rất quan trọng khi người lao động quyết định có thể nhận việc hay không. B, C, D đều sai với nội dung bài. Chọn A.",
+      "explanation": "Dẫn chứng: \"For shift workers, a bus that stops running early can mean they cannot take a good job.\"\nĐoạn 1 nói: 'For shift workers, a bus that stops running early can mean they cannot take a good job.' -> Suy ra giờ chạy xe buýt rất quan trọng khi người lao động quyết định có thể nhận việc hay không. B, C, D đều sai với nội dung bài. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2510,7 +2510,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Toàn bài kể về một thị trấn lắng nghe khó khăn đi lại của công nhân, thử nghiệm dịch vụ xe buýt mới trong 3 tháng giúp họ dễ đến chỗ làm hơn, nhưng vẫn còn một số vấn đề như xe đông và phải đổi tuyến. Chọn C.",
+      "explanation": "Dẫn chứng: \"Crowded buses were still a problem, and some workers still had to change buses.\"\nToàn bài kể về một thị trấn lắng nghe khó khăn đi lại của công nhân, thử nghiệm dịch vụ xe buýt mới trong 3 tháng giúp họ dễ đến chỗ làm hơn, nhưng vẫn còn một số vấn đề như xe đông và phải đổi tuyến. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2545,7 +2545,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 2 viết: 'Flexible working hours can help employees go to classes. However, they do not always mean working fewer hours.' Đại từ 'they' thay thế cho 'Flexible working hours'. Chọn B.",
+      "explanation": "Dẫn chứng: \"However, they do not always mean working fewer hours.\"\nĐoạn 2 viết: 'Flexible working hours can help employees go to classes. However, they do not always mean working fewer hours.' Đại từ 'they' thay thế cho 'Flexible working hours'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2580,7 +2580,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Đoạn 1 mở đầu: lương tốt thường là điều đầu tiên người ta chú ý nhưng chỉ là một phần của lời mời làm việc; ứng viên cần cân nhắc xem công việc có phù hợp với cuộc sống, việc học hay gia đình không. Chọn D.",
+      "explanation": "Dẫn chứng: \"Before saying yes to a job, applicants should think about how it will fit into their lives.\"\nĐoạn 1 mở đầu: lương tốt thường là điều đầu tiên người ta chú ý nhưng chỉ là một phần của lời mời làm việc; ứng viên cần cân nhắc xem công việc có phù hợp với cuộc sống, việc học hay gia đình không. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2615,7 +2615,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "'manageable' (có thể xoay xở/kiểm soát/đảm đương được) đồng nghĩa với 'possible to handle'. Chọn A.",
+      "explanation": "Dẫn chứng: \"With clear instructions and kind help from a supervisor, a challenging job can become manageable .\"\n'manageable' (có thể xoay xở/kiểm soát/đảm đương được) đồng nghĩa với 'possible to handle'. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2650,7 +2650,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "'relevant' (có liên quan, thích hợp) trái nghĩa với 'unrelated' (không liên quan). Chọn C.",
+      "explanation": "Dẫn chứng: \"Instead of judging a job only by its name, they should look for relevant information.\"\n'relevant' (có liên quan, thích hợp) trái nghĩa với 'unrelated' (không liên quan). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2685,7 +2685,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Đoạn 3 viết: 'Some employers give on-the-job training, so new workers can learn while they are working.' Chọn C.",
+      "explanation": "Dẫn chứng: \"Some employers give on-the-job training, so new workers can learn while they are working.\"\nĐoạn 3 viết: 'Some employers give on-the-job training, so new workers can learn while they are working.' Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2720,7 +2720,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 2 viết: 'Flexible working hours can help employees go to classes. However, they do not always mean working fewer hours.' Chọn B.",
+      "explanation": "Dẫn chứng: \"However, they do not always mean working fewer hours.\"\nĐoạn 2 viết: 'Flexible working hours can help employees go to classes. However, they do not always mean working fewer hours.' Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2755,7 +2755,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Câu gạch chân: 'If travelling to work costs a lot more, a job with higher pay may not be the better choice.' (Nếu đi làm tốn kém hơn nhiều thì việc lương cao chưa chắc đã là lựa chọn tốt hơn) tương đương với câu B. Chọn B.",
+      "explanation": "Dẫn chứng: \"If travelling to work costs a lot more, a job with higher pay may not be the better choice.\"\nCâu gạch chân: 'If travelling to work costs a lot more, a job with higher pay may not be the better choice.' (Nếu đi làm tốn kém hơn nhiều thì việc lương cao chưa chắc đã là lựa chọn tốt hơn) tương đương với câu B. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2790,7 +2790,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Toàn bài khuyên ứng viên phải cân nhắc giờ làm việc, sự phù hợp với cuộc sống, đào tạo và chi phí đi lại chứ không chỉ nhìn vào lương. Do đó tác giả sẽ KHÔNG đồng ý với ý C (chấp nhận giờ làm không phù hợp miễn lương cao đủ bù tiền đi lại). Chọn C.",
+      "explanation": "Dẫn chứng: \"Finally, applicants should see if the pay is enough for travel and other daily costs.\"\nToàn bài khuyên ứng viên phải cân nhắc giờ làm việc, sự phù hợp với cuộc sống, đào tạo và chi phí đi lại chứ không chỉ nhìn vào lương. Do đó tác giả sẽ KHÔNG đồng ý với ý C (chấp nhận giờ làm không phù hợp miễn lương cao đủ bù tiền đi lại). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2825,7 +2825,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Bước 1: Xác định vị trí cần điền sau cấu trúc 'plans to + V(nguyên mẫu)' ('how the town plans to (1) ______ its old streets').\nBước 2: Phân tích từ loại của các đáp án: A. modern (tính từ), B. modernisation (danh từ), C. modernise (động từ - hiện đại hóa), D. modernly (trạng từ).\nBước 3: Cần động từ nguyên mẫu có tân ngữ 'its old streets' phía sau -> chọn C. modernise.",
+      "explanation": "Dẫn chứng: \"The Youth Centre wants young people to understand how the town plans to (1) ______ its old streets, so it is holding a small exhibition about urbanisation.\"\nBước 1: Xác định vị trí cần điền sau cấu trúc 'plans to + V(nguyên mẫu)' ('how the town plans to (1) ______ its old streets').\nBước 2: Phân tích từ loại của các đáp án: A. modern (tính từ), B. modernisation (danh từ), C. modernise (động từ - hiện đại hóa), D. modernly (trạng từ).\nBước 3: Cần động từ nguyên mẫu có tân ngữ 'its old streets' phía sau -> chọn C. modernise.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2860,7 +2860,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Bước 1: Nhận diện cấu trúc 'This is the first time + S + V(hiện tại hoàn thành)' -> dùng thì Hiện tại hoàn thành (has/have + V3/ed).\nBước 2: Chủ ngữ là 'our centre' (danh từ số ít) -> chia động từ số ít 'has organised'.\nChọn A.",
+      "explanation": "Dẫn chứng: \"This is the first time our centre (2) ______ an event like this for students in the area.\"\nBước 1: Nhận diện cấu trúc 'This is the first time + S + V(hiện tại hoàn thành)' -> dùng thì Hiện tại hoàn thành (has/have + V3/ed).\nBước 2: Chủ ngữ là 'our centre' (danh từ số ít) -> chia động từ số ít 'has organised'.\nChọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2895,7 +2895,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Bước 1: Kiểm tra danh từ đứng ngay sau chỗ trống: 'visitor' (danh từ đếm được số ít).\nBước 2: 'Many', 'A few', 'Several' đều phải đi với danh từ đếm được số nhiều ('visitors'). Chỉ có 'Every' đi với danh từ đếm được số ít ('Every visitor' = mỗi khách tham quan).\nChọn D.",
+      "explanation": "Dẫn chứng: \"(3) ______ visitor will get a free map of the town, showing how it has grown over the years.\"\nBước 1: Kiểm tra danh từ đứng ngay sau chỗ trống: 'visitor' (danh từ đếm được số ít).\nBước 2: 'Many', 'A few', 'Several' đều phải đi với danh từ đếm được số nhiều ('visitors'). Chỉ có 'Every' đi với danh từ đếm được số ít ('Every visitor' = mỗi khách tham quan).\nChọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2930,7 +2930,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Cụm từ cố định (collocation): 'take part in' = tham gia vào ('take part in a short talk' = tham gia một buổi nói chuyện ngắn). Các động từ make/give/keep không đi với 'part in'. Chọn B.",
+      "explanation": "Dẫn chứng: \"Students can also (4) ______ part in a short talk about buses, homes and the cost of living, where our guides will explain how electric buses make getting around easier.\"\nCụm từ cố định (collocation): 'take part in' = tham gia vào ('take part in a short talk' = tham gia một buổi nói chuyện ngắn). Các động từ make/give/keep không đi với 'part in'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -2965,7 +2965,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Xét nghĩa các cụm động từ: A. look after (chăm sóc), B. turn off (tắt), C. sign up for (đăng ký tham gia), D. run out of (cạn kiệt). Câu văn nói 'Nếu bạn muốn tham gia chuyến đi bộ tham quan Khu Phố Cổ, bạn có thể đăng ký tại quầy lễ tân' -> chọn C. sign up for.",
+      "explanation": "Dẫn chứng: \"If you want to join our walking tour of the Old Quarter, you can (5) ______ it at the front desk.\"\nXét nghĩa các cụm động từ: A. look after (chăm sóc), B. turn off (tắt), C. sign up for (đăng ký tham gia), D. run out of (cạn kiệt). Câu văn nói 'Nếu bạn muốn tham gia chuyến đi bộ tham quan Khu Phố Cổ, bạn có thể đăng ký tại quầy lễ tân' -> chọn C. sign up for.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3000,7 +3000,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Xét nghĩa trong ngữ cảnh đô thị hóa: '...hỏi chúng tôi về những (6) ______ mà quá trình đô thị hóa nhanh có thể mang lại'. A. challenges (những thách thức) phù hợp hoàn toàn; B. bonuses (tiền thưởng), C. birthdays (sinh nhật), D. interviews (cuộc phỏng vấn) không hợp nghĩa. Chọn A.",
+      "explanation": "Dẫn chứng: \"You can also ask us about the (6) ______ that fast urbanisation can bring.\"\nXét nghĩa trong ngữ cảnh đô thị hóa: '...hỏi chúng tôi về những (6) ______ mà quá trình đô thị hóa nhanh có thể mang lại'. A. challenges (những thách thức) phù hợp hoàn toàn; B. bonuses (tiền thưởng), C. birthdays (sinh nhật), D. interviews (cuộc phỏng vấn) không hợp nghĩa. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3035,7 +3035,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Bước 1: Phía sau là một mệnh đề đầy đủ (S + V: 'he had not worked in a shop before').\nBước 2: 'Despite' (A) và 'Because of' (B) là giới từ, chỉ đi với cụm danh từ/V-ing, không đi với mệnh đề. 'Even' (C) đứng một mình không dùng làm liên từ chỉ nhượng bộ (phải là 'Even though'). Chỉ có 'Although' (D) là liên từ mở đầu mệnh đề nhượng bộ hợp ngữ pháp và hợp nghĩa ('Mặc dù trước đây chưa từng làm ở cửa hàng, ông vẫn nộp đơn...'). Chọn D.",
+      "explanation": "Dẫn chứng: \"(7) ______, he applied to work at a convenience store close to his new flat.\"\nBước 1: Phía sau là một mệnh đề đầy đủ (S + V: 'he had not worked in a shop before').\nBước 2: 'Despite' (A) và 'Because of' (B) là giới từ, chỉ đi với cụm danh từ/V-ing, không đi với mệnh đề. 'Even' (C) đứng một mình không dùng làm liên từ chỉ nhượng bộ (phải là 'Even though'). Chỉ có 'Although' (D) là liên từ mở đầu mệnh đề nhượng bộ hợp ngữ pháp và hợp nghĩa ('Mặc dù trước đây chưa từng làm ở cửa hàng, ông vẫn nộp đơn...'). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3070,7 +3070,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Bước 1: Xét quan hệ nghĩa giữa 'The pay was good' (lương tốt) và câu sau 'He was worried that late working hours would be bad for his family life' (ông lo giờ làm muộn sẽ ảnh hưởng gia đình) -> quan hệ tương phản -> dùng liên từ 'yet' (nhưng), loại B ('so') và C ('or').\nBước 2: Kiểm tra trật tự từ: A đúng trật tự S + V ('yet he often had to work...'); D sai trật tự từ đảo ngữ ('yet had he often to work...'). Chọn A.",
+      "explanation": "Dẫn chứng: \"The pay was good, (8) ______.\"\nBước 1: Xét quan hệ nghĩa giữa 'The pay was good' (lương tốt) và câu sau 'He was worried that late working hours would be bad for his family life' (ông lo giờ làm muộn sẽ ảnh hưởng gia đình) -> quan hệ tương phản -> dùng liên từ 'yet' (nhưng), loại B ('so') và C ('or').\nBước 2: Kiểm tra trật tự từ: A đúng trật tự S + V ('yet he often had to work...'); D sai trật tự từ đảo ngữ ('yet had he often to work...'). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3105,7 +3105,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Bước 1: Mệnh đề chính có chủ ngữ là 'he' ('he asked the manager...'). Mệnh đề rút gọn ở đầu câu mang nghĩa chủ động ('Vì muốn về nhà an toàn') nên dùng phân từ hiện tại (V-ing): 'Wanting to get home safely'.\nBước 2: Loại B (động từ nguyên mẫu không đứng đầu mệnh đề trạng ngữ), C (quá khứ phân từ mang nghĩa bị động, không hợp nghĩa), D ('Because' phải đi với mệnh đề S+V, không đi trực tiếp với V-ing). Chọn A.",
+      "explanation": "Dẫn chứng: \"(9) ______, he asked the manager how he could get home after the night shift.\"\nBước 1: Mệnh đề chính có chủ ngữ là 'he' ('he asked the manager...'). Mệnh đề rút gọn ở đầu câu mang nghĩa chủ động ('Vì muốn về nhà an toàn') nên dùng phân từ hiện tại (V-ing): 'Wanting to get home safely'.\nBước 2: Loại B (động từ nguyên mẫu không đứng đầu mệnh đề trạng ngữ), C (quá khứ phân từ mang nghĩa bị động, không hợp nghĩa), D ('Because' phải đi với mệnh đề S+V, không đi trực tiếp với V-ing). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3140,7 +3140,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Ở hai câu trước, người quản lý báo tin tốt: công nhân được đi xe buýt điện miễn phí dừng ngay gần căn hộ nên ông không phải về nhà một mình. Vì vậy sau khi nghe điều này ('After he heard this, ...'), kết quả hợp logic nhất là 'ông cảm thấy tự tin hơn về việc nhận công việc này' (C). Các đáp án A, B trái với thông tin vừa nêu; D mâu thuẫn với đoạn sau (một tuần sau ông bắt đầu làm việc). Chọn C.",
+      "explanation": "Dẫn chứng: \"After he heard this, (10) ______.\"\nỞ hai câu trước, người quản lý báo tin tốt: công nhân được đi xe buýt điện miễn phí dừng ngay gần căn hộ nên ông không phải về nhà một mình. Vì vậy sau khi nghe điều này ('After he heard this, ...'), kết quả hợp logic nhất là 'ông cảm thấy tự tin hơn về việc nhận công việc này' (C). Các đáp án A, B trái với thông tin vừa nêu; D mâu thuẫn với đoạn sau (một tuần sau ông bắt đầu làm việc). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3175,7 +3175,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Câu liền trước khẳng định: 'Money was not the only reason for his choice.' (Tiền bạc không phải là lý do duy nhất cho lựa chọn của ông). Điều này nối tiếp tự nhiên với B: 'Đối với ông, điều kiện làm việc tốt cũng quan trọng như tiền lương.' Các đáp án A, C, D đều mâu thuẫn với nội dung bài. Chọn B.",
+      "explanation": "Dẫn chứng: \"(11) ______.\"\nCâu liền trước khẳng định: 'Money was not the only reason for his choice.' (Tiền bạc không phải là lý do duy nhất cho lựa chọn của ông). Điều này nối tiếp tự nhiên với B: 'Đối với ông, điều kiện làm việc tốt cũng quan trọng như tiền lương.' Các đáp án A, C, D đều mâu thuẫn với nội dung bài. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3210,7 +3210,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Cần một danh từ đứng trước 'opportunities' để tạo thành cụm danh từ ghép 'employment opportunities' (cơ hội việc làm). A. employ (v), B. employed (adj/V-ed), C. employable (adj), D. employment (n). Chọn D.",
+      "explanation": "Dẫn chứng: \"Do you want better (12) ______ opportunities?\"\nCần một danh từ đứng trước 'opportunities' để tạo thành cụm danh từ ghép 'employment opportunities' (cơ hội việc làm). A. employ (v), B. employed (adj/V-ed), C. employable (adj), D. employment (n). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3245,7 +3245,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Cấu trúc so sánh nhất kết hợp thì Hiện tại hoàn thành với 'ever': 'this is the best training programme [that] they have ever attended' (đây là chương trình đào tạo tốt nhất mà họ từng tham gia). Chọn A.",
+      "explanation": "Dẫn chứng: \"Many former students say this is the best training programme they (13) ______.\"\nCấu trúc so sánh nhất kết hợp thì Hiện tại hoàn thành với 'ever': 'this is the best training programme [that] they have ever attended' (đây là chương trình đào tạo tốt nhất mà họ từng tham gia). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3280,7 +3280,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Cấu trúc so sánh lũy tiến (càng ngày càng...): với tính từ ngắn 'big', dùng dạng 'adj-er and adj-er' -> 'bigger and bigger' (ngày càng lớn/đông hơn). A, B, D đều sai ngữ pháp. Chọn C.",
+      "explanation": "Dẫn chứng: \"Every year, our classes are getting (14) ______ because more people want to join.\"\nCấu trúc so sánh lũy tiến (càng ngày càng...): với tính từ ngắn 'big', dùng dạng 'adj-er and adj-er' -> 'bigger and bigger' (ngày càng lớn/đông hơn). A, B, D đều sai ngữ pháp. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3315,7 +3315,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Dấu hiệu 'So far' (cho đến nay) đi với thì Hiện tại hoàn thành. Chủ ngữ 'our centre' là số ít -> dùng 'has helped'. Chọn B.",
+      "explanation": "Dẫn chứng: \"So far, our centre (15) ______ over 500 people get ready for work.\"\nDấu hiệu 'So far' (cho đến nay) đi với thì Hiện tại hoàn thành. Chủ ngữ 'our centre' là số ít -> dùng 'has helped'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3350,7 +3350,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Cụm từ 'following workplace regulations' = tuân thủ các quy định/nội quy nơi làm việc. A. exhibitions (triển lãm), B. rice fields (cánh đồng lúa), C. vacancies (vị trí trống) không phù hợp với động từ 'following'. Chọn D.",
+      "explanation": "Dẫn chứng: \"In class, you will practise writing an application, answering interview questions and following workplace (16) ______.\"\nCụm từ 'following workplace regulations' = tuân thủ các quy định/nội quy nơi làm việc. A. exhibitions (triển lãm), B. rice fields (cánh đồng lúa), C. vacancies (vị trí trống) không phù hợp với động từ 'following'. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3385,7 +3385,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Câu trước liệt kê những nội dung học viên sẽ thực hành trong lớp; câu sau bổ sung thêm một lợi thế khác của khóa học ('nếu bạn làm theo ca, bạn có thể chọn lịch học linh hoạt của chúng tôi'). Từ nối bổ sung thông tin là 'In addition' (Ngoài ra / Thêm vào đó). B (Tuy nhiên), C (Nếu không thì), D (Thay vào đó) không hợp nghĩa. Chọn A.",
+      "explanation": "Dẫn chứng: \"(17) ______, if you work in shifts, you can choose from our flexible class times.\"\nCâu trước liệt kê những nội dung học viên sẽ thực hành trong lớp; câu sau bổ sung thêm một lợi thế khác của khóa học ('nếu bạn làm theo ca, bạn có thể chọn lịch học linh hoạt của chúng tôi'). Từ nối bổ sung thông tin là 'In addition' (Ngoài ra / Thêm vào đó). B (Tuy nhiên), C (Nếu không thì), D (Thay vào đó) không hợp nghĩa. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3420,7 +3420,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Trình tự hội thoại hợp lý:\n- b: Ken hỏi mở đầu ('Bạn muốn làm công việc gì sau giờ học?').\n- a: Nam trả lời ('Mình muốn làm bán thời gian ở hiệu sách gần nhà').\n- c: Ken nhận xét đáp lại ('Lựa chọn hay đấy! Bạn có thể đi bộ tới đó trong 5 phút').\nThứ tự: b – a – c. Chọn C.",
+      "explanation": "Dẫn chứng: \"b. Ken: What job would you like to do after class?\"\nTrình tự hội thoại hợp lý:\n- b: Ken hỏi mở đầu ('Bạn muốn làm công việc gì sau giờ học?').\n- a: Nam trả lời ('Mình muốn làm bán thời gian ở hiệu sách gần nhà').\n- c: Ken nhận xét đáp lại ('Lựa chọn hay đấy! Bạn có thể đi bộ tới đó trong 5 phút').\nThứ tự: b – a – c. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3455,7 +3455,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Trình tự hội thoại hợp lý:\n- c: Ken đặt câu hỏi mở đầu ('Giao thông ở thị trấn bạn giờ tốt hơn chưa?').\n- d: Mai trả lời ('Ừ, có nhiều xe buýt và đường mới hơn, nhưng giao thông buổi sáng vẫn tệ').\n- a: Ken phản hồi và hỏi tiếp ('À, mình hiểu. Một tuyến xe buýt mới có giúp ích không?').\n- b: Mai trả lời ('Mình nghĩ là có, nhất là ở những nơi tàu điện ngầm không đi qua').\n- e: Ken đồng tình kết luận ('Bạn nói đúng. Mọi người cần nhiều cách đi lại hơn').\nThứ tự: c – d – a – b – e. Chọn B.",
+      "explanation": "Dẫn chứng: \"c. Ken: Is transport in your town better now?\"\nTrình tự hội thoại hợp lý:\n- c: Ken đặt câu hỏi mở đầu ('Giao thông ở thị trấn bạn giờ tốt hơn chưa?').\n- d: Mai trả lời ('Ừ, có nhiều xe buýt và đường mới hơn, nhưng giao thông buổi sáng vẫn tệ').\n- a: Ken phản hồi và hỏi tiếp ('À, mình hiểu. Một tuyến xe buýt mới có giúp ích không?').\n- b: Mai trả lời ('Mình nghĩ là có, nhất là ở những nơi tàu điện ngầm không đi qua').\n- e: Ken đồng tình kết luận ('Bạn nói đúng. Mọi người cần nhiều cách đi lại hơn').\nThứ tự: c – d – a – b – e. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3490,7 +3490,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Trình tự lá thư trang trọng:\n- c: Nêu mục đích viết thư ('Tôi viết thư này để xác nhận tôi sẽ đến buổi phỏng vấn cho vị trí nhân viên bán hàng').\n- a: Nhắc lại thời gian ('it' = buổi phỏng vấn: 'Email của cô nói buổi phỏng vấn sẽ diễn ra lúc 9 giờ sáng thứ Ba tới').\n- d: Việc chuẩn bị trước buổi phỏng vấn ('Before then' = trước thời điểm đó: 'Tôi sẽ đọc lại mô tả công việc và ghi ra một số câu hỏi').\n- b: Làm rõ 'some questions' ('One of them' = một trong số các câu hỏi đó là về việc đào tạo nhân viên mới).\n- e: Câu kết thư ('Cảm ơn cô đã đọc đơn ứng tuyển của tôi. Tôi mong sớm được gặp cô').\nThứ tự: c – a – d – b – e. Chọn D.",
+      "explanation": "Dẫn chứng: \"c. I am writing to say that I will come to the interview for the shop assistant job.\"\nTrình tự lá thư trang trọng:\n- c: Nêu mục đích viết thư ('Tôi viết thư này để xác nhận tôi sẽ đến buổi phỏng vấn cho vị trí nhân viên bán hàng').\n- a: Nhắc lại thời gian ('it' = buổi phỏng vấn: 'Email của cô nói buổi phỏng vấn sẽ diễn ra lúc 9 giờ sáng thứ Ba tới').\n- d: Việc chuẩn bị trước buổi phỏng vấn ('Before then' = trước thời điểm đó: 'Tôi sẽ đọc lại mô tả công việc và ghi ra một số câu hỏi').\n- b: Làm rõ 'some questions' ('One of them' = một trong số các câu hỏi đó là về việc đào tạo nhân viên mới).\n- e: Câu kết thư ('Cảm ơn cô đã đọc đơn ứng tuyển của tôi. Tôi mong sớm được gặp cô').\nThứ tự: c – a – d – b – e. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3525,7 +3525,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Trình tự đoạn văn mạch lạc:\n- c: Câu chủ đề giới thiệu sự thay đổi ('Một trạm xe buýt mới đã mang lại những thay đổi lớn cho thị trấn của tôi').\n- e: Tình trạng quá khứ ('In the past, ... nhiều người mất hơn một giờ trên những chuyến xe buýt đông đúc').\n- a: Đối chiếu hiện tại ('Today, ... chuyến đi vào trung tâm chỉ mất khoảng 30 phút').\n- d: Hệ quả ('Because the trip is so much shorter, ... nhiều người đi làm bằng phương tiện công cộng hơn').\n- b: Câu kết tổng kết ('All in all, ... nhìn chung việc đi lại hằng ngày giờ dễ dàng hơn...').\nThứ tự: c – e – a – d – b. Chọn A.",
+      "explanation": "Dẫn chứng: \"c. A new bus station has brought big changes to my town.\"\nTrình tự đoạn văn mạch lạc:\n- c: Câu chủ đề giới thiệu sự thay đổi ('Một trạm xe buýt mới đã mang lại những thay đổi lớn cho thị trấn của tôi').\n- e: Tình trạng quá khứ ('In the past, ... nhiều người mất hơn một giờ trên những chuyến xe buýt đông đúc').\n- a: Đối chiếu hiện tại ('Today, ... chuyến đi vào trung tâm chỉ mất khoảng 30 phút').\n- d: Hệ quả ('Because the trip is so much shorter, ... nhiều người đi làm bằng phương tiện công cộng hơn').\n- b: Câu kết tổng kết ('All in all, ... nhìn chung việc đi lại hằng ngày giờ dễ dàng hơn...').\nThứ tự: c – e – a – d – b. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3560,7 +3560,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Trình tự đoạn văn hướng dẫn theo các bước:\n- b: Câu chủ đề ('Một công việc bán thời gian có thể mang lại cho học sinh kinh nghiệm hữu ích nếu chọn cẩn thận').\n- d: Bước 1 ('First, học sinh nên đọc từng tin tuyển dụng để biết về công việc và giờ làm').\n- a: Bước 2 ('After checking this information' liên kết với 'the tasks and the hours' ở câu d: quyết định xem lịch có hợp việc học không).\n- e: Bước 3 ('Next, họ có thể viết đơn xin việc ngắn và luyện tập phỏng vấn').\n- c: Câu kết ('With these steps, ... với các bước này học sinh vừa có việc vừa học tốt ở trường').\nThứ tự: b – d – a – e – c. Chọn C.",
+      "explanation": "Dẫn chứng: \"b. A part-time job can give students useful experience if they choose it carefully.\"\nTrình tự đoạn văn hướng dẫn theo các bước:\n- b: Câu chủ đề ('Một công việc bán thời gian có thể mang lại cho học sinh kinh nghiệm hữu ích nếu chọn cẩn thận').\n- d: Bước 1 ('First, học sinh nên đọc từng tin tuyển dụng để biết về công việc và giờ làm').\n- a: Bước 2 ('After checking this information' liên kết với 'the tasks and the hours' ở câu d: quyết định xem lịch có hợp việc học không).\n- e: Bước 3 ('Next, họ có thể viết đơn xin việc ngắn và luyện tập phỏng vấn').\n- c: Câu kết ('With these steps, ... với các bước này học sinh vừa có việc vừa học tốt ở trường').\nThứ tự: b – d – a – e – c. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3595,7 +3595,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Xem câu trước và câu chứa 'They' ở đoạn 2: 'From the interviews, **the students** found that people living far from the main roads usually spent the longest time getting to work. **They** also learned from these interviews that new homes were too expensive for some families.' Chủ thể của động từ 'learned from these interviews' chính là nhóm học sinh thực hiện phỏng vấn ('the group of students'). Chọn B.",
+      "explanation": "Dẫn chứng: \"They also learned from these interviews that new homes were too expensive for some families.\"\nXem câu trước và câu chứa 'They' ở đoạn 2: 'From the interviews, **the students** found that people living far from the main roads usually spent the longest time getting to work. **They** also learned from these interviews that new homes were too expensive for some families.' Chủ thể của động từ 'learned from these interviews' chính là nhóm học sinh thực hiện phỏng vấn ('the group of students'). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3630,7 +3630,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Thông tin trực tiếp ở đoạn 3: 'At the meeting, parents asked for safer crossings near schools.' (Tại cuộc họp, các phụ huynh yêu cầu có lối qua đường an toàn hơn gần trường học). Chọn D.",
+      "explanation": "Dẫn chứng: \"[II] At the meeting, parents asked for safer crossings near schools.\"\nThông tin trực tiếp ở đoạn 3: 'At the meeting, parents asked for safer crossings near schools.' (Tại cuộc họp, các phụ huynh yêu cầu có lối qua đường an toàn hơn gần trường học). Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3665,7 +3665,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Trong câu: 'Older shop owners remembered the tram that used to run through the centre, but young workers **valued** the new electric buses.' Từ 'valued' mang nghĩa coi trọng, đánh giá cao, yêu thích -> gần nghĩa nhất với 'liked'. (ignored: phớt lờ, built: xây dựng, sold: bán). Chọn A.",
+      "explanation": "Dẫn chứng: \"Older shop owners remembered the tram that used to run through the centre, but young workers valued the new electric buses.\"\nTrong câu: 'Older shop owners remembered the tram that used to run through the centre, but young workers **valued** the new electric buses.' Từ 'valued' mang nghĩa coi trọng, đánh giá cao, yêu thích -> gần nghĩa nhất với 'liked'. (ignored: phớt lờ, built: xây dựng, sold: bán). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3700,7 +3700,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Kiểm tra từng phương án:\n- A sai: đoạn 1 nêu 'others were worried about traffic and the higher cost of living'.\n- B đúng: đoạn 3 nêu 'Some workers also wanted more buses early in the morning.'\n- C sai: đoạn 3 nêu hội đồng mới 'agreed to check its transport plan again' và hứa chia sẻ kết quả sau 6 tháng.\n- D sai: đoạn 2 nêu nhóm học sinh nói chuyện với 60 người, gồm cả chủ cửa hàng lớn tuổi, công nhân trẻ, v.v.\nChọn B.",
+      "explanation": "Dẫn chứng: \"[III] Some workers also wanted more buses early in the morning.\"\nKiểm tra từng phương án:\n- A sai: đoạn 1 nêu 'others were worried about traffic and the higher cost of living'.\n- B đúng: đoạn 3 nêu 'Some workers also wanted more buses early in the morning.'\n- C sai: đoạn 3 nêu hội đồng mới 'agreed to check its transport plan again' và hứa chia sẻ kết quả sau 6 tháng.\n- D sai: đoạn 2 nêu nhóm học sinh nói chuyện với 60 người, gồm cả chủ cửa hàng lớn tuổi, công nhân trẻ, v.v.\nChọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3735,7 +3735,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Đoạn 4 nêu dự án không giải quyết được mọi vấn đề, nhưng giúp hội đồng ngừng nhìn đô thị hóa như sự lựa chọn giữa cái cũ và cái mới, mà hướng tới giúp các nhóm người khác nhau; câu kết tóm ý: 'a modern town should give people opportunities and also protect the people and places that make it special.' Khớp với C. Chọn C.",
+      "explanation": "Dẫn chứng: \"The students learned that a modern town should give people opportunities and also protect the people and places that make it special.\"\nĐoạn 4 nêu dự án không giải quyết được mọi vấn đề, nhưng giúp hội đồng ngừng nhìn đô thị hóa như sự lựa chọn giữa cái cũ và cái mới, mà hướng tới giúp các nhóm người khác nhau; câu kết tóm ý: 'a modern town should give people opportunities and also protect the people and places that make it special.' Khớp với C. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3770,7 +3770,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "A (đoạn 3), B (đoạn 2), và C (đoạn 3) đều được nhắc đến trực tiếp trong bài. Chỉ có D ('bãi đỗ xe miễn phí cho tất cả cư dân') hoàn toàn không được đề cập. Chọn D.",
+      "explanation": "Dẫn chứng: \"As the town grew bigger, tall buildings went up next to old houses.\"\nA (đoạn 3), B (đoạn 2), và C (đoạn 3) đều được nhắc đến trực tiếp trong bài. Chỉ có D ('bãi đỗ xe miễn phí cho tất cả cư dân') hoàn toàn không được đề cập. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3805,7 +3805,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Câu gạch chân: 'The results showed that the town could not plan transport without thinking about housing.' (Kết quả cho thấy thị trấn không thể quy hoạch giao thông mà không tính đến nhà ở) -> diễn đạt lại tương đương là 'Giao thông và nhà ở cần được quy hoạch cùng nhau' (A). B, C, D đều sai ý gốc. Chọn A.",
+      "explanation": "Dẫn chứng: \"The results showed that the town could not plan transport without thinking about housing.\"\nCâu gạch chân: 'The results showed that the town could not plan transport without thinking about housing.' (Kết quả cho thấy thị trấn không thể quy hoạch giao thông mà không tính đến nhà ở) -> diễn đạt lại tương đương là 'Giao thông và nhà ở cần được quy hoạch cùng nhau' (A). B, C, D đều sai ý gốc. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3840,7 +3840,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Xét câu cần chèn: 'Before **it** started, the students put up maps of the busiest routes.' Đại từ 'it' chỉ một sự kiện bắt đầu, và câu đứng trước [II] vừa nhắc đến 'a town meeting' ('The council made the students’ report public and asked people to come to a town meeting.'). Ngay sau [II] là 'At the meeting, parents asked...'. Như vậy mạch sự kiện là: mời người dân dự cuộc họp -> Trước khi cuộc họp bắt đầu ([II]), học sinh treo bản đồ các tuyến đường đông đúc -> Tại cuộc họp, phụ huynh nêu ý kiến. Vị trí [I] chưa có danh từ cho 'it'; [III] và [IV] đang ở giữa/sau diễn biến cuộc họp nên không hợp 'Before it started'. Chọn B.",
+      "explanation": "Dẫn chứng: \"[I] The council made the students’ report public and asked people to come to a town meeting.\"\nXét câu cần chèn: 'Before **it** started, the students put up maps of the busiest routes.' Đại từ 'it' chỉ một sự kiện bắt đầu, và câu đứng trước [II] vừa nhắc đến 'a town meeting' ('The council made the students’ report public and asked people to come to a town meeting.'). Ngay sau [II] là 'At the meeting, parents asked...'. Như vậy mạch sự kiện là: mời người dân dự cuộc họp -> Trước khi cuộc họp bắt đầu ([II]), học sinh treo bản đồ các tuyến đường đông đúc -> Tại cuộc họp, phụ huynh nêu ý kiến. Vị trí [I] chưa có danh từ cho 'it'; [III] và [IV] đang ở giữa/sau diễn biến cuộc họp nên không hợp 'Before it started'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3875,7 +3875,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Từ việc hội đồng tiếp nhận khảo sát 60 người, mở cuộc họp lấy ý kiến phụ huynh và công nhân rồi đồng ý xem lại kế hoạch giao thông, đồng thời thay đổi cách ra quyết định ('asking which changes would help different groups of people'), có thể suy ra C: kế hoạch đô thị có thể tốt hơn khi hội đồng lắng nghe nhiều nhóm người dân khác nhau. A, B, D đều không có cơ sở hoặc trái với bài. Chọn C.",
+      "explanation": "Dẫn chứng: \"Instead, it started asking which changes would help different groups of people.\"\nTừ việc hội đồng tiếp nhận khảo sát 60 người, mở cuộc họp lấy ý kiến phụ huynh và công nhân rồi đồng ý xem lại kế hoạch giao thông, đồng thời thay đổi cách ra quyết định ('asking which changes would help different groups of people'), có thể suy ra C: kế hoạch đô thị có thể tốt hơn khi hội đồng lắng nghe nhiều nhóm người dân khác nhau. A, B, D đều không có cơ sở hoặc trái với bài. Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3910,7 +3910,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Kiểm tra các lựa chọn:\n- A sai (đoạn 4: 'The project did not fix every problem').\n- B sai (trái đoạn 2: không thể quy hoạch giao thông mà không nghĩ đến nhà ở).\n- C sai (bài không nhắc đến việc hội đồng xây tuyến metro mà không hỏi dân).\n- D bao quát chính xác toàn bài: khảo sát của nhóm học sinh về các thay đổi ở thị trấn Long Bình đã giúp hội đồng cân nhắc vấn đề giao thông, nhà ở và nguyện vọng của người dân. Chọn D.",
+      "explanation": "Dẫn chứng: \"The town council wanted to find out how these changes affected people’s daily lives, not only how the town looked.\"\nKiểm tra các lựa chọn:\n- A sai (đoạn 4: 'The project did not fix every problem').\n- B sai (trái đoạn 2: không thể quy hoạch giao thông mà không nghĩ đến nhà ở).\n- C sai (bài không nhắc đến việc hội đồng xây tuyến metro mà không hỏi dân).\n- D bao quát chính xác toàn bài: khảo sát của nhóm học sinh về các thay đổi ở thị trấn Long Bình đã giúp hội đồng cân nhắc vấn đề giao thông, nhà ở và nguyện vọng của người dân. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3945,7 +3945,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Xem hai câu đầu đoạn 2: 'In one local shop, **new assistants** have two weeks of on-the-job training. While **they** learn to serve customers and follow safety regulations, experienced workers supervise **them**.' Nhân viên có kinh nghiệm giám sát những nhân viên phụ việc mới ('new assistants'). Chọn A.",
+      "explanation": "Dẫn chứng: \"While they learn to serve customers and follow safety regulations, experienced workers supervise them .\"\nXem hai câu đầu đoạn 2: 'In one local shop, **new assistants** have two weeks of on-the-job training. While **they** learn to serve customers and follow safety regulations, experienced workers supervise **them**.' Nhân viên có kinh nghiệm giám sát những nhân viên phụ việc mới ('new assistants'). Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -3980,7 +3980,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Đoạn 1 chỉ ra rằng mức lương không cho biết công việc có phù hợp với cuộc sống hay không; giờ làm việc, đào tạo và các mối quan hệ nơi làm việc cũng quan trọng không kém -> mục đích chính là giải thích vì sao người tìm việc nên cân nhắc nhiều yếu tố hơn là chỉ nhìn vào tiền lương (C). Chọn C.",
+      "explanation": "Dẫn chứng: \"Many people check the pay first when they read a job advertisement.\"\nĐoạn 1 chỉ ra rằng mức lương không cho biết công việc có phù hợp với cuộc sống hay không; giờ làm việc, đào tạo và các mối quan hệ nơi làm việc cũng quan trọng không kém -> mục đích chính là giải thích vì sao người tìm việc nên cân nhắc nhiều yếu tố hơn là chỉ nhìn vào tiền lương (C). Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -4015,7 +4015,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Động từ 'supervise' (giám sát, hướng dẫn) trong ngữ cảnh nhân viên lâu năm theo dõi, hỗ trợ nhân viên mới học việc gần nghĩa nhất với 'watch and guide' (theo dõi và hướng dẫn). A (tránh xa), B (thay thế), C (trả thêm tiền) đều sai nghĩa. Chọn D.",
+      "explanation": "Dẫn chứng: \"While they learn to serve customers and follow safety regulations, experienced workers supervise them .\"\nĐộng từ 'supervise' (giám sát, hướng dẫn) trong ngữ cảnh nhân viên lâu năm theo dõi, hỗ trợ nhân viên mới học việc gần nghĩa nhất với 'watch and guide' (theo dõi và hướng dẫn). A (tránh xa), B (thay thế), C (trả thêm tiền) đều sai nghĩa. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -4050,7 +4050,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Tính từ 'reasonable' (hợp lý, biết điều) trái nghĩa với 'silly' (ngớ ngẩn, thiếu hợp lý). Các từ 'sensible' (hợp lý), 'fair' (công bằng), 'suitable' (phù hợp) đều đồng nghĩa hoặc gần nghĩa với 'reasonable'. Chọn B.",
+      "explanation": "Dẫn chứng: \"Its manager thinks a reasonable timetable can reduce too much overtime and help workers come to work more regularly.\"\nTính từ 'reasonable' (hợp lý, biết điều) trái nghĩa với 'silly' (ngớ ngẩn, thiếu hợp lý). Các từ 'sensible' (hợp lý), 'fair' (công bằng), 'suitable' (phù hợp) đều đồng nghĩa hoặc gần nghĩa với 'reasonable'. Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -4085,7 +4085,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "B",
-      "explanation": "Đoạn 2 nói rõ về việc đào tạo dành cho nhân viên mới: 'In one local shop, new assistants have two weeks of on-the-job training...'. (Lưu ý: Đoạn 1 chỉ nhắc thoáng qua danh từ 'training' khi liệt kê các yếu tố cần cân nhắc, còn đoạn 2 mới mô tả cụ thể việc đào tạo dành cho nhân viên mới). Chọn B.",
+      "explanation": "Dẫn chứng: \"In one local shop, new assistants have two weeks of on-the-job training.\"\nĐoạn 2 nói rõ về việc đào tạo dành cho nhân viên mới: 'In one local shop, new assistants have two weeks of on-the-job training...'. (Lưu ý: Đoạn 1 chỉ nhắc thoáng qua danh từ 'training' khi liệt kê các yếu tố cần cân nhắc, còn đoạn 2 mới mô tả cụ thể việc đào tạo dành cho nhân viên mới). Chọn B.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -4120,7 +4120,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "C",
-      "explanation": "Câu cuối đoạn 3 đề cập trực tiếp đến việc đổi ca làm: 'But if workers want to change shifts with someone, they must tell their team early.' Chọn C.",
+      "explanation": "Dẫn chứng: \"But if workers want to change shifts with someone, they must tell their team early.\"\nCâu cuối đoạn 3 đề cập trực tiếp đến việc đổi ca làm: 'But if workers want to change shifts with someone, they must tell their team early.' Chọn C.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -4155,7 +4155,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "A",
-      "explanation": "Câu gạch chân: 'So before saying yes to a job, people should ask questions and not think that the highest pay always means the best job.' -> tương đương với A: 'Mọi người nên tìm hiểu về công việc và không nên đánh giá nó chỉ dựa vào tiền lương.' Các đáp án B, C, D sai hoàn toàn ý gốc. Chọn A.",
+      "explanation": "Dẫn chứng: \"So before saying yes to a job, people should ask questions and not think that the highest pay always means the best job.\"\nCâu gạch chân: 'So before saying yes to a job, people should ask questions and not think that the highest pay always means the best job.' -> tương đương với A: 'Mọi người nên tìm hiểu về công việc và không nên đánh giá nó chỉ dựa vào tiền lương.' Các đáp án B, C, D sai hoàn toàn ý gốc. Chọn A.",
       "isCalc": false,
       "steps": [],
       "explanations": [],
@@ -4190,7 +4190,7 @@ window.TIENGANH_DATA = {
         }
       ],
       "answer": "D",
-      "explanation": "Tác giả đồng tình với A (đoạn 4: 'clear rules and real support can make work more rewarding'), B (đoạn 2: 'With this help, beginners feel more confident'), và C (đoạn 4: 'before saying yes to a job, people should ask questions'). Tác giả KHÔNG đồng tình với D ('Mức lương cao hơn luôn làm cho công việc tốt hơn, bất kể giờ giấc hay đào tạo thế nào') vì trái ngược với thông điệp xuyên suốt của cả đoạn 1 và đoạn 4. Chọn D.",
+      "explanation": "Dẫn chứng: \"So before saying yes to a job, people should ask questions and not think that the highest pay always means the best job.\"\nTác giả đồng tình với A (đoạn 4: 'clear rules and real support can make work more rewarding'), B (đoạn 2: 'With this help, beginners feel more confident'), và C (đoạn 4: 'before saying yes to a job, people should ask questions'). Tác giả KHÔNG đồng tình với D ('Mức lương cao hơn luôn làm cho công việc tốt hơn, bất kể giờ giấc hay đào tạo thế nào') vì trái ngược với thông điệp xuyên suốt của cả đoạn 1 và đoạn 4. Chọn D.",
       "isCalc": false,
       "steps": [],
       "explanations": [],

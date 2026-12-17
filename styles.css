@@ -3145,11 +3145,16 @@ body.auth-locked {
   margin-bottom: 0;
 }
 
+.eng-passage-card .eng-passage-instruction {
+  display: none;
+}
+
 @media (max-width: 640px) {
   .eng-passage-body {
-    padding: 12px;
-    font-size: 0.9rem;
-    max-height: 280px;
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    max-height: 200px;
   }
 }
 

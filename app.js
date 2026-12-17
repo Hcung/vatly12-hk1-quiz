@@ -1909,7 +1909,12 @@
         dom.qCalcTag.classList.toggle('hidden', !isCalcQuestion(qType, q));
       }
 
-      setRichText(dom.qStem, q.stem || '');
+      const rawStem = String(q.stem || '');
+      const engBlankMatch = ACTIVE_SUBJECT === 'tienganh' ? rawStem.match(/^\s*\((\d+)\)\s*(.*)$/) : null;
+      const displayStem = engBlankMatch
+        ? `Chỗ trống (${engBlankMatch[1]}) ${engBlankMatch[2] || '______'}`
+        : rawStem;
+      setRichText(dom.qStem, displayStem);
 
       if (dom.qDiagram) {
         const diagramHtml = window.QUIZ_DIAGRAMS && window.QUIZ_DIAGRAMS[q.id];
