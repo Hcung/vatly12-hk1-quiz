@@ -1,41 +1,6 @@
-// Auto-updated with per-option explanations
+// Deduplicated Lịch sử 12 bank
 window.LICHSU_DATA = {
   "mc": [
-    {
-      "id": "his-mc-1",
-      "num": "Câu 1",
-      "part": "Bài 1: Liên hợp quốc",
-      "stem": "Một trong những mục tiêu chính của tổ chức Liên hợp quốc được quy định trong Hiến chương là gì?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tiêu diệt tận gốc chủ nghĩa phát xít trên toàn cầu."
-        },
-        {
-          "key": "B",
-          "text": "Duy trì hòa bình và an ninh thế giới."
-        },
-        {
-          "key": "C",
-          "text": "Đứng đầu trong việc phân chia lại thị trường thế giới."
-        },
-        {
-          "key": "D",
-          "text": "Thúc đẩy độc quyền kinh tế tư bản chủ nghĩa."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B. Duy trì hòa bình và an ninh thế giới là mục tiêu hàng đầu được quy định trong Hiến chương Liên hợp quốc.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Sai: Tiêu diệt tận gốc chủ nghĩa phát xít là mục tiêu của phe Đồng minh trong Chiến tranh thế giới thứ hai (quyết định tại Hội nghị I-an-ta 2/1945), không phải mục tiêu của Hiến chương Liên hợp quốc.",
-        "B": "Đúng: Duy trì hòa bình và an ninh thế giới là mục tiêu hàng đầu được quy định trong Hiến chương Liên hợp quốc.",
-        "C": "Sai: Liên hợp quốc không có chức năng phân chia lại thị trường thế giới; tổ chức này hoạt động theo nguyên tắc bình đẳng chủ quyền giữa các quốc gia.",
-        "D": "Sai: Hiến chương Liên hợp quốc hướng tới hợp tác quốc tế bình đẳng, cùng phát triển chứ không thúc đẩy độc quyền kinh tế tư bản chủ nghĩa."
-      }
-    },
     {
       "id": "his-mc-2",
       "num": "Câu 2",
@@ -1647,41 +1612,6 @@ window.LICHSU_DATA = {
       }
     },
     {
-      "id": "his-mc-48",
-      "num": "Câu 48",
-      "part": "Bài 6: Cách mạng tháng Tám năm 1945",
-      "stem": "Địa phương nào sau đây giành được chính quyền sớm nhất trong cả nước trong Tổng khởi nghĩa tháng Tám năm 1945?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Hải Dương."
-        },
-        {
-          "key": "B",
-          "text": "Hà Tiên."
-        },
-        {
-          "key": "C",
-          "text": "Đồng Nai Thượng."
-        },
-        {
-          "key": "D",
-          "text": "Cần Thơ."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A. Bốn tỉnh giành chính quyền ở tỉnh lị sớm nhất cả nước (ngày 18/8/1945) là Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam. Hà Tiên và Đồng Nai Thượng giành chính quyền muộn nhất (28/8/1945).",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Đúng: Hải Dương (cùng với Bắc Giang, Hà Tĩnh, Quảng Nam) là bốn tỉnh giành chính quyền ở tỉnh lị sớm nhất cả nước vào ngày 18/8/1945.",
-        "B": "Sai: Hà Tiên là một trong hai địa phương giành chính quyền muộn nhất cả nước (28/8/1945).",
-        "C": "Sai: Đồng Nai Thượng là một trong hai địa phương giành chính quyền muộn nhất cả nước (28/8/1945).",
-        "D": "Sai: Cần Thơ giành chính quyền vào ngày 26/8/1945, sau nhiều tỉnh thành khác."
-      }
-    },
-    {
       "id": "his-mc-49",
       "num": "Câu 49",
       "part": "Bài 6: Cách mạng tháng Tám năm 1945",
@@ -1927,41 +1857,6 @@ window.LICHSU_DATA = {
       }
     },
     {
-      "id": "his-mc-56",
-      "num": "Câu 56",
-      "part": "Bài 6: Cách mạng tháng Tám năm 1945",
-      "stem": "Sự kiện nào đánh dấu chế độ quân chủ Việt Nam hoàn toàn sụp đổ?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Khởi nghĩa giành thắng lợi ở Hà Nội (19/8/1945)."
-        },
-        {
-          "key": "B",
-          "text": "Nhân dân Sài Gòn mít tinh mừng khởi nghĩa giành thắng lợi (25/8/1945)."
-        },
-        {
-          "key": "C",
-          "text": "Chủ tịch Hồ Chí Minh tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa."
-        },
-        {
-          "key": "D",
-          "text": "Tại kinh đô Huế, vua Bảo Đại tuyên bố thoái vị (30/8/1945)."
-        }
-      ],
-      "answer": "D",
-      "explanation": "Đáp án đúng là D. Ngày 30/8/1945, vua Bảo Đại đọc chiếu thoái vị và trao ấn kiếm cho đại diện Chính phủ lâm thời tại Huế, đánh dấu sự sụp đổ hoàn toàn của chế độ quân chủ (phong kiến) ở Việt Nam.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Sai: Thắng lợi ở Hà Nội (19/8/1945) đánh đổ chính quyền tay sai Nhật tại thủ đô, nhưng triều đình Huế lúc này chưa thoái vị.",
-        "B": "Sai: Mít tinh tại Sài Gòn (25/8/1945) đánh dấu giành chính quyền ở Nam Bộ, không phải sự kiện kết thúc chế độ quân chủ.",
-        "C": "Sai: Ngày 2/9/1945 tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa diễn ra sau khi vua Bảo Đại đã thoái vị (30/8/1945).",
-        "D": "Đúng: Ngày 30/8/1945 tại kinh đô Huế, vua Bảo Đại tuyên bố thoái vị, đánh dấu chế độ quân chủ Việt Nam hoàn toàn sụp đổ."
-      }
-    },
-    {
       "id": "his-mc-57",
       "num": "Câu 57",
       "part": "Bài 6: Cách mạng tháng Tám năm 1945",
@@ -2204,41 +2099,6 @@ window.LICHSU_DATA = {
         "B": "Sai: Cách mạng tháng Tám năm 1945 chủ yếu là cuộc đấu tranh giành chính quyền ở Việt Nam; liên minh chiến đấu ba nước Đông Dương phát triển mạnh trong kháng chiến chống Pháp, chống Mỹ.",
         "C": "Sai: Kết hợp đấu tranh quân sự, chính trị, ngoại giao là bài học nổi bật của các cuộc kháng chiến (1945–1975), không phải bài học vận dụng đặc trưng nhất trong thời bình hiện nay.",
         "D": "Đúng: Xây dựng và phát huy sức mạnh khối đại đoàn kết toàn dân tộc là bài học lớn từ Cách mạng tháng Tám có giá trị trường tồn trong xây dựng và bảo vệ Tổ quốc hiện nay."
-      }
-    },
-    {
-      "id": "his-mc-64",
-      "num": "Câu 64",
-      "part": "Bài 6: Cách mạng tháng Tám năm 1945",
-      "stem": "Sự kiện nào đánh dấu Cách mạng tháng Tám năm 1945 ở Việt Nam đã thắng lợi hoàn toàn?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Vua Bảo Đại thoái vị, trao ấn tín cho cách mạng (30-8-1945)."
-        },
-        {
-          "key": "B",
-          "text": "Nước Việt Nam Dân chủ Cộng hòa ra đời (2-9-1945)."
-        },
-        {
-          "key": "C",
-          "text": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng (5-1941)."
-        },
-        {
-          "key": "D",
-          "text": "Giành chính quyền ở Hà Nội thắng lợi (19-8-1945)."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B. Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa, đánh dấu Cách mạng tháng Tám thắng lợi hoàn toàn.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Sai: Sự kiện vua Bảo Đại thoái vị (30/8/1945) đánh dấu chế độ phong kiến sụp đổ, nhưng chính quyền dân chủ nhân dân mới chính thức ra đời ngày 2/9/1945.",
-        "B": "Đúng: Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa, đánh dấu Cách mạng tháng Tám thắng lợi hoàn toàn.",
-        "C": "Sai: Hội nghị Trung ương 8 (5/1941) là hội nghị đề ra chủ trương chuyển hướng chỉ đạo chiến lược và thành lập Mặt trận Việt Minh, diễn ra trước năm 1945.",
-        "D": "Sai: Giành chính quyền ở Hà Nội (19/8/1945) là thắng lợi mở đầu có ý nghĩa quyết định, chưa phải sự kiện kết thúc thắng lợi hoàn toàn trên cả nước."
       }
     },
     {
@@ -2662,41 +2522,6 @@ window.LICHSU_DATA = {
       }
     },
     {
-      "id": "his-mc-77",
-      "num": "Câu 77",
-      "part": "Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945 – 1954)",
-      "stem": "Chiến thắng quân sự nào của quân dân Việt Nam đã buộc thực dân Pháp phải chuyển sang thực hiện chính sách 'dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh'?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Chiến dịch Việt Bắc thu – đông năm 1947."
-        },
-        {
-          "key": "B",
-          "text": "Cuộc chiến đấu ở Hà Nội cuối năm 1946."
-        },
-        {
-          "key": "C",
-          "text": "Chiến dịch Biên giới thu – đông năm 1950."
-        },
-        {
-          "key": "D",
-          "text": "Chiến dịch Tây Bắc đầu tháng 12/1953."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A. Sau thất bại ở Việt Bắc thu - đông 1947, kế hoạch 'đánh nhanh thắng nhanh' của Pháp bị phá sản, buộc chúng chuyển sang đánh lâu dài, thực hiện chính sách 'dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh'.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Đúng: Thất bại ở Việt Bắc thu - đông năm 1947 buộc Pháp phải từ bỏ 'đánh nhanh thắng nhanh', chuyển sang đánh lâu dài với chính sách 'dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh'.",
-        "B": "Sai: Cuộc chiến đấu ở Hà Nội (12/1946–2/1947) giúp giam chân địch để rút cơ quan đầu não an toàn, chưa buộc Pháp thay đổi chiến lược chiến tranh.",
-        "C": "Sai: Chiến dịch Biên giới thu - đông năm 1950 đẩy Pháp vào thế phòng ngự bị động trên chiến trường Bắc Bộ, diễn ra sau khi Pháp đã chuyển sang đánh lâu dài từ năm 1947.",
-        "D": "Sai: Tháng 12/1953 là thời điểm Bộ Chính trị quyết định mở Chiến dịch Điện Biên Phủ, không phải Chiến dịch Tây Bắc (1952)."
-      }
-    },
-    {
       "id": "his-mc-78",
       "num": "Câu 78",
       "part": "Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945 – 1954)",
@@ -2977,41 +2802,6 @@ window.LICHSU_DATA = {
       }
     },
     {
-      "id": "his-mc-86",
-      "num": "Câu 86",
-      "part": "Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945 – 1954)",
-      "stem": "Để làm phá sản hoàn toàn kế hoạch Na-va của thực dân Pháp, tháng 12-1953 Bộ Chính trị Trung ương Đảng Lao động Việt Nam quyết định mở chiến dịch nào sau đây?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Biên giới thu-đông."
-        },
-        {
-          "key": "B",
-          "text": "Điện Biên Phủ."
-        },
-        {
-          "key": "C",
-          "text": "Hồ Chí Minh."
-        },
-        {
-          "key": "D",
-          "text": "Việt Bắc thu-đông."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B. Đầu tháng 12-1953, Bộ Chính trị quyết định mở Chiến dịch Điện Biên Phủ nhằm tiêu diệt tập đoàn cứ điểm mạnh nhất của Pháp, làm phá sản hoàn toàn kế hoạch Na-va.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Sai: Chiến dịch Biên giới thu - đông diễn ra vào năm 1950 nhằm phá sản Kế hoạch Rơ-ve, không phải năm 1953.",
-        "B": "Đúng: Đầu tháng 12/1953, Bộ Chính trị quyết định mở Chiến dịch Điện Biên Phủ nhằm đập tan hoàn toàn Kế hoạch Na-va của Pháp - Mỹ.",
-        "C": "Sai: Chiến dịch Hồ Chí Minh diễn ra vào tháng 4/1975 trong cuộc kháng chiến chống Mỹ, cứu nước.",
-        "D": "Sai: Chiến dịch Việt Bắc thu - đông diễn ra vào năm 1947."
-      }
-    },
-    {
       "id": "his-mc-87",
       "num": "Câu 87",
       "part": "Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945 – 1954)",
@@ -3079,41 +2869,6 @@ window.LICHSU_DATA = {
         "B": "Sai: Chiến dịch Thượng Lào xuân - hè 1953 diễn ra trước khi Kế hoạch Na-va (5/1953) bắt đầu triển khai.",
         "C": "Sai: Chiến dịch Biên giới thu - đông 1950 làm phá sản Kế hoạch Rơ-ve (1949).",
         "D": "Đúng: Thắng lợi của Chiến dịch Điện Biên Phủ (7/5/1954) đã đập tan hoàn toàn Kế hoạch Na-va của thực dân Pháp và can thiệp Mỹ."
-      }
-    },
-    {
-      "id": "his-mc-89",
-      "num": "Câu 89",
-      "part": "Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945 – 1954)",
-      "stem": "Để làm phá sản hoàn toàn kế hoạch Na-va của thực dân Pháp, năm 1954 quân dân Việt Nam tập trung lực lượng tấn công vào tập đoàn cứ điểm nào sau đây?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Cao Bằng."
-        },
-        {
-          "key": "B",
-          "text": "Điện Biên Phủ."
-        },
-        {
-          "key": "C",
-          "text": "Thất Khê."
-        },
-        {
-          "key": "D",
-          "text": "Đông Khê."
-        }
-      ],
-      "answer": "B",
-      "explanation": "Đáp án đúng là B. Điện Biên Phủ được Pháp - Mỹ xây dựng thành tập đoàn cứ điểm mạnh nhất Đông Dương và là nơi ta tập trung lực lượng tiêu diệt năm 1954.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Sai: Cao Bằng là vị trí trong Chiến dịch Biên giới thu - đông năm 1950, không phải tập đoàn cứ điểm năm 1954.",
-        "B": "Đúng: Năm 1954, quân dân Việt Nam tập trung lực lượng tấn công vào tập đoàn cứ điểm Điện Biên Phủ — nơi mạnh nhất của Pháp ở Đông Dương.",
-        "C": "Sai: Thất Khê là cứ điểm trên đường số 4 thuộc Chiến dịch Biên giới năm 1950.",
-        "D": "Sai: Đông Khê là trận mở màn Chiến dịch Biên giới thu - đông năm 1950."
       }
     },
     {
@@ -3394,41 +3149,6 @@ window.LICHSU_DATA = {
         "B": "Sai: Đầu năm 1959 cách mạng miền Nam đang gặp nhiều khó khăn trước sự khủng bố của địch, chưa phải thời cơ tổng tiến công.",
         "C": "Sai: Năm 1959 lực lượng vũ trang ba thứ quân ở miền Nam chưa phát triển mạnh (Quân giải phóng miền Nam đến năm 1961 mới thành lập).",
         "D": "Đúng: Do chính sách khủng bố dã man ('tố cộng, diệt cộng', Luật 10/59) của Mỹ - Diệm khiến cách mạng miền Nam tổn thất nặng nề, đòi hỏi phải có Nghị quyết 15 để chuyển hướng đấu tranh."
-      }
-    },
-    {
-      "id": "his-mc-98",
-      "num": "Câu 98",
-      "part": "Bài 8: Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)",
-      "stem": "Hội nghị Ban Chấp hành Trung ương Đảng Lao động Việt Nam lần thứ 15 (1/1959) có quyết định quan trọng nào sau đây?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Đấu tranh chính trị kết hợp đấu tranh vũ trang để giành chính quyền."
-        },
-        {
-          "key": "B",
-          "text": "Tiếp tục đấu tranh chính trị yêu cầu Mỹ – Diệm thi hành Hiệp định Giơ-ne-vơ."
-        },
-        {
-          "key": "C",
-          "text": "Đấu tranh chính trị chuẩn bị tổ chức tổng tuyển cử thống nhất đất nước."
-        },
-        {
-          "key": "D",
-          "text": "Chỉ sử dụng bạo lực vũ trang đánh đổ chính quyền Mỹ – Diệm."
-        }
-      ],
-      "answer": "A",
-      "explanation": "Đáp án đúng là A. Nghị quyết 15 xác định sử dụng bạo lực cách mạng (kết hợp đấu tranh chính trị với đấu tranh vũ trang) để đánh đổ chính quyền Mỹ – Diệm.",
-      "isCalc": false,
-      "steps": [],
-      "explanations": [],
-      "optionExplanations": {
-        "A": "Đúng: Hội nghị 15 (1/1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng, kết hợp đấu tranh chính trị với đấu tranh vũ trang đánh đổ chính quyền Mỹ - Diệm.",
-        "B": "Sai: Tiếp tục đấu tranh chính trị hòa bình đơn thuần là hình thức giai đoạn 1954–1958, đã không còn phù hợp trước sự đàn áp của Mỹ - Diệm.",
-        "C": "Sai: Mỹ - Diệm đã phá hoại tổng tuyển cử năm 1956 nên không thể chỉ đấu tranh chính trị chờ tổng tuyển cử.",
-        "D": "Sai: Nghị quyết 15 chủ trương kết hợp cả đấu tranh chính trị và đấu tranh vũ trang (lấy chính trị làm chủ yếu kết hợp với vũ trang), không phải 'chỉ sử dụng bạo lực vũ trang'."
       }
     },
     {
