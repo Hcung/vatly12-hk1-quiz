@@ -551,17 +551,82 @@
       }
     }
 
-    function updateAnnouncement(text) {
+    const DISMISSED_ANNOUNCE_KEY = 'hcung_dismissed_announcement';
+    let localAnnouncementOverride = null;
+
+    function syncAnnouncementBounds() {
+      const banner = $('quiz-announcement-banner');
+      const vp = $('announcement-viewport');
+      const msg = $('quiz-announcement-text');
+      const track = $('announcement-track');
+      if (!banner || !vp || !msg || !track || banner.classList.contains('hidden')) return;
+      const vpW = vp.clientWidth || 0;
+      const itemW = msg.offsetWidth || 0;
+      if (vpW <= 0) return;
+      let fromX = 8;
+      let toX = 8;
+      let dist = 0;
+      if (itemW <= vpW - 16) {
+        fromX = 8;
+        toX = Math.max(8, vpW - itemW - 8);
+        dist = Math.abs(toX - fromX);
+      } else {
+        fromX = 0;
+        toX = -(itemW - vpW + 16);
+        dist = Math.abs(toX);
+      }
+      const durationSec = Math.max(4.5, Math.min(18, Math.round((dist / 75) * 10) / 10));
+      banner.style.setProperty('--ticker-from', `${Math.round(fromX)}px`);
+      banner.style.setProperty('--ticker-to', `${Math.round(toX)}px`);
+      banner.style.setProperty('--ticker-duration', `${durationSec}s`);
+      track.classList.remove('is-running');
+      void track.offsetWidth;
+      if (dist > 8) track.classList.add('is-running');
+    }
+
+    function updateAnnouncement(text, options = {}) {
       const banner = $('quiz-announcement-banner');
       const msg = $('quiz-announcement-text');
+      const clone = $('quiz-announcement-text-clone');
       if (!banner || !msg) return;
-      if (text && text.trim()) {
-        msg.textContent = text.trim();
-        banner.classList.remove('hidden');
-      } else {
+      const force = Boolean(options.force);
+      const raw = (!force && localAnnouncementOverride !== null) ? localAnnouncementOverride : text;
+      const clean = typeof raw === 'string' ? raw.trim() : '';
+      if (!clean) {
         banner.classList.add('hidden');
+        return;
       }
+      if (!force) {
+        try {
+          if (sessionStorage.getItem(DISMISSED_ANNOUNCE_KEY) === clean) {
+            banner.classList.add('hidden');
+            return;
+          }
+        } catch { }
+      }
+      const variant = (options.variant === 'info' || options.variant === 'urgent') ? options.variant : 'warning';
+      banner.dataset.variant = variant;
+      msg.textContent = clean;
+      if (clone) clone.textContent = '';
+      banner.classList.remove('hidden');
+      requestAnimationFrame(syncAnnouncementBounds);
     }
+
+    window.QuizBanner = {
+      show(text, variant = 'warning') {
+        const clean = typeof text === 'string' ? text.trim() : '';
+        localAnnouncementOverride = clean || null;
+        try { sessionStorage.removeItem(DISMISSED_ANNOUNCE_KEY); } catch { }
+        updateAnnouncement(clean, { force: true, variant });
+      },
+      hide() {
+        localAnnouncementOverride = '';
+        updateAnnouncement('', { force: true });
+      },
+      clearDismissed() {
+        try { sessionStorage.removeItem(DISMISSED_ANNOUNCE_KEY); } catch { }
+      }
+    };
 
     async function sendHeartbeat(action = '') {
       const session = loadSession();
@@ -600,7 +665,7 @@
         }
 
         if (typeof data.announcement === 'string') {
-          updateAnnouncement(data.announcement);
+          updateAnnouncement(data.announcement, { variant: data.announcementType });
         }
       } catch {
         // Ignore transient network hiccups
@@ -700,7 +765,7 @@
           return;
         }
         updateHeaderUserBadge(session);
-        updateAnnouncement(data.announcement || '');
+        updateAnnouncement(data.announcement || '', { variant: data.announcementType });
         hideGateModal();
         startHeartbeat();
         sendHeartbeat('login_sync');
@@ -728,12 +793,35 @@
     }
 
     async function init() {
+      const closeBannerBtn = $('quiz-announcement-close');
+      if (closeBannerBtn) {
+        closeBannerBtn.addEventListener('click', () => {
+          const banner = $('quiz-announcement-banner');
+          const msg = $('quiz-announcement-text');
+          const curText = msg ? msg.textContent.trim() : '';
+          if (curText) {
+            try { sessionStorage.setItem(DISMISSED_ANNOUNCE_KEY, curText); } catch { }
+          }
+          if (banner) banner.classList.add('hidden');
+        });
+      }
+      window.addEventListener('resize', syncAnnouncementBounds);
+
+      try {
+        const sp = new URLSearchParams(window.location.search);
+        const urlAnnounce = sp.get('announce') || sp.get('banner');
+        const urlVariant = sp.get('announceType') || 'warning';
+        if (urlAnnounce && urlAnnounce.trim()) {
+          window.QuizBanner.show(urlAnnounce.trim(), urlVariant);
+        }
+      } catch { }
+
       await Promise.all([detectFacebookApp(), fetchPublicIp()]);
 
       try {
         const cfg = await apiGet('/api/quiz/config');
         if (cfg && cfg.ok) {
-          updateAnnouncement(cfg.announcement || '');
+          updateAnnouncement(cfg.announcement || '', { variant: cfg.announcementType });
         }
       } catch { }
 
@@ -876,7 +964,7 @@
           });
           if (res && res.ok) {
             updateHeaderUserBadge(existing);
-            updateAnnouncement(res.announcement || '');
+            updateAnnouncement(res.announcement || '', { variant: res.announcementType });
             hideGateModal();
             startHeartbeat();
             return;

@@ -2905,11 +2905,194 @@ body.auth-locked {
 }
 
 .quiz-announcement-banner {
-  background: var(--warning-bg);
-  color: var(--warning);
-  border-bottom: 1px solid var(--warning-border);
-  padding: 8px 0;
-  font-size: 0.86rem;
+  --ticker-duration: 22s;
+  position: relative;
+  background: #fffbeb;
+  color: #1e293b;
+  border-bottom: 1px solid #f59e0b;
+  padding: 5px 0;
+  font-size: 0.87rem;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.quiz-announcement-banner[data-variant="info"] {
+  background: #eff6ff;
+  color: #0f172a;
+  border-bottom-color: #60a5fa;
+}
+
+.quiz-announcement-banner[data-variant="urgent"] {
+  background: #fef2f2;
+  color: #7f1d1d;
+  border-bottom-color: #ef4444;
+}
+
+[data-theme="dark"] .quiz-announcement-banner {
+  background: #1c1917;
+  color: #fef3c7;
+  border-bottom-color: rgba(245, 158, 11, 0.55);
+}
+
+[data-theme="dark"] .quiz-announcement-banner[data-variant="info"] {
+  background: #0f172a;
+  color: #e0f2fe;
+  border-bottom-color: rgba(96, 165, 250, 0.55);
+}
+
+[data-theme="dark"] .quiz-announcement-banner[data-variant="urgent"] {
+  background: #1f1215;
+  color: #fee2e2;
+  border-bottom-color: rgba(248, 113, 113, 0.6);
+}
+
+.announcement-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.announcement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #d97706;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+}
+
+.quiz-announcement-banner[data-variant="info"] .announcement-badge {
+  background: #2563eb;
+}
+
+.quiz-announcement-banner[data-variant="urgent"] .announcement-badge {
+  background: #dc2626;
+}
+
+.announcement-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffffff;
+  animation: announcement-pulse 1.4s ease-in-out infinite;
+}
+
+.announcement-viewport {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+}
+
+.announcement-track {
+  display: inline-block;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.announcement-clone {
+  display: none;
+}
+
+.announcement-track.is-running {
+  animation: quiz-ticker-scroll var(--ticker-duration, 9s) ease-in-out infinite alternate;
+}
+
+.quiz-announcement-banner:hover .announcement-track.is-running,
+.quiz-announcement-banner:active .announcement-track.is-running {
+  animation-play-state: paused;
+}
+
+.announcement-item {
+  display: inline-block;
+  padding: 0;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.announcement-close {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  opacity: 0.78;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.announcement-close:hover {
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+@keyframes quiz-ticker-scroll {
+  0% {
+    transform: translate3d(var(--ticker-from, 8px), 0, 0);
+  }
+  100% {
+    transform: translate3d(var(--ticker-to, 8px), 0, 0);
+  }
+}
+
+@keyframes announcement-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.75);
+  }
+}
+
+@media (max-width: 768px) {
+  .quiz-announcement-banner {
+    padding: 6px 0;
+    font-size: 0.82rem;
+  }
+
+  .announcement-inner {
+    gap: 8px;
+  }
+
+  .announcement-badge {
+    padding: 2px 7px;
+    font-size: 0.68rem;
+    gap: 5px;
+  }
+
+  .announcement-close {
+    width: 30px;
+    height: 30px;
+  }
+
+  .announcement-item {
+    padding-right: 2.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement-track.is-running {
+    animation-duration: 28s;
+  }
 }
 
 .quiz-auth-overlay {
