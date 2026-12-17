@@ -757,6 +757,7 @@
     state.root.innerHTML = `
       <div class="paper-topbar">
         <div class="paper-topbar-left">
+          <button type="button" id="paper-back-practice-btn" class="paper-btn paper-btn-back">← Ôn tập</button>
           <span class="paper-badge">📄 Đề thi thử giấy (4 trang A4)</span>
           <span class="paper-badge">⏱ <span id="paper-timer-text">${mm}:${ss}</span></span>
           <span class="paper-badge">Đã làm: <strong id="paper-prog-text">${prog.done} / ${prog.total}</strong></span>
@@ -775,6 +776,16 @@
 
   function bindEvents() {
     if (!state.root) return;
+    const backBtn = state.root.querySelector('#paper-back-practice-btn');
+    if (backBtn) {
+      backBtn.addEventListener('click', () => {
+        if (typeof window.QUIZ_SWITCH_MODE === 'function') {
+          window.QUIZ_SWITCH_MODE('mc');
+        } else {
+          document.getElementById('tab-mc')?.click();
+        }
+      });
+    }
     const newBtn = state.root.querySelector('#paper-new-btn');
     if (newBtn) {
       newBtn.addEventListener('click', () => {

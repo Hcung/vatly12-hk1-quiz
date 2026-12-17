@@ -84,6 +84,18 @@
   border-color: #b91c1c;
 }
 
+.paper-btn-back {
+  background: var(--surface);
+  border-color: var(--primary, #2563eb);
+  color: var(--primary, #2563eb);
+  font-weight: 700;
+}
+
+.paper-btn-back:hover:not(:disabled) {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: var(--primary, #2563eb);
+}
+
 /* Collapsible Result Panel */
 .paper-result-panel {
   max-width: 960px;
@@ -602,8 +614,12 @@
   .paper-topbar-right {
     gap: 6px;
   }
-  .paper-topbar-left .paper-badge:first-child {
+  .paper-topbar-left .paper-badge:first-of-type {
     display: none;
+  }
+  .paper-btn-back {
+    display: inline-flex;
+    flex-shrink: 0;
   }
   .paper-badge {
     padding: 3px 8px;

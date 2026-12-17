@@ -295,6 +295,7 @@
       newExamBtn: document.getElementById('new-exam-btn'),
       submitExamBtn: document.getElementById('submit-exam-btn'),
       clearExamCacheBtn: document.getElementById('clear-exam-cache-btn'),
+      timedBackPracticeBtn: document.getElementById('timed-back-practice-btn'),
       partFilter: document.getElementById('part-filter'),
       calcOnlyToggle: document.getElementById('calc-only-toggle'),
       shuffleOptsWrap: document.getElementById('shuffle-opts-wrap'),
@@ -338,11 +339,38 @@
     }
 
     const state = loadState();
+    const urlMode = (() => {
+      try {
+        return new URLSearchParams(window.location.search).get('mode') || '';
+      } catch (_err) {
+        return '';
+      }
+    })();
+    if (MODES.includes(urlMode)) {
+      state.activeMode = urlMode;
+    } else if (isExamLikeMode(state.activeMode)) {
+      state.activeMode = 'mc';
+    }
     if (state.activeMode === 'sa' && (!Array.isArray(data.sa) || data.sa.length === 0)) {
       state.activeMode = 'mc';
     }
     if (state.activeMode === 'tf' && (!Array.isArray(data.tf) || data.tf.length === 0)) {
       state.activeMode = 'mc';
+    }
+
+    if (dom.examControls && !dom.timedBackPracticeBtn) {
+      const backBtn = document.createElement('button');
+      backBtn.type = 'button';
+      backBtn.id = 'timed-back-practice-btn';
+      backBtn.className = 'btn btn-secondary btn-sm hidden';
+      backBtn.textContent = '← Ôn tập';
+      backBtn.title = 'Quay lại chế độ Trắc nghiệm (Ôn tập)';
+      if (dom.newExamBtn && dom.newExamBtn.parentElement === dom.examControls) {
+        dom.examControls.insertBefore(backBtn, dom.newExamBtn);
+      } else {
+        dom.examControls.appendChild(backBtn);
+      }
+      dom.timedBackPracticeBtn = backBtn;
     }
 
     function getRawList(mode) {
@@ -913,6 +941,7 @@
       if (dom.resetBtn) dom.resetBtn.classList.toggle('hidden', isExam);
       if (dom.clearCacheBtn) dom.clearCacheBtn.classList.toggle('hidden', isExam);
       if (dom.examControls) dom.examControls.classList.toggle('hidden', !isExam);
+      if (dom.timedBackPracticeBtn) dom.timedBackPracticeBtn.classList.toggle('hidden', mode !== 'timed');
       if (dom.examInstantToggle) {
         dom.examInstantToggle.checked = isExam ? Boolean(modeState.instantReveal) : false;
         dom.examInstantToggle.disabled = isExam ? Boolean(modeState.submitted) : false;
@@ -2024,20 +2053,54 @@
     }
 
     // Mode switching
+    function switchMode(nextMode, { forceRender = false, animate = true } = {}) {
+      if (!MODES.includes(nextMode)) return;
+      if (nextMode === state.activeMode && !forceRender) return;
+      closeMobileNav();
+      state.activeMode = nextMode;
+      if (isExamLikeMode(nextMode)) {
+        ensureExamInitialized(nextMode);
+      }
+      saveState(state);
+      populatePartFilter(nextMode);
+      renderCurrentView();
+      if (animate) {
+        triggerPanelTransition('tab-transitioning');
+      }
+    }
+    window.QUIZ_SWITCH_MODE = switchMode;
+
     for (const tab of dom.modeTabs) {
       tab.addEventListener('click', () => {
-        const nextMode = tab.dataset.mode;
-        if (!MODES.includes(nextMode) || nextMode === state.activeMode) return;
-        closeMobileNav();
-        state.activeMode = nextMode;
-        if (isExamLikeMode(nextMode)) {
-          ensureExamInitialized(nextMode);
-        }
-        saveState(state);
-        populatePartFilter(nextMode);
-        renderCurrentView();
-        triggerPanelTransition('tab-transitioning');
+        switchMode(tab.dataset.mode);
       });
+    }
+
+    if (dom.timedBackPracticeBtn) {
+      dom.timedBackPracticeBtn.addEventListener('click', () => {
+        switchMode('mc');
+      });
+    }
+
+    const authFormEl = document.getElementById('quiz-auth-form');
+    if (authFormEl) {
+      authFormEl.addEventListener('submit', () => {
+        switchMode('mc', { forceRender: true, animate: false });
+      });
+    }
+    const authOverlayEl = document.getElementById('quiz-auth-overlay');
+    if (authOverlayEl && typeof MutationObserver === 'function') {
+      let wasOverlayVisible = !authOverlayEl.classList.contains('hidden');
+      const authObserver = new MutationObserver(() => {
+        const isClosingOrHidden =
+          authOverlayEl.classList.contains('hidden') ||
+          authOverlayEl.classList.contains('is-closing');
+        if (wasOverlayVisible && isClosingOrHidden) {
+          switchMode('mc', { forceRender: true, animate: false });
+        }
+        wasOverlayVisible = !authOverlayEl.classList.contains('hidden') && !authOverlayEl.classList.contains('is-closing');
+      });
+      authObserver.observe(authOverlayEl, { attributes: true, attributeFilter: ['class'] });
     }
 
     if (dom.quickExamBtn) {
