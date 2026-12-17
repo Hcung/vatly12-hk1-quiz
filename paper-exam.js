@@ -67,19 +67,75 @@
     } catch {}
   }
 
-  function pickWithMaxRepeat(items, targetCount, prevIds, maxRepeatRatio = 0.25) {
+  function loadSeenIds(subject) {
+    try {
+      const raw = window.localStorage.getItem(`paper_exam_seen_${subject}`);
+      const arr = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(arr) ? arr : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  function saveSeenIds(subject, bank, exam, prevSeen) {
+    try {
+      const next = new Set(prevSeen || []);
+      const addSection = (bankList, pickedList) => {
+        const pickedIds = new Set((pickedList || []).map((q) => q.id));
+        const remaining = (bankList || []).filter((q) => !next.has(q.id) && !pickedIds.has(q.id));
+        if (remaining.length === 0) {
+          for (const q of bankList || []) next.delete(q.id);
+        }
+        for (const id of pickedIds) next.add(id);
+      };
+      addSection(bank?.mc, exam?.mc);
+      addSection(bank?.tf, exam?.tf);
+      addSection(bank?.sa, exam?.sa);
+      window.localStorage.setItem(`paper_exam_seen_${subject}`, JSON.stringify([...next]));
+    } catch {}
+  }
+
+  function pickDiverseOrder(items) {
+    const groups = new Map();
+    for (const q of shuffleArray(items)) {
+      const key = String(q.part || '__default__');
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(q);
+    }
+    const keys = shuffleArray([...groups.keys()]);
+    const ordered = [];
+    let added = true;
+    while (added) {
+      added = false;
+      for (const k of keys) {
+        const arr = groups.get(k);
+        if (arr && arr.length > 0) {
+          ordered.push(arr.shift());
+          added = true;
+        }
+      }
+    }
+    return ordered;
+  }
+
+  function pickWithMaxRepeat(items, targetCount, prevIds, maxRepeatRatio = 0.25, seenIds = new Set()) {
     if (targetCount <= 0 || items.length === 0) return [];
     const want = Math.min(targetCount, items.length);
-    const fresh = shuffleArray(items.filter((q) => !prevIds.has(q.id)));
-    const recent = shuffleArray(items.filter((q) => prevIds.has(q.id)));
+    const unseen = pickDiverseOrder(items.filter((q) => !seenIds.has(q.id) && !prevIds.has(q.id)));
+    if (unseen.length >= want) {
+      return unseen.slice(0, want);
+    }
+    const freshNotPrev = pickDiverseOrder(items.filter((q) => seenIds.has(q.id) && !prevIds.has(q.id)));
+    const fresh = unseen.concat(freshNotPrev);
+    const recent = pickDiverseOrder(items.filter((q) => prevIds.has(q.id)));
     const maxRepeat = Math.floor(want * maxRepeatRatio);
-    const allowRepeat = Math.min(recent.length, maxRepeat, Math.floor(Math.random() * (maxRepeat + 1)));
-    const needFresh = want - allowRepeat;
     let picked = [];
-    if (fresh.length >= needFresh) {
-      picked = fresh.slice(0, needFresh).concat(recent.slice(0, allowRepeat));
+    if (fresh.length >= want) {
+      picked = fresh.slice(0, want);
     } else {
-      picked = fresh.concat(recent.slice(0, want - fresh.length));
+      const needRecent = Math.min(recent.length, want - fresh.length);
+      const allowRecent = fresh.length + maxRepeat >= want ? needRecent : needRecent;
+      picked = fresh.concat(recent.slice(0, allowRecent));
     }
     return shuffleArray(picked);
   }
@@ -112,7 +168,7 @@
     };
   }
 
-  function pickMcBlocksWithPassages(mcList, targetCount, prevIds) {
+  function pickMcBlocksWithPassages(mcList, targetCount, prevIds, seenIds = new Set()) {
     if (targetCount <= 0 || mcList.length === 0) return [];
     const blockMap = new Map();
     const blocks = [];
@@ -131,10 +187,11 @@
       }
     }
 
-    const freshBlocks = shuffleArray(blocks.filter((b) => b.items.every((q) => !prevIds.has(q.id))));
+    const unseenBlocks = shuffleArray(blocks.filter((b) => b.items.every((q) => !seenIds.has(q.id) && !prevIds.has(q.id))));
+    const freshBlocks = shuffleArray(blocks.filter((b) => b.items.some((q) => seenIds.has(q.id)) && b.items.every((q) => !prevIds.has(q.id))));
     const recentBlocks = shuffleArray(blocks.filter((b) => b.items.some((q) => prevIds.has(q.id))));
     const maxRepeatItems = Math.floor(targetCount * 0.25);
-    const orderedBlocks = freshBlocks.concat(recentBlocks);
+    const orderedBlocks = unseenBlocks.concat(freshBlocks).concat(recentBlocks);
     const chosenBlocks = [];
     let total = 0;
     let repeatedCount = 0;
@@ -298,11 +355,12 @@
     const cfg = SUBJECT_CONFIG[subject] || SUBJECT_CONFIG.dialy;
     const bank = getBank(subject);
     const prevIds = loadPrevIds(subject);
-    const mc = pickMcBlocksWithPassages(bank.mc, Math.min(cfg.counts.mc, bank.mc.length), prevIds).map(shuffleMcOptions);
-    const tf = pickWithMaxRepeat(bank.tf, Math.min(cfg.counts.tf, bank.tf.length), prevIds, 0.25).map((q, i) =>
+    const seenIds = loadSeenIds(subject);
+    const mc = pickMcBlocksWithPassages(bank.mc, Math.min(cfg.counts.mc, bank.mc.length), prevIds, seenIds).map(shuffleMcOptions);
+    const tf = pickWithMaxRepeat(bank.tf, Math.min(cfg.counts.tf, bank.tf.length), prevIds, 0.25, seenIds).map((q, i) =>
       shuffleTfStatements({ ...q, number: i + 1 })
     );
-    const sa = pickWithMaxRepeat(bank.sa, Math.min(cfg.counts.sa, bank.sa.length), prevIds, 0.25).map((q, i) => ({
+    const sa = pickWithMaxRepeat(bank.sa, Math.min(cfg.counts.sa, bank.sa.length), prevIds, 0.25, seenIds).map((q, i) => ({
       ...q,
       number: i + 1,
     }));
@@ -318,6 +376,7 @@
       sa,
     };
     savePrevIds(subject, state.exam);
+    saveSeenIds(subject, bank, state.exam, seenIds);
     state.answers = { mc: {}, tf: {}, sa: {} };
     state.submitted = false;
     state.result = null;

@@ -464,9 +464,33 @@
         _examType: 'mc',
         _examSection: 'Phần I: Trắc nghiệm (0.25đ/câu)'
       }));
+      const pickDiverse = (list, count) => {
+        if (count <= 0 || !list.length) return [];
+        const groups = new Map();
+        for (const q of fisherYatesShuffle(list)) {
+          const k = String(q.part || '__default__');
+          if (!groups.has(k)) groups.set(k, []);
+          groups.get(k).push(q);
+        }
+        const keys = fisherYatesShuffle([...groups.keys()]);
+        const out = [];
+        while (out.length < count) {
+          let progressed = false;
+          for (const k of keys) {
+            const arr = groups.get(k);
+            if (arr && arr.length > 0) {
+              out.push(arr.shift());
+              progressed = true;
+              if (out.length >= count) break;
+            }
+          }
+          if (!progressed) break;
+        }
+        return out;
+      };
       const pickedTfCount = Math.min(targetTf, availTf.length);
       const pickedTf = shuffleDifferentFromPractice(
-        fisherYatesShuffle(availTf).slice(0, pickedTfCount),
+        pickDiverse(availTf, pickedTfCount),
         'tf'
       ).map((q) => ({
         ...q,
@@ -474,7 +498,7 @@
         _examSection: 'Phần II: Đúng / Sai (1.0đ/câu)'
       }));
       const pickedSa = shuffleDifferentFromPractice(
-        fisherYatesShuffle(availSa).slice(0, targetSa),
+        pickDiverse(availSa, targetSa),
         'sa'
       ).map((q) => ({
         ...q,
